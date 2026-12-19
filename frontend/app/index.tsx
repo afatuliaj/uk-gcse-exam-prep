@@ -1,5 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
+import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -27,6 +28,12 @@ const FEATURES = [
 
 export default function Home() {
   const router = useRouter();
+  const [authRequired, setAuthRequired] = useState(false);
+
+  useEffect(() => {
+    api.session().then((s) => setAuthRequired(!!s.required)).catch(() => setAuthRequired(false));
+  }, []);
+
   return (
     <SafeAreaView style={styles.safe}>
       <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
@@ -55,7 +62,9 @@ export default function Home() {
         </View>
 
         <Button label="Get started" onPress={() => router.push('/subject-select')} />
-        <Button label="Sign out" variant="ghost" onPress={async () => { await api.logout(); if (typeof window !== 'undefined') window.location.reload(); }} />
+        {authRequired ? (
+          <Button label="Sign out" variant="ghost" onPress={async () => { await api.logout(); if (typeof window !== 'undefined') window.location.reload(); }} />
+        ) : null}
       </ScrollView>
     </SafeAreaView>
   );
