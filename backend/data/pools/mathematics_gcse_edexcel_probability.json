@@ -1,0 +1,1645 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Probability",
+  "questions": [
+    {
+      "question_text": "A fair six-sided dice is rolled once. What is the probability of rolling a number greater than 4?",
+      "question_type": "mcq",
+      "options": [
+        "A) 1/6",
+        "B) 1/3",
+        "C) 1/2",
+        "D) 2/3"
+      ],
+      "correct_answer": "B) 1/3",
+      "explanation": "The numbers greater than 4 are 5 and 6, so there are 2 favourable outcomes out of 6 equally likely outcomes. P = 2/6 = 1/3.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A bag contains 5 red, 3 blue and 2 green counters. One counter is taken at random. Work out the probability that it is blue. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.3",
+      "numeric_answer": 0.3,
+      "tolerance": 0,
+      "explanation": "There are 5 + 3 + 2 = 10 counters in total, of which 3 are blue. P(blue) = 3/10 = 0.3.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The probability that it rains on any given day is 0.2. Work out the expected number of rainy days in a period of 30 days.",
+      "question_type": "calculation",
+      "correct_answer": "6",
+      "numeric_answer": 6,
+      "tolerance": 0,
+      "explanation": "Expected frequency = probability × number of trials = 0.2 × 30 = 6 rainy days.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A bag contains 4 red and 6 blue counters. Two counters are taken at random without replacement. Work out the probability that both counters are red. Give your answer as a decimal to 3 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "0.133",
+      "numeric_answer": 0.133,
+      "tolerance": 0.001,
+      "explanation": "P(first red) = 4/10. After removing one red, 3 red remain out of 9, so P(second red) = 3/9. Multiply: (4/10) × (3/9) = 12/90 = 0.1333, which rounds to 0.133.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Conditional probability (H)",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Red"
+            },
+            {
+              "label": "Blue"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ],
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A spinner has three colours: red, white and blue. P(red) = 0.5 and P(white) = 0.2. (a) Work out P(blue). (b) The spinner is spun 200 times. Work out the expected number of times it lands on white.",
+      "question_type": "structured",
+      "correct_answer": "P(blue) = 0.3; expected white = 40",
+      "model_answer": "The probabilities of all outcomes add to 1, so P(blue) = 1 - 0.5 - 0.2 = 0.3. The expected number of whites in 200 spins = 0.2 × 200 = 40.",
+      "marking_points": [
+        {
+          "text": "Uses probabilities sum to 1: P(blue) = 1 - 0.5 - 0.2",
+          "marks": 1,
+          "accepted_variants": [
+            "1 - 0.5 - 0.2",
+            "sum to 1"
+          ]
+        },
+        {
+          "text": "P(blue) = 0.3",
+          "marks": 1,
+          "accepted_variants": [
+            "0.3"
+          ]
+        },
+        {
+          "text": "Expected white = 0.2 × 200 = 40",
+          "marks": 1,
+          "accepted_variants": [
+            "40",
+            "0.2 × 200"
+          ]
+        }
+      ],
+      "explanation": "For a single spin the three probabilities total 1, so P(blue) = 0.3. Expected frequency = probability × trials = 0.2 × 200 = 40.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Colour",
+          "col_headers": [
+            "Red",
+            "White",
+            "Blue"
+          ],
+          "row_headers": [
+            "Probability"
+          ],
+          "cells": [
+            [
+              0.5,
+              0.2,
+              null
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The probability that Sam passes his theory test is 0.8. The probability that he passes his practical test is 0.6. The two tests are independent. Work out (a) the probability that he passes both tests and (b) the probability that he passes exactly one of the two tests.",
+      "question_type": "structured",
+      "correct_answer": "P(both) = 0.48; P(exactly one) = 0.44",
+      "model_answer": "As the tests are independent, P(both) = 0.8 × 0.6 = 0.48. Passing exactly one means passing theory and failing practical, or failing theory and passing practical: (0.8 × 0.4) + (0.2 × 0.6) = 0.32 + 0.12 = 0.44.",
+      "marking_points": [
+        {
+          "text": "P(both) = 0.8 × 0.6 = 0.48",
+          "marks": 1,
+          "accepted_variants": [
+            "0.48",
+            "0.8 × 0.6"
+          ]
+        },
+        {
+          "text": "Sets up exactly one as (0.8 × 0.4) + (0.2 × 0.6)",
+          "marks": 1,
+          "accepted_variants": [
+            "0.8 × 0.4",
+            "0.2 × 0.6",
+            "0.32 + 0.12"
+          ]
+        },
+        {
+          "text": "P(exactly one) = 0.44",
+          "marks": 1,
+          "accepted_variants": [
+            "0.44"
+          ]
+        }
+      ],
+      "explanation": "Independent events multiply, so P(both) = 0.48. Exactly one is the sum of the two mixed outcomes: 0.32 + 0.12 = 0.44.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Combined events",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Pass",
+              "p": 0.8
+            },
+            {
+              "label": "Fail"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Pass",
+                "p": 0.6
+              },
+              {
+                "label": "Fail"
+              }
+            ],
+            [
+              {
+                "label": "Pass",
+                "p": 0.6
+              },
+              {
+                "label": "Fail"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A fair spinner has 8 equal sections. 3 sections are red, 2 sections are blue and the rest are green. The spinner is spun once. Write down the probability that it lands on green.",
+      "question_type": "mcq",
+      "options": [
+        "A) 3/8",
+        "B) 5/8",
+        "C) 1/8",
+        "D) 3/5"
+      ],
+      "correct_answer": "A) 3/8",
+      "explanation": "There are 8 - 3 - 2 = 3 green sections out of 8 equal sections, so P(green) = 3/8. Option B is the probability of not landing on green, and option D wrongly compares green with the 5 non-green sections instead of the total.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A biased four-sided spinner can land on 1, 2, 3 or 4. P(1) = 0.15, P(2) = 0.28 and P(3) = 0.32. (a) Work out P(4). (b) Work out the probability that the spinner lands on an odd number. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "P(4) = 0.25; P(odd) = 0.47",
+      "model_answer": "The probabilities of all four outcomes add up to 1. P(1) + P(2) + P(3) = 0.15 + 0.28 + 0.32 = 0.75, so P(4) = 1 - 0.75 = 0.25. The odd numbers are 1 and 3, so P(odd) = 0.15 + 0.32 = 0.47.",
+      "marking_points": [
+        {
+          "text": "Adds the three given probabilities: 0.15 + 0.28 + 0.32 = 0.75",
+          "marks": 1,
+          "accepted_variants": [
+            "0.75",
+            "0.15 + 0.28 + 0.32"
+          ],
+          "feedback": "Total the probabilities you already know."
+        },
+        {
+          "text": "P(4) = 1 - 0.75 = 0.25",
+          "marks": 1,
+          "accepted_variants": [
+            "0.25",
+            "1 - 0.75"
+          ],
+          "feedback": "All outcomes of one spin must total 1."
+        },
+        {
+          "text": "P(odd) = 0.15 + 0.32 = 0.47",
+          "marks": 1,
+          "accepted_variants": [
+            "0.47",
+            "0.15 + 0.32"
+          ],
+          "feedback": "Add the probabilities of the outcomes 1 and 3."
+        }
+      ],
+      "explanation": "Probabilities of all outcomes of one spin sum to 1, so P(4) = 1 - (0.15 + 0.28 + 0.32) = 1 - 0.75 = 0.25. The odd outcomes are 1 and 3, giving P(odd) = 0.15 + 0.32 = 0.47.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Number",
+          "col_headers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "row_headers": [
+            "Probability"
+          ],
+          "cells": [
+            [
+              0.15,
+              0.28,
+              0.32,
+              null
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A cafe offers 3 main courses (chicken, pasta, curry) and 2 desserts (cake, ice cream). A meal is one main course and one dessert. (a) List all the possible meals. (b) Write down the total number of different meals.",
+      "question_type": "structured",
+      "correct_answer": "chicken and cake, chicken and ice cream, pasta and cake, pasta and ice cream, curry and cake, curry and ice cream; 6 meals in total",
+      "model_answer": "Working through the main courses in turn gives chicken with cake, chicken with ice cream, pasta with cake, pasta with ice cream, curry with cake and curry with ice cream. That is 6 different meals, which matches 3 × 2 = 6.",
+      "marking_points": [
+        {
+          "text": "Lists at least four correct main course and dessert pairs",
+          "marks": 1,
+          "accepted_variants": [
+            "chicken and cake",
+            "pasta and cake",
+            "curry and cake"
+          ],
+          "feedback": "Work through one main course at a time so nothing is missed."
+        },
+        {
+          "text": "Lists all six pairs with no repeats",
+          "marks": 1,
+          "accepted_variants": [
+            "chicken and ice cream",
+            "pasta and ice cream",
+            "curry and ice cream"
+          ],
+          "feedback": "Each of the 3 mains pairs with each of the 2 desserts."
+        },
+        {
+          "text": "Total number of meals = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "6",
+            "3 × 2"
+          ],
+          "feedback": "3 × 2 = 6."
+        }
+      ],
+      "explanation": "A systematic list pairs each main course with each dessert: chicken and cake, chicken and ice cream, pasta and cake, pasta and ice cream, curry and cake, curry and ice cream. That is 6 meals, agreeing with 3 × 2 = 6.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Two fair six-sided dice are rolled and the two scores are added together. Work out the probability that the total is 9. Give your answer as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "1/9",
+      "accepted_answers": [
+        "1/9",
+        "4/36",
+        "0.111",
+        "0.1111"
+      ],
+      "explanation": "There are 6 × 6 = 36 equally likely outcomes. The totals of 9 come from (3, 6), (4, 5), (5, 4) and (6, 3), which is 4 outcomes. P(total 9) = 4/36, and dividing both parts by 4 gives 1/9.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A biased coin has a probability of 0.35 of landing on heads. Marc flips the coin 400 times. Work out an estimate for the number of times it lands on tails. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "260",
+      "numeric_answer": 260,
+      "tolerance": 0,
+      "explanation": "There are only two outcomes, so P(tails) = 1 - 0.35 = 0.65. Expected frequency = probability × number of trials = 0.65 × 400 = 260 tails.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A factory makes 12 000 light bulbs each day. The probability that a bulb is faulty is 0.015. Every faulty bulb costs the factory £2.40 to replace. Work out an estimate for the daily cost of replacing faulty bulbs. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "£432",
+      "numeric_answer": 432,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "Expected number of faulty bulbs = 0.015 × 12 000 = 180. Cost = 180 × £2.40 = £432.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Expected frequency",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A drawing pin is dropped 200 times. It lands point up 130 times. Work out the relative frequency of the pin landing point up. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.65",
+      "numeric_answer": 0.65,
+      "tolerance": 0,
+      "explanation": "Relative frequency = number of successes ÷ number of trials = 130 ÷ 200 = 0.65.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A spinner is spun 50 times and lands on red 18 times. The spinner is then spun 400 times. Work out an estimate for the number of times it lands on red. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "144",
+      "numeric_answer": 144,
+      "tolerance": 0,
+      "explanation": "The relative frequency of red = 18 ÷ 50 = 0.36. Using this as an estimate of the probability, the expected number of reds in 400 spins = 0.36 × 400 = 144.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Ellie is testing a dice she thinks is biased. In her first 20 rolls she gets a six 5 times. She then rolls the dice 200 times and gets a six 42 times. (a) Write down which set of results gives the more reliable estimate of the probability of rolling a six, and give a reason. (b) Use the better estimate to work out an estimate for the number of sixes in 1000 rolls. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "the 200 rolls, because more trials give a more reliable estimate; about 210 sixes",
+      "model_answer": "The 200 rolls give the more reliable estimate because the larger the number of trials, the closer the relative frequency is likely to be to the true probability. That estimate is 42 ÷ 200 = 0.21. In 1000 rolls the expected number of sixes = 0.21 × 1000 = 210.",
+      "marking_points": [
+        {
+          "text": "Chooses the 200 rolls",
+          "marks": 1,
+          "accepted_variants": [
+            "200",
+            "the second set",
+            "200 rolls"
+          ],
+          "feedback": "Compare the number of trials behind each estimate."
+        },
+        {
+          "text": "Reason: more trials give a more reliable estimate of the probability",
+          "marks": 1,
+          "accepted_variants": [
+            "more trials",
+            "larger sample",
+            "more reliable"
+          ],
+          "feedback": "Relative frequency settles down as the number of trials grows."
+        },
+        {
+          "text": "Uses 42 ÷ 200 = 0.21 and works out 0.21 × 1000 = 210",
+          "marks": 1,
+          "accepted_variants": [
+            "210",
+            "0.21 × 1000",
+            "0.21"
+          ],
+          "feedback": "Expected frequency = probability × number of trials."
+        }
+      ],
+      "explanation": "Relative frequency from 200 trials is 42 ÷ 200 = 0.21 and is more reliable than 5 ÷ 20 = 0.25 from only 20 trials, because a larger number of trials gives a better estimate. Expected sixes in 1000 rolls = 0.21 × 1000 = 210.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Relative frequency",
+      "variation_number": 3
+    },
+    {
+      "question_text": "80 students were asked whether they walk or cycle to school. The results are shown in this two-way table. (a) Write down the number of girls who cycle to school. (b) One of the 80 students is chosen at random. Work out the probability that this student is a boy who walks to school. Give your answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "15 girls cycle; P(boy who walks) = 9/40",
+      "model_answer": "Reading the Girls row and the Cycle column gives 15 girls who cycle. There are 18 boys who walk out of 80 students, so the probability = 18/80. Dividing both parts by 2 gives 9/40.",
+      "marking_points": [
+        {
+          "text": "15 girls cycle",
+          "marks": 1,
+          "accepted_variants": [
+            "15"
+          ],
+          "feedback": "Read across the Girls row to the Cycle column."
+        },
+        {
+          "text": "Probability = 18/80",
+          "marks": 1,
+          "accepted_variants": [
+            "18/80",
+            "18 out of 80"
+          ],
+          "feedback": "Boys who walk is the first entry of the table."
+        },
+        {
+          "text": "Simplifies to 9/40",
+          "marks": 1,
+          "accepted_variants": [
+            "9/40",
+            "0.225"
+          ],
+          "feedback": "Divide the numerator and denominator by 2."
+        }
+      ],
+      "explanation": "The table shows 15 girls cycle. 18 of the 80 students are boys who walk, so the probability is 18/80 = 9/40 = 0.225.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Walk",
+            "Cycle",
+            "Total"
+          ],
+          "row_headers": [
+            "Boys",
+            "Girls",
+            "Total"
+          ],
+          "cells": [
+            [
+              18,
+              21,
+              39
+            ],
+            [
+              26,
+              15,
+              41
+            ],
+            [
+              44,
+              36,
+              80
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "120 people were asked whether they own a pet. Some of the results are shown in this two-way table. Work out the number of adults who do not own a pet.",
+      "question_type": "calculation",
+      "correct_answer": "27",
+      "numeric_answer": 27,
+      "tolerance": 0,
+      "explanation": "The Adults row must total 65, so the missing entry = 65 - 38 = 27 adults. Checking down the No column, 27 + 14 = 41, which matches the column total.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Yes",
+            "No",
+            "Total"
+          ],
+          "row_headers": [
+            "Adults",
+            "Children",
+            "Total"
+          ],
+          "cells": [
+            [
+              38,
+              null,
+              65
+            ],
+            [
+              41,
+              14,
+              55
+            ],
+            [
+              79,
+              41,
+              120
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "200 members of a gym were asked which class they attend. The results are shown in this two-way table. (a) One of the 200 members is chosen at random. Work out the probability that this member is a female who attends spin. (b) A member is chosen at random from those who attend yoga. Work out the probability that this member is female. Give both answers as decimals.",
+      "question_type": "structured",
+      "correct_answer": "0.2; 0.7",
+      "model_answer": "There are 40 females who attend spin out of all 200 members, so the probability = 40 ÷ 200 = 0.2. For part (b) the member is chosen only from the 100 yoga members, of whom 70 are female, so the probability = 70 ÷ 100 = 0.7.",
+      "marking_points": [
+        {
+          "text": "Uses 40 out of 200 for part (a)",
+          "marks": 1,
+          "accepted_variants": [
+            "40/200",
+            "40 out of 200"
+          ],
+          "feedback": "The whole membership is the denominator in part (a)."
+        },
+        {
+          "text": "P(female and spin) = 0.2",
+          "marks": 1,
+          "accepted_variants": [
+            "0.2",
+            "1/5"
+          ],
+          "feedback": "40 ÷ 200 = 0.2."
+        },
+        {
+          "text": "Uses the yoga total of 100 as the denominator and gets 70/100 = 0.7",
+          "marks": 1,
+          "accepted_variants": [
+            "0.7",
+            "70/100",
+            "7/10"
+          ],
+          "feedback": "Part (b) restricts the choice to yoga members only, so the denominator changes."
+        }
+      ],
+      "explanation": "Part (a) uses the full total: 40 ÷ 200 = 0.2. Part (b) restricts attention to the 100 yoga members, 70 of whom are female, giving 70 ÷ 100 = 0.7.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Two-way tables",
+      "variation_number": 3,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Yoga",
+            "Spin",
+            "Total"
+          ],
+          "row_headers": [
+            "Male",
+            "Female",
+            "Total"
+          ],
+          "cells": [
+            [
+              30,
+              60,
+              90
+            ],
+            [
+              70,
+              40,
+              110
+            ],
+            [
+              100,
+              100,
+              200
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The probability that Jack is late for school on any one day is 0.15. Whether he is late on one day is independent of whether he is late on any other day. Work out the probability that Jack is late on both Monday and Tuesday.",
+      "question_type": "calculation",
+      "correct_answer": "0.0225",
+      "numeric_answer": 0.0225,
+      "tolerance": 0,
+      "explanation": "For two independent events, multiply the probabilities along the branches. P(late on both days) = 0.15 × 0.15 = 0.0225.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Tree diagrams",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Late",
+              "p": 0.15
+            },
+            {
+              "label": "Not"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Late",
+                "p": 0.15
+              },
+              {
+                "label": "Not"
+              }
+            ],
+            [
+              {
+                "label": "Late",
+                "p": 0.15
+              },
+              {
+                "label": "Not"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A bag contains 7 green beads and 3 yellow beads. A bead is taken at random, its colour is recorded and it is put back in the bag. A second bead is then taken at random. (a) Work out the probability that both beads are green. (b) Work out the probability that the two beads are different colours. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "P(both green) = 0.49; P(different colours) = 0.42",
+      "model_answer": "Since the first bead is replaced, each pick has P(green) = 7/10 = 0.7 and P(yellow) = 3/10 = 0.3. P(both green) = 0.7 × 0.7 = 0.49. Two different colours happens as green then yellow or yellow then green, so P = (0.7 × 0.3) + (0.3 × 0.7) = 0.21 + 0.21 = 0.42.",
+      "marking_points": [
+        {
+          "text": "Uses P(green) = 0.7 on both picks because the bead is replaced",
+          "marks": 1,
+          "accepted_variants": [
+            "0.7",
+            "7/10",
+            "replaced"
+          ],
+          "feedback": "With replacement the probabilities do not change for the second pick."
+        },
+        {
+          "text": "P(both green) = 0.7 × 0.7 = 0.49",
+          "marks": 1,
+          "accepted_variants": [
+            "0.49",
+            "0.7 × 0.7"
+          ],
+          "feedback": "Multiply along the branches."
+        },
+        {
+          "text": "Sets up two routes: (0.7 × 0.3) + (0.3 × 0.7)",
+          "marks": 1,
+          "accepted_variants": [
+            "0.7 × 0.3",
+            "0.21 + 0.21",
+            "two ways"
+          ],
+          "feedback": "Different colours can happen in either order, so add both routes."
+        },
+        {
+          "text": "P(different colours) = 0.42",
+          "marks": 1,
+          "accepted_variants": [
+            "0.42"
+          ],
+          "feedback": "0.21 + 0.21 = 0.42."
+        }
+      ],
+      "explanation": "With replacement each pick is independent, with P(green) = 0.7 and P(yellow) = 0.3. P(both green) = 0.7 × 0.7 = 0.49. P(different) = (0.7 × 0.3) + (0.3 × 0.7) = 0.42.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Tree diagrams",
+      "variation_number": 2,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Green"
+            },
+            {
+              "label": "Yellow"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Green"
+              },
+              {
+                "label": "Yellow"
+              }
+            ],
+            [
+              {
+                "label": "Green"
+              },
+              {
+                "label": "Yellow"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A box contains 5 milk chocolates and 4 dark chocolates. Two chocolates are taken at random from the box, without replacement. Work out the probability that at least one of the chocolates is dark. Give your answer as a decimal correct to 3 decimal places. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "0.722",
+      "numeric_answer": 0.722,
+      "tolerance": 0.002,
+      "explanation": "It is quicker to work out the opposite outcome first. There are 9 chocolates. P(both milk) = (5/9) × (4/8) = 20/72 = 5/18 = 0.2778. So P(at least one dark) = 1 - 5/18 = 13/18 = 0.7222, which is 0.722 to 3 decimal places.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 3,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Milk"
+            },
+            {
+              "label": "Dark"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Milk"
+              },
+              {
+                "label": "Dark"
+              }
+            ],
+            [
+              {
+                "label": "Milk"
+              },
+              {
+                "label": "Dark"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A box holds 12 pens. 7 of the pens are blue and 5 are black. Two pens are taken at random from the box, without replacement. (a) Work out the probability that both pens are the same colour. (b) Given that the first pen taken is blue, write down the probability that the second pen taken is black. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "P(same colour) = 31/66; P(second black given first blue) = 5/11",
+      "model_answer": "P(both blue) = (7/12) × (6/11) = 42/132. P(both black) = (5/12) × (4/11) = 20/132. Same colour means either of these, so P = 42/132 + 20/132 = 62/132 = 31/66, which is about 0.470. For part (b), once a blue pen has been removed there are 11 pens left and all 5 black pens remain, so the probability is 5/11.",
+      "marking_points": [
+        {
+          "text": "P(both blue) = (7/12) × (6/11) = 42/132",
+          "marks": 1,
+          "accepted_variants": [
+            "42/132",
+            "7/12 × 6/11",
+            "7/22"
+          ],
+          "feedback": "After a blue pen is removed only 6 blue pens remain out of 11."
+        },
+        {
+          "text": "P(both black) = (5/12) × (4/11) = 20/132",
+          "marks": 1,
+          "accepted_variants": [
+            "20/132",
+            "5/12 × 4/11",
+            "5/33"
+          ],
+          "feedback": "Both totals drop by one for the second pick."
+        },
+        {
+          "text": "Adds the two routes: 62/132 = 31/66",
+          "marks": 1,
+          "accepted_variants": [
+            "31/66",
+            "62/132",
+            "0.47"
+          ],
+          "feedback": "Same colour means both blue or both black, so add."
+        },
+        {
+          "text": "P(second black given first blue) = 5/11",
+          "marks": 1,
+          "accepted_variants": [
+            "5/11",
+            "0.4545"
+          ],
+          "feedback": "The 5 black pens are untouched but the total is now 11."
+        }
+      ],
+      "explanation": "P(both blue) = (7/12)(6/11) = 42/132 and P(both black) = (5/12)(4/11) = 20/132. Adding gives 62/132 = 31/66 = 0.4697. Given the first pen is blue, 11 pens remain of which 5 are black, so P = 5/11.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Conditional probability (H)",
+      "variation_number": 2,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Blue"
+            },
+            {
+              "label": "Black"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Blue"
+              },
+              {
+                "label": "Black"
+              }
+            ],
+            [
+              {
+                "label": "Blue"
+              },
+              {
+                "label": "Black"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "In a class of 30 students, 18 study French, 14 study German and 7 study both French and German. (a) Work out the number of students who study French but not German. (b) Work out the number of students who study neither French nor German. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "11 study French only; 5 study neither",
+      "model_answer": "Of the 18 who study French, 7 also study German, so French only = 18 - 7 = 11. Similarly German only = 14 - 7 = 7. The number studying at least one language = 11 + 7 + 7 = 25, so the number studying neither = 30 - 25 = 5.",
+      "marking_points": [
+        {
+          "text": "French only = 18 - 7 = 11",
+          "marks": 1,
+          "accepted_variants": [
+            "11",
+            "18 - 7"
+          ],
+          "feedback": "Take the overlap out of the French total first."
+        },
+        {
+          "text": "Finds the number studying at least one language: 18 + 14 - 7 = 25",
+          "marks": 1,
+          "accepted_variants": [
+            "25",
+            "18 + 14 - 7"
+          ],
+          "feedback": "Adding both totals counts the 7 twice, so subtract the overlap once."
+        },
+        {
+          "text": "Neither = 30 - 25 = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "30 - 25"
+          ],
+          "feedback": "Subtract from the class total."
+        }
+      ],
+      "explanation": "French only = 18 - 7 = 11 and German only = 14 - 7 = 7. At least one language = 11 + 7 + 7 = 25, which also equals 18 + 14 - 7. Neither = 30 - 25 = 5.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Venn diagrams",
+      "variation_number": 1,
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "F",
+            "G"
+          ],
+          "regions": {
+            "FG": 7
+          }
+        }
+      }
+    },
+    {
+      "question_text": "In a group of 50 people, 32 own a car, 21 own a bicycle and 9 own neither a car nor a bicycle. One of the 50 people is chosen at random. Work out the probability that this person owns both a car and a bicycle. Give your answer as a decimal. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "0.24",
+      "numeric_answer": 0.24,
+      "tolerance": 0,
+      "explanation": "The number owning at least one = 50 - 9 = 41. Adding the two totals gives 32 + 21 = 53, which counts the people owning both twice. So the number owning both = 53 - 41 = 12. The probability = 12 ÷ 50 = 0.24.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Venn diagrams",
+      "variation_number": 2,
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "C",
+            "B"
+          ],
+          "regions": {
+            "none": 9
+          }
+        }
+      }
+    },
+    {
+      "question_text": "A fair coin is flipped once and a fair six-sided dice is rolled once. Work out the probability of getting a head on the coin and a score of 5 on the dice. Give your answer as a decimal correct to 3 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "0.083",
+      "numeric_answer": 0.083,
+      "tolerance": 0.001,
+      "explanation": "The two events are independent, so multiply. P(head) = 1/2 and P(score of 5) = 1/6, so P(head and 5) = 1/2 × 1/6 = 1/12 = 0.0833, which is 0.083 to 3 decimal places.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Combined events",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The probability that a train is late on any morning is 0.12. The probability that a bus is late on any morning is 0.2. Whether the train is late is independent of whether the bus is late. (a) Work out the probability that both the train and the bus are late. (b) Work out the probability that at least one of them is late. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "P(both late) = 0.024; P(at least one late) = 0.296",
+      "model_answer": "The events are independent, so P(both late) = 0.12 × 0.2 = 0.024. For at least one, work out the opposite first: P(train on time) = 0.88 and P(bus on time) = 0.8, so P(neither late) = 0.88 × 0.8 = 0.704. Therefore P(at least one late) = 1 - 0.704 = 0.296.",
+      "marking_points": [
+        {
+          "text": "P(both late) = 0.12 × 0.2 = 0.024",
+          "marks": 1,
+          "accepted_variants": [
+            "0.024",
+            "0.12 × 0.2"
+          ],
+          "feedback": "Independent events multiply."
+        },
+        {
+          "text": "Finds P(neither late) = 0.88 × 0.8",
+          "marks": 1,
+          "accepted_variants": [
+            "0.88 × 0.8",
+            "neither",
+            "0.88"
+          ],
+          "feedback": "At least one is easiest as 1 minus the probability of none."
+        },
+        {
+          "text": "P(neither late) = 0.704",
+          "marks": 1,
+          "accepted_variants": [
+            "0.704"
+          ],
+          "feedback": "0.88 × 0.8 = 0.704."
+        },
+        {
+          "text": "P(at least one late) = 1 - 0.704 = 0.296",
+          "marks": 1,
+          "accepted_variants": [
+            "0.296",
+            "1 - 0.704"
+          ],
+          "feedback": "Subtract from 1."
+        }
+      ],
+      "explanation": "P(both late) = 0.12 × 0.2 = 0.024. P(neither late) = 0.88 × 0.8 = 0.704, so P(at least one late) = 1 - 0.704 = 0.296.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Combined events",
+      "variation_number": 3,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Late",
+              "p": 0.12
+            },
+            {
+              "label": "Not"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Late",
+                "p": 0.2
+              },
+              {
+                "label": "Not"
+              }
+            ],
+            [
+              {
+                "label": "Late",
+                "p": 0.2
+              },
+              {
+                "label": "Not"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A password is made from one letter chosen from A, B, C or D, followed by two digits each chosen from 0 to 9. Digits may be repeated. Work out the number of different passwords that can be made.",
+      "question_type": "calculation",
+      "correct_answer": "400",
+      "numeric_answer": 400,
+      "tolerance": 0,
+      "explanation": "There are 4 choices for the letter, 10 for the first digit and 10 for the second digit. By the product rule the total = 4 × 10 × 10 = 400 passwords.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Product rule for counting",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A restaurant menu has 5 starters, 7 main courses and 4 desserts. A three-course meal is one starter, one main course and one dessert. (a) Work out the number of different three-course meals available. (b) One main course is then removed from the menu. Work out how many fewer three-course meals are available. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "140 meals; 20 fewer",
+      "model_answer": "By the product rule the number of meals = 5 × 7 × 4 = 140. With only 6 main courses the number becomes 5 × 6 × 4 = 120, so there are 140 - 120 = 20 fewer meals.",
+      "marking_points": [
+        {
+          "text": "5 × 7 × 4 = 140 meals",
+          "marks": 1,
+          "accepted_variants": [
+            "140",
+            "5 × 7 × 4"
+          ],
+          "feedback": "Multiply the number of choices at each stage."
+        },
+        {
+          "text": "New total = 5 × 6 × 4 = 120",
+          "marks": 1,
+          "accepted_variants": [
+            "120",
+            "5 × 6 × 4"
+          ],
+          "feedback": "Only the number of mains changes."
+        },
+        {
+          "text": "20 fewer meals",
+          "marks": 1,
+          "accepted_variants": [
+            "20",
+            "140 - 120"
+          ],
+          "feedback": "Subtract the new total from the old total."
+        }
+      ],
+      "explanation": "Product rule: 5 × 7 × 4 = 140 meals. Removing one main course gives 5 × 6 × 4 = 120 meals, which is 140 - 120 = 20 fewer.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Product rule for counting",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A bag contains only red counters and blue counters. There are 8 red counters and n blue counters. A counter is taken from the bag at random. The probability that the counter is red is 0.4. Work out the value of n. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "The total number of counters is 8 + n, so 8 ÷ (8 + n) = 0.4. Multiplying both sides by (8 + n) gives 8 = 0.4(8 + n) = 3.2 + 0.4n. Then 0.4n = 8 - 3.2 = 4.8, so n = 4.8 ÷ 0.4 = 12. Check: 8 out of 20 is 0.4.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic probability (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A bag contains n sweets. 5 of the sweets are orange. Two sweets are taken from the bag at random, without replacement. The probability that both sweets are orange is 1/19. (a) Show that n² - n - 380 = 0. (b) Solve the equation to find the value of n. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "n² - n - 380 = 0 leads to n = 20",
+      "model_answer": "P(first sweet orange) = 5/n. After one orange sweet is taken, 4 orange sweets remain out of n - 1, so P(second orange) = 4/(n - 1). Multiplying gives 20 ÷ (n(n - 1)) = 1/19. Cross multiplying gives n(n - 1) = 380, so n² - n = 380 and n² - n - 380 = 0. Factorising, (n - 20)(n + 19) = 0, so n = 20 or n = -19. A number of sweets cannot be negative, so n = 20.",
+      "marking_points": [
+        {
+          "text": "P(first orange) = 5/n",
+          "marks": 1,
+          "accepted_variants": [
+            "5/n"
+          ],
+          "feedback": "5 orange sweets out of n."
+        },
+        {
+          "text": "P(second orange) = 4/(n - 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "4/(n-1)",
+            "4/(n - 1)"
+          ],
+          "feedback": "Both counts fall by one because there is no replacement."
+        },
+        {
+          "text": "Forms the equation 20 ÷ (n(n - 1)) = 1/19",
+          "marks": 1,
+          "accepted_variants": [
+            "20/(n(n-1))",
+            "= 1/19"
+          ],
+          "feedback": "Multiply the two probabilities and set equal to 1/19."
+        },
+        {
+          "text": "Rearranges to n² - n - 380 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "n² - n - 380",
+            "n(n-1) = 380"
+          ],
+          "feedback": "Cross multiply and expand."
+        },
+        {
+          "text": "Factorises to (n - 20)(n + 19) = 0 and states n = 20",
+          "marks": 1,
+          "accepted_variants": [
+            "20",
+            "(n - 20)(n + 19)"
+          ],
+          "feedback": "Reject the negative root because n is a number of sweets."
+        }
+      ],
+      "explanation": "P(both orange) = (5/n) × (4/(n - 1)) = 20/(n(n - 1)). Setting this equal to 1/19 gives n(n - 1) = 380, so n² - n - 380 = 0. Factorising gives (n - 20)(n + 19) = 0, so n = 20 (rejecting n = -19). Check: (5/20) × (4/19) = 20/380 = 1/19.",
+      "marks": 5,
+      "difficulty": "higher",
+      "subcategory": "Algebraic probability (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "80 students each study one language. The two-way table shows some information about the languages these students study.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 90,
+      "correct_answer": "(a) 22; (b) 0.4125; (c) 0.568; (d) no, 47 students study Spanish but only 33 study French",
+      "explanation": "The missing cell is 36 - 14 = 22 Year 10 students who study Spanish (a check gives 47 - 25 = 22). 33 of the 80 students study French, so P(French) = 33 ÷ 80 = 0.4125. There are 44 Year 11 students and 25 of them study Spanish, so the probability is 25 ÷ 44 = 0.5682, which is 0.568 correct to 3 decimal places. Across all 80 students, 47 study Spanish and only 33 study French, so a student chosen at random is more likely to study Spanish and Ravi is wrong.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "French",
+            "Spanish",
+            "Total"
+          ],
+          "row_headers": [
+            "Year 10",
+            "Year 11",
+            "Total"
+          ],
+          "cells": [
+            [
+              14,
+              null,
+              36
+            ],
+            [
+              19,
+              25,
+              44
+            ],
+            [
+              33,
+              47,
+              80
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the number of Year 10 students who study Spanish.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "22",
+          "numeric_answer": 22,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "One of the 80 students is chosen at random. Work out the probability that this student studies French. Give your answer as a decimal.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.4125",
+          "numeric_answer": 0.4125,
+          "tolerance": 0.0005
+        },
+        {
+          "label": "(c)",
+          "text": "One of the Year 11 students is chosen at random. Work out the probability that this student studies Spanish. Give your answer correct to 3 decimal places.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.568",
+          "numeric_answer": 0.568,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(d)",
+          "text": "Ravi says, 'A student chosen at random is more likely to study French than Spanish.' Is Ravi correct? Give a reason for your answer.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "no, 47 students study Spanish but only 33 study French",
+          "marking_points": [
+            {
+              "text": "states that Ravi is not correct",
+              "marks": 1,
+              "accepted_variants": [
+                "no",
+                "not correct",
+                "wrong",
+                "incorrect"
+              ],
+              "feedback": "Spanish is the more likely subject."
+            },
+            {
+              "text": "compares 33 studying French with 47 studying Spanish",
+              "marks": 1,
+              "accepted_variants": [
+                "33",
+                "47",
+                "more study Spanish",
+                "0.4125",
+                "0.5875"
+              ],
+              "feedback": "P(French) = 0.4125 but P(Spanish) = 0.5875."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "Each morning Aiden cycles to school. The probability that he is late on any morning is 0.15. The tree diagram shows some information about Monday and Tuesday of one week.",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 91,
+      "correct_answer": "(a) 0.85; (b) 0.0225; (c) 0.255; (d) the two mornings are assumed to be independent",
+      "explanation": "P(not late) = 1 - 0.15 = 0.85, which completes each pair of branches. P(late on both mornings) = 0.15 × 0.15 = 0.0225. Late on exactly one morning = P(late, not late) + P(not late, late) = 0.15 × 0.85 + 0.85 × 0.15 = 0.1275 + 0.1275 = 0.255. Multiplying along the branches assumes the two mornings are independent, so being late on Monday does not change the probability of being late on Tuesday. If it did, the Tuesday branch probabilities would not both be 0.15 and the answer of 0.255 would change.",
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Late",
+              "p": 0.15
+            },
+            {
+              "label": "Not late"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Late",
+                "p": 0.15
+              },
+              {
+                "label": "Not late"
+              }
+            ],
+            [
+              {
+                "label": "Late",
+                "p": 0.15
+              },
+              {
+                "label": "Not late"
+              }
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the probability that Aiden is not late on Monday.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "0.85",
+          "numeric_answer": 0.85,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the probability that Aiden is late on both Monday and Tuesday.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.0225",
+          "numeric_answer": 0.0225,
+          "tolerance": 0.0005
+        },
+        {
+          "label": "(c)",
+          "text": "Work out the probability that Aiden is late on exactly one of the two mornings.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "0.255",
+          "numeric_answer": 0.255,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(d)",
+          "text": "Write down one assumption you have made in your working, and explain how your answer to part (c) would change if the assumption was not true.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the two mornings are independent; if they were not, the Tuesday probabilities would change",
+          "marking_points": [
+            {
+              "text": "states the assumption that the two mornings are independent",
+              "marks": 1,
+              "accepted_variants": [
+                "independent",
+                "does not affect",
+                "no effect",
+                "same probability each day"
+              ],
+              "feedback": "The branch probabilities for Tuesday are the same whatever happened on Monday."
+            },
+            {
+              "text": "explains that the Tuesday probabilities, and so the answer, would change",
+              "marks": 1,
+              "accepted_variants": [
+                "would change",
+                "different",
+                "not 0.255",
+                "new probabilities"
+              ],
+              "feedback": "If Monday affected Tuesday, the second set of branches would carry different values."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "60 people were asked whether they own a car (C) or a bicycle (B). 24 of them own a car but not a bicycle. 17 of them own a bicycle but not a car. 9 of them own neither.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Venn diagrams",
+      "variation_number": 92,
+      "correct_answer": "(a) 10; (b) 0.85; (c) 10/27",
+      "explanation": "The four regions of the Venn diagram add up to 60, so the number owning both = 60 - 24 - 17 - 9 = 10. C ∪ B is everyone who owns a car or a bicycle or both, which is 24 + 10 + 17 = 51 people, so P(C ∪ B) = 51 ÷ 60 = 0.85. A total of 10 + 17 = 27 people own a bicycle, and 10 of those also own a car, so the probability is 10/27, which is 0.370 correct to 3 decimal places.",
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "C",
+            "B"
+          ],
+          "regions": {
+            "C": 24,
+            "B": 17,
+            "none": 9
+          }
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the number of people who own both a car and a bicycle.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "10",
+          "numeric_answer": 10,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "One of the 60 people is chosen at random. Find P(C ∪ B). Give your answer as a decimal.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.85",
+          "numeric_answer": 0.85,
+          "tolerance": 0.005
+        },
+        {
+          "label": "(c)",
+          "text": "One of the people who own a bicycle is chosen at random. Find the probability that this person also owns a car.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "10/27",
+          "accepted_answers": [
+            "10/27",
+            "0.370",
+            "0.37",
+            "0.3704",
+            "10 out of 27"
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A biased dice is rolled 200 times. The table shows information about the scores.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 93,
+      "correct_answer": "(a) 0.19; (b) 100; (c) no, the relative frequencies are not all close to 1/6",
+      "explanation": "The six frequencies total 200. The relative frequency of a 4 is 38 ÷ 200 = 0.19. The relative frequency of a 6 is 40 ÷ 200 = 0.2, so in 500 rolls the estimate is 0.2 × 500 = 100 sixes. For a fair dice each relative frequency would be close to 1/6 = 0.167, but here they run from 22 ÷ 200 = 0.11 up to 45 ÷ 200 = 0.225, so the results do not show a fair dice and Ellie is wrong.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Score",
+          "col_headers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "row_headers": [
+            "Frequency"
+          ],
+          "cells": [
+            [
+              22,
+              31,
+              45,
+              38,
+              24,
+              40
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the relative frequency of rolling a 4. Give your answer as a decimal.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.19",
+          "numeric_answer": 0.19,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(b)",
+          "text": "The dice is going to be rolled 500 times. Work out an estimate for the number of times it will land on 6.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "100",
+          "numeric_answer": 100,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "Ellie says, 'The dice must be fair because every score appeared at least 20 times.' Is Ellie correct? Give a reason for your answer.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "no, the relative frequencies are not all close to 1/6",
+          "marking_points": [
+            {
+              "text": "states that Ellie is not correct",
+              "marks": 1,
+              "accepted_variants": [
+                "no",
+                "not correct",
+                "wrong",
+                "incorrect"
+              ],
+              "feedback": "Appearing at least 20 times does not make a dice fair."
+            },
+            {
+              "text": "the frequencies are very different, so the relative frequencies are not close to 1/6",
+              "marks": 1,
+              "accepted_variants": [
+                "1/6",
+                "0.167",
+                "very different",
+                "45",
+                "22",
+                "not equal"
+              ],
+              "feedback": "45 threes against 22 ones is a large difference for 200 rolls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A spinner can land on red, blue, green or white. The table shows the probability that the spinner lands on each of three of these colours.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 94,
+      "correct_answer": "(a) 0.27; (b) 62; (c) no, 62 is only an estimate and results vary",
+      "explanation": "The four probabilities must add up to 1, so P(white) = 1 - (0.24 + 0.31 + 0.18) = 1 - 0.73 = 0.27. In 200 spins the estimate for blue is 0.31 × 200 = 62. Getting 71 blues does not show the probabilities are wrong, because 62 is only an expected value and the results of random spins vary above and below it.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Colour",
+          "col_headers": [
+            "Red",
+            "Blue",
+            "Green",
+            "White"
+          ],
+          "row_headers": [
+            "Probability"
+          ],
+          "cells": [
+            [
+              0.24,
+              0.31,
+              0.18,
+              null
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the probability that the spinner lands on white.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.27",
+          "numeric_answer": 0.27,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(b)",
+          "text": "Ola spins the spinner 200 times. Work out an estimate for the number of times the spinner lands on blue.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "62",
+          "numeric_answer": 62,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "Ola spins the spinner 200 times and it lands on blue 71 times. Ola says the probabilities in the table must be wrong. Is Ola correct? Give a reason for your answer.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "no, 62 is only an estimate and random results vary",
+          "marking_points": [
+            {
+              "text": "states that Ola is not correct",
+              "marks": 1,
+              "accepted_variants": [
+                "no",
+                "not correct",
+                "wrong",
+                "incorrect"
+              ],
+              "feedback": "71 blues is not evidence that the table is wrong."
+            },
+            {
+              "text": "62 is only an expected value and random results vary",
+              "marks": 1,
+              "accepted_variants": [
+                "estimate",
+                "expected",
+                "vary",
+                "random",
+                "close to 62",
+                "chance"
+              ],
+              "feedback": "71 is close to the expected 62, which is normal variation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

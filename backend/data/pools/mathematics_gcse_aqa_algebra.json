@@ -1,0 +1,1341 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Algebra",
+  "questions": [
+    {
+      "question_text": "Simplify 5a + 3b − 2a + 4b.",
+      "question_type": "mcq",
+      "options": [
+        "A) 3a + 7b",
+        "B) 7a + 3b",
+        "C) 3a + 12b",
+        "D) 10ab"
+      ],
+      "correct_answer": "A) 3a + 7b",
+      "explanation": "Collect like terms: 5a − 2a = 3a and 3b + 4b = 7b, giving 3a + 7b.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Expanding brackets",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve 5x + 4 = 39.",
+      "question_type": "calculation",
+      "correct_answer": "7",
+      "numeric_answer": 7,
+      "tolerance": 0,
+      "explanation": "Subtract 4 from both sides: 5x = 35. Divide by 5: x = 7.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Solving linear equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out the value of 3x² − 2x when x = 4.",
+      "question_type": "calculation",
+      "correct_answer": "40",
+      "numeric_answer": 40,
+      "tolerance": 0,
+      "explanation": "Substitute x = 4: 3 × 4² − 2 × 4 = 3 × 16 − 8 = 48 − 8 = 40.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Substitution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve 7x − 5 = 3x + 19.",
+      "question_type": "calculation",
+      "correct_answer": "6",
+      "numeric_answer": 6,
+      "tolerance": 0,
+      "explanation": "Subtract 3x from both sides: 4x − 5 = 19. Add 5: 4x = 24. Divide by 4: x = 6.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Solving linear equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Expand and simplify 2(3x + 4) + 3(x − 1).",
+      "question_type": "structured",
+      "correct_answer": "9x + 5",
+      "model_answer": "2(3x + 4) = 6x + 8 and 3(x − 1) = 3x − 3. Adding gives 6x + 3x + 8 − 3 = 9x + 5.",
+      "marking_points": [
+        {
+          "text": "Expands 2(3x + 4) = 6x + 8",
+          "marks": 1,
+          "accepted_variants": [
+            "6x + 8",
+            "6x+8"
+          ]
+        },
+        {
+          "text": "Expands 3(x − 1) = 3x − 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3x − 3",
+            "3x-3",
+            "3x - 3"
+          ]
+        },
+        {
+          "text": "Collects like terms to give 9x + 5",
+          "marks": 1,
+          "accepted_variants": [
+            "9x + 5",
+            "9x+5"
+          ]
+        }
+      ],
+      "explanation": "Expand each bracket then collect like terms: 6x + 8 + 3x − 3 = 9x + 5.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Expanding brackets",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve x² + 7x + 12 = 0 by factorising.",
+      "question_type": "structured",
+      "correct_answer": "x = −3 or x = −4",
+      "model_answer": "Find two numbers that multiply to 12 and add to 7: these are 3 and 4. So x² + 7x + 12 = (x + 3)(x + 4) = 0, giving x = −3 or x = −4.",
+      "marking_points": [
+        {
+          "text": "Factorises to (x + 3)(x + 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x + 3)(x + 4)",
+            "(x+3)(x+4)",
+            "(x + 4)(x + 3)"
+          ]
+        },
+        {
+          "text": "x = −3",
+          "marks": 1,
+          "accepted_variants": [
+            "-3",
+            "−3",
+            "x = -3"
+          ]
+        },
+        {
+          "text": "x = −4",
+          "marks": 1,
+          "accepted_variants": [
+            "-4",
+            "−4",
+            "x = -4"
+          ]
+        }
+      ],
+      "explanation": "3 and 4 multiply to 12 and add to 7, so (x + 3)(x + 4) = 0 gives x = −3 or x = −4.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Solving quadratics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve 4(x − 3) = 2x + 10.",
+      "question_type": "calculation",
+      "correct_answer": "11",
+      "numeric_answer": 11,
+      "tolerance": 0,
+      "explanation": "Expand the bracket: 4x − 12 = 2x + 10. Subtract 2x from both sides: 2x − 12 = 10. Add 12: 2x = 22. Divide by 2: x = 11. Check: 4(11 − 3) = 32 and 2 × 11 + 10 = 32.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Solving linear equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Expand and simplify (x + 5)(x − 3). Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) x² + 2x − 15",
+        "B) x² − 2x − 15",
+        "C) x² + 2x + 15",
+        "D) x² + 8x − 15"
+      ],
+      "correct_answer": "A) x² + 2x − 15",
+      "explanation": "Multiply every term in the first bracket by every term in the second: x × x = x², x × (−3) = −3x, 5 × x = 5x and 5 × (−3) = −15. Collecting the x terms gives x² + 2x − 15.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Expanding brackets",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Factorise fully 12x² + 18x. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 6(2x² + 3x)",
+        "B) 6x(2x + 3)",
+        "C) 3x(4x + 6)",
+        "D) 2x(6x + 9)"
+      ],
+      "correct_answer": "B) 6x(2x + 3)",
+      "explanation": "The highest common factor of 12x² and 18x is 6x. Taking it out gives 6x(2x + 3). The other options are only partly factorised because a common factor is still left inside the bracket.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Factorising",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Factorise x² − 49.",
+      "question_type": "short_answer",
+      "correct_answer": "(x + 7)(x − 7)",
+      "accepted_answers": [
+        "(x + 7)(x − 7)",
+        "(x+7)(x-7)",
+        "(x − 7)(x + 7)",
+        "(x-7)(x+7)"
+      ],
+      "explanation": "This is the difference of two squares because x² − 49 = x² − 7². So x² − 49 = (x + 7)(x − 7).",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Factorising",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Factorise 2x² + 7x + 3.",
+      "question_type": "structured",
+      "correct_answer": "(2x + 1)(x + 3)",
+      "model_answer": "Multiply the first and last coefficients: 2 × 3 = 6. Two numbers that multiply to 6 and add to 7 are 1 and 6. Split the middle term: 2x² + x + 6x + 3 = x(2x + 1) + 3(2x + 1) = (2x + 1)(x + 3).",
+      "marking_points": [
+        {
+          "text": "Finds two numbers with product 6 and sum 7, namely 1 and 6",
+          "marks": 1,
+          "accepted_variants": [
+            "1 and 6",
+            "6 and 1",
+            "2x² + x + 6x + 3"
+          ],
+          "feedback": "Multiply the coefficient of x² by the constant term first."
+        },
+        {
+          "text": "Factorises to (2x + 1)(x + 3)",
+          "marks": 1,
+          "accepted_variants": [
+            "(2x + 1)(x + 3)",
+            "(2x+1)(x+3)",
+            "(x + 3)(2x + 1)"
+          ],
+          "feedback": "Group in pairs and take out the common bracket."
+        }
+      ],
+      "explanation": "2x² + 7x + 3 = 2x² + x + 6x + 3 = x(2x + 1) + 3(2x + 1) = (2x + 1)(x + 3). Expanding back gives 2x² + 6x + x + 3 = 2x² + 7x + 3.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Factorising",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve 2x² + 5x − 4 = 0. Give your solutions correct to 2 decimal places.",
+      "question_type": "structured",
+      "correct_answer": "x = 0.64 or x = −3.14",
+      "model_answer": "Use the quadratic formula with a = 2, b = 5 and c = −4. Then b² − 4ac = 25 − 4 × 2 × (−4) = 25 + 32 = 57 and √57 = 7.5498... So x = (−5 + 7.5498)/4 = 0.64 or x = (−5 − 7.5498)/4 = −3.14, both to 2 decimal places.",
+      "marking_points": [
+        {
+          "text": "Substitutes a = 2, b = 5, c = −4 into the quadratic formula",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 2",
+            "b = 5",
+            "c = -4",
+            "quadratic formula"
+          ],
+          "feedback": "Take care with the sign of c."
+        },
+        {
+          "text": "Obtains b² − 4ac = 57",
+          "marks": 1,
+          "accepted_variants": [
+            "57",
+            "√57",
+            "7.5498"
+          ],
+          "feedback": "25 − 4 × 2 × (−4) = 25 + 32."
+        },
+        {
+          "text": "Gives x = 0.64 and x = −3.14",
+          "marks": 1,
+          "accepted_variants": [
+            "0.64",
+            "-3.14",
+            "−3.14"
+          ],
+          "feedback": "Divide by 2a = 4 and round to 2 decimal places."
+        }
+      ],
+      "explanation": "a = 2, b = 5, c = −4, so b² − 4ac = 25 + 32 = 57 and √57 = 7.54983. Then x = (−5 + 7.54983) ÷ 4 = 0.6375 = 0.64 (2 d.p.) and x = (−5 − 7.54983) ÷ 4 = −3.1375 = −3.14 (2 d.p.).",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Solving quadratics",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the simultaneous equations\n5x + y = 23\n3x − y = 9",
+      "question_type": "structured",
+      "correct_answer": "x = 4 and y = 3",
+      "model_answer": "The y terms have equal size and opposite signs, so add the equations: 8x = 32, giving x = 4. Substitute into 5x + y = 23: 20 + y = 23, so y = 3.",
+      "marking_points": [
+        {
+          "text": "Adds the equations to eliminate y, giving 8x = 32",
+          "marks": 1,
+          "accepted_variants": [
+            "8x = 32",
+            "8x=32"
+          ],
+          "feedback": "The +y and −y cancel when you add."
+        },
+        {
+          "text": "x = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 4",
+            "4"
+          ],
+          "feedback": "Divide 32 by 8."
+        },
+        {
+          "text": "y = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 3",
+            "3"
+          ],
+          "feedback": "Substitute x = 4 back into either equation."
+        }
+      ],
+      "explanation": "Adding the two equations gives 8x = 32, so x = 4. Substituting into 5x + y = 23 gives 20 + y = 23, so y = 3. Check in the second equation: 3 × 4 − 3 = 9.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Simultaneous equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "3 adult tickets and 2 child tickets cost £41 in total. 2 adult tickets and 5 child tickets cost £42 in total. Work out the cost of one adult ticket and the cost of one child ticket. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "Adult £11 and child £4",
+      "model_answer": "Let a be the cost of an adult ticket and c the cost of a child ticket. Then 3a + 2c = 41 and 2a + 5c = 42. Multiply the first by 5 and the second by 2: 15a + 10c = 205 and 4a + 10c = 84. Subtracting gives 11a = 121, so a = 11. Substituting into 3a + 2c = 41 gives 33 + 2c = 41, so c = 4.",
+      "marking_points": [
+        {
+          "text": "Forms the equations 3a + 2c = 41 and 2a + 5c = 42",
+          "marks": 1,
+          "accepted_variants": [
+            "3a + 2c = 41",
+            "2a + 5c = 42"
+          ],
+          "feedback": "Use one letter for each ticket price."
+        },
+        {
+          "text": "Scales the equations to match one coefficient, for example 15a + 10c = 205 and 4a + 10c = 84",
+          "marks": 1,
+          "accepted_variants": [
+            "15a + 10c = 205",
+            "4a + 10c = 84",
+            "11a = 121"
+          ],
+          "feedback": "Make the c terms equal so they cancel."
+        },
+        {
+          "text": "Adult ticket costs £11",
+          "marks": 1,
+          "accepted_variants": [
+            "11",
+            "£11",
+            "a = 11"
+          ],
+          "feedback": "121 ÷ 11 = 11."
+        },
+        {
+          "text": "Child ticket costs £4",
+          "marks": 1,
+          "accepted_variants": [
+            "4",
+            "£4",
+            "c = 4"
+          ],
+          "feedback": "Substitute a = 11 into either original equation."
+        }
+      ],
+      "explanation": "3a + 2c = 41 and 2a + 5c = 42. Multiplying gives 15a + 10c = 205 and 4a + 10c = 84, so 11a = 121 and a = 11. Then 33 + 2c = 41, so c = 4. Check: 2 × 11 + 5 × 4 = 22 + 20 = 42.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Simultaneous equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here are the first five terms of an arithmetic sequence.\n4, 11, 18, 25, 32\nFind an expression, in terms of n, for the nth term. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 7n − 3",
+        "B) 7n + 4",
+        "C) n + 7",
+        "D) 4n + 7"
+      ],
+      "correct_answer": "A) 7n − 3",
+      "explanation": "The terms go up by 7 each time, so the nth term starts 7n. When n = 1, 7n = 7 but the first term is 4, so subtract 3. The nth term is 7n − 3. Check n = 5: 35 − 3 = 32.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The nth term of a sequence is n² + 3n. Work out the 7th term of the sequence.",
+      "question_type": "calculation",
+      "correct_answer": "70",
+      "numeric_answer": 70,
+      "tolerance": 0,
+      "explanation": "Substitute n = 7: 7² + 3 × 7 = 49 + 21 = 70.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here are the first four terms of a quadratic sequence.\n3, 10, 21, 36\nFind an expression, in terms of n, for the nth term.",
+      "question_type": "structured",
+      "correct_answer": "2n² + n",
+      "model_answer": "The first differences are 7, 11 and 15, so the second difference is 4. Half of 4 is 2, so the sequence starts with 2n². Subtracting 2n² (which gives 2, 8, 18, 32) from the sequence leaves 1, 2, 3, 4, which is n. So the nth term is 2n² + n.",
+      "marking_points": [
+        {
+          "text": "Finds the second difference of 4, so the n² coefficient is 2",
+          "marks": 1,
+          "accepted_variants": [
+            "second difference 4",
+            "2n²",
+            "4"
+          ],
+          "feedback": "The n² coefficient is half the second difference."
+        },
+        {
+          "text": "Subtracts 2n² from the sequence to leave 1, 2, 3, 4",
+          "marks": 1,
+          "accepted_variants": [
+            "1, 2, 3, 4",
+            "1 2 3 4"
+          ],
+          "feedback": "2n² gives 2, 8, 18, 32."
+        },
+        {
+          "text": "States the nth term as 2n² + n",
+          "marks": 1,
+          "accepted_variants": [
+            "2n² + n",
+            "2n^2 + n",
+            "2n²+n"
+          ],
+          "feedback": "The leftover sequence 1, 2, 3, 4 has nth term n."
+        }
+      ],
+      "explanation": "First differences 7, 11, 15 give a constant second difference of 4, so the n² term is 2n². Subtracting 2, 8, 18, 32 from 3, 10, 21, 36 leaves 1, 2, 3, 4, whose nth term is n. So the nth term is 2n² + n. Check n = 3: 18 + 3 = 21.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A straight line has equation y = 4 − 3x. Write down the gradient of the line. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 4",
+        "B) −3",
+        "C) 3",
+        "D) −4"
+      ],
+      "correct_answer": "B) −3",
+      "explanation": "Rewriting the equation as y = −3x + 4 shows it is in the form y = mx + c, so the gradient m is −3 and the y intercept is 4.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Straight line graphs",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The points A(1, 3) and B(5, 11) are joined by a straight line. Work out the equation of the line AB in the form y = mx + c.",
+      "question_type": "structured",
+      "correct_answer": "y = 2x + 1",
+      "model_answer": "Gradient m = (11 − 3) ÷ (5 − 1) = 8 ÷ 4 = 2. Substituting A(1, 3) into y = 2x + c gives 3 = 2 + c, so c = 1. The equation is y = 2x + 1.",
+      "marking_points": [
+        {
+          "text": "Gradient = (11 − 3) ÷ (5 − 1) = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "2",
+            "8/4",
+            "gradient 2"
+          ],
+          "feedback": "Divide the change in y by the change in x."
+        },
+        {
+          "text": "Substitutes a point to find c: 3 = 2 × 1 + c so c = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "c = 1",
+            "1"
+          ],
+          "feedback": "Put either point into y = 2x + c."
+        },
+        {
+          "text": "States the equation y = 2x + 1",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 2x + 1",
+            "y=2x+1"
+          ],
+          "feedback": "Write the answer in the form y = mx + c."
+        }
+      ],
+      "explanation": "Gradient = (11 − 3) ÷ (5 − 1) = 8 ÷ 4 = 2. Using A(1, 3): 3 = 2 × 1 + c, so c = 1. The line is y = 2x + 1. Check B: 2 × 5 + 1 = 11.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Straight line graphs",
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 1,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 5,
+              "y": 11,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                1,
+                3
+              ],
+              "to": [
+                5,
+                11
+              ]
+            }
+          ]
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "The line L has equation y = 3x − 5. A second line is perpendicular to L and passes through the point P(6, 1). Work out the equation of the second line.",
+      "question_type": "structured",
+      "correct_answer": "y = −(1/3)x + 3",
+      "model_answer": "The gradient of L is 3, so the gradient of a perpendicular line is −1/3. Substituting P(6, 1) into y = −(1/3)x + c gives 1 = −2 + c, so c = 3. The equation is y = −(1/3)x + 3.",
+      "marking_points": [
+        {
+          "text": "Perpendicular gradient = −1/3",
+          "marks": 1,
+          "accepted_variants": [
+            "-1/3",
+            "−1/3",
+            "-0.333"
+          ],
+          "feedback": "Perpendicular gradients multiply to −1."
+        },
+        {
+          "text": "Substitutes P(6, 1): 1 = −(1/3) × 6 + c",
+          "marks": 1,
+          "accepted_variants": [
+            "1 = -2 + c",
+            "c = 3"
+          ],
+          "feedback": "−(1/3) × 6 = −2."
+        },
+        {
+          "text": "States the equation y = −(1/3)x + 3",
+          "marks": 1,
+          "accepted_variants": [
+            "y = -x/3 + 3",
+            "y = -(1/3)x + 3",
+            "y = 3 - x/3"
+          ],
+          "feedback": "Write the answer in the form y = mx + c."
+        }
+      ],
+      "explanation": "Gradient of L is 3, so the perpendicular gradient is −1 ÷ 3 = −1/3. Using P(6, 1): 1 = −(1/3) × 6 + c = −2 + c, so c = 3. The line is y = −(1/3)x + 3.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Straight line graphs",
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 6,
+              "y": 1,
+              "label": "P"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                -5
+              ],
+              "to": [
+                4,
+                7
+              ]
+            }
+          ]
+        }
+      },
+      "variation_number": 3
+    },
+    {
+      "question_text": "Make x the subject of the formula y = 5x + 2. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) x = (y − 2)/5",
+        "B) x = (y + 2)/5",
+        "C) x = y/5 − 2",
+        "D) x = 5(y − 2)"
+      ],
+      "correct_answer": "A) x = (y − 2)/5",
+      "explanation": "Subtract 2 from both sides: y − 2 = 5x. Then divide both sides by 5: x = (y − 2)/5. The whole of y − 2 must be divided by 5, which is why option C is wrong.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Rearranging formulae",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The volume of a cone is given by V = (1/3)πr²h. Make r the subject of this formula.",
+      "question_type": "structured",
+      "correct_answer": "r = √(3V/(πh))",
+      "model_answer": "Multiply both sides by 3: 3V = πr²h. Divide both sides by πh: r² = 3V/(πh). Take the positive square root: r = √(3V/(πh)).",
+      "marking_points": [
+        {
+          "text": "Multiplies by 3 to get 3V = πr²h",
+          "marks": 1,
+          "accepted_variants": [
+            "3V = πr²h",
+            "3V"
+          ],
+          "feedback": "Clear the fraction first."
+        },
+        {
+          "text": "Divides by πh to get r² = 3V/(πh)",
+          "marks": 1,
+          "accepted_variants": [
+            "r² = 3V/(πh)",
+            "r^2 = 3V/(pi h)"
+          ],
+          "feedback": "Divide by everything multiplying r²."
+        },
+        {
+          "text": "Takes the square root: r = √(3V/(πh))",
+          "marks": 1,
+          "accepted_variants": [
+            "r = √(3V/(πh))",
+            "sqrt(3V/(pi h))"
+          ],
+          "feedback": "A length is positive, so take the positive root."
+        }
+      ],
+      "explanation": "V = (1/3)πr²h, so 3V = πr²h. Dividing by πh gives r² = 3V ÷ (πh), and taking the positive square root gives r = √(3V/(πh)).",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Rearranging formulae",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Use the formula v = u + at to work out the value of v when u = 12, a = −4 and t = 5.",
+      "question_type": "calculation",
+      "correct_answer": "−8",
+      "numeric_answer": -8,
+      "tolerance": 0,
+      "explanation": "Substitute the values: v = 12 + (−4) × 5 = 12 − 20 = −8. Multiplication comes before addition.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Substitution",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the inequality 5x − 3 ≥ 17.",
+      "question_type": "short_answer",
+      "correct_answer": "x ≥ 4",
+      "accepted_answers": [
+        "x ≥ 4",
+        "x >= 4",
+        "x≥4",
+        "x>=4"
+      ],
+      "explanation": "Add 3 to both sides: 5x ≥ 20. Divide both sides by 5: x ≥ 4. Dividing by a positive number leaves the inequality sign unchanged.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Inequalities",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the inequality x² − 5x − 14 < 0.",
+      "question_type": "structured",
+      "correct_answer": "−2 < x < 7",
+      "model_answer": "Factorise: x² − 5x − 14 = (x − 7)(x + 2), so the critical values are x = 7 and x = −2. The graph of y = x² − 5x − 14 is a positive parabola, so it is below the x axis between the roots. The solution is −2 < x < 7.",
+      "marking_points": [
+        {
+          "text": "Factorises to (x − 7)(x + 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 7)(x + 2)",
+            "(x−7)(x+2)"
+          ],
+          "feedback": "Two numbers with product −14 and sum −5 are −7 and 2."
+        },
+        {
+          "text": "Identifies the critical values x = 7 and x = −2",
+          "marks": 1,
+          "accepted_variants": [
+            "7",
+            "-2",
+            "−2"
+          ],
+          "feedback": "Set each bracket equal to zero."
+        },
+        {
+          "text": "States the solution −2 < x < 7",
+          "marks": 1,
+          "accepted_variants": [
+            "-2 < x < 7",
+            "−2 < x < 7"
+          ],
+          "feedback": "A positive parabola is below the axis between its roots."
+        }
+      ],
+      "explanation": "x² − 5x − 14 = (x − 7)(x + 2), so the roots are 7 and −2. The parabola opens upwards, so the expression is negative between the roots, giving −2 < x < 7.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Inequalities",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The graph of y = x² − 6x + 8 crosses the x axis at (a, 0) and at (b, 0), where a < b. Work out the value of b.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "The graph crosses the x axis where y = 0, so solve x² − 6x + 8 = 0. Factorising gives (x − 2)(x − 4) = 0, so x = 2 or x = 4. Since a < b, a = 2 and b = 4.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Quadratic and other graphs",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Which of these equations gives a reciprocal graph, with the x axis and the y axis as asymptotes? Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) y = 2x + 1",
+        "B) y = x² − 4",
+        "C) y = 6/x",
+        "D) y = x³"
+      ],
+      "correct_answer": "C) y = 6/x",
+      "explanation": "A reciprocal graph has the variable in the denominator, so it is y = 6/x. It never touches either axis, so both axes are asymptotes. Option A is a straight line, option B is a parabola and option D is a cubic curve.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Quadratic and other graphs",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Simplify fully (x² − 9)/(x² + 7x + 12).",
+      "question_type": "short_answer",
+      "correct_answer": "(x − 3)/(x + 4)",
+      "accepted_answers": [
+        "(x − 3)/(x + 4)",
+        "(x-3)/(x+4)",
+        "(x − 3)/(x + 4) ",
+        "x - 3 / x + 4"
+      ],
+      "explanation": "Factorise both parts. The numerator is a difference of two squares: x² − 9 = (x + 3)(x − 3). The denominator factorises as x² + 7x + 12 = (x + 3)(x + 4). Cancelling the common factor (x + 3) leaves (x − 3)/(x + 4).",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic fractions (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write 3/(x + 2) + 2/(x − 1) as a single fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "(5x + 1)/((x + 2)(x − 1))",
+      "model_answer": "The common denominator is (x + 2)(x − 1). The numerator becomes 3(x − 1) + 2(x + 2) = 3x − 3 + 2x + 4 = 5x + 1. So the single fraction is (5x + 1)/((x + 2)(x − 1)).",
+      "marking_points": [
+        {
+          "text": "Uses the common denominator (x + 2)(x − 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x + 2)(x - 1)",
+            "(x+2)(x-1)"
+          ],
+          "feedback": "Multiply the two denominators together."
+        },
+        {
+          "text": "Forms the numerator 3(x − 1) + 2(x + 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "3(x - 1) + 2(x + 2)",
+            "3x - 3 + 2x + 4"
+          ],
+          "feedback": "Each numerator is multiplied by the other denominator."
+        },
+        {
+          "text": "Simplifies to (5x + 1)/((x + 2)(x − 1))",
+          "marks": 1,
+          "accepted_variants": [
+            "(5x + 1)/((x + 2)(x - 1))",
+            "5x + 1"
+          ],
+          "feedback": "Collect like terms in the numerator."
+        }
+      ],
+      "explanation": "Using the common denominator (x + 2)(x − 1), the numerator is 3(x − 1) + 2(x + 2) = 3x − 3 + 2x + 4 = 5x + 1, giving (5x + 1)/((x + 2)(x − 1)).",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic fractions (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "f(x) = 3x − 4 and g(x) = x². Work out the value of fg(3).",
+      "question_type": "calculation",
+      "correct_answer": "23",
+      "numeric_answer": 23,
+      "tolerance": 0,
+      "explanation": "In fg(3) the function g is applied first: g(3) = 3² = 9. Then f(9) = 3 × 9 − 4 = 27 − 4 = 23.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Functions (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "f(x) = (x + 5)/2. Work out the inverse function f⁻¹(x).",
+      "question_type": "structured",
+      "correct_answer": "f⁻¹(x) = 2x − 5",
+      "model_answer": "Write y = (x + 5)/2. Multiply both sides by 2: 2y = x + 5. Subtract 5: x = 2y − 5. Swapping the letters gives f⁻¹(x) = 2x − 5.",
+      "marking_points": [
+        {
+          "text": "Writes y = (x + 5)/2 and multiplies by 2 to get 2y = x + 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2y = x + 5",
+            "2y=x+5"
+          ],
+          "feedback": "Clear the fraction first."
+        },
+        {
+          "text": "Rearranges to x = 2y − 5",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 2y - 5",
+            "x = 2y − 5"
+          ],
+          "feedback": "Subtract 5 from both sides."
+        },
+        {
+          "text": "States f⁻¹(x) = 2x − 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2x - 5",
+            "2x − 5",
+            "f^-1(x) = 2x - 5"
+          ],
+          "feedback": "Swap x and y at the end."
+        }
+      ],
+      "explanation": "Let y = (x + 5)/2. Then 2y = x + 5 and x = 2y − 5, so f⁻¹(x) = 2x − 5. Check: f(3) = 8/2 = 4 and f⁻¹(4) = 8 − 5 = 3.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Functions (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The graph of y = f(x) is transformed to give the graph of y = f(x) + 3. Describe the transformation. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) Translation 3 units up",
+        "B) Translation 3 units down",
+        "C) Translation 3 units to the left",
+        "D) Translation 3 units to the right"
+      ],
+      "correct_answer": "A) Translation 3 units up",
+      "explanation": "Adding 3 outside the function adds 3 to every y value, so every point moves 3 units up. This is a translation by the vector (0, 3). Changes inside the bracket move the graph horizontally instead.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Graph transformations (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The graph of y = x² is transformed to give the graph of y = (x − 4)². Describe fully the single transformation.",
+      "question_type": "short_answer",
+      "correct_answer": "Translation 4 units to the right",
+      "accepted_answers": [
+        "translation 4 units to the right",
+        "translation 4 right",
+        "translation by the vector (4, 0)",
+        "translation 4 units in the positive x direction",
+        "translated 4 to the right",
+        "translation (4, 0)"
+      ],
+      "explanation": "A change inside the bracket affects the x values and works in the opposite sense, so replacing x by x − 4 moves the curve 4 units in the positive x direction. This is a translation by the vector (4, 0). Checking, the vertex moves from (0, 0) to (4, 0).",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Graph transformations (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Prove that the sum of any three consecutive integers is always a multiple of 3.",
+      "question_type": "structured",
+      "correct_answer": "3(n + 1), which is a multiple of 3",
+      "model_answer": "Let the three consecutive integers be n, n + 1 and n + 2. Their sum is n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1). Since n + 1 is an integer, the sum is 3 times an integer and is therefore always a multiple of 3.",
+      "marking_points": [
+        {
+          "text": "Writes three consecutive integers algebraically as n, n + 1 and n + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "n, n + 1, n + 2",
+            "n n+1 n+2"
+          ],
+          "feedback": "Use one letter and add 1 each time."
+        },
+        {
+          "text": "Adds them to obtain 3n + 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3n + 3",
+            "3n+3"
+          ],
+          "feedback": "Collect the n terms and the numbers separately."
+        },
+        {
+          "text": "Factorises to 3(n + 1) and concludes it is a multiple of 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3(n + 1)",
+            "3(n+1)",
+            "multiple of 3"
+          ],
+          "feedback": "A factor of 3 outside the bracket proves the result."
+        }
+      ],
+      "explanation": "Let the integers be n, n + 1 and n + 2. Then n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1). This is 3 multiplied by an integer, so the sum is always a multiple of 3.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Algebraic proof",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Prove that (2n + 3)² − (2n − 3)² is a multiple of 24 for all integer values of n.",
+      "question_type": "structured",
+      "correct_answer": "24n, which is a multiple of 24",
+      "model_answer": "Expanding gives (2n + 3)² = 4n² + 12n + 9 and (2n − 3)² = 4n² − 12n + 9. Subtracting: (4n² + 12n + 9) − (4n² − 12n + 9) = 24n. Since n is an integer, 24n is a multiple of 24.",
+      "marking_points": [
+        {
+          "text": "Expands (2n + 3)² = 4n² + 12n + 9",
+          "marks": 1,
+          "accepted_variants": [
+            "4n² + 12n + 9",
+            "4n^2 + 12n + 9"
+          ],
+          "feedback": "Square the bracket in full, do not square each term separately."
+        },
+        {
+          "text": "Expands (2n − 3)² = 4n² − 12n + 9",
+          "marks": 1,
+          "accepted_variants": [
+            "4n² − 12n + 9",
+            "4n^2 - 12n + 9"
+          ],
+          "feedback": "The middle term is negative here."
+        },
+        {
+          "text": "Subtracts to obtain 24n and concludes it is a multiple of 24",
+          "marks": 1,
+          "accepted_variants": [
+            "24n",
+            "multiple of 24"
+          ],
+          "feedback": "The n² terms and the 9s cancel."
+        }
+      ],
+      "explanation": "(2n + 3)² − (2n − 3)² = (4n² + 12n + 9) − (4n² − 12n + 9) = 24n. As n is an integer, 24n is 24 multiplied by an integer, so the expression is always a multiple of 24.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic proof",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Write x² + 8x + 3 in the form (x + a)² + b. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) (x + 4)² − 13",
+        "B) (x + 4)² + 13",
+        "C) (x + 8)² − 61",
+        "D) (x + 4)² − 19"
+      ],
+      "correct_answer": "A) (x + 4)² − 13",
+      "explanation": "Halve the coefficient of x: 8 ÷ 2 = 4, so start with (x + 4)². Expanding gives x² + 8x + 16, which is 13 too big, so x² + 8x + 3 = (x + 4)² − 13.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Completing the square (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write x² − 6x + 1 in the form (x + a)² + b. Hence write down the coordinates of the turning point of the graph of y = x² − 6x + 1.",
+      "question_type": "structured",
+      "correct_answer": "(x − 3)² − 8, turning point (3, −8)",
+      "model_answer": "Half of −6 is −3, so start with (x − 3)². Expanding gives x² − 6x + 9, which is 8 more than x² − 6x + 1, so x² − 6x + 1 = (x − 3)² − 8. The squared bracket is smallest when x = 3, and then y = −8, so the turning point is (3, −8).",
+      "marking_points": [
+        {
+          "text": "Writes (x − 3)² as the starting bracket",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 3)²",
+            "(x−3)^2"
+          ],
+          "feedback": "Halve the coefficient of x."
+        },
+        {
+          "text": "Completes the square correctly to give (x − 3)² − 8",
+          "marks": 2,
+          "accepted_variants": [
+            "(x - 3)² - 8",
+            "(x−3)² − 8",
+            "-8"
+          ],
+          "feedback": "(x − 3)² expands to x² − 6x + 9, so subtract 8 to get back to +1."
+        },
+        {
+          "text": "States the turning point (3, −8)",
+          "marks": 1,
+          "accepted_variants": [
+            "(3, -8)",
+            "(3, −8)",
+            "3, -8"
+          ],
+          "feedback": "The turning point is at x = −a with y = b."
+        }
+      ],
+      "explanation": "x² − 6x + 1 = (x − 3)² − 9 + 1 = (x − 3)² − 8. The minimum value of (x − 3)² is 0 at x = 3, so the turning point is (3, −8).",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Completing the square (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here are the first four terms of an arithmetic sequence. 5, 12, 19, 26",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 101,
+      "correct_answer": "(a) 33; (b) 7n − 2; (c) no, because 7n − 2 = 200 gives n = 28.857..., which is not a whole number",
+      "explanation": "(a) The terms increase by 7 each time, so the next term is 26 + 7 = 33. (b) The common difference is 7, so the nth term is 7n + b. When n = 1 the term is 5, so 7 + b = 5 and b = −2. The nth term is 7n − 2. (c) Setting 7n − 2 = 200 gives 7n = 202 and n = 202 ÷ 7 = 28.857..., which is not a whole number, so 200 is not a term of the sequence.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the next term of the sequence.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "33",
+          "numeric_answer": 33,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "Work out an expression, in terms of n, for the nth term of the sequence.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "7n − 2",
+          "accepted_answers": [
+            "7n − 2",
+            "7n - 2",
+            "7n-2",
+            "-2 + 7n"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Hence show that 200 is not a term of this sequence.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "7n − 2 = 200 gives n = 28.857..., which is not a whole number",
+          "marking_points": [
+            {
+              "text": "sets 7n − 2 = 200 and works out n = 202 ÷ 7",
+              "marks": 1,
+              "accepted_variants": [
+                "7n - 2 = 200",
+                "202 ÷ 7",
+                "202/7",
+                "28.8"
+              ],
+              "feedback": "Set your nth term expression equal to 200 and solve for n."
+            },
+            {
+              "text": "states that n is not a whole number, so 200 is not a term",
+              "marks": 1,
+              "accepted_variants": [
+                "not a whole number",
+                "not an integer",
+                "decimal",
+                "not a term"
+              ],
+              "feedback": "A term number must be a positive whole number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The diagram shows the points A(1, 3) and B(5, 11) joined by a straight line.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Straight line graphs",
+      "variation_number": 102,
+      "correct_answer": "(a) (3, 7); (b) y = 2x + 1; (c) no, because x = 10 gives y = 21, not 20",
+      "explanation": "(a) The midpoint is ((1 + 5) ÷ 2, (3 + 11) ÷ 2) = (3, 7). (b) The gradient is (11 − 3) ÷ (5 − 1) = 8 ÷ 4 = 2. Substituting A(1, 3) into y = 2x + c gives 3 = 2 + c, so c = 1 and the equation is y = 2x + 1. (c) Substituting x = 10 gives y = 2 × 10 + 1 = 21. Since 21 is not 20, the point (10, 20) does not lie on the line.",
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 1,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 5,
+              "y": 11,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                1,
+                3
+              ],
+              "to": [
+                5,
+                11
+              ]
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the coordinates of the midpoint of AB.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "(3, 7)",
+          "accepted_answers": [
+            "(3, 7)",
+            "3, 7",
+            "(3,7)",
+            "x = 3, y = 7"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the equation of the line AB. Give your answer in the form y = mx + c.",
+          "marks": 3,
+          "question_type": "short_answer",
+          "correct_answer": "y = 2x + 1",
+          "accepted_answers": [
+            "y = 2x + 1",
+            "y=2x+1",
+            "y = 1 + 2x"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Explain how you know that the point (10, 20) does not lie on the line AB.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "substituting x = 10 gives y = 21, not 20",
+          "marking_points": [
+            {
+              "text": "substitutes x = 10 into y = 2x + 1 to get y = 21",
+              "marks": 1,
+              "accepted_variants": [
+                "21",
+                "2 × 10 + 1",
+                "substitute"
+              ],
+              "feedback": "Put x = 10 into your equation from part (b)."
+            },
+            {
+              "text": "states that 21 is not 20, so the point is not on the line",
+              "marks": 1,
+              "accepted_variants": [
+                "not 20",
+                "does not lie",
+                "not on the line"
+              ],
+              "feedback": "Compare the y value you found with the y value given in the point."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "In a cafe, 3 cups of tea and 2 slices of cake cost £9.40. In the same cafe, 5 cups of tea and 4 slices of cake cost £17.00. A cup of tea costs t pounds and a slice of cake costs c pounds.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Simultaneous equations",
+      "variation_number": 103,
+      "correct_answer": "(a) 3t + 2c = 9.40 and 5t + 4c = 17.00; (b) £1.80; (c) £2.00",
+      "explanation": "(a) The two purchases give 3t + 2c = 9.40 and 5t + 4c = 17.00. (b) Multiplying the first equation by 2 gives 6t + 4c = 18.80. Subtracting the second equation gives 6t − 5t = 18.80 − 17.00, so t = 1.80. A cup of tea costs £1.80. (c) Substituting t = 1.80 into 3t + 2c = 9.40 gives 5.40 + 2c = 9.40, so 2c = 4.00 and c = 2.00. A slice of cake costs £2.00.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down two equations in terms of t and c.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "3t + 2c = 9.40 and 5t + 4c = 17.00",
+          "accepted_answers": [
+            "3t + 2c = 9.40 and 5t + 4c = 17.00",
+            "3t+2c=9.4, 5t+4c=17",
+            "3t + 2c = 9.4 and 5t + 4c = 17"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the cost of one cup of tea.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£1.80",
+          "numeric_answer": 1.8,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "Hence work out the cost of one slice of cake.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£2.00",
+          "numeric_answer": 2,
+          "tolerance": 0,
+          "unit": "£"
+        }
+      ]
+    },
+    {
+      "question_text": "A rectangle has a length of (x + 4) cm and a width of (x − 1) cm. The area of the rectangle is 36 cm².",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "higher",
+      "subcategory": "Solving quadratics",
+      "variation_number": 104,
+      "correct_answer": "(a) (x + 4)(x − 1) = 36 leads to x² + 3x − 40 = 0; (b) x = 5 or x = −8; (c) 26 cm",
+      "explanation": "(a) Area = (x + 4)(x − 1) = x² + 3x − 4. Setting this equal to 36 gives x² + 3x − 4 = 36, so x² + 3x − 40 = 0. (b) Factorising gives (x + 8)(x − 5) = 0, so x = −8 or x = 5. (c) x must be positive for the width x − 1 to be a length, so x = 5. The length is 5 + 4 = 9 cm and the width is 5 − 1 = 4 cm, giving a perimeter of 2 × (9 + 4) = 26 cm. Check: 9 × 4 = 36 cm² as required.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Show that x² + 3x − 40 = 0.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "(x + 4)(x − 1) = x² + 3x − 4 = 36, so x² + 3x − 40 = 0",
+          "marking_points": [
+            {
+              "text": "expands (x + 4)(x − 1) to give x² + 3x − 4",
+              "marks": 1,
+              "accepted_variants": [
+                "x² + 3x - 4",
+                "x^2 + 3x - 4",
+                "expand"
+              ],
+              "feedback": "Multiply the length by the width first."
+            },
+            {
+              "text": "sets the expansion equal to 36 and rearranges to x² + 3x − 40 = 0",
+              "marks": 1,
+              "accepted_variants": [
+                "= 36",
+                "x² + 3x - 40 = 0",
+                "rearrange"
+              ],
+              "feedback": "Subtract 36 from both sides to reach the printed equation."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Solve x² + 3x − 40 = 0.",
+          "marks": 3,
+          "question_type": "short_answer",
+          "correct_answer": "x = 5 or x = −8",
+          "accepted_answers": [
+            "x = 5 or x = −8",
+            "x = 5 or x = -8",
+            "5 and -8",
+            "-8, 5",
+            "x=5, x=-8"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Hence work out the perimeter of the rectangle.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "26 cm",
+          "numeric_answer": 26,
+          "tolerance": 0,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "question_text": "The cost, C pounds, of hiring a van for d days is given by the formula C = 45d + 30.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Rearranging formulae",
+      "variation_number": 105,
+      "correct_answer": "(a) £300; (b) d = (C − 30) ÷ 45; (c) 10 days",
+      "explanation": "(a) Substituting d = 6 gives C = 45 × 6 + 30 = 270 + 30 = 300, so the cost is £300. (b) Subtracting 30 from both sides gives C − 30 = 45d, then dividing by 45 gives d = (C − 30) ÷ 45. (c) Substituting C = 480 gives d = (480 − 30) ÷ 45 = 450 ÷ 45 = 10 days.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the cost of hiring the van for 6 days.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£300",
+          "numeric_answer": 300,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(b)",
+          "text": "Make d the subject of the formula.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "d = (C − 30) ÷ 45",
+          "accepted_answers": [
+            "d = (C − 30) ÷ 45",
+            "d = (C - 30)/45",
+            "d=(C-30)/45",
+            "(C - 30) ÷ 45"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Hence work out the number of days the van is hired for when the cost is £480.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "10 days",
+          "numeric_answer": 10,
+          "tolerance": 0,
+          "unit": "days"
+        }
+      ]
+    }
+  ]
+}

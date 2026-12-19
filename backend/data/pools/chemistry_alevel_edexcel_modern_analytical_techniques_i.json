@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Modern Analytical Techniques I",
+  "questions": [
+    {
+      "question_text": "In an infrared spectrum, a strong absorption at around 1700 cm⁻¹ is characteristic of which bond?",
+      "question_type": "mcq",
+      "options": [
+        "A) O-H in an alcohol",
+        "B) C=O in a carbonyl group",
+        "C) C-H in an alkane",
+        "D) C-C single bond"
+      ],
+      "correct_answer": "B) C=O in a carbonyl group",
+      "explanation": "The carbonyl bond, C=O, gives a strong, sharp absorption in the range 1680 to 1750 cm⁻¹. Alcohol O-H gives a broad absorption at 3200 to 3550 cm⁻¹ and C-H gives absorptions near 2850 to 3100 cm⁻¹, so an absorption at about 1700 cm⁻¹ indicates a C=O group.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Infrared spectroscopy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The mass spectrum of propane shows a molecular ion peak (M⁺) at m/z = 44 and a prominent fragment peak at m/z = 29. Calculate the mass of the fragment lost from the molecular ion.",
+      "question_type": "calculation",
+      "correct_answer": "15",
+      "numeric_answer": 15,
+      "tolerance": 0,
+      "explanation": "The molecular ion at m/z = 44 corresponds to C3H8⁺. The fragment ion at m/z = 29 is C2H5⁺. The mass lost = 44 minus 29 = 15, which corresponds to a CH3 group. The value is a mass to charge ratio difference, so it has no unit here.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Mass spectrometry fragmentation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The mass spectrum of chloromethane, CH3Cl, shows two molecular ion peaks because chlorine has two isotopes, ³⁵Cl and ³⁷Cl. Calculate the m/z value of the molecular ion peak that contains the ³⁷Cl isotope. (Ar: C = 12, H = 1)",
+      "question_type": "calculation",
+      "correct_answer": "52",
+      "numeric_answer": 52,
+      "tolerance": 0,
+      "explanation": "The mass of the CH3 part = 12 + (3 x 1) = 15. Adding the ³⁷Cl isotope gives 15 + 37 = 52, so the molecular ion peak containing ³⁷Cl is at m/z = 52. (The peak with ³⁵Cl is at m/z = 50.) The value is a mass to charge ratio, so it has no unit here.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Isotope patterns",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student has two colourless liquids, ethanol (an alcohol) and ethanal (an aldehyde). Explain how infrared spectroscopy could be used to distinguish between them, referring to specific absorptions.",
+      "question_type": "structured",
+      "correct_answer": "Ethanol shows a broad O-H absorption at 3200 to 3550 cm⁻¹, while ethanal shows a strong C=O absorption at about 1680 to 1750 cm⁻¹. Each lacks the other's characteristic peak.",
+      "model_answer": "Ethanol contains an O-H bond, which gives a broad absorption in the region 3200 to 3550 cm⁻¹, but it has no C=O bond. Ethanal contains a C=O bond, which gives a strong absorption in the region 1680 to 1750 cm⁻¹, but it has no O-H bond. So the presence of a broad O-H peak with no carbonyl peak identifies the ethanol, while a strong carbonyl peak with no broad O-H peak identifies the ethanal.",
+      "marking_points": [
+        { "text": "Ethanol shows a broad O-H absorption at 3200 to 3550 cm⁻¹", "marks": 1, "accepted_variants": ["O-H broad", "3200 to 3550", "alcohol O-H peak"], "feedback": "The alcohol O-H bond gives a broad peak near 3200 to 3550 cm⁻¹." },
+        { "text": "Ethanal shows a strong C=O absorption at about 1680 to 1750 cm⁻¹", "marks": 1, "accepted_variants": ["C=O peak", "carbonyl 1700", "1680 to 1750"], "feedback": "The carbonyl C=O bond gives a strong peak near 1700 cm⁻¹." },
+        { "text": "Each compound lacks the other's characteristic peak (no C=O in ethanol, no O-H in ethanal)", "marks": 1, "accepted_variants": ["no carbonyl in ethanol", "no O-H in ethanal", "absence of the other peak"], "feedback": "The absence of the other group's peak confirms the identification." }
+      ],
+      "explanation": "Ethanol is identified by its broad O-H peak and ethanal by its strong C=O peak, and the absence of the other characteristic absorption confirms each.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Infrared spectroscopy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The mass spectrum of propan-1-ol, CH3CH2CH2OH (Mr = 60), shows peaks at m/z = 60, 31 and 29. Identify the species responsible for the peak at m/z = 60 and suggest the formula of the ion responsible for each of the peaks at m/z = 31 and m/z = 29.",
+      "question_type": "structured",
+      "correct_answer": "m/z = 60 is the molecular ion [C3H8O]⁺, m/z = 31 is CH2OH⁺ (or CH3O⁺) and m/z = 29 is C2H5⁺.",
+      "model_answer": "The peak at m/z = 60 is the molecular ion, formed when the whole molecule loses one electron, [CH3CH2CH2OH]⁺ or [C3H8O]⁺. The peak at m/z = 31 is caused by the CH2OH⁺ ion (mass 12 + 2 + 16 + 1 = 31), formed by loss of C2H5 from the molecular ion. The peak at m/z = 29 is caused by the C2H5⁺ ion (mass 24 + 5 = 29), formed by loss of CH2OH from the molecular ion.",
+      "marking_points": [
+        { "text": "m/z = 60 is the molecular ion [C3H8O]⁺ (whole molecule minus one electron)", "marks": 1, "accepted_variants": ["molecular ion", "C3H8O+", "whole molecule"], "feedback": "The molecular ion is the whole molecule having lost one electron." },
+        { "text": "m/z = 31 is CH2OH⁺ (or CH3O⁺)", "marks": 1, "accepted_variants": ["CH2OH+", "CH3O+", "31 is CH2OH"], "feedback": "A fragment of mass 31 is CH2OH⁺." },
+        { "text": "m/z = 29 is C2H5⁺", "marks": 1, "accepted_variants": ["C2H5+", "29 is C2H5", "ethyl cation"], "feedback": "A fragment of mass 29 is the ethyl ion C2H5⁺." }
+      ],
+      "explanation": "The molecular ion at 60 fragments to give CH2OH⁺ at 31 and C2H5⁺ at 29, each mass matching the suggested formulae.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Mass spectrometry fragmentation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how mass spectrometry and infrared spectroscopy can be used together to identify an unknown organic compound. Describe what information each technique provides.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Mass spectrometry provides the relative molecular mass of the compound from the m/z value of the molecular ion peak. The fragmentation pattern gives structural information, because the masses lost between peaks identify particular groups, for example a loss of 15 suggests a CH3 group and a loss of 29 suggests C2H5 or CHO. Characteristic isotope patterns, such as two molecular ion peaks two units apart, can also show the presence of chlorine or bromine. Infrared spectroscopy identifies the bonds and functional groups present in the molecule from their characteristic absorptions, for example a broad O-H peak for an alcohol or a strong C=O peak for a carbonyl group. The fingerprint region below about 1500 cm⁻¹ is unique to a particular molecule and can be matched against a database of known spectra. Used together, infrared spectroscopy identifies the functional groups while mass spectrometry gives the relative molecular mass and structural fragments, so the full structure of the unknown compound can be deduced.",
+      "marking_points": [
+        { "text": "Mass spectrometry: the molecular ion peak gives the relative molecular mass, and fragmentation gives structural fragments", "marks": 2 },
+        { "text": "Infrared spectroscopy identifies bonds and functional groups from characteristic absorptions (for example O-H, C=O)", "marks": 2 },
+        { "text": "The infrared fingerprint region is unique and can be matched to a database; combining Mr, fragments and functional groups gives the structure", "marks": 2 }
+      ],
+      "explanation": "Full marks require the role of mass spectrometry (Mr from the molecular ion, plus fragmentation and isotope patterns), the role of infrared (functional groups and the fingerprint region), and how combining them identifies the compound.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Combining analytical techniques",
+      "variation_number": 1
+    }
+  ]
+}

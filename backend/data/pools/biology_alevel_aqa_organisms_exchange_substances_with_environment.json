@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Organisms Exchange Substances with Environment",
+  "questions": [
+    {
+      "question_text": "As an organism becomes larger, what happens to its surface area to volume ratio?",
+      "question_type": "mcq",
+      "options": ["A) It increases", "B) It decreases", "C) It stays the same", "D) It doubles"],
+      "correct_answer": "B) It decreases",
+      "explanation": "Volume increases faster than surface area as size increases, so the surface area to volume ratio decreases. Larger organisms therefore have a smaller relative surface area and often need specialised exchange surfaces and mass transport systems.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Surface area to volume ratio",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the small openings on the surface of an insect's body through which air enters the tracheal system.",
+      "question_type": "short_answer",
+      "correct_answer": "Spiracles",
+      "accepted_answers": ["spiracles", "spiracle"],
+      "explanation": "Air enters and leaves the insect's tracheal system through pores called spiracles. These lead into the tracheae and tracheoles, which carry air directly to the respiring tissues.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Gas exchange in insects",
+      "variation_number": 2
+    },
+    {
+      "question_text": "During quiet breathing a person has a tidal volume of 0.45 dm3 and a breathing rate of 15 breaths per minute. Calculate their pulmonary ventilation rate.",
+      "question_type": "calculation",
+      "correct_answer": "6.75 dm3/min",
+      "numeric_answer": 6.75,
+      "tolerance": 0,
+      "unit": "dm3/min",
+      "explanation": "pulmonary ventilation rate = tidal volume × breathing rate = 0.45 × 15 = 6.75 dm3/min.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Human gas exchange",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Explain how the counter-current flow of water and blood across the gill lamellae of a fish allows efficient gas exchange.",
+      "question_type": "structured",
+      "correct_answer": "Water and blood flow in opposite directions, maintaining a diffusion gradient for oxygen along the whole length of the lamella, so oxygen diffuses into the blood along its entire length.",
+      "model_answer": "Water flows over the gill lamellae in the opposite direction to the flow of blood inside them, which is called counter-current flow. Because the two flows are in opposite directions, a concentration gradient for oxygen is maintained across the whole length of the lamella. This means oxygen diffuses from the water into the blood along the entire length of the gill, so a high proportion of the oxygen in the water is absorbed and equilibrium is not reached.",
+      "marking_points": [
+        { "text": "Water and blood flow in opposite directions (counter-current)", "marks": 1, "accepted_variants": ["opposite directions", "counter-current", "countercurrent"], "feedback": "The flows run opposite to each other." },
+        { "text": "A concentration or diffusion gradient for oxygen is maintained along the whole length", "marks": 1, "accepted_variants": ["diffusion gradient maintained", "concentration gradient along the length", "gradient kept"], "feedback": "The gradient is kept along the full length of the lamella." },
+        { "text": "Oxygen diffuses into the blood along the entire length, so more oxygen is absorbed", "marks": 1, "accepted_variants": ["oxygen diffuses along whole length", "more oxygen absorbed", "equilibrium not reached"], "feedback": "Absorption happens along the entire lamella." }
+      ],
+      "explanation": "Three marks: opposite flows, gradient maintained along the length, oxygen absorbed along the whole length.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Gas exchange in fish",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain what is meant by the Bohr effect and describe its advantage to a mammal during vigorous exercise.",
+      "question_type": "structured",
+      "correct_answer": "A higher carbon dioxide concentration lowers the affinity of haemoglobin for oxygen (shifting the dissociation curve to the right), so more oxygen is released to respiring muscles during exercise.",
+      "model_answer": "The Bohr effect describes how an increased concentration of carbon dioxide, and the lower pH it causes, reduces the affinity of haemoglobin for oxygen. On an oxygen dissociation curve this shifts the curve to the right. During vigorous exercise, respiring muscle tissue produces a lot of carbon dioxide, so haemoglobin releases (unloads) more oxygen to the muscle cells, supplying them with the oxygen needed for increased aerobic respiration.",
+      "marking_points": [
+        { "text": "Higher carbon dioxide concentration (lower pH) reduces haemoglobin's affinity for oxygen", "marks": 1, "accepted_variants": ["more CO2 lowers affinity", "lower pH reduces affinity", "reduced oxygen affinity"], "feedback": "Carbon dioxide lowers oxygen affinity." },
+        { "text": "The oxygen dissociation curve shifts to the right", "marks": 1, "accepted_variants": ["curve shifts right", "shifts to the right", "dissociation curve moves right"], "feedback": "The curve moves to the right." },
+        { "text": "During exercise more oxygen is released or unloaded to respiring muscle tissue", "marks": 1, "accepted_variants": ["more oxygen released to muscles", "oxygen unloaded to tissues", "supplies muscles with oxygen"], "feedback": "More oxygen reaches the exercising muscles." }
+      ],
+      "explanation": "Three marks: effect of carbon dioxide on affinity, rightward shift of the curve, more oxygen delivered during exercise.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Haemoglobin and oxygen transport",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe how water is transported from the roots of a plant, up through the xylem, to the leaves.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Water evaporates from the moist walls of mesophyll cells in the leaf and diffuses out through the stomata as water vapour, a process called transpiration. This lowers the water potential of the mesophyll cells, so water moves out of the xylem into the leaf, creating a tension or pull on the water in the xylem. Because water molecules are attracted to one another by hydrogen bonds, they stick together by cohesion and form a continuous column, and they also adhere to the walls of the xylem. The tension pulls this continuous column of water up the xylem by mass flow. Water enters the roots from the soil by osmosis through the root hair cells, replacing the water lost.",
+      "marking_points": [
+        { "text": "Water evaporates from mesophyll cells and diffuses out of the stomata (transpiration)", "marks": 2 },
+        { "text": "This lowers water potential in the leaf and creates tension or a pull on the water column", "marks": 1 },
+        { "text": "Cohesion between water molecules (hydrogen bonds) keeps the column continuous, with adhesion to xylem walls", "marks": 2 },
+        { "text": "The continuous column is pulled up the xylem by mass flow; water enters roots by osmosis", "marks": 2 }
+      ],
+      "explanation": "Credit transpiration, the creation of tension, cohesion and adhesion, and the continuous transpiration stream (cohesion-tension theory).",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Mass transport in plants",
+      "variation_number": 6
+    }
+  ]
+}

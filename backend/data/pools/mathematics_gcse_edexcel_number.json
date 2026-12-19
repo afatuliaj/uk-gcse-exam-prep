@@ -1,0 +1,1213 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Number",
+  "questions": [
+    {
+      "question_text": "Which of these is 45 000 written in standard form?",
+      "question_type": "mcq",
+      "options": [
+        "A) 4.5 × 10³",
+        "B) 45 × 10³",
+        "C) 4.5 × 10⁴",
+        "D) 4.5 × 10⁵"
+      ],
+      "correct_answer": "C) 4.5 × 10⁴",
+      "explanation": "Standard form is A × 10ⁿ where 1 ≤ A < 10. 45 000 = 4.5 × 10 000 = 4.5 × 10⁴. Option B is numerically equal but is not standard form because 45 is not between 1 and 10.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Standard form",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out 35% of £240.",
+      "question_type": "calculation",
+      "correct_answer": "£84",
+      "numeric_answer": 84,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "35% = 0.35, so 0.35 × 240 = 84. Alternatively 10% of 240 = 24, so 30% = 72 and 5% = 12, giving 72 + 12 = £84.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 1
+    },
+    {
+      "question_text": "£2000 is invested in an account paying 3% compound interest per year. Work out the value of the investment after 2 years.",
+      "question_type": "calculation",
+      "correct_answer": "£2121.80",
+      "numeric_answer": 2121.8,
+      "tolerance": 0.01,
+      "unit": "£",
+      "explanation": "Multiplier for a 3% increase is 1.03. After 2 years: 2000 × 1.03² = 2000 × 1.0609 = 2121.80, so £2121.80.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Money problems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the lowest common multiple (LCM) of 12 and 18.",
+      "question_type": "calculation",
+      "correct_answer": "36",
+      "numeric_answer": 36,
+      "tolerance": 0,
+      "explanation": "12 = 2² × 3 and 18 = 2 × 3². The LCM takes the highest power of each prime: 2² × 3² = 4 × 9 = 36.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Estimate the value of (7.9 × 21.3) ÷ 0.48 by rounding each number to 1 significant figure. Show your working.",
+      "question_type": "structured",
+      "correct_answer": "320",
+      "model_answer": "7.9 ≈ 8, 21.3 ≈ 20 and 0.48 ≈ 0.5. So (8 × 20) ÷ 0.5 = 160 ÷ 0.5 = 320.",
+      "marking_points": [
+        {
+          "text": "Rounds each number to 1 significant figure (8, 20 and 0.5)",
+          "marks": 1,
+          "accepted_variants": [
+            "8",
+            "20",
+            "0.5"
+          ]
+        },
+        {
+          "text": "8 × 20 = 160",
+          "marks": 1,
+          "accepted_variants": [
+            "160"
+          ]
+        },
+        {
+          "text": "160 ÷ 0.5 = 320",
+          "marks": 1,
+          "accepted_variants": [
+            "320"
+          ]
+        }
+      ],
+      "explanation": "Round to 1 s.f. then compute: (8 × 20) ÷ 0.5 = 160 ÷ 0.5 = 320. Dividing by 0.5 is the same as multiplying by 2.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Show that the recurring decimal 0.454545... can be written as the fraction 5/11.",
+      "question_type": "structured",
+      "correct_answer": "5/11",
+      "model_answer": "Let x = 0.454545... Then 100x = 45.454545... Subtracting gives 100x - x = 45, so 99x = 45 and x = 45/99 = 5/11.",
+      "marking_points": [
+        {
+          "text": "Sets x = 0.454545... and 100x = 45.454545...",
+          "marks": 1,
+          "accepted_variants": [
+            "100x",
+            "x = 0.4545"
+          ]
+        },
+        {
+          "text": "Subtracts to eliminate the recurring part: 99x = 45",
+          "marks": 1,
+          "accepted_variants": [
+            "99x = 45",
+            "99x"
+          ]
+        },
+        {
+          "text": "x = 45/99 = 5/11",
+          "marks": 1,
+          "accepted_variants": [
+            "45/99",
+            "5/11"
+          ]
+        }
+      ],
+      "explanation": "Multiplying by 100 shifts two repeating digits. Subtracting the original removes the recurring tail: 99x = 45, so x = 45/99, which cancels by 9 to 5/11.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Recurring decimals (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "(a) Write down the value of the digit 4 in the number 5 342 900. (b) Write 5 342 900 correct to 2 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 40 000  (b) 5 300 000",
+      "model_answer": "In 5 342 900 the digit 4 is in the ten thousands column, so its value is 40 000. For 2 significant figures the first two significant digits are 5 and 3. The next digit is 4, which is less than 5, so the 3 stays the same and the answer is 5 300 000.",
+      "marking_points": [
+        {
+          "text": "Value of the 4 is 40 000",
+          "marks": 1,
+          "accepted_variants": [
+            "40 000",
+            "40000",
+            "forty thousand",
+            "4 ten thousands"
+          ],
+          "feedback": "The 4 sits in the ten thousands column."
+        },
+        {
+          "text": "5 342 900 = 5 300 000 to 2 significant figures",
+          "marks": 1,
+          "accepted_variants": [
+            "5 300 000",
+            "5300000"
+          ],
+          "feedback": "The third significant digit is 4, so round down."
+        }
+      ],
+      "explanation": "Columns from the right are units, tens, hundreds, thousands, ten thousands, hundred thousands, millions. The 4 is in the ten thousands column so it is worth 40 000. Rounding to 2 significant figures keeps the 5 and the 3; the next digit is 4 (less than 5) so the answer is 5 300 000.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Place value and rounding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Which of these is 0.04982 written correct to 3 decimal places?",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.049",
+        "B) 0.050",
+        "C) 0.0498",
+        "D) 0.05"
+      ],
+      "correct_answer": "B) 0.050",
+      "explanation": "Three decimal places means three digits after the decimal point: 0.049|82. The next digit is 8, which is 5 or more, so round the 9 up. This carries: 0.049 becomes 0.050. Option A truncates instead of rounding, option C is 3 significant figures and option D is 2 decimal places.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Place value and rounding",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A school orders 27 boxes of exercise books. Each box holds 48 books. The books are then shared equally between 36 classes. Work out how many books each class gets. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "36",
+      "numeric_answer": 36,
+      "tolerance": 0,
+      "explanation": "Total books = 27 × 48. Using long multiplication, 27 × 48 = 27 × 50 - 27 × 2 = 1350 - 54 = 1296. Each class gets 1296 ÷ 36 = 36 books, because 36 × 36 = 1296.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Four operations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A minibus can carry 14 passengers. 213 people need to travel to a match. Work out the smallest number of minibuses needed.",
+      "question_type": "calculation",
+      "correct_answer": "16",
+      "numeric_answer": 16,
+      "tolerance": 0,
+      "explanation": "213 ÷ 14 = 15 remainder 3, because 14 × 15 = 210 and 213 - 210 = 3. Fifteen minibuses would leave 3 people behind, so a sixteenth minibus is needed. The answer is 16.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Four operations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out (-6) × (-4) + (-5).",
+      "question_type": "mcq",
+      "options": [
+        "A) 19",
+        "B) 29",
+        "C) -19",
+        "D) -29"
+      ],
+      "correct_answer": "A) 19",
+      "explanation": "Multiplication comes before addition. A negative multiplied by a negative is positive, so (-6) × (-4) = 24. Then 24 + (-5) = 24 - 5 = 19. Option C comes from thinking the product is negative and option B from adding 5 instead of subtracting it.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Negative numbers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "At 6 pm the temperature in Aberdeen was -4 °C. By midnight the temperature had fallen by 7 °C. By 9 am the next morning the temperature had risen by 12 °C from its midnight value. Work out the temperature at 9 am.",
+      "question_type": "calculation",
+      "correct_answer": "1 °C",
+      "numeric_answer": 1,
+      "tolerance": 0,
+      "unit": "°C",
+      "explanation": "A fall of 7 °C from -4 °C gives -4 - 7 = -11 °C at midnight. A rise of 12 °C then gives -11 + 12 = 1 °C at 9 am.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Negative numbers",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 5 + 3 × (10 - 4)² ÷ 9.",
+      "question_type": "calculation",
+      "correct_answer": "17",
+      "numeric_answer": 17,
+      "tolerance": 0,
+      "explanation": "Brackets first: 10 - 4 = 6. Then the index: 6² = 36. Then multiply and divide from the left: 3 × 36 = 108 and 108 ÷ 9 = 12. Finally add: 5 + 12 = 17.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Order of operations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out 20 - 12 ÷ 4 + 2 × 3.",
+      "question_type": "mcq",
+      "options": [
+        "A) 23",
+        "B) 11",
+        "C) 12",
+        "D) 14"
+      ],
+      "correct_answer": "A) 23",
+      "explanation": "Division and multiplication are done before addition and subtraction: 12 ÷ 4 = 3 and 2 × 3 = 6. The calculation becomes 20 - 3 + 6 = 23. Option C comes from working strictly left to right, option B from subtracting both results (20 - 9) and option D from bracketing 4 + 2 first.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Order of operations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "(a) Write 84 as a product of its prime factors. (b) Find the highest common factor (HCF) of 84 and 120.",
+      "question_type": "structured",
+      "correct_answer": "(a) 84 = 2² × 3 × 7  (b) HCF = 12",
+      "model_answer": "Dividing 84 repeatedly by primes gives 84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7, so 84 = 2² × 3 × 7. Similarly 120 = 2³ × 3 × 5. The HCF uses the lowest power of each shared prime: 2² × 3 = 12.",
+      "marking_points": [
+        {
+          "text": "Uses a factor tree or repeated division to break 84 down",
+          "marks": 1,
+          "accepted_variants": [
+            "factor tree",
+            "2 × 42",
+            "4 × 21",
+            "repeated division"
+          ],
+          "feedback": "Keep dividing by the smallest prime that fits."
+        },
+        {
+          "text": "84 = 2² × 3 × 7",
+          "marks": 1,
+          "accepted_variants": [
+            "2² × 3 × 7",
+            "2^2 x 3 x 7",
+            "2 × 2 × 3 × 7"
+          ],
+          "feedback": "Check the product multiplies back to 84."
+        },
+        {
+          "text": "120 = 2³ × 3 × 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2³ × 3 × 5",
+            "2^3 x 3 x 5",
+            "2 × 2 × 2 × 3 × 5"
+          ],
+          "feedback": "120 = 8 × 15."
+        },
+        {
+          "text": "HCF = 2² × 3 = 12",
+          "marks": 1,
+          "accepted_variants": [
+            "12",
+            "HCF 12"
+          ],
+          "feedback": "Take the primes common to both, each to its lower power."
+        }
+      ],
+      "explanation": "84 = 2² × 3 × 7 and 120 = 2³ × 3 × 5. The primes common to both are 2 (lower power 2²) and 3 (lower power 3¹), so the HCF is 4 × 3 = 12. Check: 84 ÷ 12 = 7 and 120 ÷ 12 = 10.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Buses to Leeds leave a station every 12 minutes. Buses to York leave every 18 minutes. Buses to Hull leave every 30 minutes. A bus to each of the three cities leaves the station at 9 am. (a) Find the number of minutes until buses to all three cities next leave at the same time. (b) Write down the time at which this happens.",
+      "question_type": "structured",
+      "correct_answer": "(a) 180 minutes  (b) 12 noon",
+      "model_answer": "The buses coincide after the lowest common multiple of 12, 18 and 30 minutes. In prime factors, 12 = 2² × 3, 18 = 2 × 3² and 30 = 2 × 3 × 5, so the LCM is 2² × 3² × 5 = 180 minutes. 180 minutes is 3 hours, so the next time is 12 noon.",
+      "marking_points": [
+        {
+          "text": "Writes the prime factors or lists multiples of 12, 18 and 30",
+          "marks": 1,
+          "accepted_variants": [
+            "2² × 3",
+            "2 × 3²",
+            "2 × 3 × 5",
+            "lists multiples"
+          ],
+          "feedback": "Either list multiples or use prime factors."
+        },
+        {
+          "text": "Takes the highest power of each prime: 2² × 3² × 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2² × 3² × 5",
+            "4 × 9 × 5"
+          ],
+          "feedback": "The LCM needs the highest power of every prime that appears."
+        },
+        {
+          "text": "LCM = 180 minutes",
+          "marks": 1,
+          "accepted_variants": [
+            "180",
+            "180 minutes"
+          ],
+          "feedback": "4 × 9 × 5 = 180."
+        },
+        {
+          "text": "180 minutes after 9 am is 12 noon",
+          "marks": 1,
+          "accepted_variants": [
+            "12 noon",
+            "12:00",
+            "midday",
+            "12 pm"
+          ],
+          "feedback": "180 minutes is 3 hours."
+        }
+      ],
+      "explanation": "The buses coincide at common multiples of 12, 18 and 30. 12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5, so the LCM is 2² × 3² × 5 = 180 minutes. Check: 180 ÷ 12 = 15, 180 ÷ 18 = 10 and 180 ÷ 30 = 6. 180 minutes is 3 hours after 9 am, which is 12 noon.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Work out 2 1/3 + 1 3/4. Give your answer as a mixed number in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "4 1/12",
+      "accepted_answers": [
+        "4 1/12",
+        "49/12",
+        "4 and 1/12",
+        "4 1/12 ",
+        "4  1/12"
+      ],
+      "explanation": "Write both as improper fractions: 2 1/3 = 7/3 and 1 3/4 = 7/4. The common denominator of 3 and 4 is 12, so 7/3 = 28/12 and 7/4 = 21/12. Adding gives 49/12. Since 12 × 4 = 48, 49/12 = 4 1/12.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Fractions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A jug contains 3/4 of a litre of juice. Sam pours 2/5 of this juice into a glass. Work out the fraction of a litre of juice left in the jug. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "9/20 of a litre",
+      "model_answer": "The amount poured out is 2/5 × 3/4 = 6/20 = 3/10 of a litre. The amount left is 3/4 - 3/10. Using a common denominator of 20, that is 15/20 - 6/20 = 9/20 of a litre.",
+      "marking_points": [
+        {
+          "text": "Works out 2/5 × 3/4 for the juice poured out",
+          "marks": 1,
+          "accepted_variants": [
+            "2/5 × 3/4",
+            "2/5 of 3/4"
+          ],
+          "feedback": "The word 'of' means multiply."
+        },
+        {
+          "text": "= 6/20 = 3/10 of a litre poured out",
+          "marks": 1,
+          "accepted_variants": [
+            "6/20",
+            "3/10"
+          ],
+          "feedback": "Multiply numerators and denominators."
+        },
+        {
+          "text": "Subtracts using a common denominator: 15/20 - 6/20",
+          "marks": 1,
+          "accepted_variants": [
+            "15/20 - 6/20",
+            "3/4 - 3/10",
+            "common denominator 20"
+          ],
+          "feedback": "Change both fractions to twentieths."
+        },
+        {
+          "text": "9/20 of a litre",
+          "marks": 1,
+          "accepted_variants": [
+            "9/20",
+            "0.45",
+            "9/20 litre"
+          ],
+          "feedback": "15 - 6 = 9 twentieths."
+        }
+      ],
+      "explanation": "Poured out: 2/5 × 3/4 = 6/20 = 3/10 litre. Left: 3/4 - 3/10 = 15/20 - 6/20 = 9/20 litre. A quicker route is to note that 3/5 of the juice is left, and 3/5 × 3/4 = 9/20.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Fractions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 3/8 of 640 g.",
+      "question_type": "calculation",
+      "correct_answer": "240 g",
+      "numeric_answer": 240,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "Divide by the denominator then multiply by the numerator: 640 ÷ 8 = 80, and 80 × 3 = 240. So 3/8 of 640 g is 240 g.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 1
+    },
+    {
+      "question_text": "There are 320 students in Year 11. 5/8 of the students are girls. 3/5 of the girls study French. Work out how many girls study French. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "120",
+      "numeric_answer": 120,
+      "tolerance": 0,
+      "explanation": "Girls: 320 ÷ 8 = 40, and 40 × 5 = 200 girls. Girls studying French: 200 ÷ 5 = 40, and 40 × 3 = 120. So 120 girls study French.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here are four numbers: 0.62, 3/5, 63%, 5/8. Which list puts them in order of size, starting with the smallest?",
+      "question_type": "mcq",
+      "options": [
+        "A) 3/5, 0.62, 5/8, 63%",
+        "B) 3/5, 5/8, 0.62, 63%",
+        "C) 0.62, 3/5, 5/8, 63%",
+        "D) 63%, 5/8, 0.62, 3/5"
+      ],
+      "correct_answer": "A) 3/5, 0.62, 5/8, 63%",
+      "explanation": "Convert everything to decimals: 3/5 = 0.6, 0.62 stays as 0.62, 63% = 0.63 and 5/8 = 0.625. In order from smallest these are 0.6, 0.62, 0.625, 0.63, which is 3/5, 0.62, 5/8, 63%. Option D is the same list reversed.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 2
+    },
+    {
+      "question_text": "(a) Write 0.35 as a fraction in its simplest form. (b) Write 7/20 as a percentage. (c) Write 24% as a decimal.",
+      "question_type": "structured",
+      "correct_answer": "(a) 7/20  (b) 35%  (c) 0.24",
+      "model_answer": "0.35 = 35/100, and dividing both parts by 5 gives 7/20. To change 7/20 to a percentage, multiply by 5 to get 35/100, which is 35%. To change 24% to a decimal, divide by 100 to get 0.24.",
+      "marking_points": [
+        {
+          "text": "0.35 = 35/100 = 7/20",
+          "marks": 1,
+          "accepted_variants": [
+            "7/20",
+            "35/100"
+          ],
+          "feedback": "Cancel 35/100 by 5."
+        },
+        {
+          "text": "7/20 = 35/100 = 35%",
+          "marks": 1,
+          "accepted_variants": [
+            "35%",
+            "35 per cent"
+          ],
+          "feedback": "Multiply numerator and denominator by 5."
+        },
+        {
+          "text": "24% = 0.24",
+          "marks": 1,
+          "accepted_variants": [
+            "0.24"
+          ],
+          "feedback": "Divide the percentage by 100."
+        }
+      ],
+      "explanation": "0.35 means 35 hundredths, so 0.35 = 35/100 = 7/20. The same fraction as a percentage is 35/100 = 35%, which shows parts (a) and (b) describe the same number. Finally 24% = 24 ÷ 100 = 0.24.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Work out the value of 5³ - √225.",
+      "question_type": "calculation",
+      "correct_answer": "110",
+      "numeric_answer": 110,
+      "tolerance": 0,
+      "explanation": "5³ = 5 × 5 × 5 = 125. √225 = 15 because 15 × 15 = 225. So 125 - 15 = 110.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Powers and roots",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out the value of 27^(2/3).",
+      "question_type": "mcq",
+      "options": [
+        "A) 9",
+        "B) 6",
+        "C) 18",
+        "D) 81"
+      ],
+      "correct_answer": "A) 9",
+      "explanation": "A power of 2/3 means take the cube root, then square. The cube root of 27 is 3, and 3² = 9. Option C comes from working out 27 × 2/3, option B from 3 × 2 and option D from squaring first and mishandling the root.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Powers and roots",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out (3.2 × 10⁵) × (4 × 10⁻²). Give your answer in standard form.",
+      "question_type": "short_answer",
+      "correct_answer": "1.28 × 10⁴",
+      "accepted_answers": [
+        "1.28 × 10⁴",
+        "1.28 x 10^4",
+        "1.28*10^4",
+        "1.28e4",
+        "12800"
+      ],
+      "explanation": "Multiply the number parts and add the powers: 3.2 × 4 = 12.8 and 10⁵ × 10⁻² = 10³. That gives 12.8 × 10³, which is not standard form because 12.8 is not between 1 and 10. Writing 12.8 as 1.28 × 10 gives 1.28 × 10⁴ (which equals 12 800).",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The mass of one grain of sand is 5 × 10⁻⁵ kg. Work out the total mass of 8 × 10⁶ grains of sand. Give your answer in kilograms as an ordinary number.",
+      "question_type": "calculation",
+      "correct_answer": "400 kg",
+      "numeric_answer": 400,
+      "tolerance": 0,
+      "unit": "kg",
+      "explanation": "Total mass = (5 × 10⁻⁵) × (8 × 10⁶). Multiply the number parts: 5 × 8 = 40. Add the powers: 10⁻⁵ × 10⁶ = 10¹. So the mass is 40 × 10¹ = 400 kg.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 3
+    },
+    {
+      "question_text": "(a) Work out an estimate for (38.2 × 5.94) ÷ 0.21. (b) Is your answer to part (a) an underestimate or an overestimate? Give a reason for your answer.",
+      "question_type": "structured",
+      "correct_answer": "(a) 1200  (b) An overestimate",
+      "model_answer": "Rounding each number to 1 significant figure gives 38.2 ≈ 40, 5.94 ≈ 6 and 0.21 ≈ 0.2. So the estimate is (40 × 6) ÷ 0.2 = 240 ÷ 0.2 = 1200. It is an overestimate because both numbers on the top were rounded up while the number on the bottom was rounded down, and dividing by a smaller number gives a larger answer.",
+      "marking_points": [
+        {
+          "text": "Rounds each number to 1 significant figure: 40, 6 and 0.2",
+          "marks": 1,
+          "accepted_variants": [
+            "40",
+            "6",
+            "0.2",
+            "1 significant figure"
+          ],
+          "feedback": "Round every number to 1 significant figure first."
+        },
+        {
+          "text": "40 × 6 = 240",
+          "marks": 1,
+          "accepted_variants": [
+            "240"
+          ],
+          "feedback": "Deal with the top of the fraction first."
+        },
+        {
+          "text": "240 ÷ 0.2 = 1200",
+          "marks": 1,
+          "accepted_variants": [
+            "1200",
+            "1 200"
+          ],
+          "feedback": "Dividing by 0.2 is the same as multiplying by 5."
+        },
+        {
+          "text": "Overestimate, because the top was rounded up and the bottom was rounded down",
+          "marks": 1,
+          "accepted_variants": [
+            "overestimate",
+            "over estimate",
+            "too big"
+          ],
+          "feedback": "Rounding the divisor down makes the answer bigger."
+        }
+      ],
+      "explanation": "To 1 significant figure: 38.2 ≈ 40, 5.94 ≈ 6, 0.21 ≈ 0.2. Estimate = (40 × 6) ÷ 0.2 = 240 ÷ 0.2 = 1200. Both numbers on the top were rounded up, which increases the answer, and the number on the bottom was rounded down, which also increases the answer, so 1200 is an overestimate. (The exact value is about 1080.5.)",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "There are 1973 people at a concert. Each person pays £48.60 for a ticket. Estimate the total amount paid for the tickets.",
+      "question_type": "calculation",
+      "correct_answer": "£100 000",
+      "numeric_answer": 100000,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "Round each number to 1 significant figure: 1973 ≈ 2000 and £48.60 ≈ £50. Estimated total = 2000 × 50 = £100 000. (The exact total is £95 887.80, so this estimate is sensible.)",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The length of a table is 168 cm, correct to the nearest centimetre. Write down the error interval for the length, L cm, of the table.",
+      "question_type": "short_answer",
+      "correct_answer": "167.5 ≤ L < 168.5",
+      "accepted_answers": [
+        "167.5 ≤ L < 168.5",
+        "167.5 <= L < 168.5",
+        "167.5 ≤ L < 168.5 cm",
+        "167.5<=L<168.5"
+      ],
+      "explanation": "Measurements to the nearest centimetre are half a centimetre either side of the stated value. The lower bound is 168 - 0.5 = 167.5 cm and the upper bound is 168 + 0.5 = 168.5 cm. Anything from 167.5 cm up to (but not including) 168.5 cm rounds to 168 cm, so 167.5 ≤ L < 168.5.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A rectangle has length 12.4 cm and width 7.5 cm. Each measurement is correct to 1 decimal place. Find the upper bound for the area of the rectangle. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "93.9975 cm²",
+      "numeric_answer": 93.9975,
+      "tolerance": 0.001,
+      "unit": "cm²",
+      "explanation": "To 1 decimal place, the bounds are half of 0.1 either side. The upper bound of the length is 12.45 cm and the upper bound of the width is 7.55 cm. The largest possible area is 12.45 × 7.55 = 93.9975 cm².",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 2,
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 12.4,
+          "height": 7.5,
+          "unit": "cm"
+        }
+      }
+    },
+    {
+      "question_text": "Simplify √75 + √12. Give your answer in the form a√3, where a is an integer.",
+      "question_type": "short_answer",
+      "correct_answer": "7√3",
+      "accepted_answers": [
+        "7√3",
+        "7 root 3",
+        "7sqrt3",
+        "7 sqrt 3",
+        "7*sqrt(3)"
+      ],
+      "explanation": "Split each surd using a square factor: √75 = √(25 × 3) = 5√3 and √12 = √(4 × 3) = 2√3. Both terms are now multiples of √3, so 5√3 + 2√3 = 7√3.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Surds (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Rationalise the denominator of 12/√6. Give your answer in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "2√6",
+      "model_answer": "Multiply the numerator and the denominator by √6: (12 × √6) / (√6 × √6) = 12√6 / 6. Dividing 12 by 6 gives 2√6.",
+      "marking_points": [
+        {
+          "text": "Multiplies numerator and denominator by √6",
+          "marks": 1,
+          "accepted_variants": [
+            "× √6",
+            "multiply by root 6",
+            "√6/√6"
+          ],
+          "feedback": "Multiplying top and bottom by √6 clears the surd from the denominator."
+        },
+        {
+          "text": "Obtains 12√6 / 6",
+          "marks": 1,
+          "accepted_variants": [
+            "12√6/6",
+            "12 root 6 over 6"
+          ],
+          "feedback": "√6 × √6 = 6."
+        },
+        {
+          "text": "Simplifies to 2√6",
+          "marks": 1,
+          "accepted_variants": [
+            "2√6",
+            "2 root 6",
+            "2sqrt6"
+          ],
+          "feedback": "Divide 12 by 6."
+        }
+      ],
+      "explanation": "A surd in the denominator is cleared by multiplying top and bottom by that surd: 12/√6 × √6/√6 = 12√6/6 = 2√6. Check numerically: 12 ÷ 2.449 = 4.899 and 2 × 2.449 = 4.899.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Surds (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Write the recurring decimal 0.5333... (in which only the digit 3 recurs) as a fraction in its simplest form. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "8/15",
+      "model_answer": "Let x = 0.5333... Then 10x = 5.333... and 100x = 53.333... Subtracting gives 100x - 10x = 53.333... - 5.333..., so 90x = 48 and x = 48/90. Dividing both parts by 6 gives 8/15.",
+      "marking_points": [
+        {
+          "text": "Sets x = 0.5333... and writes 10x = 5.333... and 100x = 53.333...",
+          "marks": 1,
+          "accepted_variants": [
+            "10x",
+            "100x",
+            "x = 0.5333"
+          ],
+          "feedback": "Multiply so that the recurring tails line up."
+        },
+        {
+          "text": "Subtracts to remove the recurring part: 90x = 48",
+          "marks": 1,
+          "accepted_variants": [
+            "90x = 48",
+            "90x"
+          ],
+          "feedback": "100x - 10x removes the recurring 3s."
+        },
+        {
+          "text": "x = 48/90",
+          "marks": 1,
+          "accepted_variants": [
+            "48/90"
+          ],
+          "feedback": "Divide both sides by 90."
+        },
+        {
+          "text": "Simplifies to 8/15",
+          "marks": 1,
+          "accepted_variants": [
+            "8/15"
+          ],
+          "feedback": "Cancel by 6."
+        }
+      ],
+      "explanation": "Only one digit recurs but it starts in the second decimal place, so multiply by 10 and by 100 to line the tails up: 10x = 5.333... and 100x = 53.333... Subtracting gives 90x = 48, so x = 48/90 = 8/15. Check: 8 ÷ 15 = 0.5333...",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Recurring decimals (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Ravi is painting a fence. Each tin of paint costs £14.75 and covers 12 m². The fence has a total area of 86 m². Tins can only be bought whole. Ravi has £120. Does Ravi have enough money to buy all the paint he needs? You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "Yes, the paint costs £118, which is £2 less than £120",
+      "model_answer": "Number of tins needed = 86 ÷ 12 = 7.16..., so Ravi must buy 8 tins because part tins cannot be bought. The cost is 8 × £14.75 = £118. Since £118 is less than £120, Ravi does have enough money, with £2 left over.",
+      "marking_points": [
+        {
+          "text": "Works out 86 ÷ 12 = 7.16...",
+          "marks": 1,
+          "accepted_variants": [
+            "86 ÷ 12",
+            "7.16",
+            "7.17"
+          ],
+          "feedback": "Divide the area by the coverage of one tin."
+        },
+        {
+          "text": "Rounds up to 8 tins",
+          "marks": 1,
+          "accepted_variants": [
+            "8 tins",
+            "8"
+          ],
+          "feedback": "7 tins would not cover the whole fence, so round up."
+        },
+        {
+          "text": "Works out 8 × 14.75",
+          "marks": 1,
+          "accepted_variants": [
+            "8 × 14.75",
+            "8 x 14.75"
+          ],
+          "feedback": "Multiply the number of tins by the price of one tin."
+        },
+        {
+          "text": "Cost = £118",
+          "marks": 1,
+          "accepted_variants": [
+            "118",
+            "£118",
+            "118.00"
+          ],
+          "feedback": "8 × 14.75 = 118."
+        },
+        {
+          "text": "Concludes yes, because £118 is less than £120",
+          "marks": 1,
+          "accepted_variants": [
+            "yes",
+            "enough",
+            "£2 left"
+          ],
+          "feedback": "Compare the cost with the money available."
+        }
+      ],
+      "explanation": "86 ÷ 12 = 7.1666..., so 7 tins are not enough and Ravi needs 8 tins. Cost = 8 × £14.75 = £118.00. £120 - £118 = £2, so Ravi has enough money with £2 to spare.",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Money problems",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Which of these numbers is a prime number?",
+      "question_type": "mcq",
+      "options": [
+        "A) 51",
+        "B) 57",
+        "C) 61",
+        "D) 63"
+      ],
+      "correct_answer": "C) 61",
+      "explanation": "A prime number has exactly two factors, 1 and itself. 51 = 3 × 17, 57 = 3 × 19 and 63 = 7 × 9, so each of these has more than two factors. 61 is not divisible by 2, 3, 5 or 7, and 8² = 64 is already larger than 61, so 61 is prime.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Properties of number",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Here is a list of numbers: 4, 9, 12, 15, 16, 21, 25, 27. From the list, write down (a) a square number greater than 10, (b) a cube number, (c) a number that is a multiple of both 3 and 5.",
+      "question_type": "structured",
+      "correct_answer": "(a) 16 or 25  (b) 27  (c) 15",
+      "model_answer": "The square numbers in the list are 4, 9, 16 and 25, so a square number greater than 10 is 16 (or 25). The only cube number in the list is 27, because 3 × 3 × 3 = 27. A multiple of both 3 and 5 must be a multiple of 15, and the only one in the list is 15.",
+      "marking_points": [
+        {
+          "text": "A square number greater than 10: 16 or 25",
+          "marks": 1,
+          "accepted_variants": [
+            "16",
+            "25"
+          ],
+          "feedback": "Square numbers are 1, 4, 9, 16, 25, 36..."
+        },
+        {
+          "text": "A cube number: 27",
+          "marks": 1,
+          "accepted_variants": [
+            "27"
+          ],
+          "feedback": "Cube numbers are 1, 8, 27, 64..."
+        },
+        {
+          "text": "A multiple of both 3 and 5: 15",
+          "marks": 1,
+          "accepted_variants": [
+            "15"
+          ],
+          "feedback": "A number in both times tables must be a multiple of 15."
+        }
+      ],
+      "explanation": "Squares in the list are 4 (2²), 9 (3²), 16 (4²) and 25 (5²), so 16 or 25 answers part (a). Cubes are 1, 8, 27, 64, and only 27 (3³) is in the list. Multiples of 3 in the list are 9, 12, 15, 21 and 27; of these only 15 is also a multiple of 5.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Properties of number",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A concert hall has 48 rows of seats. There are 39 seats in each row. Each ticket costs £28.",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 90,
+      "correct_answer": "(a) 40; (b) £60 000; (c) £52 416; (d) an overestimate, because every number was rounded up",
+      "explanation": "39 correct to 1 significant figure is 40. For the estimate, 48 rounds to 50, 39 rounds to 40 and 28 rounds to 30, so the estimated total is 50 × 40 × 30 = £60 000. The exact total is 48 × 39 = 1872 seats, and 1872 × 28 = £52 416. Every value was rounded up, so the estimate is larger than the exact total, which makes it an overestimate.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down 39 correct to 1 significant figure.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "40",
+          "accepted_answers": [
+            "40",
+            "40.0"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "By rounding each number to 1 significant figure, work out an estimate for the total amount paid if every seat is sold. You must show all your working.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£60 000",
+          "numeric_answer": 60000,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "Work out the exact total amount paid if every seat is sold.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£52 416",
+          "numeric_answer": 52416,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(d)",
+          "text": "Is your estimate in part (b) an underestimate or an overestimate of the exact amount? Give a reason for your answer.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "an overestimate, because every number was rounded up",
+          "marking_points": [
+            {
+              "text": "overestimate",
+              "marks": 1,
+              "accepted_variants": [
+                "overestimate",
+                "over estimate",
+                "too big",
+                "larger"
+              ],
+              "feedback": "The estimate of £60 000 is bigger than the exact £52 416."
+            },
+            {
+              "text": "each number was rounded up",
+              "marks": 1,
+              "accepted_variants": [
+                "rounded up",
+                "all rounded up",
+                "48 to 50",
+                "bigger numbers"
+              ],
+              "feedback": "48 became 50, 39 became 40 and 28 became 30, so all three values increased."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The distance from the Earth to the Sun is 1.5 × 10⁸ km. A spacecraft travels at an average speed of 6 × 10⁴ km per hour.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 91,
+      "correct_answer": "(a) 150 000 000; (b) 2.5 × 10³ hours; (c) 104 days",
+      "explanation": "1.5 × 10⁸ = 150 000 000. Time = distance ÷ speed = (1.5 × 10⁸) ÷ (6 × 10⁴) = 0.25 × 10⁴ = 2.5 × 10³ hours, which is 2500 hours. In days, 2500 ÷ 24 = 104.17, so the journey takes 104 days correct to the nearest day.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write 1.5 × 10⁸ as an ordinary number.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "150 000 000",
+          "accepted_answers": [
+            "150000000",
+            "150 000 000",
+            "150,000,000"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out how many hours the spacecraft takes to travel from the Earth to the Sun. Give your answer in standard form.",
+          "marks": 3,
+          "question_type": "short_answer",
+          "correct_answer": "2.5 × 10³ hours",
+          "accepted_answers": [
+            "2.5 × 10³",
+            "2.5 x 10^3",
+            "2.5*10^3",
+            "2.5e3",
+            "2500",
+            "2500 hours"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Use your answer to part (b) to work out this time in days. Give your answer correct to the nearest day.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "104 days",
+          "numeric_answer": 104,
+          "tolerance": 0,
+          "unit": "days"
+        }
+      ]
+    },
+    {
+      "question_text": "Josh earns £1560 each month. He spends 1/4 of his earnings on rent and 2/5 of his earnings on food and bills.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 92,
+      "correct_answer": "(a) £390; (b) 7/20; (c) £546",
+      "explanation": "1/4 of £1560 = 1560 ÷ 4 = £390 on rent. The fraction spent is 1/4 + 2/5 = 5/20 + 8/20 = 13/20, so the fraction left is 1 - 13/20 = 7/20. Then 7/20 of £1560 = (1560 ÷ 20) × 7 = 78 × 7 = £546 left each month.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out how much money Josh spends on rent each month.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£390",
+          "numeric_answer": 390,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(b)",
+          "text": "What fraction of his earnings does Josh have left? Give your answer in its simplest form.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "7/20",
+          "accepted_answers": [
+            "7/20",
+            "7 / 20",
+            "0.35"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Use your answer to part (b) to work out how much money Josh has left each month.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£546",
+          "numeric_answer": 546,
+          "tolerance": 0,
+          "unit": "£"
+        }
+      ]
+    },
+    {
+      "question_text": "The diagram shows a rectangular tile. The tile is 12.4 cm long and 8.6 cm wide. Each measurement is correct to 1 decimal place.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 93,
+      "correct_answer": "(a) 12.35 ≤ L < 12.45; (b) 107.6925 cm²; (c) the measurements are rounded, so the true area lies between 105.5925 cm² and 107.6925 cm²",
+      "explanation": "A length of 12.4 cm correct to 1 decimal place gives the error interval 12.35 ≤ L < 12.45. The upper bound of the area uses the upper bound of each measurement: 12.45 × 8.65 = 107.6925 cm². The value 12.4 × 8.6 = 106.64 cm² uses the rounded measurements only. The lower bound of the area is 12.35 × 8.55 = 105.5925 cm², so the true area lies between 105.5925 cm² and 107.6925 cm² and need not be 106.64 cm².",
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 12.4,
+          "height": 8.6,
+          "unit": "cm"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the error interval for the length, L cm, of the tile.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "12.35 ≤ L < 12.45",
+          "accepted_answers": [
+            "12.35 ≤ L < 12.45",
+            "12.35 <= L < 12.45",
+            "12.35<=L<12.45",
+            "12.35 ≤ L < 12.45 cm"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the upper bound for the area of the tile. You must show all your working.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "107.6925 cm²",
+          "numeric_answer": 107.6925,
+          "tolerance": 0.001,
+          "unit": "cm²"
+        },
+        {
+          "label": "(c)",
+          "text": "Chris says the area of the tile is exactly 106.64 cm². Explain why Chris could be wrong.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the measurements are rounded, so the true area lies between 105.5925 cm² and 107.6925 cm²",
+          "marking_points": [
+            {
+              "text": "the measurements are rounded, so they are not exact",
+              "marks": 1,
+              "accepted_variants": [
+                "rounded",
+                "not exact",
+                "1 decimal place",
+                "could be more",
+                "could be less"
+              ],
+              "feedback": "12.4 cm is any length from 12.35 cm up to 12.45 cm."
+            },
+            {
+              "text": "the true area lies between the lower and upper bounds",
+              "marks": 1,
+              "accepted_variants": [
+                "between",
+                "bounds",
+                "105.5925",
+                "107.6925",
+                "range"
+              ],
+              "feedback": "The area is anywhere from 105.5925 cm² to 107.6925 cm²."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A and B are two numbers written as products of their prime factors. A = 2³ × 3 × 5² and B = 2² × 3² × 5",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 94,
+      "correct_answer": "(a) 60; (b) 1800; (c) A × B = 108 000 and HCF × LCM = 108 000, so they are equal",
+      "explanation": "The HCF uses the lowest power of each common prime: 2² × 3 × 5 = 4 × 3 × 5 = 60. The LCM uses the highest power of each prime: 2³ × 3² × 5² = 8 × 9 × 25 = 1800. As numbers, A = 8 × 3 × 25 = 600 and B = 4 × 9 × 5 = 180, so A × B = 600 × 180 = 108 000. Also HCF × LCM = 60 × 1800 = 108 000, so A × B = HCF × LCM.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Find the highest common factor (HCF) of A and B.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "60",
+          "numeric_answer": 60,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "Find the lowest common multiple (LCM) of A and B.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "1800",
+          "numeric_answer": 1800,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "Show that A × B = HCF × LCM.",
+          "marks": 3,
+          "question_type": "structured",
+          "correct_answer": "A × B = 600 × 180 = 108 000 and HCF × LCM = 60 × 1800 = 108 000",
+          "marking_points": [
+            {
+              "text": "works out A = 600 and B = 180",
+              "marks": 1,
+              "accepted_variants": [
+                "600",
+                "180"
+              ],
+              "feedback": "A = 8 × 3 × 25 and B = 4 × 9 × 5."
+            },
+            {
+              "text": "works out A × B = 108 000",
+              "marks": 1,
+              "accepted_variants": [
+                "108000",
+                "108 000"
+              ],
+              "feedback": "600 × 180 = 108 000."
+            },
+            {
+              "text": "works out HCF × LCM = 60 × 1800 = 108 000 and states they are equal",
+              "marks": 1,
+              "accepted_variants": [
+                "60 × 1800",
+                "60 x 1800",
+                "equal",
+                "the same"
+              ],
+              "feedback": "Both products come to 108 000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

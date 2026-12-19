@@ -1,0 +1,93 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Light and the Electromagnetic Spectrum",
+  "questions": [
+    {
+      "question_text": "Which type of electromagnetic wave has the longest wavelength?",
+      "question_type": "mcq",
+      "options": ["A) Gamma rays", "B) Ultraviolet", "C) Radio waves", "D) X-rays"],
+      "correct_answer": "C) Radio waves",
+      "explanation": "In the electromagnetic spectrum radio waves have the longest wavelength and the lowest frequency, while gamma rays have the shortest wavelength and the highest frequency.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The Electromagnetic Spectrum",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radio station broadcasts at a frequency of 1 × 10⁸ Hz. Electromagnetic waves travel at 3 × 10⁸ m/s in a vacuum. Calculate the wavelength of the radio waves.",
+      "question_type": "calculation",
+      "correct_answer": "3 m",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "unit": "m",
+      "explanation": "Rearrange wave speed = frequency × wavelength to give wavelength = speed ÷ frequency, λ = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Wave Equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ray of light strikes a plane mirror. The angle between the incident ray and the surface of the mirror is 60°. Calculate the angle of reflection, measured from the normal.",
+      "question_type": "calculation",
+      "correct_answer": "30°",
+      "numeric_answer": 30,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "The normal is at 90° to the mirror surface, so the angle of incidence measured from the normal is 90 - 60 = 30°. By the law of reflection the angle of reflection equals the angle of incidence, so it is 30°.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Reflection",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Green light has a wavelength of 5 × 10⁻⁷ m and travels at 3 × 10⁸ m/s. Calculate its frequency.",
+      "question_type": "calculation",
+      "correct_answer": "6 × 10¹⁴ Hz",
+      "numeric_answer": 6e14,
+      "tolerance": 1e12,
+      "unit": "Hz",
+      "explanation": "Rearrange wave speed = frequency × wavelength to give frequency = speed ÷ wavelength, f = (3 × 10⁸) ÷ (5 × 10⁻⁷) = 6 × 10¹⁴ Hz.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Wave Equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The electromagnetic spectrum has many practical uses. (a) Give one use of infrared radiation. (b) Give one use of microwaves. (c) Give one use of X-rays. (d) State one harmful effect of ultraviolet radiation on the body.",
+      "question_type": "structured",
+      "correct_answer": "infrared: cooking or heating; microwaves: communications or cooking; X-rays: imaging bones; ultraviolet danger: skin cancer",
+      "model_answer": "Infrared radiation is used for cooking and heating, and in thermal imaging cameras and television remote controls. Microwaves are used for satellite and mobile phone communications and for cooking food. X-rays are used to produce images of bones to check for fractures and for security scanning of luggage. Ultraviolet radiation can damage skin cells and cause sunburn, premature ageing of the skin and skin cancer.",
+      "marking_points": [
+        {"text": "Valid use of infrared, e.g. cooking, heating, thermal imaging or remote controls", "marks": 1, "accepted_variants": ["cooking", "heating", "thermal imaging", "remote control"], "feedback": "Infrared is absorbed and transfers energy as heat, and is emitted by warm objects."},
+        {"text": "Valid use of microwaves, e.g. communications or cooking", "marks": 1, "accepted_variants": ["satellite communication", "mobile phones", "cooking", "wifi"], "feedback": "Microwaves pass through the atmosphere for communications and are absorbed by water in food."},
+        {"text": "Valid use of X-rays, e.g. imaging bones or security scanning", "marks": 1, "accepted_variants": ["bones", "medical imaging", "x-ray photograph", "security scanning"], "feedback": "X-rays pass through flesh but not bone, giving a shadow image."},
+        {"text": "Valid harmful effect of ultraviolet, e.g. skin cancer or sunburn", "marks": 1, "accepted_variants": ["skin cancer", "sunburn", "eye damage", "premature ageing"], "feedback": "Ultraviolet carries enough energy to damage skin cells."}
+      ],
+      "explanation": "Award one mark each for a correct use of infrared, microwaves and X-rays, and one for a harmful effect of ultraviolet.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Uses of Electromagnetic Waves",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Some electromagnetic waves are more hazardous to the human body than others. Explain why, and describe one use and one danger for each of ultraviolet, X-rays and gamma rays. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Electromagnetic waves with a higher frequency carry more energy, so ultraviolet, X-rays and gamma rays are more hazardous because they can be ionising and can damage cells and cause mutations in DNA that may lead to cancer. Ultraviolet is used in tanning beds and to check bank notes for forgery, but it damages skin cells, causing sunburn, ageing of the skin and skin cancer, and can harm the eyes. X-rays are used to image bones and for airport security scanning, but they are ionising and high doses can damage cells and increase the risk of cancer. Gamma rays are used to sterilise medical equipment and to treat cancer tumours, but they are strongly penetrating and ionising and can kill or mutate healthy cells. Exposure to all three is controlled by limiting the dose and using shielding.",
+      "marking_points": [
+        {"text": "Higher frequency waves carry more energy and can be ionising, damaging cells and DNA", "marks": 2},
+        {"text": "Ultraviolet: a valid use and the danger of skin cancer or skin and eye damage", "marks": 1},
+        {"text": "X-rays: a valid use (bone imaging or security) and the danger of ionising cell damage", "marks": 1},
+        {"text": "Gamma rays: a valid use (sterilising or cancer treatment) and the danger of cell mutation", "marks": 2}
+      ],
+      "explanation": "Credit the link between frequency, energy and ionising damage, plus a use and a danger for each of ultraviolet, X-rays and gamma rays.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Dangers of Electromagnetic Waves",
+      "variation_number": 1
+    }
+  ]
+}

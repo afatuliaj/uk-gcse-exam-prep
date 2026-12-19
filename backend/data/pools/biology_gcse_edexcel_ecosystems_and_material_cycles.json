@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Ecosystems and Material Cycles",
+  "questions": [
+    {
+      "question_text": "A student wants to estimate the number of daisies growing in a field. What is a quadrat used to measure?",
+      "question_type": "mcq",
+      "options": ["A) The abundance or distribution of organisms in an area", "B) The temperature of the soil", "C) The mass of a single organism", "D) The speed of a moving animal"],
+      "correct_answer": "A) The abundance or distribution of organisms in an area",
+      "explanation": "A quadrat is a square frame placed on the ground to sample slow-moving or non-moving organisms. It is used to estimate the abundance and distribution of organisms such as plants in a given area.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Sampling and distribution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the piece of equipment, a square frame, used to sample the abundance of plants or slow-moving organisms in a given area.",
+      "question_type": "short_answer",
+      "correct_answer": "quadrat",
+      "accepted_answers": ["quadrat"],
+      "explanation": "A quadrat is placed on the ground, often at random positions, so that the number of organisms inside it can be counted and used to estimate the population in the whole area.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Sampling and distribution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of bacteria that convert nitrogen gas from the air into nitrogen compounds in the soil.",
+      "question_type": "short_answer",
+      "correct_answer": "nitrogen-fixing bacteria",
+      "accepted_answers": ["nitrogen-fixing bacteria", "nitrogen fixing bacteria", "nitrogen fixers"],
+      "explanation": "Nitrogen-fixing bacteria live in the soil and in root nodules of plants such as legumes. They convert unreactive nitrogen gas into nitrogen compounds (such as ammonia and nitrates) that plants can use.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "The nitrogen cycle",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how excess fertiliser running into a pond can lead to the death of fish, a process called eutrophication.",
+      "question_type": "structured",
+      "correct_answer": "fertiliser causes algae to grow rapidly and block light; plants below die; decomposers break them down and multiply; decomposers use up the oxygen, so fish die",
+      "model_answer": "The fertiliser adds extra nitrates to the water, which causes algae and water plants to grow very quickly, forming an algal bloom. The algae at the surface block the light, so the plants below cannot photosynthesise and they die. Decomposing microorganisms feed on the dead plants and multiply. As they respire aerobically, they use up the dissolved oxygen in the water. With very little oxygen left, the fish and other aquatic animals cannot respire and they die.",
+      "marking_points": [
+        {"text": "Fertiliser (nitrates) causes algae or plants to grow rapidly (an algal bloom)", "marks": 1, "accepted_variants": ["algal bloom", "algae grow", "rapid plant growth"], "feedback": "Extra nitrates act like a fertiliser in the water."},
+        {"text": "Algae block the light, so plants below cannot photosynthesise and die", "marks": 1, "accepted_variants": ["block light", "plants die", "cannot photosynthesise"], "feedback": "Light is cut off from the water below."},
+        {"text": "Decomposers (microorganisms) break down the dead plants and multiply", "marks": 1, "accepted_variants": ["decomposers", "microorganisms multiply", "bacteria break down dead plants"], "feedback": "More dead material means more decomposers."},
+        {"text": "Decomposers use up the oxygen in the water, so fish die", "marks": 1, "accepted_variants": ["use up oxygen", "less oxygen", "fish die from lack of oxygen"], "feedback": "Aerobic respiration removes dissolved oxygen."}
+      ],
+      "explanation": "One mark each for the algal bloom, blocked light killing plants, decomposers multiplying, and oxygen being used up.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Human impacts on ecosystems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe three ways in which carbon is returned to the atmosphere as carbon dioxide in the carbon cycle.",
+      "question_type": "structured",
+      "correct_answer": "respiration by living organisms, combustion of fuels and wood, and decomposition of dead organisms",
+      "model_answer": "Carbon dioxide is returned to the atmosphere by respiration, when plants, animals and microorganisms release carbon dioxide as they respire. It is also released by combustion, when fossil fuels and wood are burned. In addition, decomposition returns carbon dioxide to the air, when decomposers break down dead organisms and waste and respire.",
+      "marking_points": [
+        {"text": "Respiration by plants, animals and microorganisms releases carbon dioxide", "marks": 1, "accepted_variants": ["respiration", "organisms respire"], "feedback": "Respiration releases carbon dioxide."},
+        {"text": "Combustion (burning) of fossil fuels and wood releases carbon dioxide", "marks": 1, "accepted_variants": ["combustion", "burning fuels", "burning wood"], "feedback": "Burning carbon-containing fuels releases carbon dioxide."},
+        {"text": "Decomposition of dead organisms by microorganisms releases carbon dioxide", "marks": 1, "accepted_variants": ["decomposition", "decay", "decomposers respire"], "feedback": "Decomposers respire as they break down dead material."}
+      ],
+      "explanation": "One mark each for respiration, combustion and decomposition.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "The carbon cycle",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Decomposition recycles nutrients in an ecosystem. Describe the role of decomposers and explain how temperature, oxygen and water affect the rate of decay.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Decomposers are microorganisms, such as bacteria and fungi, that break down dead organisms and waste materials. As they do this, they release mineral nutrients back into the soil, which plants can absorb and reuse. The rate of decay depends on conditions. A warmer temperature speeds up decay because the microorganisms are more active and their enzymes work faster, but if it is too hot the enzymes denature and decay slows. More oxygen increases the rate of decay because many decomposers respire aerobically. Moist conditions also speed up decay, because the microorganisms need water to survive and to be active. A good answer links each factor to the activity of the decomposers.",
+      "marking_points": [
+        {"text": "Decomposers (bacteria and fungi) break down dead organisms and waste, releasing nutrients back into the soil", "marks": 1},
+        {"text": "Warmth increases decay by making microbes and their enzymes more active, but too hot denatures the enzymes", "marks": 2},
+        {"text": "More oxygen increases the rate because many decomposers respire aerobically", "marks": 1},
+        {"text": "Moist or wet conditions speed up decay because microorganisms need water", "marks": 2}
+      ],
+      "explanation": "Credit the role of decomposers in recycling nutrients and a correct explanation of the effect of temperature, oxygen and water.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Decomposition and recycling",
+      "variation_number": 1
+    }
+  ]
+}

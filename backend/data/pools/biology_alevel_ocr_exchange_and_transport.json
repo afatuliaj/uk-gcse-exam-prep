@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Exchange and Transport",
+  "questions": [
+    {
+      "question_text": "Which feature of an alveolus increases the rate of gas exchange mainly by providing a short diffusion distance?",
+      "question_type": "mcq",
+      "options": ["A) A large total surface area", "B) A wall that is one cell thick", "C) A dense network of capillaries", "D) A moist lining"],
+      "correct_answer": "B) A wall that is one cell thick",
+      "explanation": "The alveolar wall and the capillary wall are each only one cell thick, giving a very short diffusion distance across which gases move quickly. A large surface area and a dense capillary network also raise the rate, but they act by increasing area and maintaining a steep concentration gradient rather than by shortening the diffusion distance.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Exchange surfaces",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why a single-celled organism does not need a specialised transport system.",
+      "question_type": "short_answer",
+      "correct_answer": "It has a large surface area to volume ratio and short diffusion distances, so diffusion alone meets its needs",
+      "accepted_answers": ["large surface area to volume ratio", "high SA to V ratio so diffusion is enough", "short diffusion distance so diffusion is sufficient", "diffusion alone can meet its needs", "large surface area to volume ratio and short distances"],
+      "explanation": "A small organism has a large surface area relative to its volume and only short distances from its surface to the centre. Diffusion across the surface is therefore fast enough to supply oxygen and nutrients and to remove waste, so no specialised transport system is required.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Exchange surfaces",
+      "variation_number": 2
+    },
+    {
+      "question_text": "When the carbon dioxide concentration of the blood increases, state what happens to the oxygen dissociation curve of haemoglobin and name this effect.",
+      "question_type": "short_answer",
+      "correct_answer": "The curve shifts to the right; this is the Bohr effect",
+      "accepted_answers": ["shifts to the right, Bohr effect", "curve moves right, Bohr shift", "right shift, Bohr effect", "moves to the right, the Bohr effect"],
+      "explanation": "A higher carbon dioxide concentration lowers the pH, so haemoglobin's affinity for oxygen decreases and it releases oxygen more readily. The oxygen dissociation curve shifts to the right. This is the Bohr effect, which delivers more oxygen to respiring tissues where carbon dioxide levels are high.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Haemoglobin and oxygen transport",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe the events of the cardiac cycle that move blood from the atria into the ventricles and then out of the heart.",
+      "question_type": "structured",
+      "correct_answer": "Atrial systole forces blood into the ventricles; ventricular systole raises pressure; the atrioventricular valves close and the semilunar valves open; blood is forced into the aorta and pulmonary artery.",
+      "model_answer": "During atrial systole the atria contract, pushing blood through the open atrioventricular valves into the ventricles. During ventricular systole the ventricles contract, raising the pressure of the blood inside them. This rising pressure closes the atrioventricular valves, preventing backflow, and opens the semilunar valves. Blood is then forced out of the ventricles into the aorta and the pulmonary artery.",
+      "marking_points": [
+        { "text": "Atrial systole: the atria contract, forcing blood into the ventricles", "marks": 1, "accepted_variants": ["atria contract", "atrial systole fills ventricles", "blood into ventricles"], "feedback": "Atrial contraction fills the ventricles." },
+        { "text": "Ventricular systole: the ventricles contract, raising the pressure", "marks": 1, "accepted_variants": ["ventricles contract", "ventricular systole", "pressure rises in ventricles"], "feedback": "Ventricular contraction raises pressure." },
+        { "text": "The atrioventricular valves close and the semilunar valves open", "marks": 1, "accepted_variants": ["AV valves close", "semilunar valves open", "valves prevent backflow"], "feedback": "Valve action prevents backflow." },
+        { "text": "Blood is forced out into the aorta and pulmonary artery", "marks": 1, "accepted_variants": ["blood into aorta", "blood into pulmonary artery", "blood leaves the ventricles"], "feedback": "Blood leaves via the main arteries." }
+      ],
+      "explanation": "Credit atrial systole, ventricular systole, correct valve behaviour and blood leaving through the aorta and pulmonary artery.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "The cardiac cycle",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how water is moved up the xylem from the roots to the leaves of a plant.",
+      "question_type": "structured",
+      "correct_answer": "Water evaporates from the leaves creating tension; cohesion between water molecules forms a continuous column; adhesion to the walls helps; the column is pulled up (cohesion-tension).",
+      "model_answer": "Water evaporates from the mesophyll cells and diffuses out of the leaves as water vapour in transpiration. This lowers the water potential in the leaf and creates tension in the xylem. Water molecules are cohesive because they form hydrogen bonds with one another, so they stick together as a continuous column. They also adhere to the walls of the xylem vessels. The tension created by transpiration pulls the whole column of water up the xylem from the roots to the leaves. This is the cohesion-tension theory.",
+      "marking_points": [
+        { "text": "Water evaporates from the leaves (transpiration), lowering water potential and creating tension", "marks": 1, "accepted_variants": ["transpiration creates tension", "evaporation from leaves", "lowers water potential"], "feedback": "Transpiration creates the pull." },
+        { "text": "Water molecules are cohesive (hydrogen bonds), forming a continuous column", "marks": 1, "accepted_variants": ["cohesion between water molecules", "hydrogen bonds hold column", "continuous column of water"], "feedback": "Cohesion keeps the column intact." },
+        { "text": "Water adheres to the walls of the xylem vessels", "marks": 1, "accepted_variants": ["adhesion to xylem walls", "water sticks to walls"], "feedback": "Adhesion supports the column." },
+        { "text": "The column of water is pulled up the xylem (cohesion-tension / transpiration pull)", "marks": 1, "accepted_variants": ["column pulled up", "transpiration pull", "cohesion-tension theory"], "feedback": "The whole column is pulled upwards." }
+      ],
+      "explanation": "Credit transpiration creating tension, cohesion of water, adhesion to the walls and the resulting upward pull of the water column.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Transport in plants",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe and explain how the structure of an artery, a capillary and a vein are each adapted to their functions.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "An artery carries blood at high pressure away from the heart. It has a thick wall containing a lot of elastic tissue and smooth muscle, together with a relatively narrow lumen. The elastic tissue stretches as blood surges through and recoils between beats, maintaining pressure and smoothing the flow. A capillary is the site of exchange between blood and tissues. Its wall is only one cell (endothelium) thick, giving a very short diffusion distance, and capillaries form dense networks with a large total surface area, allowing efficient exchange of substances. A vein returns blood at low pressure to the heart. It has a thin wall and a wide lumen to reduce resistance, and it contains valves that prevent the backflow of blood, helped by the contraction of nearby skeletal muscles.",
+      "marking_points": [
+        { "text": "Artery: thick wall with elastic tissue and muscle to withstand and maintain high pressure; elastic recoil", "marks": 2 },
+        { "text": "Capillary: wall one cell thick giving a short diffusion distance for efficient exchange", "marks": 2 },
+        { "text": "Vein: wide lumen and thin wall (low pressure); valves prevent backflow", "marks": 2 },
+        { "text": "Each structural feature is clearly linked to its function", "marks": 1 }
+      ],
+      "explanation": "Credit accurate structural features of each vessel and clear links between structure and function.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Transport in animals",
+      "variation_number": 6
+    }
+  ]
+}

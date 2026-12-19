@@ -1,0 +1,187 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Genetics",
+  "questions": [
+    {
+      "question_text": "In humans, which pair of sex chromosomes is found in a typical male?",
+      "question_type": "mcq",
+      "options": [
+        "A) XX",
+        "B) XY",
+        "C) YY",
+        "D) XO"
+      ],
+      "correct_answer": "B) XY",
+      "explanation": "Human body cells contain 23 pairs of chromosomes. The 23rd pair are the sex chromosomes. A typical female is XX and a typical male is XY.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Sex determination",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of cell division that produces four genetically different haploid gametes.",
+      "question_type": "short_answer",
+      "correct_answer": "meiosis",
+      "accepted_answers": [
+        "meiosis"
+      ],
+      "explanation": "Meiosis takes place in the reproductive organs and produces four gametes. Each gamete is haploid (half the number of chromosomes) and genetically different from the others, which introduces variation.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Meiosis and reproduction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A characteristic is controlled by a recessive allele, b. Give the genotype of an organism that shows the recessive characteristic.",
+      "question_type": "short_answer",
+      "correct_answer": "bb",
+      "accepted_answers": [
+        "bb",
+        "homozygous recessive"
+      ],
+      "explanation": "A recessive characteristic is only shown when both alleles are recessive. The organism must be homozygous recessive, so its genotype is bb.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Alleles and genotypes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A pea plant that is heterozygous for tall (Tt) is crossed with a short pea plant (tt). The allele for tall (T) is dominant. Use a genetic cross to work out the ratio of tall to short offspring.",
+      "question_type": "structured",
+      "correct_answer": "1 tall : 1 short (50% tall, 50% short)",
+      "model_answer": "The parent Tt produces gametes carrying T or t. The parent tt produces gametes carrying t or t. Combining these gives offspring Tt, Tt, tt and tt. The plants with genotype Tt are tall and those with tt are short, so the ratio is 2 tall to 2 short, which is 1 tall : 1 short. This means about 50% of offspring are tall and 50% are short.",
+      "marking_points": [
+        {
+          "text": "Correct gametes: T and t from one parent, t and t from the other",
+          "marks": 1,
+          "accepted_variants": [
+            "T and t",
+            "t and t",
+            "correct gametes"
+          ],
+          "feedback": "Each parent contributes one allele per gamete."
+        },
+        {
+          "text": "Correct offspring genotypes: Tt, Tt, tt, tt",
+          "marks": 1,
+          "accepted_variants": [
+            "Tt Tt tt tt",
+            "two Tt and two tt"
+          ],
+          "feedback": "Combine the gametes in a Punnett square."
+        },
+        {
+          "text": "Correct phenotypes: 2 tall and 2 short",
+          "marks": 1,
+          "accepted_variants": [
+            "2 tall 2 short",
+            "half tall half short"
+          ],
+          "feedback": "Tt is tall because T is dominant."
+        },
+        {
+          "text": "Correct ratio 1 tall : 1 short (or 50% each)",
+          "marks": 1,
+          "accepted_variants": [
+            "1:1",
+            "1 tall to 1 short",
+            "50 percent tall"
+          ],
+          "feedback": "Simplify the ratio."
+        }
+      ],
+      "explanation": "A Tt by tt cross gives 2 Tt (tall) and 2 tt (short), a 1:1 ratio.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Monohybrid inheritance",
+      "variation_number": 1,
+      "diagram_kind": "punnett",
+      "diagram_spec": {
+        "type": "punnett",
+        "params": {
+          "parent1": "Tt",
+          "parent2": "tt",
+          "blank": true
+        }
+      }
+    },
+    {
+      "question_text": "Explain the difference between the genotype and the phenotype of an organism, and explain what is meant by a dominant allele.",
+      "question_type": "structured",
+      "correct_answer": "genotype is the alleles an organism has; phenotype is the characteristics it shows; a dominant allele is expressed even when only one copy is present",
+      "model_answer": "The genotype is the combination of alleles that an organism has for a characteristic. The phenotype is the observable characteristic that results, for example brown eyes. A dominant allele is one that is expressed whenever it is present, even if there is only one copy, so it masks the effect of a recessive allele.",
+      "marking_points": [
+        {
+          "text": "Genotype is the alleles (or genes) an organism has",
+          "marks": 1,
+          "accepted_variants": [
+            "alleles present",
+            "genetic makeup"
+          ],
+          "feedback": "Genotype is written using letters such as Tt."
+        },
+        {
+          "text": "Phenotype is the physical characteristic that is shown",
+          "marks": 1,
+          "accepted_variants": [
+            "observable characteristic",
+            "physical feature",
+            "how it looks"
+          ],
+          "feedback": "Phenotype is what you can observe."
+        },
+        {
+          "text": "A dominant allele is expressed even with only one copy (masks the recessive allele)",
+          "marks": 1,
+          "accepted_variants": [
+            "only one copy needed",
+            "masks recessive",
+            "expressed if present"
+          ],
+          "feedback": "One dominant allele is enough to show the characteristic."
+        }
+      ],
+      "explanation": "One mark each for genotype, phenotype and dominant allele.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Alleles and genotypes",
+      "variation_number": 2
+    },
+    {
+      "question_text": "DNA carries the genetic code. Describe the structure of DNA and explain how a gene codes for a characteristic.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "DNA is made of two strands twisted together to form a double helix. It is a polymer made of many repeating units, and it has a sequence of bases along each strand. A gene is a small section of DNA. The sequence of bases in a gene codes for a specific sequence of amino acids. These amino acids join together and fold to form a particular protein. Proteins, such as enzymes and structural proteins, then determine the characteristics of the organism, so the order of bases in a gene ultimately controls a characteristic.",
+      "marking_points": [
+        {
+          "text": "DNA is a double helix made of two strands",
+          "marks": 1
+        },
+        {
+          "text": "DNA is a polymer with a sequence of bases",
+          "marks": 1
+        },
+        {
+          "text": "A gene is a small section of DNA",
+          "marks": 1
+        },
+        {
+          "text": "A gene codes for a specific sequence of amino acids that form a protein",
+          "marks": 2
+        },
+        {
+          "text": "Proteins determine the organism's characteristics (phenotype)",
+          "marks": 1
+        }
+      ],
+      "explanation": "Credit the double helix and polymer structure, the definition of a gene, and the link from base sequence to protein to characteristic.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "DNA structure",
+      "variation_number": 1
+    }
+  ]
+}

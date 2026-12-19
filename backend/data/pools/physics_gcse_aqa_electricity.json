@@ -1,0 +1,163 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Electricity",
+  "questions": [
+    {
+      "question_text": "In a series circuit, how does the current compare at different points around the circuit?",
+      "question_type": "mcq",
+      "options": [
+        "A) It is largest nearest the battery",
+        "B) It is the same at every point",
+        "C) It splits between the components",
+        "D) It gets smaller around the circuit"
+      ],
+      "correct_answer": "B) It is the same at every point",
+      "explanation": "In a series circuit there is only one path for the charge to flow, so the current has the same value at every point in the circuit.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Series circuits",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A current of 3 A flows through a resistor of resistance 4 Ω. Calculate the potential difference across the resistor.",
+      "question_type": "calculation",
+      "correct_answer": "12 V",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "unit": "V",
+      "explanation": "potential difference = current × resistance, V = I × R = 3 × 4 = 12 V.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Ohm's law",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "components": [
+            {
+              "type": "ammeter",
+              "label": "3 A"
+            },
+            {
+              "type": "resistor",
+              "label": "4 Ω"
+            },
+            {
+              "type": "voltmeter"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A current of 2 A flows for 30 s. Calculate the charge that flows.",
+      "question_type": "calculation",
+      "correct_answer": "60 C",
+      "numeric_answer": 60,
+      "tolerance": 0,
+      "unit": "C",
+      "explanation": "charge = current × time, Q = I × t = 2 × 30 = 60 C.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Charge",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An electric heater operates at a potential difference of 230 V and draws a current of 5 A. Calculate the power of the heater.",
+      "question_type": "calculation",
+      "correct_answer": "1150 W",
+      "numeric_answer": 1150,
+      "tolerance": 0,
+      "unit": "W",
+      "explanation": "power = potential difference × current, P = V × I = 230 × 5 = 1150 W.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Electrical power",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A UK three-pin plug contains a live wire, a neutral wire and an earth wire. (a) State the colour of the live wire. (b) State the approximate potential difference of the live wire relative to earth. (c) Explain how the earth wire and the fuse work together to keep the appliance safe.",
+      "question_type": "structured",
+      "correct_answer": "(a) Brown. (b) About 230 V. (c) If a fault connects the live wire to the metal case, a large current flows through the earth wire, which melts the fuse and breaks the circuit, preventing electric shock.",
+      "model_answer": "The live wire is brown. It is at a potential of about 230 V relative to earth. If a fault develops so that the live wire touches the metal case, the earth wire provides a low resistance path and a large current flows to earth. This large current melts the fuse, which breaks the circuit and disconnects the appliance from the live supply, so a person touching the case does not get an electric shock.",
+      "marking_points": [
+        {
+          "text": "Live wire is brown",
+          "marks": 1,
+          "accepted_variants": [
+            "brown"
+          ],
+          "feedback": "Live is brown, neutral is blue, earth is green and yellow."
+        },
+        {
+          "text": "Live wire is at about 230 V",
+          "marks": 1,
+          "accepted_variants": [
+            "230",
+            "230 v",
+            "about 230"
+          ],
+          "feedback": "UK mains is 230 V."
+        },
+        {
+          "text": "A fault causes a large current to flow through the earth wire",
+          "marks": 1,
+          "accepted_variants": [
+            "large current",
+            "big current",
+            "flows to earth",
+            "earth path"
+          ],
+          "feedback": "The earth wire carries the fault current safely away."
+        },
+        {
+          "text": "which melts the fuse and breaks the circuit, preventing electric shock",
+          "marks": 1,
+          "accepted_variants": [
+            "melts the fuse",
+            "blows the fuse",
+            "breaks the circuit",
+            "cuts off supply",
+            "prevents shock"
+          ],
+          "feedback": "The fuse disconnects the live supply."
+        }
+      ],
+      "explanation": "One mark for the colour, one for 230 V, and two for a correct description of the earth and fuse acting as a safety system.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Mains electricity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how the National Grid transmits electrical power efficiently across the country. In your answer, refer to transformers and explain why high voltages are used for transmission.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Electricity is generated in power stations and then supplied to the National Grid. Step-up transformers increase the potential difference to a very high value, such as 400000 V, before the electricity is transmitted through the cables. For a fixed amount of power, increasing the potential difference reduces the current, because power = potential difference × current. A smaller current means much less energy is wasted as heat in the transmission cables, because the power lost in the cables depends on the square of the current. This makes transmission more efficient. Near homes and businesses, step-down transformers reduce the potential difference back to a safe, usable value of 230 V.",
+      "marking_points": [
+        {
+          "text": "Step-up transformers increase the potential difference for transmission, and step-down transformers reduce it for use",
+          "marks": 2
+        },
+        {
+          "text": "For a fixed power, a higher potential difference means a lower current, using P = V × I",
+          "marks": 2
+        },
+        {
+          "text": "A lower current reduces the energy wasted as heat in the cables, so transmission is more efficient",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit correct roles of step-up and step-down transformers, the link between higher voltage and lower current, and reduced heating losses.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "National Grid",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Chemical Reactions",
+  "questions": [
+    {
+      "question_text": "Which of the following is an example of a chemical reaction?",
+      "question_type": "mcq",
+      "options": ["A) Ice melting", "B) Sugar dissolving in water", "C) Wood burning", "D) Water boiling"],
+      "correct_answer": "C) Wood burning",
+      "explanation": "Burning wood is a chemical reaction because new substances (such as carbon dioxide and water) are made and the change is not easily reversed. Melting, dissolving and boiling are physical changes in which no new substances are formed.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Chemical and Physical Changes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the number of moles in 20 g of calcium carbonate, CaCO₃. (Mr of CaCO₃ = 100)",
+      "question_type": "calculation",
+      "correct_answer": "0.2 mol",
+      "numeric_answer": 0.2,
+      "tolerance": 0.01,
+      "unit": "mol",
+      "explanation": "Moles = mass ÷ Mr = 20 ÷ 100 = 0.2 mol.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Moles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calcium carbonate decomposes when heated: CaCO₃ → CaO + CO₂. Calculate the mass of calcium oxide (CaO) produced when 50 g of calcium carbonate decomposes completely. (Mr: CaCO₃ = 100, CaO = 56)",
+      "question_type": "calculation",
+      "correct_answer": "28 g",
+      "numeric_answer": 28,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "Moles of CaCO₃ = 50 ÷ 100 = 0.5 mol. The equation shows a 1:1 ratio, so 0.5 mol of CaO is formed. Mass of CaO = moles × Mr = 0.5 × 56 = 28 g.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Reacting Masses",
+      "variation_number": 1
+    },
+    {
+      "question_text": "When magnesium is heated in air it reacts with oxygen to form magnesium oxide. (a) Write the word equation for this reaction. (b) Balance the symbol equation: Mg + O₂ → MgO.",
+      "question_type": "structured",
+      "correct_answer": "(a) magnesium + oxygen → magnesium oxide. (b) 2Mg + O₂ → 2MgO.",
+      "model_answer": "The word equation is: magnesium + oxygen → magnesium oxide. The balanced symbol equation is 2Mg + O₂ → 2MgO, which has 2 magnesium atoms and 2 oxygen atoms on each side.",
+      "marking_points": [
+        {"text": "Word equation: magnesium + oxygen → magnesium oxide", "marks": 1, "accepted_variants": ["magnesium + oxygen", "magnesium oxide", "magnesium plus oxygen"], "feedback": "The reactants are magnesium and oxygen; the product is magnesium oxide."},
+        {"text": "Correctly balanced equation 2Mg + O₂ → 2MgO", "marks": 2, "accepted_variants": ["2Mg + O2 -> 2MgO", "2Mg", "2MgO"], "feedback": "Balance to 2Mg + O₂ → 2MgO."}
+      ],
+      "explanation": "One mark for the word equation, two marks for the correctly balanced symbol equation.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Word and Symbol Equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the difference between an exothermic reaction and an endothermic reaction in terms of energy, and give one example of each.",
+      "question_type": "structured",
+      "correct_answer": "An exothermic reaction transfers energy to the surroundings, so the temperature of the surroundings rises (for example combustion or neutralisation). An endothermic reaction takes in energy from the surroundings, so the temperature falls (for example thermal decomposition).",
+      "model_answer": "An exothermic reaction transfers energy to the surroundings, usually by heating, so the temperature of the surroundings increases. Examples include combustion (burning) and neutralisation. An endothermic reaction takes in energy from the surroundings, so the temperature of the surroundings decreases. An example is thermal decomposition, such as heating calcium carbonate, or the reaction between citric acid and sodium hydrogencarbonate.",
+      "marking_points": [
+        {"text": "Exothermic transfers energy to the surroundings, so the temperature rises", "marks": 1, "accepted_variants": ["gives out energy", "temperature rises", "releases heat"], "feedback": "Exothermic releases energy to the surroundings."},
+        {"text": "Example of an exothermic reaction (for example combustion or neutralisation)", "marks": 1, "accepted_variants": ["combustion", "burning", "neutralisation"], "feedback": "Combustion is a common exothermic example."},
+        {"text": "Endothermic takes in energy from the surroundings, so the temperature falls", "marks": 1, "accepted_variants": ["takes in energy", "temperature falls", "absorbs heat"], "feedback": "Endothermic takes in energy from the surroundings."},
+        {"text": "Example of an endothermic reaction (for example thermal decomposition)", "marks": 1, "accepted_variants": ["thermal decomposition", "citric acid and sodium hydrogencarbonate", "heating calcium carbonate"], "feedback": "Thermal decomposition is a common endothermic example."}
+      ],
+      "explanation": "Credit correct energy descriptions and a valid example for each type of reaction.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Energy Changes in Reactions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student heats a coil of magnesium ribbon strongly in air until it burns. Describe what the student would observe, name the product formed, and explain how the law of conservation of mass applies to this reaction. Explain why the mass of the solid product is greater than the mass of the magnesium at the start. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The magnesium burns with a bright white light and a white solid powder is formed. The product is magnesium oxide, made when magnesium reacts with oxygen: magnesium + oxygen → magnesium oxide. The law of conservation of mass states that no atoms are created or destroyed in a chemical reaction, so the total mass of the reactants equals the total mass of the products. The mass of the solid product (magnesium oxide) is greater than the mass of the magnesium at the start because the magnesium has combined with oxygen from the air. The mass of the oxygen that has reacted is added to the mass of the magnesium, so the solid gets heavier. If the mass of the oxygen taken from the air were included, the total mass would be unchanged.",
+      "marking_points": [
+        {"text": "Observations: bright white light or flame and a white solid (powder) formed", "marks": 1},
+        {"text": "Product is magnesium oxide (magnesium + oxygen → magnesium oxide)", "marks": 1},
+        {"text": "Conservation of mass: no atoms created or destroyed, so total mass of reactants = total mass of products", "marks": 2},
+        {"text": "Solid mass increases because oxygen from the air combines with the magnesium, adding its mass", "marks": 2}
+      ],
+      "explanation": "Credit the observations, the named product, a correct statement of conservation of mass, and the reason the solid gains mass.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Conservation of Mass",
+      "variation_number": 1
+    }
+  ]
+}

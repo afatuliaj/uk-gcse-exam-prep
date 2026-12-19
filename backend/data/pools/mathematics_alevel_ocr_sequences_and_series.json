@@ -1,0 +1,1048 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Sequences and Series",
+  "questions": [
+    {
+      "question_text": "The nth term of an arithmetic sequence is given by uₙ = 4n + 3. Find the 10th term.",
+      "question_type": "calculation",
+      "correct_answer": "43",
+      "explanation": "Substitute n = 10: u₁₀ = 4(10) + 3 = 40 + 3 = 43.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic sequences",
+      "variation_number": 1,
+      "numeric_answer": 43.0,
+      "tolerance": 0.043000000000000003
+    },
+    {
+      "question_text": "An arithmetic sequence has first term 5 and common difference 3. Find the 20th term.",
+      "question_type": "calculation",
+      "correct_answer": "62",
+      "numeric_answer": 62,
+      "tolerance": 0,
+      "explanation": "uₙ = a + (n − 1)d = 5 + (20 − 1)(3) = 5 + 19 × 3 = 5 + 57 = 62.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the sum of the first 15 terms of an arithmetic series with first term 7 and common difference 4.",
+      "question_type": "calculation",
+      "correct_answer": "525",
+      "numeric_answer": 525,
+      "tolerance": 0,
+      "explanation": "Sₙ = n/2 [2a + (n − 1)d] = 15/2 [2(7) + 14(4)] = 7.5 × (14 + 56) = 7.5 × 70 = 525.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A geometric series has first term 8 and common ratio 0.5. Find the sum to infinity.",
+      "question_type": "calculation",
+      "correct_answer": "16",
+      "numeric_answer": 16,
+      "tolerance": 0,
+      "explanation": "Since |r| = 0.5 < 1, the sum to infinity is S∞ = a/(1 − r) = 8/(1 − 0.5) = 8/0.5 = 16.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A geometric sequence has third term 12 and fifth term 48, with common ratio r > 0. Find the first term and the common ratio.",
+      "question_type": "structured",
+      "correct_answer": "first term 3, common ratio 2",
+      "model_answer": "ar² = 12 and ar⁴ = 48. Dividing gives r² = 48/12 = 4, so r = 2 (taking the positive root). Then a(2²) = 12, so 4a = 12 and a = 3.",
+      "marking_points": [
+        {
+          "text": "Forms ar² = 12 and ar⁴ = 48 and divides to get r² = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "r² = 4",
+            "r^2 = 4",
+            "divides the equations"
+          ]
+        },
+        {
+          "text": "r = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "r = 2",
+            "2"
+          ]
+        },
+        {
+          "text": "a = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 3",
+            "3",
+            "first term 3"
+          ]
+        }
+      ],
+      "explanation": "Dividing the two term equations gives r² = 4, so r = 2, and then a = 3.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An arithmetic series has first term 3 and common difference 4. Find the number of terms n for which the sum Sₙ = 105.",
+      "question_type": "structured",
+      "correct_answer": "n = 7",
+      "model_answer": "Sₙ = n/2 [2(3) + (n − 1)(4)] = n/2 (6 + 4n − 4) = n/2 (4n + 2) = n(2n + 1). Setting n(2n + 1) = 105 gives 2n² + n − 105 = 0. The discriminant is 1 + 840 = 841 = 29², so n = (−1 + 29)/4 = 7 (rejecting the negative root).",
+      "marking_points": [
+        {
+          "text": "Forms 2n² + n − 105 = 0 (or n(2n + 1) = 105)",
+          "marks": 2,
+          "accepted_variants": [
+            "2n² + n − 105 = 0",
+            "n(2n + 1) = 105",
+            "2n^2+n-105=0"
+          ]
+        },
+        {
+          "text": "Solves to n = 7, rejecting the negative root",
+          "marks": 2,
+          "accepted_variants": [
+            "n = 7",
+            "7"
+          ]
+        }
+      ],
+      "explanation": "The sum simplifies to n(2n + 1) = 105, giving 2n² + n − 105 = 0, which solves to n = 7.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the first four terms, in ascending powers of x, of the binomial expansion of (1 + 3x)⁶, simplifying each coefficient.",
+      "question_type": "structured",
+      "correct_answer": "1 + 18x + 135x² + 540x³",
+      "model_answer": "The binomial coefficients for n = 6 are 1, 6, 15, 20. So (1 + 3x)⁶ = 1 + 6(3x) + 15(3x)² + 20(3x)³ + ... = 1 + 18x + 15 × 9x² + 20 × 27x³ = 1 + 18x + 135x² + 540x³.",
+      "marking_points": [
+        {
+          "text": "Uses the correct binomial coefficients 1, 6, 15 and 20",
+          "marks": 1,
+          "accepted_variants": [
+            "1, 6, 15, 20",
+            "6C1 = 6, 6C2 = 15, 6C3 = 20"
+          ]
+        },
+        {
+          "text": "Term 18x",
+          "marks": 1,
+          "accepted_variants": [
+            "18x",
+            "6(3x)"
+          ]
+        },
+        {
+          "text": "Term 135x²",
+          "marks": 1,
+          "accepted_variants": [
+            "135x²",
+            "135x^2"
+          ],
+          "feedback": "Remember to raise the whole of 3x to the power, giving 9x²."
+        },
+        {
+          "text": "Term 540x³",
+          "marks": 1,
+          "accepted_variants": [
+            "540x³",
+            "540x^3"
+          ]
+        }
+      ],
+      "explanation": "(1 + 3x)⁶ = 1 + 6(3x) + 15(3x)² + 20(3x)³ + ... = 1 + 18x + 135x² + 540x³.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Expand (2 − x)⁵ completely, simplifying each term.",
+      "question_type": "structured",
+      "correct_answer": "32 − 80x + 80x² − 40x³ + 10x⁴ − x⁵",
+      "model_answer": "The binomial coefficients for n = 5 are 1, 5, 10, 10, 5, 1. So (2 − x)⁵ = 2⁵ + 5(2⁴)(−x) + 10(2³)(−x)² + 10(2²)(−x)³ + 5(2)(−x)⁴ + (−x)⁵ = 32 − 80x + 80x² − 40x³ + 10x⁴ − x⁵.",
+      "marking_points": [
+        {
+          "text": "Uses the coefficients 1, 5, 10, 10, 5, 1 with decreasing powers of 2",
+          "marks": 1,
+          "accepted_variants": [
+            "1, 5, 10, 10, 5, 1",
+            "binomial coefficients"
+          ]
+        },
+        {
+          "text": "32 − 80x",
+          "marks": 1,
+          "accepted_variants": [
+            "32 − 80x",
+            "32-80x"
+          ]
+        },
+        {
+          "text": "+ 80x²",
+          "marks": 1,
+          "accepted_variants": [
+            "80x²",
+            "80x^2"
+          ]
+        },
+        {
+          "text": "− 40x³",
+          "marks": 1,
+          "accepted_variants": [
+            "−40x³",
+            "-40x^3"
+          ],
+          "feedback": "Odd powers of (−x) are negative."
+        },
+        {
+          "text": "+ 10x⁴ − x⁵",
+          "marks": 1,
+          "accepted_variants": [
+            "10x⁴ − x⁵",
+            "10x^4-x^5"
+          ]
+        }
+      ],
+      "explanation": "(2 − x)⁵ = 32 + 5(16)(−x) + 10(8)(x²) + 10(4)(−x³) + 5(2)(x⁴) + (−x⁵) = 32 − 80x + 80x² − 40x³ + 10x⁴ − x⁵.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. In the binomial expansion of (1 + ax)ⁿ, where a is a non-zero constant and n is a positive integer, the coefficient of x is 12 and the coefficient of x² is 60. Find the values of a and n. [7]",
+      "question_type": "structured",
+      "correct_answer": "a = 2 and n = 6",
+      "model_answer": "The coefficient of x is na, so na = 12. The coefficient of x² is n(n − 1)a²/2, so n(n − 1)a²/2 = 60, giving n(n − 1)a² = 120. From the first equation a = 12/n. Substituting gives n(n − 1) × 144/n² = 120, so 144(n − 1)/n = 120 and 144n − 144 = 120n. Hence 24n = 144, so n = 6 and a = 12/6 = 2. Checking, (1 + 2x)⁶ has coefficient of x equal to 6 × 2 = 12 and coefficient of x² equal to 15 × 4 = 60.",
+      "marking_points": [
+        {
+          "text": "Forms na = 12",
+          "marks": 1,
+          "accepted_variants": [
+            "na = 12",
+            "n × a = 12"
+          ]
+        },
+        {
+          "text": "Forms n(n − 1)a²/2 = 60",
+          "marks": 2,
+          "accepted_variants": [
+            "n(n − 1)a²/2 = 60",
+            "n(n-1)a^2 = 120",
+            "nC2 a² = 60"
+          ]
+        },
+        {
+          "text": "Obtains n(n − 1)a² = 120",
+          "marks": 1,
+          "accepted_variants": [
+            "n(n − 1)a² = 120",
+            "n(n-1)a^2=120"
+          ]
+        },
+        {
+          "text": "Substitutes a = 12/n to eliminate a",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 12/n",
+            "144(n − 1)/n = 120"
+          ]
+        },
+        {
+          "text": "n = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 6",
+            "6"
+          ]
+        },
+        {
+          "text": "a = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 2",
+            "2"
+          ]
+        }
+      ],
+      "explanation": "na = 12 and n(n − 1)a²/2 = 60. Substituting a = 12/n gives 144(n − 1)/n = 120, so 24n = 144 and n = 6, hence a = 2. Check: (1 + 2x)⁶ gives 12x and 60x².",
+      "marks": 7,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find the coefficient of x⁴ in the binomial expansion of (3 + 2x)⁷.",
+      "question_type": "calculation",
+      "correct_answer": "15120",
+      "numeric_answer": 15120,
+      "tolerance": 0,
+      "explanation": "The term in x⁴ is C(7, 4) × 3³ × (2x)⁴ = 35 × 27 × 16x⁴. Now 35 × 27 = 945 and 945 × 16 = 15120, so the coefficient is 15120.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the term that is independent of x in the binomial expansion of (2x + 3/x)⁶.",
+      "question_type": "calculation",
+      "correct_answer": "4320",
+      "numeric_answer": 4320,
+      "tolerance": 0,
+      "explanation": "A general term is C(6, r)(2x)^(6 − r)(3/x)^r = C(6, r) × 2^(6 − r) × 3^r × x^(6 − 2r). The term is independent of x when 6 − 2r = 0, that is r = 3. This gives C(6, 3) × 2³ × 3³ = 20 × 8 × 27 = 4320.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the first three terms, in ascending powers of x, of the binomial expansion of (1 + 4x)^(1/2), and state the set of values of x for which the expansion is valid.",
+      "question_type": "structured",
+      "correct_answer": "1 + 2x − 2x², valid for |x| < 1/4",
+      "model_answer": "Using (1 + y)ⁿ = 1 + ny + n(n − 1)y²/2 + ... with n = 1/2 and y = 4x gives 1 + (1/2)(4x) + [(1/2)(−1/2)/2](4x)² = 1 + 2x − (1/8)(16x²) = 1 + 2x − 2x². The expansion is valid when |4x| < 1, that is |x| < 1/4.",
+      "marking_points": [
+        {
+          "text": "Uses the general binomial expansion with n = 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 1/2",
+            "1 + ny + n(n−1)y²/2"
+          ]
+        },
+        {
+          "text": "Term 2x",
+          "marks": 1,
+          "accepted_variants": [
+            "2x",
+            "+2x"
+          ]
+        },
+        {
+          "text": "Term −2x²",
+          "marks": 2,
+          "accepted_variants": [
+            "−2x²",
+            "-2x^2"
+          ],
+          "feedback": "The whole of 4x must be squared, giving 16x²."
+        },
+        {
+          "text": "Valid for |x| < 1/4",
+          "marks": 1,
+          "accepted_variants": [
+            "|x| < 1/4",
+            "|4x| < 1",
+            "-0.25 < x < 0.25"
+          ]
+        }
+      ],
+      "explanation": "(1 + 4x)^(1/2) = 1 + (1/2)(4x) + (1/2)(−1/2)/2 × (4x)² + ... = 1 + 2x − 2x². Validity requires |4x| < 1, so |x| < 1/4.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Expand (1 − 3x)^(−2) in ascending powers of x, up to and including the term in x², and state the set of values of x for which the expansion is valid.",
+      "question_type": "structured",
+      "correct_answer": "1 + 6x + 27x², valid for |x| < 1/3",
+      "model_answer": "Using (1 + y)ⁿ = 1 + ny + n(n − 1)y²/2 + ... with n = −2 and y = −3x gives 1 + (−2)(−3x) + [(−2)(−3)/2](−3x)² = 1 + 6x + 3(9x²) = 1 + 6x + 27x². The expansion is valid when |−3x| < 1, that is |x| < 1/3.",
+      "marking_points": [
+        {
+          "text": "Uses the general binomial expansion with n = −2",
+          "marks": 1,
+          "accepted_variants": [
+            "n = −2",
+            "1 − 2y + 3y²"
+          ]
+        },
+        {
+          "text": "Term 6x",
+          "marks": 1,
+          "accepted_variants": [
+            "6x",
+            "+6x"
+          ]
+        },
+        {
+          "text": "Term 27x²",
+          "marks": 2,
+          "accepted_variants": [
+            "27x²",
+            "27x^2"
+          ],
+          "feedback": "(−3x)² = 9x², and the coefficient from the expansion is 3."
+        },
+        {
+          "text": "Valid for |x| < 1/3",
+          "marks": 1,
+          "accepted_variants": [
+            "|x| < 1/3",
+            "|3x| < 1",
+            "-1/3 < x < 1/3"
+          ]
+        }
+      ],
+      "explanation": "(1 + y)^(−2) = 1 − 2y + 3y² + ... With y = −3x this gives 1 + 6x + 27x², valid for |3x| < 1, that is |x| < 1/3.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The 5th term of an arithmetic sequence is 17 and the sum of the first 12 terms is 258. Find the first term and the common difference, and hence find the sum of the first 30 terms. [8]",
+      "question_type": "structured",
+      "correct_answer": "First term 5, common difference 3, sum of the first 30 terms 1455",
+      "model_answer": "The 5th term gives a + 4d = 17. The sum of the first 12 terms gives S₁₂ = 12/2[2a + 11d] = 6(2a + 11d) = 258, so 2a + 11d = 43. From the first equation a = 17 − 4d, so 2(17 − 4d) + 11d = 43, giving 34 + 3d = 43 and d = 3. Then a = 17 − 12 = 5. Finally S₃₀ = 30/2[2(5) + 29(3)] = 15(10 + 87) = 15 × 97 = 1455.",
+      "marking_points": [
+        {
+          "text": "Forms a + 4d = 17",
+          "marks": 1,
+          "accepted_variants": [
+            "a + 4d = 17",
+            "a+4d=17"
+          ]
+        },
+        {
+          "text": "Forms 2a + 11d = 43 from the sum of the first 12 terms",
+          "marks": 2,
+          "accepted_variants": [
+            "2a + 11d = 43",
+            "6(2a + 11d) = 258"
+          ],
+          "feedback": "Use Sₙ = n/2[2a + (n − 1)d] with n = 12."
+        },
+        {
+          "text": "Solves the two equations simultaneously",
+          "marks": 1,
+          "accepted_variants": [
+            "34 + 3d = 43",
+            "eliminates a"
+          ]
+        },
+        {
+          "text": "d = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "d = 3",
+            "common difference 3"
+          ]
+        },
+        {
+          "text": "a = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 5",
+            "first term 5"
+          ]
+        },
+        {
+          "text": "Uses S₃₀ = 15[2(5) + 29(3)]",
+          "marks": 1,
+          "accepted_variants": [
+            "15(10 + 87)",
+            "S30 formula"
+          ]
+        },
+        {
+          "text": "S₃₀ = 1455",
+          "marks": 1,
+          "accepted_variants": [
+            "1455",
+            "S₃₀ = 1455"
+          ]
+        }
+      ],
+      "explanation": "a + 4d = 17 and 2a + 11d = 43 give d = 3 and a = 5. Then S₃₀ = 15[10 + 87] = 15 × 97 = 1455.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Prove that the sum of the first n terms of an arithmetic series with first term a and common difference d is Sₙ = n/2 [2a + (n − 1)d].",
+      "question_type": "structured",
+      "correct_answer": "Adding the series to its reverse gives 2Sₙ = n[2a + (n − 1)d]",
+      "model_answer": "Write Sₙ = a + (a + d) + (a + 2d) + ... + (a + (n − 1)d). Writing the same sum in reverse order gives Sₙ = (a + (n − 1)d) + (a + (n − 2)d) + ... + a. Adding the two lines term by term, every pair has the same total 2a + (n − 1)d, and there are n such pairs. So 2Sₙ = n[2a + (n − 1)d], and dividing by 2 gives Sₙ = n/2 [2a + (n − 1)d].",
+      "marking_points": [
+        {
+          "text": "Writes the series out in full in ascending order",
+          "marks": 1,
+          "accepted_variants": [
+            "a + (a + d) + ... + (a + (n − 1)d)",
+            "writes the series"
+          ]
+        },
+        {
+          "text": "Writes the same series in reverse order",
+          "marks": 1,
+          "accepted_variants": [
+            "reverses the series",
+            "writes it backwards"
+          ],
+          "feedback": "The standard proof adds the series to its own reverse."
+        },
+        {
+          "text": "Adds the two lines to get n pairs each equal to 2a + (n − 1)d",
+          "marks": 1,
+          "accepted_variants": [
+            "2Sₙ = n[2a + (n − 1)d]",
+            "n pairs"
+          ]
+        },
+        {
+          "text": "Divides by 2 to reach the printed result",
+          "marks": 1,
+          "accepted_variants": [
+            "Sₙ = n/2[2a + (n − 1)d]",
+            "divides by 2"
+          ]
+        }
+      ],
+      "explanation": "Adding the series to its reverse pairs the first term with the last, the second with the second last, and so on. Each of the n pairs totals 2a + (n − 1)d, so 2Sₙ = n[2a + (n − 1)d] and Sₙ = n/2 [2a + (n − 1)d].",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 4
+    },
+    {
+      "question_text": "A geometric sequence has first term 6 and common ratio 1.5. Find the smallest value of n for which the nth term is greater than 500.",
+      "question_type": "calculation",
+      "correct_answer": "n = 12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "The nth term is uₙ = 6(1.5)^(n − 1). Requiring 6(1.5)^(n − 1) > 500 gives (1.5)^(n − 1) > 83.33. Taking logarithms, (n − 1) log 1.5 > log 83.33, so n − 1 > 1.9208/0.17609 = 10.91 and n > 11.91. The smallest integer value is n = 12. Checking, u₁₁ = 6(1.5)¹⁰ = 346.0 and u₁₂ = 6(1.5)¹¹ = 519.0.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the sum of the first 10 terms of the geometric series 4 + 12 + 36 + ...",
+      "question_type": "calculation",
+      "correct_answer": "118096",
+      "numeric_answer": 118096,
+      "tolerance": 0,
+      "explanation": "The first term is a = 4 and the common ratio is r = 12/4 = 3. Using Sₙ = a(rⁿ − 1)/(r − 1) gives S₁₀ = 4(3¹⁰ − 1)/(3 − 1) = 4(59049 − 1)/2 = 2 × 59048 = 118096.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. The first three terms of a geometric series are 3, 3√2 and 6. Find the exact value of the sum of the first 10 terms, giving your answer in the form p + q√2 where p and q are integers.",
+      "question_type": "structured",
+      "correct_answer": "93 + 93√2",
+      "model_answer": "The common ratio is r = 3√2/3 = √2, and checking, 3√2 × √2 = 6 as required. Using Sₙ = a(rⁿ − 1)/(r − 1) with a = 3, r = √2 and n = 10 gives S₁₀ = 3((√2)¹⁰ − 1)/(√2 − 1). Now (√2)¹⁰ = 2⁵ = 32, so S₁₀ = 3(31)/(√2 − 1) = 93/(√2 − 1). Rationalising by multiplying top and bottom by √2 + 1 gives 93(√2 + 1)/(2 − 1) = 93√2 + 93. So p = 93 and q = 93.",
+      "marking_points": [
+        {
+          "text": "Common ratio r = √2",
+          "marks": 1,
+          "accepted_variants": [
+            "√2",
+            "root 2"
+          ]
+        },
+        {
+          "text": "Uses Sₙ = a(rⁿ − 1)/(r − 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "a(r^n − 1)/(r − 1)",
+            "geometric sum formula"
+          ]
+        },
+        {
+          "text": "(√2)¹⁰ = 32",
+          "marks": 1,
+          "accepted_variants": [
+            "32",
+            "2^5"
+          ],
+          "feedback": "(√2)¹⁰ = 2^(10/2) = 2⁵."
+        },
+        {
+          "text": "S₁₀ = 93/(√2 − 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "93/(√2 − 1)",
+            "3(31)/(√2-1)"
+          ]
+        },
+        {
+          "text": "Rationalises the denominator",
+          "marks": 1,
+          "accepted_variants": [
+            "multiplies by √2 + 1",
+            "rationalises"
+          ]
+        },
+        {
+          "text": "93 + 93√2",
+          "marks": 1,
+          "accepted_variants": [
+            "93 + 93√2",
+            "93√2 + 93",
+            "93+93root2"
+          ]
+        }
+      ],
+      "explanation": "r = √2, so S₁₀ = 3(32 − 1)/(√2 − 1) = 93/(√2 − 1). Since (√2 − 1)(√2 + 1) = 1, this equals 93(√2 + 1) = 93 + 93√2, which is about 224.5.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A geometric series has first term a and common ratio r, where r > 0. The sum of the first two terms is 9 and the sum of the first four terms is 45. Find the values of a and r, and hence find the sum of the first 8 terms. [7]",
+      "question_type": "structured",
+      "correct_answer": "a = 3, r = 2, and the sum of the first 8 terms is 765",
+      "model_answer": "S₂ = a + ar = a(1 + r) = 9. S₄ = a + ar + ar² + ar³ = a(1 + r) + r²a(1 + r) = a(1 + r)(1 + r²) = 45. Dividing the second equation by the first gives 1 + r² = 5, so r² = 4 and r = 2 since r > 0. Then a(1 + 2) = 9, so 3a = 9 and a = 3. Finally S₈ = 3(2⁸ − 1)/(2 − 1) = 3(256 − 1) = 3 × 255 = 765.",
+      "marking_points": [
+        {
+          "text": "Forms a(1 + r) = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "a(1 + r) = 9",
+            "a + ar = 9"
+          ]
+        },
+        {
+          "text": "Forms a(1 + r)(1 + r²) = 45",
+          "marks": 2,
+          "accepted_variants": [
+            "a(1 + r)(1 + r²) = 45",
+            "a(1 + r + r² + r³) = 45"
+          ]
+        },
+        {
+          "text": "Divides to obtain 1 + r² = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "1 + r² = 5",
+            "r² = 4"
+          ],
+          "feedback": "Dividing S₄ by S₂ removes a."
+        },
+        {
+          "text": "r = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "r = 2",
+            "2"
+          ]
+        },
+        {
+          "text": "a = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 3",
+            "3"
+          ]
+        },
+        {
+          "text": "S₈ = 765",
+          "marks": 1,
+          "accepted_variants": [
+            "765",
+            "S8 = 765"
+          ]
+        }
+      ],
+      "explanation": "S₂ = a(1 + r) = 9 and S₄ = a(1 + r)(1 + r²) = 45, so 1 + r² = 5 and r = 2, giving a = 3. The series is 3, 6, 12, 24, ... and S₈ = 3(2⁸ − 1) = 765.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The sum to infinity of a geometric series is 50 and the first term is 20. Find the common ratio.",
+      "question_type": "calculation",
+      "correct_answer": "0.6",
+      "numeric_answer": 0.6,
+      "tolerance": 0,
+      "explanation": "S∞ = a/(1 − r), so 20/(1 − r) = 50. Hence 1 − r = 20/50 = 0.4, giving r = 0.6. Since |0.6| < 1, the sum to infinity does exist.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A geometric series has second term 6 and sum to infinity 32. Show that 16r² − 16r + 3 = 0, where r is the common ratio, and hence find the two possible values of r.",
+      "question_type": "structured",
+      "correct_answer": "r = 1/4 and r = 3/4",
+      "model_answer": "The second term gives ar = 6 and the sum to infinity gives a/(1 − r) = 32, so a = 32(1 − r). Substituting into ar = 6 gives 32r(1 − r) = 6, so 32r − 32r² = 6 and 32r² − 32r + 6 = 0. Dividing by 2 gives 16r² − 16r + 3 = 0 as required. Factorising, (4r − 1)(4r − 3) = 0, so r = 1/4 or r = 3/4. Both satisfy |r| < 1, so both are valid.",
+      "marking_points": [
+        {
+          "text": "Forms ar = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "ar = 6",
+            "second term ar"
+          ]
+        },
+        {
+          "text": "Forms a/(1 − r) = 32",
+          "marks": 1,
+          "accepted_variants": [
+            "a/(1 − r) = 32",
+            "a = 32(1 − r)"
+          ]
+        },
+        {
+          "text": "Eliminates a to obtain 32r(1 − r) = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "32r(1 − r) = 6",
+            "32r-32r^2=6"
+          ]
+        },
+        {
+          "text": "Reaches the printed equation 16r² − 16r + 3 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "16r² − 16r + 3 = 0",
+            "16r^2-16r+3=0"
+          ]
+        },
+        {
+          "text": "r = 1/4",
+          "marks": 1,
+          "accepted_variants": [
+            "1/4",
+            "0.25"
+          ]
+        },
+        {
+          "text": "r = 3/4",
+          "marks": 1,
+          "accepted_variants": [
+            "3/4",
+            "0.75"
+          ]
+        }
+      ],
+      "explanation": "From ar = 6 and a = 32(1 − r), 32r(1 − r) = 6, so 32r² − 32r + 6 = 0 and 16r² − 16r + 3 = 0. Factorising gives (4r − 1)(4r − 3) = 0, so r = 0.25 (with a = 24) or r = 0.75 (with a = 8).",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Evaluate Σ (3r + 2), where the sum is taken from r = 1 to r = 20.",
+      "question_type": "calculation",
+      "correct_answer": "670",
+      "numeric_answer": 670,
+      "tolerance": 0,
+      "explanation": "Σ (3r + 2) = 3 Σ r + Σ 2 = 3 × 20 × 21/2 + 2 × 20 = 3 × 210 + 40 = 630 + 40 = 670. Alternatively this is an arithmetic series with a = 5, d = 3 and n = 20, giving S₂₀ = 10(10 + 57) = 670.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Show that Σ (4r − 1), taken from r = 1 to r = n, is equal to n(2n + 1).",
+      "question_type": "structured",
+      "correct_answer": "n(2n + 1)",
+      "model_answer": "Σ (4r − 1) = 4 Σ r − Σ 1 = 4 × n(n + 1)/2 − n = 2n(n + 1) − n = 2n² + 2n − n = 2n² + n = n(2n + 1), as required.",
+      "marking_points": [
+        {
+          "text": "Splits the sum into 4 Σ r − Σ 1",
+          "marks": 1,
+          "accepted_variants": [
+            "4 Σ r − n",
+            "splits the sum"
+          ]
+        },
+        {
+          "text": "Uses Σ r = n(n + 1)/2",
+          "marks": 1,
+          "accepted_variants": [
+            "n(n + 1)/2",
+            "sum of the first n integers"
+          ]
+        },
+        {
+          "text": "Obtains 2n(n + 1) − n",
+          "marks": 1,
+          "accepted_variants": [
+            "2n(n + 1) − n",
+            "2n^2+2n-n"
+          ]
+        },
+        {
+          "text": "Factorises to reach the printed result n(2n + 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "n(2n + 1)",
+            "2n^2+n"
+          ]
+        }
+      ],
+      "explanation": "4 × n(n + 1)/2 − n = 2n² + 2n − n = 2n² + n = n(2n + 1). Checking with n = 3: 3 + 7 + 11 = 21 and 3(7) = 21.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 3 and u_(n+1) = 2uₙ − 1 for n ≥ 1. Find the value of u₄.",
+      "question_type": "calculation",
+      "correct_answer": "17",
+      "numeric_answer": 17,
+      "tolerance": 0,
+      "explanation": "u₂ = 2(3) − 1 = 5, u₃ = 2(5) − 1 = 9 and u₄ = 2(9) − 1 = 17.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 2 and u_(n+1) = (uₙ + 6)/2. (a) Find the values of u₂ and u₃. (b) The sequence converges to a limit L. Find the value of L.",
+      "question_type": "structured",
+      "correct_answer": "u₂ = 4, u₃ = 5 and L = 6",
+      "model_answer": "u₂ = (2 + 6)/2 = 4 and u₃ = (4 + 6)/2 = 5. As the sequence converges, both uₙ and u_(n+1) approach L, so L = (L + 6)/2. Multiplying by 2 gives 2L = L + 6, so L = 6.",
+      "marking_points": [
+        {
+          "text": "u₂ = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "4",
+            "u2 = 4"
+          ]
+        },
+        {
+          "text": "u₃ = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "u3 = 5"
+          ]
+        },
+        {
+          "text": "Forms L = (L + 6)/2",
+          "marks": 1,
+          "accepted_variants": [
+            "L = (L + 6)/2",
+            "2L = L + 6"
+          ],
+          "feedback": "At the limit, uₙ and u_(n+1) are both equal to L."
+        },
+        {
+          "text": "L = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "6",
+            "L = 6"
+          ]
+        }
+      ],
+      "explanation": "u₂ = 4 and u₃ = 5. Setting L = (L + 6)/2 gives 2L = L + 6, so L = 6, and the terms 2, 4, 5, 5.5, 5.75, ... do approach 6.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 5, u₂ = 2 and u_(n+2) = u_(n+1) − uₙ for n ≥ 1. (a) Show that the sequence is periodic and state its period. (b) Find the sum of the first 100 terms.",
+      "question_type": "structured",
+      "correct_answer": "Period 6; the sum of the first 100 terms is −1",
+      "model_answer": "u₃ = 2 − 5 = −3, u₄ = −3 − 2 = −5, u₅ = −5 − (−3) = −2 and u₆ = −2 − (−5) = 3. Then u₇ = 3 − (−2) = 5 = u₁ and u₈ = 5 − 3 = 2 = u₂, so the sequence repeats with period 6. One complete cycle is 5, 2, −3, −5, −2, 3, which sums to 0. Since 100 = 16 × 6 + 4, the first 96 terms contribute 0 and the remaining four terms are u₁ to u₄. Their sum is 5 + 2 − 3 − 5 = −1, so the sum of the first 100 terms is −1.",
+      "marking_points": [
+        {
+          "text": "Finds u₃ to u₆ as −3, −5, −2 and 3",
+          "marks": 2,
+          "accepted_variants": [
+            "−3, −5, −2, 3",
+            "-3,-5,-2,3"
+          ]
+        },
+        {
+          "text": "Shows that u₇ = u₁ and u₈ = u₂, so the period is 6",
+          "marks": 1,
+          "accepted_variants": [
+            "period 6",
+            "u7 = u1",
+            "repeats after 6"
+          ]
+        },
+        {
+          "text": "Each cycle of 6 terms sums to 0, and 100 = 16 × 6 + 4",
+          "marks": 1,
+          "accepted_variants": [
+            "cycle sums to 0",
+            "16 cycles and 4 terms"
+          ],
+          "feedback": "Split 100 terms into complete cycles plus a remainder."
+        },
+        {
+          "text": "Sum = −1",
+          "marks": 1,
+          "accepted_variants": [
+            "−1",
+            "-1"
+          ]
+        }
+      ],
+      "explanation": "The terms cycle as 5, 2, −3, −5, −2, 3, so the period is 6 and each cycle sums to 0. Since 100 = 96 + 4, the sum is u₁ + u₂ + u₃ + u₄ = 5 + 2 − 3 − 5 = −1.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Periodic sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 3 and u_(n+1) = 5 − uₙ. (a) Write down the values of u₂, u₃ and u₄. (b) Find the sum of the first 51 terms.",
+      "question_type": "structured",
+      "correct_answer": "u₂ = 2, u₃ = 3, u₄ = 2; the sum of the first 51 terms is 128",
+      "model_answer": "u₂ = 5 − 3 = 2, u₃ = 5 − 2 = 3 and u₄ = 5 − 3 = 2, so the sequence is periodic with period 2, alternating 3, 2, 3, 2, ... Each consecutive pair sums to 5. The first 50 terms form 25 such pairs, giving 25 × 5 = 125. The 51st term has an odd position, so it equals u₁ = 3. The total is 125 + 3 = 128.",
+      "marking_points": [
+        {
+          "text": "u₂ = 2, u₃ = 3 and u₄ = 2",
+          "marks": 2,
+          "accepted_variants": [
+            "2, 3, 2",
+            "u2=2 u3=3 u4=2"
+          ]
+        },
+        {
+          "text": "Recognises period 2 with each pair summing to 5, and splits 51 as 25 pairs plus one term",
+          "marks": 1,
+          "accepted_variants": [
+            "period 2",
+            "25 pairs plus u1",
+            "pairs sum to 5"
+          ]
+        },
+        {
+          "text": "Sum = 128",
+          "marks": 1,
+          "accepted_variants": [
+            "128",
+            "125 + 3"
+          ]
+        }
+      ],
+      "explanation": "The sequence alternates 3, 2, 3, 2, ... with period 2. The first 50 terms give 25 pairs each summing to 5, that is 125, and the 51st term is 3, so the total is 128.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Periodic sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Aisha saves money each month. She saves £30 in the first month, and in each month after that she saves £5 more than in the previous month. (a) Find how much she saves in the 12th month. (b) Find the total amount she saves in the first 12 months.",
+      "question_type": "structured",
+      "correct_answer": "£85 in the 12th month; £690 in total",
+      "model_answer": "The amounts form an arithmetic sequence with a = 30 and d = 5. The 12th term is a + 11d = 30 + 55 = 85, so she saves £85 in the 12th month. The total is S₁₂ = 12/2 (a + last term) = 6(30 + 85) = 6 × 115 = 690, so she saves £690 in total.",
+      "marking_points": [
+        {
+          "text": "Identifies an arithmetic model with a = 30 and d = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 30, d = 5",
+            "arithmetic"
+          ]
+        },
+        {
+          "text": "12th month amount £85",
+          "marks": 1,
+          "accepted_variants": [
+            "85",
+            "£85",
+            "30 + 11(5)"
+          ]
+        },
+        {
+          "text": "Uses S₁₂ = 6(30 + 85) or the equivalent formula",
+          "marks": 1,
+          "accepted_variants": [
+            "6(30 + 85)",
+            "12/2[2(30) + 11(5)]"
+          ]
+        },
+        {
+          "text": "Total £690",
+          "marks": 1,
+          "accepted_variants": [
+            "690",
+            "£690"
+          ]
+        }
+      ],
+      "explanation": "a = 30, d = 5, so u₁₂ = 30 + 11 × 5 = 85 and S₁₂ = 6(30 + 85) = 690. She saves £85 in month 12 and £690 across the year.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Sequences in modelling",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A machine is bought for £24000. Its value is modelled as decreasing by 15 per cent each year. (a) Find the value of the machine after 6 years, giving your answer to 3 significant figures. (b) State one limitation of this model.",
+      "question_type": "structured",
+      "correct_answer": "£9050 to 3 significant figures; the model gives a value that never reaches zero, and it ignores condition, usage and demand",
+      "model_answer": "Each year the value is multiplied by 0.85, so the values form a geometric sequence with a = 24000 and r = 0.85. After 6 years the value is 24000 × 0.85⁶ = 24000 × 0.377150 = 9051.59, which is £9050 to 3 significant figures. A limitation is that a geometric model never reaches zero, so it predicts the machine always has some value, and it takes no account of the machine's condition, how heavily it is used, or demand for second-hand machines.",
+      "marking_points": [
+        {
+          "text": "Recognises a geometric model with r = 0.85",
+          "marks": 1,
+          "accepted_variants": [
+            "0.85",
+            "r = 0.85",
+            "geometric"
+          ],
+          "feedback": "A 15 per cent decrease multiplies by 0.85, not 0.15."
+        },
+        {
+          "text": "Forms 24000 × 0.85⁶",
+          "marks": 1,
+          "accepted_variants": [
+            "24000 × 0.85^6",
+            "24000(0.85)^6"
+          ]
+        },
+        {
+          "text": "Obtains 9051.59",
+          "marks": 1,
+          "accepted_variants": [
+            "9051.59",
+            "9051.6",
+            "9051"
+          ]
+        },
+        {
+          "text": "States £9050 to 3 significant figures",
+          "marks": 1,
+          "accepted_variants": [
+            "£9050",
+            "9050"
+          ]
+        },
+        {
+          "text": "Gives a valid limitation of this depreciation model",
+          "marks": 1,
+          "accepted_variants": [
+            "never reaches zero",
+            "always has some value",
+            "ignores condition",
+            "ignores demand"
+          ],
+          "feedback": "The criticism must attack this depreciation model in context."
+        }
+      ],
+      "explanation": "0.85⁶ = 0.377150, so the value is 24000 × 0.377150 = £9051.59, which is £9050 to 3 significant figures. The geometric model decays towards zero without ever reaching it, so it cannot describe a machine being scrapped.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Sequences in modelling",
+      "variation_number": 2
+    }
+  ]
+}

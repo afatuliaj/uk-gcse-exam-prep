@@ -1,0 +1,842 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Exponentials and Logarithms",
+  "questions": [
+    {
+      "question_text": "Evaluate log base 3 of 9.",
+      "question_type": "mcq",
+      "options": [
+        "A) 2",
+        "B) 3",
+        "C) 81",
+        "D) 0.5"
+      ],
+      "correct_answer": "A) 2",
+      "explanation": "log base 3 of 9 asks for the power to which 3 must be raised to give 9. Since 3^2 = 9, the answer is 2.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the equation 5^x = 40, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "2.29",
+      "numeric_answer": 2.29,
+      "tolerance": 0.01,
+      "explanation": "Take logarithms of both sides: x log 5 = log 40, so x = log 40 / log 5 = 1.6021 / 0.6990 = 2.292, which is 2.29 to 3 significant figures.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the equation e^(2x) = 7, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.973",
+      "numeric_answer": 0.973,
+      "tolerance": 0.005,
+      "explanation": "Take natural logarithms: 2x = ln 7 = 1.9459, so x = 1.9459 / 2 = 0.9730, which is 0.973 to 3 significant figures.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The value of a car in pounds is modelled by V = 15000 e^(-0.2t), where t is the age in years. Find the value of the car after 5 years, to the nearest pound.",
+      "question_type": "calculation",
+      "correct_answer": "£5518",
+      "numeric_answer": 5518,
+      "tolerance": 1,
+      "unit": "£",
+      "explanation": "When t = 5, V = 15000 e^(-0.2 x 5) = 15000 e^(-1) = 15000 x 0.36788 = 5518.19, which is £5518 to the nearest pound.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the equation log base 2 of x plus log base 2 of (x - 2) = 3.",
+      "question_type": "structured",
+      "correct_answer": "x = 4",
+      "model_answer": "Using the addition law of logs, log base 2 of [x(x - 2)] = 3, so x(x - 2) = 2^3 = 8. This gives x^2 - 2x - 8 = 0, which factorises as (x - 4)(x + 2) = 0, so x = 4 or x = -2. Since logs of negative numbers are undefined, reject x = -2. Therefore x = 4.",
+      "marking_points": [
+        {
+          "text": "Combine logs: x(x - 2) = 8",
+          "marks": 1,
+          "accepted_variants": [
+            "x(x - 2) = 8",
+            "log base 2 of x(x-2) = 3"
+          ],
+          "feedback": "Add the two logs using log a + log b = log ab, then remove the log."
+        },
+        {
+          "text": "Form and solve x^2 - 2x - 8 = 0",
+          "marks": 2,
+          "accepted_variants": [
+            "x^2 - 2x - 8 = 0",
+            "(x - 4)(x + 2) = 0",
+            "x = 4 or x = -2"
+          ],
+          "feedback": "Expand and factorise the quadratic."
+        },
+        {
+          "text": "x = 4, rejecting x = -2",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 4",
+            "reject -2"
+          ],
+          "feedback": "The logarithm requires x > 2, so only x = 4 is valid."
+        }
+      ],
+      "explanation": "Combining the logs gives a quadratic x^2 - 2x - 8 = 0 with roots 4 and -2. Only x = 4 is valid because the logarithm requires positive arguments.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A population of bacteria is modelled by P = A e^(kt), where t is the time in hours. Initially, at t = 0, there are 500 bacteria, and after 3 hours there are 2000. Find (a) the value of A, and (b) the value of k to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "A = 500, k = 0.462",
+      "model_answer": "At t = 0, P = A e^0 = A, so A = 500. After 3 hours, 2000 = 500 e^(3k), so e^(3k) = 4. Taking natural logs, 3k = ln 4 = 1.3863, so k = 0.4621, which is 0.462 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "A = 500",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 500",
+            "500"
+          ],
+          "feedback": "At t = 0 the exponential term is 1, so A equals the initial value."
+        },
+        {
+          "text": "Form e^(3k) = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "e^(3k) = 4",
+            "e^3k = 4",
+            "2000 = 500 e^(3k)"
+          ],
+          "feedback": "Divide 2000 by 500 to isolate the exponential."
+        },
+        {
+          "text": "k = 0.462",
+          "marks": 1,
+          "accepted_variants": [
+            "0.462",
+            "k = 0.462"
+          ],
+          "feedback": "Take ln of both sides and divide by 3."
+        }
+      ],
+      "explanation": "The initial value gives A = 500. Substituting the second data point and taking logs gives k = ln 4 / 3 = 0.462.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Write 2 log x + log 3 as a single logarithm. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) log (3x²)",
+        "B) log (6x)",
+        "C) log (2x + 3)",
+        "D) log (x²/3)"
+      ],
+      "correct_answer": "A) log (3x²)",
+      "explanation": "The power law gives 2 log x = log x². The addition law log a + log b = log (ab) then gives log x² + log 3 = log (3x²).",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Given that log₁₀ 5 = p and log₁₀ 2 = q, express log₁₀ 20 in terms of p and q.",
+      "question_type": "short_answer",
+      "correct_answer": "p + 2q",
+      "accepted_answers": [
+        "p + 2q",
+        "2q + p",
+        "p+2q",
+        "2q+p",
+        "p + 2 q"
+      ],
+      "explanation": "Since 20 = 4 × 5, the addition law gives log₁₀ 20 = log₁₀ 4 + log₁₀ 5. As 4 = 2², the power law gives log₁₀ 4 = 2 log₁₀ 2 = 2q. Therefore log₁₀ 20 = 2q + p.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Show that log₄ 8 = 3/2. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "log₄ 8 = 3/2",
+      "model_answer": "Let x = log₄ 8. By the definition of a logarithm this means 4^x = 8. Writing both sides as powers of 2 gives (2²)^x = 2³, that is 2^(2x) = 2³. The bases are equal, so the indices must be equal: 2x = 3, giving x = 3/2. Therefore log₄ 8 = 3/2.",
+      "marking_points": [
+        {
+          "text": "Use the definition of a logarithm to write 4^x = 8",
+          "marks": 1,
+          "accepted_variants": [
+            "4^x = 8",
+            "4 to the power x equals 8"
+          ],
+          "feedback": "log₄ 8 is the power to which 4 must be raised to give 8."
+        },
+        {
+          "text": "Write both sides as powers of 2 and equate the indices",
+          "marks": 1,
+          "accepted_variants": [
+            "2^(2x) = 2^3",
+            "2x = 3",
+            "powers of 2"
+          ],
+          "feedback": "4 = 2² and 8 = 2³, so the indices can be compared directly."
+        },
+        {
+          "text": "Conclude x = 3/2",
+          "marks": 1,
+          "accepted_variants": [
+            "3/2",
+            "1.5",
+            "x = 3/2"
+          ],
+          "feedback": "Divide 3 by 2."
+        }
+      ],
+      "explanation": "Setting x = log₄ 8 gives 4^x = 8. Writing each side as a power of 2 gives 2^(2x) = 2³, so 2x = 3 and x = 3/2.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Solve log₃ (2x + 1) = 4.",
+      "question_type": "calculation",
+      "correct_answer": "40",
+      "numeric_answer": 40,
+      "tolerance": 0,
+      "explanation": "By the definition of a logarithm, 2x + 1 = 3⁴ = 81. So 2x = 80 and x = 40.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Solving logarithmic equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the equation log₅ (x + 4) - log₅ (x - 2) = 1.",
+      "question_type": "calculation",
+      "correct_answer": "3.5",
+      "numeric_answer": 3.5,
+      "tolerance": 0,
+      "explanation": "The subtraction law gives log₅ [(x + 4)/(x - 2)] = 1, so (x + 4)/(x - 2) = 5¹ = 5. Then x + 4 = 5x - 10, so 14 = 4x and x = 3.5. Checking, x + 4 = 7.5 and x - 2 = 1.5, and 7.5 ÷ 1.5 = 5, so both logarithms are defined and the solution is valid.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Solving logarithmic equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the equation 2 log₂ x = log₂ (5x - 6).",
+      "question_type": "structured",
+      "correct_answer": "x = 2 or x = 3",
+      "model_answer": "The power law gives log₂ x² = log₂ (5x - 6). Since the logarithms are equal and have the same base, x² = 5x - 6. Rearranging gives x² - 5x + 6 = 0, which factorises as (x - 2)(x - 3) = 0, so x = 2 or x = 3. Both values make x positive and make 5x - 6 positive, so both logarithms are defined and both solutions are valid.",
+      "marking_points": [
+        {
+          "text": "Use the power law to obtain x² = 5x - 6",
+          "marks": 1,
+          "accepted_variants": [
+            "x^2 = 5x - 6",
+            "log x squared",
+            "x² = 5x - 6"
+          ],
+          "feedback": "2 log₂ x = log₂ x², and equal logarithms with the same base have equal arguments."
+        },
+        {
+          "text": "Solve x² - 5x + 6 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 2)(x - 3) = 0",
+            "x^2 - 5x + 6 = 0",
+            "x² - 5x + 6 = 0"
+          ],
+          "feedback": "Rearrange into a quadratic and factorise."
+        },
+        {
+          "text": "State x = 2 and x = 3 and check both are valid",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 2 or x = 3",
+            "2 and 3",
+            "both valid"
+          ],
+          "feedback": "Check that each root makes every logarithm defined."
+        }
+      ],
+      "explanation": "The power law turns the equation into x² = 5x - 6, so x² - 5x + 6 = 0 and (x - 2)(x - 3) = 0. Both x = 2 and x = 3 keep every argument positive, so both are solutions.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Solving logarithmic equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve 3^x = 1/81. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) x = -4",
+        "B) x = 4",
+        "C) x = -27",
+        "D) x = 1/4"
+      ],
+      "correct_answer": "A) x = -4",
+      "explanation": "1/81 = 1/3⁴ = 3^(-4). Since 3^x = 3^(-4) and the bases match, the indices are equal, so x = -4.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve the equation 5^(2x - 1) = 30, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "1.56",
+      "numeric_answer": 1.56,
+      "tolerance": 0.005,
+      "explanation": "Take natural logarithms of both sides: (2x - 1) ln 5 = ln 30. So 2x - 1 = ln 30 ÷ ln 5 = 3.4012 ÷ 1.6094 = 2.1133. Then 2x = 3.1133 and x = 1.5566, which is 1.56 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Solve the equation e^(2x) - 5e^x + 6 = 0, giving your answers in exact form. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "x = ln 2 or x = ln 3",
+      "model_answer": "Let u = e^x. Since e^(2x) = (e^x)² = u², the equation becomes u² - 5u + 6 = 0. This factorises as (u - 2)(u - 3) = 0, so u = 2 or u = 3. Replacing u gives e^x = 2 or e^x = 3. Taking natural logarithms of each gives x = ln 2 or x = ln 3. Both are valid because e^x is positive for every x.",
+      "marking_points": [
+        {
+          "text": "Substitute u = e^x to form u² - 5u + 6 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "u^2 - 5u + 6 = 0",
+            "u² - 5u + 6 = 0",
+            "let u = e^x"
+          ],
+          "feedback": "Notice that e^(2x) is the square of e^x, so the equation is a quadratic in e^x."
+        },
+        {
+          "text": "Factorise and solve to get u = 2 and u = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "(u - 2)(u - 3) = 0",
+            "u = 2",
+            "u = 3"
+          ],
+          "feedback": "Factorise the quadratic."
+        },
+        {
+          "text": "x = ln 2",
+          "marks": 1,
+          "accepted_variants": [
+            "ln 2",
+            "x = ln2"
+          ],
+          "feedback": "Take natural logarithms of e^x = 2."
+        },
+        {
+          "text": "x = ln 3",
+          "marks": 1,
+          "accepted_variants": [
+            "ln 3",
+            "x = ln3"
+          ],
+          "feedback": "Take natural logarithms of e^x = 3."
+        }
+      ],
+      "explanation": "The substitution u = e^x turns the equation into u² - 5u + 6 = 0, giving u = 2 and u = 3. Since e^x = 2 and e^x = 3, the exact solutions are x = ln 2 and x = ln 3.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 5
+    },
+    {
+      "question_text": "The variables x and y are related by y = a x^n, where a and n are constants. When log₁₀ y is plotted against log₁₀ x a straight line is obtained, with gradient 3 and intercept 0.7 on the log₁₀ y axis. Find the value of n and the value of a, giving a to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "n = 3 and a = 5.01",
+      "model_answer": "Taking logarithms of y = a x^n gives log₁₀ y = log₁₀ a + n log₁₀ x. Comparing this with Y = mX + c, where Y = log₁₀ y and X = log₁₀ x, the gradient is n and the intercept on the log₁₀ y axis is log₁₀ a. Therefore n = 3, and log₁₀ a = 0.7 so a = 10^0.7 = 5.0119, which is 5.01 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Take logarithms to get log₁₀ y = log₁₀ a + n log₁₀ x",
+          "marks": 1,
+          "accepted_variants": [
+            "log y = log a + n log x",
+            "log₁₀ y = log₁₀ a + n log₁₀ x"
+          ],
+          "feedback": "Use the addition law and then the power law on log (a x^n)."
+        },
+        {
+          "text": "Identify the gradient as n, so n = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 3",
+            "gradient is n"
+          ],
+          "feedback": "Compare with the straight line form Y = mX + c."
+        },
+        {
+          "text": "Identify the intercept as log₁₀ a, so log₁₀ a = 0.7",
+          "marks": 1,
+          "accepted_variants": [
+            "log a = 0.7",
+            "log₁₀ a = 0.7"
+          ],
+          "feedback": "The intercept on the vertical axis is the constant term."
+        },
+        {
+          "text": "a = 10^0.7 = 5.01",
+          "marks": 1,
+          "accepted_variants": [
+            "5.01",
+            "10^0.7",
+            "a = 5.01"
+          ],
+          "feedback": "Undo the logarithm by raising 10 to the power 0.7."
+        }
+      ],
+      "explanation": "Taking logs gives log₁₀ y = n log₁₀ x + log₁₀ a, a straight line with gradient n and intercept log₁₀ a. So n = 3 and a = 10^0.7 = 5.01 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Reduction to linear form",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The variables t and P are related by P = A b^t, where A and b are constants. When log₁₀ P is plotted against t, a straight line of gradient 0.15 is obtained. Find the value of b, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "1.41",
+      "numeric_answer": 1.41,
+      "tolerance": 0.005,
+      "explanation": "Taking logarithms of P = A b^t gives log₁₀ P = log₁₀ A + t log₁₀ b. Plotted against t this is a straight line whose gradient is log₁₀ b. Therefore log₁₀ b = 0.15, so b = 10^0.15 = 1.4125, which is 1.41 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Reduction to linear form",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The variables x and y are believed to satisfy y = k x^m, where k and m are constants and x > 0. Show that a graph of ln y against ln x is a straight line, and state its gradient and its intercept on the ln y axis in terms of k and m.",
+      "question_type": "structured",
+      "correct_answer": "ln y = m ln x + ln k, so the gradient is m and the intercept is ln k",
+      "model_answer": "Take natural logarithms of both sides: ln y = ln (k x^m). The addition law gives ln k + ln (x^m), and the power law gives ln k + m ln x. Writing Y = ln y and X = ln x, this is Y = mX + ln k, which is the equation of a straight line. The gradient is m and the intercept on the ln y axis is ln k.",
+      "marking_points": [
+        {
+          "text": "Take natural logarithms of both sides and use the addition law",
+          "marks": 1,
+          "accepted_variants": [
+            "ln y = ln k + ln x^m",
+            "take ln of both sides"
+          ],
+          "feedback": "ln (k x^m) splits into ln k + ln (x^m)."
+        },
+        {
+          "text": "Use the power law to obtain m ln x",
+          "marks": 1,
+          "accepted_variants": [
+            "m ln x",
+            "ln x^m = m ln x"
+          ],
+          "feedback": "Bring the index down in front of the logarithm."
+        },
+        {
+          "text": "State the gradient m and the intercept ln k",
+          "marks": 1,
+          "accepted_variants": [
+            "gradient m",
+            "intercept ln k"
+          ],
+          "feedback": "Compare Y = mX + c with the straight line form."
+        }
+      ],
+      "explanation": "ln y = ln k + m ln x, which is linear in ln x with gradient m and vertical intercept ln k.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Reduction to linear form",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The number of insects in a colony is modelled by N = 250 e^(0.08t), where t is the time in days after the colony is first observed. Use the model to find the number of insects after 12 days, giving your answer to the nearest whole number.",
+      "question_type": "calculation",
+      "correct_answer": "653",
+      "numeric_answer": 653,
+      "tolerance": 1,
+      "explanation": "When t = 12, N = 250 e^(0.08 × 12) = 250 e^0.96. Since e^0.96 = 2.6117, N = 250 × 2.6117 = 652.92, so the model predicts 653 insects.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A radioactive sample has mass m grams t years after it is first weighed, where m = 40 e^(-0.03t). (a) State the mass of the sample when it is first weighed. (b) Find the time taken for the mass to fall to 25 grams, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "40 grams; 15.7 years",
+      "model_answer": "(a) When t = 0, e^0 = 1, so m = 40. The initial mass is 40 grams. (b) Set 25 = 40 e^(-0.03t), so e^(-0.03t) = 25 ÷ 40 = 0.625. Taking natural logarithms gives -0.03t = ln 0.625 = -0.47000, so t = 0.47000 ÷ 0.03 = 15.667, which is 15.7 years to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Initial mass is 40 grams",
+          "marks": 1,
+          "accepted_variants": [
+            "40",
+            "40 g",
+            "40 grams"
+          ],
+          "feedback": "Substitute t = 0 and use e^0 = 1."
+        },
+        {
+          "text": "Form e^(-0.03t) = 0.625",
+          "marks": 1,
+          "accepted_variants": [
+            "e^(-0.03t) = 0.625",
+            "0.625",
+            "25/40"
+          ],
+          "feedback": "Divide both sides by 40 to isolate the exponential."
+        },
+        {
+          "text": "Take natural logarithms of both sides",
+          "marks": 1,
+          "accepted_variants": [
+            "-0.03t = ln 0.625",
+            "ln 0.625"
+          ],
+          "feedback": "The natural logarithm undoes the exponential."
+        },
+        {
+          "text": "t = 15.7 years",
+          "marks": 1,
+          "accepted_variants": [
+            "15.7",
+            "15.67",
+            "15.7 years"
+          ],
+          "feedback": "Divide by -0.03 and round to 3 significant figures."
+        }
+      ],
+      "explanation": "At t = 0 the mass is 40 grams. Setting m = 25 gives e^(-0.03t) = 0.625, so -0.03t = ln 0.625 = -0.47000 and t = 15.7 years to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 4
+    },
+    {
+      "question_text": "The value £V of a machine t years after it is bought is modelled by V = 24000 e^(-0.18t). State what the number 24000 represents in this model.",
+      "question_type": "short_answer",
+      "correct_answer": "the value of the machine when it was bought, that is £24000 at t = 0",
+      "accepted_answers": [
+        "the purchase price",
+        "the initial value",
+        "the value when new",
+        "the value at t = 0",
+        "£24000 when t = 0",
+        "the price paid for the machine",
+        "the value of the machine when it was bought"
+      ],
+      "explanation": "When t = 0, e^0 = 1, so V = 24000. The constant 24000 is therefore the value of the machine in pounds at the moment it was bought.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Interpreting model parameters",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The population P of a town t years after 2020 is modelled by P = 18000 × 1.024^t. Interpret the value 1.024 in the context of this model.",
+      "question_type": "structured",
+      "correct_answer": "it is the annual growth factor, so the population rises by 2.4 per cent each year",
+      "model_answer": "The value 1.024 is the factor by which the population is multiplied each year, because increasing t by 1 multiplies P by 1.024. Since 1.024 = 1 + 0.024, the model says the population of the town grows by 2.4 per cent per year.",
+      "marking_points": [
+        {
+          "text": "It is the yearly multiplier, or growth factor, for the population",
+          "marks": 1,
+          "accepted_variants": [
+            "growth factor",
+            "multiplier",
+            "multiplied by 1.024 each year"
+          ],
+          "feedback": "Increasing t by 1 multiplies P by 1.024."
+        },
+        {
+          "text": "It corresponds to a 2.4 per cent increase each year",
+          "marks": 1,
+          "accepted_variants": [
+            "2.4 per cent",
+            "2.4%",
+            "increase of 2.4 per cent a year"
+          ],
+          "feedback": "1.024 = 1 + 0.024, and 0.024 is 2.4 per cent."
+        }
+      ],
+      "explanation": "Each extra year multiplies P by 1.024, an increase of 0.024 or 2.4 per cent per year.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Interpreting model parameters",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The mass, in grams, of a chemical sample after t hours is modelled by m = 80 e^(-kt), where k is a positive constant. Which statement about this model is correct? Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) The initial mass is 80 g and the mass decreases as t increases",
+        "B) The initial mass is 80 g and the mass increases as t increases",
+        "C) The initial mass is 0 g and the mass increases as t increases",
+        "D) The mass reaches zero when t = 1/k"
+      ],
+      "correct_answer": "A) The initial mass is 80 g and the mass decreases as t increases",
+      "explanation": "At t = 0, e^0 = 1, so m = 80 and the initial mass is 80 g. Because k is positive, the index -kt becomes more negative as t increases, so e^(-kt) falls towards zero and the mass decreases. The mass gets closer and closer to zero but never actually reaches it, so option D is wrong.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Interpreting model parameters",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The number of fish in a lake is modelled by N = 400 e^(0.15t), where t is the time in years. State one limitation of this model when it is used to predict the number of fish many years into the future.",
+      "question_type": "short_answer",
+      "correct_answer": "the model predicts growth without limit, but the lake has limited food and space, so it will overestimate the number of fish for large t",
+      "accepted_answers": [
+        "the population cannot grow without limit",
+        "the lake has limited food and space",
+        "it grows without bound so it overestimates",
+        "unlimited growth is unrealistic",
+        "the carrying capacity of the lake is ignored",
+        "there is not enough food or oxygen for that many fish"
+      ],
+      "explanation": "The model has no upper bound, so as t increases N increases without limit. A real lake can support only a finite number of fish because food, oxygen and space are limited, so for large t the model overestimates the population.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Limitations of a model",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The height h metres of a sunflower t days after it is planted is modelled by h = 2.4 - 2.2 e^(-0.06t). (a) Use the model to find the height of the sunflower 30 days after planting, giving your answer to 2 decimal places. (b) State one limitation of using this model to predict the height of the sunflower 3 years after planting.",
+      "question_type": "structured",
+      "correct_answer": "2.04 m; the sunflower dies within a year, so the model cannot apply 3 years after planting",
+      "model_answer": "(a) When t = 30, h = 2.4 - 2.2 e^(-0.06 × 30) = 2.4 - 2.2 e^(-1.8). Since e^(-1.8) = 0.16530, h = 2.4 - 0.36366 = 2.0363, which is 2.04 m to 2 decimal places. (b) The model approaches a ceiling height of 2.4 m and predicts that the sunflower is still standing at about 2.4 m after 3 years. A sunflower is an annual plant that dies within a single growing season, so the model cannot be used that far ahead.",
+      "marking_points": [
+        {
+          "text": "Substitute t = 30 into the model",
+          "marks": 1,
+          "accepted_variants": [
+            "t = 30",
+            "2.4 - 2.2e^(-1.8)"
+          ],
+          "feedback": "Work out the index 0.06 × 30 = 1.8 first."
+        },
+        {
+          "text": "h = 2.04 m",
+          "marks": 1,
+          "accepted_variants": [
+            "2.04",
+            "2.0363",
+            "2.04 m"
+          ],
+          "feedback": "e^(-1.8) = 0.16530, so h = 2.4 - 0.3637."
+        },
+        {
+          "text": "Valid criticism, for example that the plant dies well before 3 years so the model no longer applies",
+          "marks": 1,
+          "accepted_variants": [
+            "the plant dies",
+            "sunflowers only live one season",
+            "the model keeps predicting 2.4 m forever",
+            "not valid after the growing season"
+          ],
+          "feedback": "Attack this model in this context, not modelling in general."
+        }
+      ],
+      "explanation": "At t = 30, h = 2.4 - 2.2 × 0.16530 = 2.0363, so 2.04 m. The model tends to a fixed height of 2.4 m and never allows the plant to die, so it cannot be used 3 years after planting.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Limitations of a model",
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "rise",
+          "x_label": "Time (days)",
+          "y_label": "Height (metres)"
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "The mass, m grams, of a radioactive isotope remaining after t days is given by m = 120 e^(-0.05t). Find the half-life of the isotope, giving your answer in days to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "13.9 days",
+      "numeric_answer": 13.9,
+      "tolerance": 0.05,
+      "unit": "days",
+      "explanation": "The half-life is the time taken for the mass to fall to half of 120 grams, that is 60 grams. So 60 = 120 e^(-0.05t), giving e^(-0.05t) = 0.5. Taking natural logarithms, -0.05t = ln 0.5 = -0.69315, so t = 0.69315 ÷ 0.05 = 13.863, which is 13.9 days to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Half-life and doubling time",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A bacterial culture is modelled by N = 800 e^(0.11t), where N is the number of bacteria and t is the time in hours. Find the doubling time of the culture, giving your answer in hours to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "6.30 hours",
+      "numeric_answer": 6.3,
+      "tolerance": 0.02,
+      "unit": "hours",
+      "explanation": "The culture has doubled when N = 1600, so 1600 = 800 e^(0.11t) and e^(0.11t) = 2. Taking natural logarithms, 0.11t = ln 2 = 0.69315, so t = 0.69315 ÷ 0.11 = 6.3013, which is 6.30 hours to 3 significant figures. Note that the starting number 800 cancels, so the doubling time does not depend on it.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Half-life and doubling time",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A quantity Q decays according to the model Q = Q₀ e^(-kt), where Q₀ and k are positive constants and t is measured in years. Show that the half-life of the quantity is (ln 2)/k years, and explain why the half-life does not depend on the value of Q₀. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "the half-life is (ln 2)/k years",
+      "model_answer": "Let T be the half-life. Then Q₀/2 = Q₀ e^(-kT). Dividing both sides by Q₀ gives 1/2 = e^(-kT), and at this step Q₀ has cancelled. Taking natural logarithms gives -kT = ln (1/2) = -ln 2, so kT = ln 2 and T = (ln 2)/k. Because Q₀ cancels before any logarithms are taken, the expression for T involves only k, so the half-life is the same whatever the starting amount is.",
+      "marking_points": [
+        {
+          "text": "Set Q = Q₀/2 and divide by Q₀ to reach 1/2 = e^(-kT)",
+          "marks": 1,
+          "accepted_variants": [
+            "Q0/2 = Q0 e^(-kT)",
+            "1/2 = e^(-kT)"
+          ],
+          "feedback": "Half-life means the quantity has fallen to half its starting value."
+        },
+        {
+          "text": "Take natural logarithms and use ln (1/2) = -ln 2",
+          "marks": 1,
+          "accepted_variants": [
+            "-kT = ln(1/2)",
+            "ln(1/2) = -ln 2"
+          ],
+          "feedback": "The logarithm of a reciprocal is the negative of the logarithm."
+        },
+        {
+          "text": "T = (ln 2)/k",
+          "marks": 1,
+          "accepted_variants": [
+            "ln 2 / k",
+            "(ln 2)/k"
+          ],
+          "feedback": "Divide through by -k."
+        },
+        {
+          "text": "Explain that Q₀ cancels, so the half-life is independent of the starting amount",
+          "marks": 1,
+          "accepted_variants": [
+            "Q0 cancels",
+            "independent of Q0",
+            "the starting amount cancels"
+          ],
+          "feedback": "The starting value divides out at the first step."
+        }
+      ],
+      "explanation": "Setting Q = Q₀/2 gives 1/2 = e^(-kT) once Q₀ cancels. Taking logarithms gives -kT = -ln 2, so T = (ln 2)/k, which involves k only.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Half-life and doubling time",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Which statement correctly describes the graph of y = e^x + 3? Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) It has the horizontal asymptote y = 3 and crosses the y-axis at (0, 4)",
+        "B) It has the horizontal asymptote y = 0 and crosses the y-axis at (0, 3)",
+        "C) It has the horizontal asymptote y = 3 and crosses the y-axis at (0, 3)",
+        "D) It has the vertical asymptote x = 3 and crosses the y-axis at (0, 4)"
+      ],
+      "correct_answer": "A) It has the horizontal asymptote y = 3 and crosses the y-axis at (0, 4)",
+      "explanation": "The graph of y = e^x is translated 3 units upwards. As x becomes large and negative, e^x tends to 0, so y tends to 3 and the asymptote is the horizontal line y = 3. At x = 0, y = e^0 + 3 = 1 + 3 = 4.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Graphs of exponentials and logarithms",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve C has equation y = 4 e^(-x) - 1. (a) Write down the equation of the horizontal asymptote of C. (b) Find the exact coordinates of the point where C crosses the x-axis. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "y = -1; the curve crosses the x-axis at (ln 4, 0)",
+      "model_answer": "(a) As x increases, e^(-x) tends to 0, so y tends to -1. The horizontal asymptote is y = -1. (b) On the x-axis y = 0, so 4 e^(-x) - 1 = 0 and e^(-x) = 1/4. Taking natural logarithms gives -x = ln (1/4) = -ln 4, so x = ln 4. The curve crosses the x-axis at (ln 4, 0).",
+      "marking_points": [
+        {
+          "text": "The asymptote is y = -1",
+          "marks": 1,
+          "accepted_variants": [
+            "y = -1",
+            "-1"
+          ],
+          "feedback": "The exponential term tends to zero, leaving the constant."
+        },
+        {
+          "text": "Set y = 0 and reach e^(-x) = 1/4",
+          "marks": 1,
+          "accepted_variants": [
+            "e^(-x) = 1/4",
+            "4e^(-x) = 1"
+          ],
+          "feedback": "Points on the x-axis have y = 0."
+        },
+        {
+          "text": "x = ln 4, so the point is (ln 4, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "ln 4",
+            "(ln 4, 0)",
+            "x = ln4"
+          ],
+          "feedback": "Take natural logarithms and use ln (1/4) = -ln 4."
+        }
+      ],
+      "explanation": "The exponential term decays to zero, so the asymptote is y = -1. Setting y = 0 gives e^(-x) = 1/4, so x = ln 4 and the crossing point is (ln 4, 0).",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Graphs of exponentials and logarithms",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Consider the curve with equation y = ln x, where x > 0. (a) Write down the coordinates of the point where the curve crosses the x-axis. (b) Write down the equation of the asymptote of the curve. (c) Explain why the curve has no points with x ≤ 0.",
+      "question_type": "structured",
+      "correct_answer": "(1, 0); x = 0; ln x is undefined for x ≤ 0 because every power of e is positive",
+      "model_answer": "(a) ln x = 0 when x = 1, so the curve crosses the x-axis at (1, 0). (b) As x tends to 0 from above, ln x tends to negative infinity, so the asymptote is the line x = 0, which is the y-axis. (c) ln x is the power to which e must be raised to give x. Every power of e is positive, so no power of e can equal zero or a negative number. The logarithm is therefore undefined for x ≤ 0 and the curve has no points there.",
+      "marking_points": [
+        {
+          "text": "The curve crosses the x-axis at (1, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "(1, 0)",
+            "x = 1"
+          ],
+          "feedback": "ln 1 = 0."
+        },
+        {
+          "text": "The asymptote is x = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 0",
+            "the y-axis"
+          ],
+          "feedback": "The curve falls away steeply as x approaches zero from above."
+        },
+        {
+          "text": "Every power of e is positive, so ln x is only defined for x > 0",
+          "marks": 1,
+          "accepted_variants": [
+            "e to any power is positive",
+            "you cannot take the log of a negative number",
+            "no power of e gives zero"
+          ],
+          "feedback": "Relate the logarithm back to the definition as an index."
+        }
+      ],
+      "explanation": "ln 1 = 0 gives the crossing point (1, 0). The curve has the vertical asymptote x = 0, and since e raised to any power is positive, ln x is undefined for x ≤ 0.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Graphs of exponentials and logarithms",
+      "variation_number": 3
+    }
+  ]
+}

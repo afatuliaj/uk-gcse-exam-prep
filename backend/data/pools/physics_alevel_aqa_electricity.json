@@ -1,0 +1,149 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Electricity",
+  "questions": [
+    {
+      "question_text": "Which physical quantity is measured in coulombs?",
+      "question_type": "mcq",
+      "options": [
+        "A) current",
+        "B) charge",
+        "C) potential difference",
+        "D) power"
+      ],
+      "correct_answer": "B) charge",
+      "explanation": "The coulomb (C) is the unit of electric charge. Current is measured in amperes, potential difference in volts and power in watts.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Charge and current",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A steady current of 3.0 A flows through a wire for 2.0 minutes. Calculate the charge that passes through the wire.",
+      "question_type": "calculation",
+      "correct_answer": "360 C",
+      "numeric_answer": 360,
+      "tolerance": 0,
+      "unit": "C",
+      "explanation": "Convert the time: 2.0 minutes = 120 s. Q = I × t = 3.0 × 120 = 360 C.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Charge and current",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An electric kettle operates at a mains voltage of 230 V and draws a current of 9.0 A. Calculate its power.",
+      "question_type": "calculation",
+      "correct_answer": "2070 W",
+      "numeric_answer": 2070,
+      "tolerance": 0,
+      "unit": "W",
+      "explanation": "P = V × I = 230 × 9.0 = 2070 W (about 2.1 kW).",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Electrical power",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wire of length 1.5 m and cross-sectional area 2.0 × 10⁻⁷ m² has a resistance of 3.0 Ω. Calculate the resistivity of the metal.",
+      "question_type": "calculation",
+      "correct_answer": "4.0 × 10⁻⁷ Ω m",
+      "numeric_answer": 4e-07,
+      "tolerance": 5e-09,
+      "unit": "Ω m",
+      "explanation": "Rearranging R = ρL ÷ A gives ρ = (R × A) ÷ L = (3.0 × 2.0 × 10⁻⁷) ÷ 1.5 = 6.0 × 10⁻⁷ ÷ 1.5 = 4.0 × 10⁻⁷ Ω m.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Resistivity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A battery of emf 6.0 V and internal resistance 0.50 Ω is connected to an external resistor of 2.5 Ω. Calculate the current in the circuit and the terminal potential difference across the battery.",
+      "question_type": "structured",
+      "correct_answer": "Current = 2.0 A; terminal potential difference = 5.0 V.",
+      "model_answer": "Using emf = I(R + r): 6.0 = I(2.5 + 0.50) = I × 3.0, so I = 6.0 ÷ 3.0 = 2.0 A. The terminal potential difference is the pd across the external resistor: V = IR = 2.0 × 2.5 = 5.0 V (equivalently V = emf - Ir = 6.0 - 2.0 × 0.50 = 5.0 V).",
+      "marking_points": [
+        {
+          "text": "Use emf = I(R + r) with total resistance 3.0 Ω",
+          "marks": 1,
+          "accepted_variants": [
+            "I(R+r)",
+            "R + r",
+            "3.0",
+            "total resistance"
+          ],
+          "feedback": "Add internal and external resistance."
+        },
+        {
+          "text": "Current I = 2.0 A",
+          "marks": 1,
+          "accepted_variants": [
+            "2.0 A",
+            "2 A"
+          ],
+          "feedback": "6.0 ÷ 3.0 = 2.0 A."
+        },
+        {
+          "text": "Terminal pd V = 5.0 V",
+          "marks": 1,
+          "accepted_variants": [
+            "5.0 V",
+            "5 V"
+          ],
+          "feedback": "V = IR or emf - Ir."
+        }
+      ],
+      "explanation": "Rewards correct use of emf = I(R + r), the current, and the terminal pd.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "EMF and internal resistance",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "emf": "6.0 V",
+          "components": [
+            {
+              "type": "resistor",
+              "label": "r = 0.50 Ω"
+            },
+            {
+              "type": "resistor",
+              "label": "R = 2.5 Ω"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Describe the shape of the current-voltage (I-V) characteristic of a filament lamp and explain its shape in terms of what happens inside the metal filament as the current increases.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The I-V characteristic of a filament lamp is a curve that passes through the origin and gets less steep as the voltage increases, so it is symmetrical for positive and negative voltages (an S-shape through the origin). The decreasing gradient shows that the resistance increases as the current increases. This happens because a larger current delivers more power to the filament, raising its temperature. The metal ions in the lattice then vibrate with greater amplitude, so the conduction electrons collide with them more often. The increased number of collisions makes it harder for charge to flow, which increases the resistance.",
+      "marking_points": [
+        {
+          "text": "Curve through the origin, gradient decreasing, so resistance increases",
+          "marks": 2
+        },
+        {
+          "text": "Larger current raises the power dissipated and the filament temperature",
+          "marks": 2
+        },
+        {
+          "text": "Hotter lattice ions vibrate more, more electron collisions, higher resistance",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards the shape and increasing resistance, the temperature rise, and the collision mechanism.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "I-V characteristics",
+      "variation_number": 1
+    }
+  ]
+}

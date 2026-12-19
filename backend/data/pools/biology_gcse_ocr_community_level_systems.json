@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Community Level Systems",
+  "questions": [
+    {
+      "question_text": "Which of the following is an abiotic factor in an ecosystem?",
+      "question_type": "mcq",
+      "options": ["A) Number of predators", "B) Competition for food", "C) Light intensity", "D) Disease"],
+      "correct_answer": "C) Light intensity",
+      "explanation": "Abiotic factors are non-living, such as light intensity, temperature, water and soil pH. Predators, competition and disease are biotic (living) factors.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Ecosystems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a food chain, what name is given to an organism, such as a green plant, that makes its own food by photosynthesis and begins the chain?",
+      "question_type": "short_answer",
+      "correct_answer": "Producer",
+      "accepted_answers": ["producer", "producers"],
+      "explanation": "Producers, usually green plants or algae, make glucose by photosynthesis and are always at the start of a food chain.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Feeding relationships",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the biological process carried out by decomposers that returns carbon dioxide to the atmosphere.",
+      "question_type": "short_answer",
+      "correct_answer": "Respiration",
+      "accepted_answers": ["respiration", "aerobic respiration"],
+      "explanation": "As decomposers break down dead organisms they respire, releasing carbon dioxide back into the atmosphere as part of the carbon cycle.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Cycling of materials",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A student uses a quadrat to estimate the number of daisies growing in a school field. (a) Describe how the student should place the quadrats so the sample is representative. (b) Explain how the student would use the results to estimate the total number of daisies in the whole field.",
+      "question_type": "structured",
+      "correct_answer": "Place quadrats at random positions, find the mean number per quadrat, then scale up using the total area.",
+      "model_answer": "The student should place the quadrats at random positions, for example by using pairs of random numbers as coordinates, so the sample is not biased. They count the number of daisies in each quadrat and calculate the mean number per quadrat. To estimate the total, they multiply the mean number per quadrat by the total number of quadrats that would fit in the field (the total field area divided by the area of one quadrat).",
+      "marking_points": [
+        { "text": "place quadrats at random positions to avoid bias", "marks": 1, "accepted_variants": ["random", "random numbers", "random coordinates", "avoid bias"], "feedback": "Random placement makes the sample representative." },
+        { "text": "count the daisies in each quadrat and calculate a mean per quadrat", "marks": 1, "accepted_variants": ["count", "mean", "average"], "feedback": "Find the average number in one quadrat." },
+        { "text": "multiply the mean per quadrat by the total area divided by the quadrat area", "marks": 1, "accepted_variants": ["multiply", "total area", "scale up", "divide by quadrat area"], "feedback": "Scale the mean up to the whole field area." }
+      ],
+      "explanation": "Credit random placement, calculating a mean and scaling up to the total field area.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Sampling techniques",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Carbon is constantly recycled in ecosystems. Describe how carbon dioxide is removed from and returned to the atmosphere in the carbon cycle.",
+      "question_type": "structured",
+      "correct_answer": "Photosynthesis removes carbon dioxide; respiration, decomposition and combustion return it.",
+      "model_answer": "Carbon dioxide is removed from the atmosphere by photosynthesis in plants and algae, which fixes carbon into glucose and other compounds. This carbon passes along food chains as animals feed on plants. Carbon dioxide is returned to the atmosphere by respiration in plants and animals, by decomposers respiring as they break down dead organisms and waste, and by the combustion of wood and fossil fuels.",
+      "marking_points": [
+        { "text": "carbon dioxide is removed from the atmosphere by photosynthesis in plants", "marks": 1, "accepted_variants": ["photosynthesis", "plants absorb", "taken in by plants"], "feedback": "Photosynthesis is the main way carbon dioxide is removed." },
+        { "text": "carbon passes along food chains through feeding", "marks": 1, "accepted_variants": ["feeding", "eating", "food chain", "eaten"], "feedback": "Animals gain carbon by eating plants or other animals." },
+        { "text": "respiration by plants and animals returns carbon dioxide to the atmosphere", "marks": 1, "accepted_variants": ["respiration"], "feedback": "All living things respire, releasing carbon dioxide." },
+        { "text": "decomposers respire when breaking down dead material, and combustion releases carbon dioxide", "marks": 1, "accepted_variants": ["decomposers", "decomposition", "combustion", "burning", "burning fossil fuels"], "feedback": "Decay and burning both release carbon dioxide." }
+      ],
+      "explanation": "Award marks for photosynthesis, feeding, respiration and decomposition or combustion.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Cycling of materials",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Explain why the amount of biomass and energy decreases at each successive trophic level in a food chain, and why food chains rarely have more than four or five trophic levels.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Producers convert only a small percentage of the light energy reaching them into biomass by photosynthesis. As you move up the food chain, energy and biomass are lost between each trophic level. Energy is lost through respiration, which releases heat, through movement, and in waste materials such as faeces and urine. Because of these losses, only about ten per cent of the biomass and energy at one level is passed on to the next. After several trophic levels so little energy remains that there is not enough to support another level, which is why food chains are usually short.",
+      "marking_points": [
+        { "text": "producers convert only a small percentage of light energy into biomass by photosynthesis", "marks": 1 },
+        { "text": "energy and biomass are lost between trophic levels", "marks": 1 },
+        { "text": "energy is lost through respiration (heat), movement and in waste materials", "marks": 2 },
+        { "text": "only about ten per cent is passed to the next level", "marks": 1 },
+        { "text": "after several levels there is too little energy to support another trophic level", "marks": 1 }
+      ],
+      "explanation": "Credit the sources of energy loss and the consequence for the length of food chains.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Biomass and energy transfer",
+      "variation_number": 6
+    }
+  ]
+}

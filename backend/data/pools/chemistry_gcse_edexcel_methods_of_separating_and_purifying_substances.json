@@ -1,0 +1,95 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Methods of Separating and Purifying Substances",
+  "questions": [
+    {
+      "question_text": "Which method is used to separate an insoluble solid, such as sand, from water?",
+      "question_type": "mcq",
+      "options": ["A) Simple distillation", "B) Filtration", "C) Chromatography", "D) Crystallisation"],
+      "correct_answer": "B) Filtration",
+      "explanation": "Filtration separates an insoluble solid from a liquid. The solid is trapped in the filter paper as the residue while the liquid passes through as the filtrate. Distillation and crystallisation separate dissolved substances, and chromatography separates soluble coloured substances.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Filtration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a paper chromatography experiment, a spot of dye moved 4.5 cm from the baseline while the solvent front moved 9.0 cm. Calculate the Rf value of the dye.",
+      "question_type": "calculation",
+      "correct_answer": "0.5",
+      "numeric_answer": 0.5,
+      "tolerance": 0.01,
+      "explanation": "Rf = distance moved by the substance ÷ distance moved by the solvent = 4.5 ÷ 9.0 = 0.5. An Rf value is a ratio of two distances, so it has no units.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Chromatography",
+      "variation_number": 1
+    },
+    {
+      "question_text": "When 250 cm³ of a salt solution is evaporated to dryness, 12 g of salt is left behind. Calculate the mass of salt that would be obtained by evaporating 500 cm³ of the same solution.",
+      "question_type": "calculation",
+      "correct_answer": "24 g",
+      "numeric_answer": 24,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "The solution has the same concentration throughout, so the mass of salt is proportional to the volume evaporated. 500 cm³ is twice 250 cm³, so mass of salt = 2 × 12 = 24 g.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Crystallisation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how you could obtain pure water from a solution of sodium chloride (salty water) in the laboratory.",
+      "question_type": "structured",
+      "correct_answer": "Heat the solution so the water evaporates, pass the water vapour into a condenser where it cools and condenses back to liquid water, and collect the pure water while the salt is left behind.",
+      "model_answer": "Heat the salt solution so that the water evaporates and turns into water vapour. Pass the water vapour into a condenser, where it is cooled and condenses back into liquid water. Collect the pure water in a container. The salt has a much higher boiling point, so it is left behind in the flask. This method is called simple distillation.",
+      "marking_points": [
+        {"text": "Heat the solution so the water evaporates or boils off", "marks": 1, "accepted_variants": ["heat", "evaporate", "boil"], "feedback": "The water must be evaporated first."},
+        {"text": "Water vapour passes into a condenser", "marks": 1, "accepted_variants": ["condenser", "cooled", "passes into"], "feedback": "The vapour is led into a condenser."},
+        {"text": "Vapour is cooled and condenses back to liquid water", "marks": 1, "accepted_variants": ["condenses", "cools to liquid", "turns back to liquid"], "feedback": "Cooling condenses the vapour to pure water."},
+        {"text": "Salt is left behind in the flask; pure water is collected", "marks": 1, "accepted_variants": ["salt left behind", "salt remains", "pure water collected"], "feedback": "The salt stays in the flask."}
+      ],
+      "explanation": "Credit heating and evaporation, use of a condenser, condensation, and the salt being left behind (simple distillation).",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Simple Distillation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how paper chromatography can be used to separate and identify the coloured dyes in a sample of ink.",
+      "question_type": "structured",
+      "correct_answer": "Draw a pencil baseline near the bottom of the paper and put a spot of ink on it. Stand the paper in solvent with the level below the baseline so the solvent rises up and carries the dyes different distances. Compare the spots or Rf values with those of known dyes to identify them.",
+      "model_answer": "Draw a baseline near the bottom of the chromatography paper using a pencil, and place a small spot of the ink on the line. Stand the paper in a container with a little solvent, making sure the solvent level is below the baseline. As the solvent rises up the paper it carries the different dyes different distances because they have different solubilities. This separates the dyes into separate spots. The dyes can be identified by comparing their positions or Rf values with those of known dyes run under the same conditions.",
+      "marking_points": [
+        {"text": "Draw a pencil baseline and add a spot of the ink to it", "marks": 1, "accepted_variants": ["pencil line", "baseline", "spot of ink"], "feedback": "Use a pencil baseline and spot the sample on it."},
+        {"text": "Stand paper in solvent below the baseline; solvent rises and carries dyes different distances", "marks": 1, "accepted_variants": ["solvent below baseline", "solvent rises", "different distances"], "feedback": "The solvent must start below the baseline and rise up."},
+        {"text": "Compare spots or Rf values with known substances to identify the dyes", "marks": 1, "accepted_variants": ["compare Rf", "compare with known", "identify"], "feedback": "Identify by comparing with known dyes."}
+      ],
+      "explanation": "Credit correct set-up (pencil baseline, solvent below it), separation by solubility, and identification by comparison.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Chromatography",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A mixture of ethanol and water can be separated by fractional distillation because the two liquids have different boiling points (ethanol boils at 78 °C and water at 100 °C). Describe how fractional distillation is used to separate this mixture and explain how it works. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Heat the mixture of ethanol and water in a flask with a fractionating column fitted above it. Both liquids produce vapour, but because ethanol has the lower boiling point it evaporates more easily, so the vapour is richer in ethanol. As the vapour rises up the fractionating column it cools, and the column is cooler towards the top. Water vapour condenses and runs back down into the flask, while ethanol vapour continues up the column. The ethanol vapour passes into a condenser where it is cooled and condenses into liquid ethanol, which is collected first at about 78 °C. When the thermometer reading rises towards 100 °C the ethanol has been collected. Fractional distillation works because the liquids have different boiling points, so they condense at different temperatures and can be separated.",
+      "marking_points": [
+        {"text": "Heat the mixture; ethanol has the lower boiling point so it evaporates more easily", "marks": 1},
+        {"text": "Vapour rises up the fractionating column, which is cooler towards the top", "marks": 2},
+        {"text": "Water vapour condenses and returns to the flask; ethanol vapour continues up to the condenser", "marks": 2},
+        {"text": "Ethanol is cooled and condensed in the condenser and collected first (around 78 °C)", "marks": 1}
+      ],
+      "explanation": "Credit the method and a clear explanation based on the different boiling points and the temperature gradient in the column.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Fractional Distillation",
+      "variation_number": 1
+    }
+  ]
+}

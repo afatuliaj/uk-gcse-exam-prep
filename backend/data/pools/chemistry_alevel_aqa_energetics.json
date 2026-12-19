@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Energetics",
+  "questions": [
+    {
+      "question_text": "Which statement correctly describes an exothermic reaction?",
+      "question_type": "mcq",
+      "options": [
+        "A) The enthalpy change is positive and heat is absorbed from the surroundings",
+        "B) The enthalpy change is negative and heat is released to the surroundings",
+        "C) The enthalpy change is positive and the temperature of the surroundings falls",
+        "D) The enthalpy change is zero and no heat is transferred"
+      ],
+      "correct_answer": "B) The enthalpy change is negative and heat is released to the surroundings",
+      "explanation": "In an exothermic reaction the products have lower enthalpy than the reactants, so energy is released to the surroundings and the enthalpy change is negative. The temperature of the surroundings rises.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Exothermic and endothermic reactions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Burning 0.0125 mol of a liquid fuel raised the temperature of 100 g of water by 30.0 °C. Calculate the enthalpy of combustion of the fuel in kJ/mol. (Specific heat capacity of water = 4.18 J g⁻¹ K⁻¹)",
+      "question_type": "calculation",
+      "correct_answer": "-1003 kJ/mol",
+      "numeric_answer": -1003.2,
+      "tolerance": 2,
+      "unit": "kJ/mol",
+      "explanation": "Heat energy q = m x c x change in T = 100 x 4.18 x 30.0 = 12540 J = 12.54 kJ. Enthalpy of combustion = -q / n = -12.54 / 0.0125 = -1003 kJ/mol. The value is negative because combustion is exothermic.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Calorimetry",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Use the mean bond enthalpies to calculate the enthalpy change for the reaction H2(g) + Cl2(g) gives 2HCl(g). Bond enthalpies in kJ/mol: H-H = 436, Cl-Cl = 242, H-Cl = 431.",
+      "question_type": "calculation",
+      "correct_answer": "-184 kJ/mol",
+      "numeric_answer": -184,
+      "tolerance": 0,
+      "unit": "kJ/mol",
+      "explanation": "Enthalpy change = (bonds broken) - (bonds made). Bonds broken = 436 + 242 = 678. Bonds made = 2 x 431 = 862. Enthalpy change = 678 - 862 = -184 kJ/mol.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Mean bond enthalpies",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The standard enthalpies of formation are: CO2(g) = -394 kJ/mol, H2O(l) = -286 kJ/mol and CH4(g) = -75 kJ/mol. Use Hess's law to calculate the standard enthalpy of combustion of methane: CH4(g) + 2O2(g) gives CO2(g) + 2H2O(l).",
+      "question_type": "structured",
+      "correct_answer": "-891 kJ/mol",
+      "model_answer": "Using Hess's law, enthalpy of combustion = sum of enthalpies of formation of products - sum of enthalpies of formation of reactants. Products = (-394) + (2 x -286) = -394 - 572 = -966. Reactants = (-75) + 0 = -75 (oxygen is an element, so its formation enthalpy is 0). Enthalpy change = -966 - (-75) = -891 kJ/mol.",
+      "marking_points": [
+        { "text": "Sum of formation enthalpies of products = -966 kJ/mol", "marks": 1, "accepted_variants": ["-966", "-394 - 572", "966"], "feedback": "Add the formation enthalpies of CO2 and 2H2O." },
+        { "text": "Sum of formation enthalpies of reactants = -75 kJ/mol (O2 is zero)", "marks": 1, "accepted_variants": ["-75", "oxygen zero", "O2 = 0"], "feedback": "Methane is -75 and oxygen contributes 0." },
+        { "text": "Enthalpy of combustion = -966 - (-75) = -891 kJ/mol", "marks": 1, "accepted_variants": ["-891", "891"], "feedback": "Subtract reactants from products to get -891 kJ/mol." }
+      ],
+      "explanation": "Hess's law states the enthalpy change is independent of route. Using products minus reactants gives -891 kJ/mol, the standard enthalpy of combustion of methane.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Hess's law",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Define the term standard enthalpy of formation, and explain why the standard enthalpy of formation of oxygen gas, O2, is zero.",
+      "question_type": "structured",
+      "correct_answer": "The enthalpy change when one mole of a compound forms from its elements in standard states; O2 is an element in its standard state.",
+      "model_answer": "The standard enthalpy of formation is the enthalpy change when one mole of a compound is formed from its elements, with all reactants and products in their standard states under standard conditions of 100 kPa and a stated temperature, usually 298 K. Oxygen gas is an element already in its standard state, so no chemical change is needed to form it. Therefore its standard enthalpy of formation is zero.",
+      "marking_points": [
+        { "text": "Enthalpy change when one mole of a compound is formed from its elements", "marks": 1, "accepted_variants": ["one mole", "from its elements", "1 mol of compound"], "feedback": "State one mole of compound formed from its elements." },
+        { "text": "All substances in their standard states under standard conditions", "marks": 1, "accepted_variants": ["standard states", "standard conditions", "100 kPa", "298 K"], "feedback": "Include standard states and standard conditions." },
+        { "text": "O2 is an element in its standard state, so no change occurs and the value is zero", "marks": 1, "accepted_variants": ["element", "standard state", "no reaction", "zero"], "feedback": "An element in its standard state has a formation enthalpy of zero." }
+      ],
+      "explanation": "By definition, forming an element from itself involves no change, so the standard enthalpy of formation of any element in its standard state is zero.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Standard enthalpy changes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student determined the enthalpy of combustion of ethanol using a spirit burner beneath a metal beaker of water. Their result was less exothermic than the data book value. Describe how the experiment is carried out and suggest reasons why the value obtained differed from the true value.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A known mass of water is measured into a metal beaker and its starting temperature is recorded. A spirit burner containing ethanol is weighed, then lit beneath the beaker. After the temperature of the water has risen by a set amount, the flame is put out and the burner is reweighed to find the mass of ethanol burned. The heat gained by the water is found using q = m x c x change in T, and this is divided by the moles of ethanol burned to find the enthalpy of combustion. The measured value is less exothermic than the true value mainly because heat is lost to the surroundings and to the beaker rather than all passing to the water. Incomplete combustion of the ethanol releases less energy than complete combustion. Some ethanol may also evaporate without burning, and the conditions are not standard. These factors mean less energy is recorded than expected.",
+      "marking_points": [
+        { "text": "Measure temperature rise of a known mass of water and mass of fuel burned", "marks": 2 },
+        { "text": "Use q = m x c x change in T and divide by moles of fuel", "marks": 1 },
+        { "text": "Heat is lost to the surroundings and the container", "marks": 1 },
+        { "text": "Incomplete combustion or evaporation of ethanol reduces the value", "marks": 2 }
+      ],
+      "explanation": "A full answer describes the calorimetry method and identifies heat loss, incomplete combustion and evaporation as reasons the measured value is less exothermic than the true value.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Calorimetry",
+      "variation_number": 2
+    }
+  ]
+}

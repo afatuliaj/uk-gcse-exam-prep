@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Inorganic Chemistry and the Periodic Table",
+  "questions": [
+    {
+      "question_text": "A halide solution gives a cream precipitate with acidified silver nitrate solution. The precipitate is insoluble in dilute ammonia but dissolves in concentrated ammonia. Which halide ion is present?",
+      "question_type": "mcq",
+      "options": [
+        "A) Chloride",
+        "B) Bromide",
+        "C) Iodide",
+        "D) Fluoride"
+      ],
+      "correct_answer": "B) Bromide",
+      "explanation": "Silver chloride is white and dissolves in dilute ammonia, silver bromide is cream and dissolves only in concentrated ammonia, and silver iodide is yellow and is insoluble even in concentrated ammonia. A cream precipitate that dissolves in concentrated ammonia is therefore silver bromide, so the ion is bromide.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Tests for halide ions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calcium carbonate decomposes on heating: CaCO3 gives CaO + CO2. Calculate the mass of calcium oxide formed when 25.0 g of calcium carbonate decomposes completely. (Mr: CaCO3 = 100.1, CaO = 56.1)",
+      "question_type": "calculation",
+      "correct_answer": "14.0 g",
+      "numeric_answer": 14.0,
+      "tolerance": 0.2,
+      "unit": "g",
+      "explanation": "Amount of CaCO3 = mass / Mr = 25.0 / 100.1 = 0.2498 mol. The ratio CaCO3 to CaO is 1 to 1, so amount of CaO = 0.2498 mol. Mass of CaO = amount x Mr = 0.2498 x 56.1 = 14.0 g.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Thermal decomposition of carbonates",
+      "variation_number": 1
+    },
+    {
+      "question_text": "0.120 g of magnesium reacts completely with excess dilute hydrochloric acid: Mg + 2HCl gives MgCl2 + H2. Calculate the volume of hydrogen gas produced at room temperature and pressure. (Ar: Mg = 24.3; molar gas volume at RTP = 24.0 dm³/mol)",
+      "question_type": "calculation",
+      "correct_answer": "0.119 dm³",
+      "numeric_answer": 0.119,
+      "tolerance": 0.002,
+      "unit": "dm³",
+      "explanation": "Amount of Mg = mass / Ar = 0.120 / 24.3 = 4.94 x 10⁻³ mol. The ratio Mg to H2 is 1 to 1, so amount of H2 = 4.94 x 10⁻³ mol. Volume = amount x molar volume = 4.94 x 10⁻³ x 24.0 = 0.119 dm³ (about 119 cm³).",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Group 2 reactions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the trend in reactivity of the Group 2 elements with water as the group is descended from magnesium to barium.",
+      "question_type": "structured",
+      "correct_answer": "Reactivity increases down the group because the atomic radius and shielding increase, so the outer electrons are lost more easily (ionisation energies decrease).",
+      "model_answer": "Reactivity increases down Group 2. Going down the group the atoms have more electron shells, so the atomic radius increases and there is more shielding of the outer electrons from the nucleus. This means the two outer electrons are less strongly attracted to the nucleus and the first and second ionisation energies decrease, even though the nuclear charge increases. The outer electrons are therefore lost more easily to form 2+ ions, so the elements react more readily with water down the group.",
+      "marking_points": [
+        { "text": "Reactivity increases down the group", "marks": 1, "accepted_variants": ["increases down group", "more reactive down", "reactivity increases"], "feedback": "State that reactivity increases from Mg to Ba." },
+        { "text": "Atomic radius and shielding increase down the group", "marks": 1, "accepted_variants": ["bigger atoms", "more shielding", "larger radius", "more shells"], "feedback": "More shells means a larger radius and more shielding." },
+        { "text": "Ionisation energies decrease so outer electrons are lost more easily", "marks": 1, "accepted_variants": ["ionisation energy decreases", "electrons lost more easily", "lower ionisation energy"], "feedback": "Lower ionisation energies make the outer electrons easier to lose." }
+      ],
+      "explanation": "The trend follows from the outer electrons being further from the nucleus and more shielded down the group, lowering the ionisation energies so the metals lose electrons and react more readily.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Group 2 trends",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Chlorine gas is bubbled through a colourless solution of potassium bromide. State what you would observe, write the ionic equation for the reaction, and explain why the reaction occurs.",
+      "question_type": "structured",
+      "correct_answer": "The solution turns orange as bromine forms. Cl2 + 2Br⁻ gives 2Cl⁻ + Br2. Chlorine is a stronger oxidising agent than bromine, so it displaces bromine.",
+      "model_answer": "The colourless solution turns orange or yellow because bromine is formed. The ionic equation is Cl2 + 2Br⁻ gives 2Cl⁻ + Br2. The reaction happens because chlorine is a stronger oxidising agent than bromine, so chlorine gains electrons from the bromide ions and displaces bromine from the solution.",
+      "marking_points": [
+        { "text": "Solution turns orange or yellow (bromine formed)", "marks": 1, "accepted_variants": ["orange", "yellow", "bromine formed", "orange solution"], "feedback": "Bromine gives an orange or yellow colour in solution." },
+        { "text": "Ionic equation Cl2 + 2Br⁻ gives 2Cl⁻ + Br2", "marks": 1, "accepted_variants": ["Cl2 + 2Br- -> 2Cl- + Br2", "Cl2 + 2Br gives 2Cl + Br2"], "feedback": "Balance the displacement as Cl2 + 2Br⁻ gives 2Cl⁻ + Br2." },
+        { "text": "Chlorine is a stronger oxidising agent than bromine, so it displaces bromine", "marks": 1, "accepted_variants": ["chlorine more reactive", "stronger oxidising agent", "chlorine more oxidising"], "feedback": "The more reactive halogen (stronger oxidising agent) displaces the less reactive one." }
+      ],
+      "explanation": "Chlorine is above bromine in Group 7 and is a stronger oxidising agent, so it removes electrons from bromide ions to form chloride ions and bromine, turning the solution orange.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Halogen displacement",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how you could use simple test-tube reactions to distinguish between separate solutions of sodium chloride, sodium bromide and sodium iodide. Include the reagents, the observations, and how you would confirm each result.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "To each solution add a little dilute nitric acid and then silver nitrate solution. The nitric acid is added first to remove any carbonate or hydroxide ions that would also give a precipitate. Sodium chloride gives a white precipitate of silver chloride, sodium bromide gives a cream precipitate of silver bromide, and sodium iodide gives a yellow precipitate of silver iodide. To confirm the results, add ammonia solution. The white silver chloride dissolves in dilute ammonia, the cream silver bromide dissolves only in concentrated ammonia, and the yellow silver iodide is insoluble even in concentrated ammonia.",
+      "marking_points": [
+        { "text": "Add dilute nitric acid then silver nitrate solution to each", "marks": 1 },
+        { "text": "Chloride gives a white precipitate, bromide a cream precipitate, iodide a yellow precipitate", "marks": 2 },
+        { "text": "Confirm with ammonia: AgCl dissolves in dilute ammonia, AgBr in concentrated ammonia, AgI is insoluble", "marks": 2 },
+        { "text": "Nitric acid is added to remove carbonate or hydroxide ions that would also precipitate", "marks": 1 }
+      ],
+      "explanation": "Full marks require the silver nitrate test with the three precipitate colours, the confirmatory solubility in ammonia, and the reason for adding nitric acid first.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Tests for halide ions",
+      "variation_number": 1
+    }
+  ]
+}

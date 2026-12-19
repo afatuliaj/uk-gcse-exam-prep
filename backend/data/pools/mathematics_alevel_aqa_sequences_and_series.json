@@ -1,0 +1,820 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Sequences and Series",
+  "questions": [
+    {
+      "question_text": "A geometric series has first term 24 and common ratio 0.5. Find its sum to infinity.",
+      "question_type": "mcq",
+      "options": [
+        "A) 48",
+        "B) 12",
+        "C) 24",
+        "D) 96"
+      ],
+      "correct_answer": "A) 48",
+      "explanation": "The sum to infinity of a geometric series is S = a / (1 - r), valid because |r| < 1. Here S = 24 / (1 - 0.5) = 24 / 0.5 = 48.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An arithmetic sequence has first term 7 and common difference 4. Find the 20th term.",
+      "question_type": "calculation",
+      "correct_answer": "83",
+      "numeric_answer": 83,
+      "tolerance": 0,
+      "explanation": "The nth term of an arithmetic sequence is a + (n - 1)d. Here u20 = 7 + (20 - 1)(4) = 7 + 19 x 4 = 7 + 76 = 83.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the sum of the first 30 terms of the arithmetic series 5 + 8 + 11 + ...",
+      "question_type": "calculation",
+      "correct_answer": "1455",
+      "numeric_answer": 1455,
+      "tolerance": 0,
+      "explanation": "Here a = 5, d = 3, n = 30. The sum is S = n/2 [2a + (n - 1)d] = 30/2 [2(5) + 29(3)] = 15 [10 + 87] = 15 x 97 = 1455.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A geometric sequence has first term 3 and common ratio 2. Find the 8th term.",
+      "question_type": "calculation",
+      "correct_answer": "384",
+      "numeric_answer": 384,
+      "tolerance": 0,
+      "explanation": "The nth term of a geometric sequence is a r^(n - 1). Here u8 = 3 x 2^(8 - 1) = 3 x 2^7 = 3 x 128 = 384.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the first three terms, in ascending powers of x, of the binomial expansion of (2 + x)^5.",
+      "question_type": "structured",
+      "correct_answer": "32 + 80x + 80x^2",
+      "model_answer": "Using the binomial expansion, (2 + x)^5 has terms C(5, r) 2^(5 - r) x^r. The term for r = 0 is 2^5 = 32. For r = 1 it is C(5, 1) 2^4 x = 5 x 16 x = 80x. For r = 2 it is C(5, 2) 2^3 x^2 = 10 x 8 x^2 = 80x^2. So the first three terms are 32 + 80x + 80x^2.",
+      "marking_points": [
+        {
+          "text": "Constant term 32",
+          "marks": 1,
+          "accepted_variants": [
+            "32",
+            "2^5"
+          ],
+          "feedback": "The first term is 2^5 = 32."
+        },
+        {
+          "text": "Term in x is 80x",
+          "marks": 1,
+          "accepted_variants": [
+            "80x",
+            "80 x"
+          ],
+          "feedback": "C(5, 1) x 2^4 = 5 x 16 = 80."
+        },
+        {
+          "text": "Term in x^2 is 80x^2",
+          "marks": 1,
+          "accepted_variants": [
+            "80x^2",
+            "80x squared"
+          ],
+          "feedback": "C(5, 2) x 2^3 = 10 x 8 = 80."
+        }
+      ],
+      "explanation": "The binomial coefficients C(5, 0), C(5, 1), C(5, 2) are 1, 5, 10. Multiplying by the powers of 2 gives 32, 80x and 80x^2.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The 3rd term of an arithmetic sequence is 13 and the 7th term is 29. Find (a) the common difference, (b) the first term, and (c) the sum of the first 10 terms.",
+      "question_type": "structured",
+      "correct_answer": "d = 4, a = 5, sum of first 10 terms = 230",
+      "model_answer": "Using u3 = a + 2d = 13 and u7 = a + 6d = 29, subtract the first from the second: 4d = 16, so d = 4. Then a + 2(4) = 13 gives a = 5. The sum of the first 10 terms is S = 10/2 [2(5) + 9(4)] = 5 [10 + 36] = 5 x 46 = 230.",
+      "marking_points": [
+        {
+          "text": "Common difference d = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "d = 4",
+            "4"
+          ],
+          "feedback": "Subtract the two term equations: 4d = 16."
+        },
+        {
+          "text": "First term a = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 5",
+            "5"
+          ],
+          "feedback": "Substitute d = 4 back into a + 2d = 13."
+        },
+        {
+          "text": "Sum of first 10 terms = 230",
+          "marks": 1,
+          "accepted_variants": [
+            "230",
+            "S10 = 230"
+          ],
+          "feedback": "Use S = n/2 [2a + (n - 1)d] with n = 10."
+        }
+      ],
+      "explanation": "Solving the simultaneous term equations gives d = 4 and a = 5. The sum formula then gives S10 = 5 x 46 = 230.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the first three terms, in ascending powers of x, of the binomial expansion of (3 - 2x)^6, simplifying each coefficient.",
+      "question_type": "structured",
+      "correct_answer": "729 - 2916x + 4860x²",
+      "model_answer": "The general term is C(6, r) × 3^(6 - r) × (-2x)^r. For r = 0 the term is 3^6 = 729. For r = 1 it is C(6, 1) × 3^5 × (-2x) = 6 × 243 × (-2x) = -2916x. For r = 2 it is C(6, 2) × 3^4 × (-2x)² = 15 × 81 × 4x² = 4860x². So the first three terms are 729 - 2916x + 4860x².",
+      "marking_points": [
+        {
+          "text": "Constant term 729",
+          "marks": 1,
+          "accepted_variants": [
+            "729",
+            "3^6"
+          ],
+          "feedback": "The first term is 3 to the power 6."
+        },
+        {
+          "text": "Term in x is -2916x (negative sign required)",
+          "marks": 2,
+          "accepted_variants": [
+            "-2916x",
+            "-2916 x"
+          ],
+          "feedback": "6 × 243 × (-2) = -2916, and the sign must be negative."
+        },
+        {
+          "text": "Term in x² is 4860x²",
+          "marks": 1,
+          "accepted_variants": [
+            "4860x²",
+            "4860x^2"
+          ],
+          "feedback": "15 × 81 × 4 = 4860, positive because (-2)² = 4."
+        }
+      ],
+      "explanation": "Using C(6, r) 3^(6 - r) (-2x)^r: r = 0 gives 729, r = 1 gives 6 × 243 × (-2)x = -2916x, and r = 2 gives 15 × 81 × 4x² = 4860x².",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Expand (1 + x/2)^4 completely, simplifying each coefficient.",
+      "question_type": "structured",
+      "correct_answer": "1 + 2x + (3/2)x² + (1/2)x³ + (1/16)x^4",
+      "model_answer": "The binomial coefficients for power 4 are 1, 4, 6, 4, 1. So (1 + x/2)^4 = 1 + 4(x/2) + 6(x/2)² + 4(x/2)³ + (x/2)^4 = 1 + 2x + 6x²/4 + 4x³/8 + x^4/16 = 1 + 2x + (3/2)x² + (1/2)x³ + (1/16)x^4.",
+      "marking_points": [
+        {
+          "text": "Uses the coefficients 1, 4, 6, 4, 1",
+          "marks": 1,
+          "accepted_variants": [
+            "1, 4, 6, 4, 1",
+            "Pascal",
+            "C(4, r)"
+          ],
+          "feedback": "Row 4 of Pascal's triangle."
+        },
+        {
+          "text": "Terms 1 + 2x correct",
+          "marks": 1,
+          "accepted_variants": [
+            "1 + 2x",
+            "2x"
+          ],
+          "feedback": "4 × (x/2) = 2x."
+        },
+        {
+          "text": "Terms (3/2)x² and (1/2)x³ correct",
+          "marks": 1,
+          "accepted_variants": [
+            "3/2 x²",
+            "1.5x²",
+            "0.5x³",
+            "1/2 x³"
+          ],
+          "feedback": "6 × x²/4 = 1.5x² and 4 × x³/8 = 0.5x³."
+        },
+        {
+          "text": "Final term (1/16)x^4",
+          "marks": 1,
+          "accepted_variants": [
+            "x^4/16",
+            "(1/16)x^4",
+            "0.0625x^4"
+          ],
+          "feedback": "(x/2)^4 = x^4/16."
+        }
+      ],
+      "explanation": "(1 + x/2)^4 = 1 + 4(x/2) + 6(x/2)² + 4(x/2)³ + (x/2)^4 = 1 + 2x + 1.5x² + 0.5x³ + x^4/16.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Circle the coefficient of x³ in the binomial expansion of (1 + 2x)^5.",
+      "question_type": "mcq",
+      "options": [
+        "A) 80",
+        "B) 40",
+        "C) 10",
+        "D) 160"
+      ],
+      "correct_answer": "A) 80",
+      "explanation": "The term in x³ is C(5, 3) × 1² × (2x)³ = 10 × 8x³ = 80x³, so the coefficient is 80.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the coefficient of x^4 in the binomial expansion of (2 + 3x)^7.",
+      "question_type": "calculation",
+      "correct_answer": "22680",
+      "numeric_answer": 22680,
+      "tolerance": 0,
+      "explanation": "The term in x^4 is C(7, 4) × 2^(7 - 4) × (3x)^4 = 35 × 2³ × 81x^4 = 35 × 8 × 81 x^4 = 22680x^4, so the coefficient is 22680.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In the binomial expansion of (1 + ax)^8, the coefficient of x² is 112. Given that a > 0, find the value of a.",
+      "question_type": "calculation",
+      "correct_answer": "2",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "explanation": "The term in x² is C(8, 2) (ax)² = 28a²x², so the coefficient is 28a². Setting 28a² = 112 gives a² = 4, so a = 2 or a = -2. Since a > 0, a = 2.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find the first three terms, in ascending powers of x, of the binomial expansion of (1 + 4x)^(1/2), and state the range of values of x for which the expansion is valid.",
+      "question_type": "structured",
+      "correct_answer": "1 + 2x - 2x², valid for |x| < 1/4",
+      "model_answer": "Using (1 + u)^n = 1 + nu + n(n - 1)u²/2 with n = 1/2 and u = 4x: the term in u is (1/2)(4x) = 2x, and the term in u² is [(1/2)(-1/2)/2](4x)² = (-1/8)(16x²) = -2x². So the expansion begins 1 + 2x - 2x². The expansion is valid when |4x| < 1, that is |x| < 1/4.",
+      "marking_points": [
+        {
+          "text": "Uses the correct binomial series with n = 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 1/2",
+            "1 + nu + n(n-1)u²/2"
+          ],
+          "feedback": "Use the expansion for a fractional index."
+        },
+        {
+          "text": "Term in x is 2x",
+          "marks": 1,
+          "accepted_variants": [
+            "2x"
+          ],
+          "feedback": "(1/2) × 4x = 2x."
+        },
+        {
+          "text": "Term in x² is -2x²",
+          "marks": 1,
+          "accepted_variants": [
+            "-2x²",
+            "-2x^2"
+          ],
+          "feedback": "The coefficient is (1/2)(-1/2)/2 × 16 = -2."
+        },
+        {
+          "text": "Valid for |x| < 1/4",
+          "marks": 1,
+          "accepted_variants": [
+            "|x| < 1/4",
+            "-1/4 < x < 1/4",
+            "|4x| < 1"
+          ],
+          "feedback": "The expansion needs the bracketed term to satisfy |4x| < 1."
+        }
+      ],
+      "explanation": "With n = 1/2 and u = 4x, the series gives 1 + 2x - 2x². Validity requires |4x| < 1, so |x| < 1/4.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the first three terms, in ascending powers of x, of the binomial expansion of (1 - 3x)^(-2).",
+      "question_type": "structured",
+      "correct_answer": "1 + 6x + 27x²",
+      "model_answer": "Using (1 + u)^n = 1 + nu + n(n - 1)u²/2 with n = -2 and u = -3x: the term in u is (-2)(-3x) = 6x, and the term in u² is [(-2)(-3)/2](-3x)² = 3 × 9x² = 27x². So the expansion begins 1 + 6x + 27x².",
+      "marking_points": [
+        {
+          "text": "Uses the binomial series with n = -2",
+          "marks": 1,
+          "accepted_variants": [
+            "n = -2",
+            "1 + nu + n(n-1)u²/2"
+          ],
+          "feedback": "Use the expansion for a negative index."
+        },
+        {
+          "text": "Term in x is 6x",
+          "marks": 1,
+          "accepted_variants": [
+            "6x"
+          ],
+          "feedback": "(-2) × (-3x) = 6x."
+        },
+        {
+          "text": "Term in x² is 27x²",
+          "marks": 1,
+          "accepted_variants": [
+            "27x²",
+            "27x^2"
+          ],
+          "feedback": "The coefficient is [(-2)(-3)/2] × 9 = 27."
+        }
+      ],
+      "explanation": "With n = -2 and u = -3x, 1 + (-2)(-3x) + 3(-3x)² = 1 + 6x + 27x². The expansion is valid for |x| < 1/3.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Circle the range of values of x for which the binomial expansion of (1 + 5x)^(-3) is valid.",
+      "question_type": "mcq",
+      "options": [
+        "A) |x| < 1/5",
+        "B) |x| < 5",
+        "C) |x| < 1/3",
+        "D) |x| < 3"
+      ],
+      "correct_answer": "A) |x| < 1/5",
+      "explanation": "The expansion of (1 + u)^n for a negative index is valid when |u| < 1. Here u = 5x, so |5x| < 1 and therefore |x| < 1/5.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The first three terms of an arithmetic sequence are 2k, 5k - 3 and 7k + 1, where k is a constant. Find the value of k.",
+      "question_type": "calculation",
+      "correct_answer": "7",
+      "numeric_answer": 7,
+      "tolerance": 0,
+      "explanation": "In an arithmetic sequence consecutive differences are equal. The first difference is (5k - 3) - 2k = 3k - 3 and the second is (7k + 1) - (5k - 3) = 2k + 4. Setting 3k - 3 = 2k + 4 gives k = 7. Check: the terms are 14, 32 and 50, with a common difference of 18.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "An arithmetic series has first term a and common difference d. The sum of the first 12 terms is 246 and the sum of the first 20 terms is 650. Show that d = 3, and hence find the value of a.",
+      "question_type": "structured",
+      "correct_answer": "d = 3 and a = 4",
+      "model_answer": "Using S = n/2 [2a + (n - 1)d]: S12 = 6(2a + 11d) = 246, so 2a + 11d = 41. Also S20 = 10(2a + 19d) = 650, so 2a + 19d = 65. Subtracting the first equation from the second gives 8d = 24, so d = 3 as required. Substituting back, 2a + 33 = 41, so 2a = 8 and a = 4.",
+      "marking_points": [
+        {
+          "text": "Forms 2a + 11d = 41 from S12",
+          "marks": 1,
+          "accepted_variants": [
+            "2a + 11d = 41",
+            "6(2a + 11d) = 246"
+          ],
+          "feedback": "Use S = n/2 [2a + (n - 1)d] with n = 12."
+        },
+        {
+          "text": "Forms 2a + 19d = 65 from S20",
+          "marks": 1,
+          "accepted_variants": [
+            "2a + 19d = 65",
+            "10(2a + 19d) = 650"
+          ],
+          "feedback": "Use the sum formula with n = 20."
+        },
+        {
+          "text": "Subtracts to obtain 8d = 24, so d = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "8d = 24",
+            "d = 3"
+          ],
+          "feedback": "Eliminate a by subtracting the two equations."
+        },
+        {
+          "text": "a = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 4",
+            "4"
+          ],
+          "feedback": "Substitute d = 3 into either equation."
+        }
+      ],
+      "explanation": "S12 gives 2a + 11d = 41 and S20 gives 2a + 19d = 65. Subtracting gives 8d = 24 so d = 3, and then a = 4. Check: S12 = 6(8 + 33) = 246 and S20 = 10(8 + 57) = 650.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The third term of a geometric sequence is 20 and the sixth term is 160. Find the common ratio and the first term.",
+      "question_type": "structured",
+      "correct_answer": "r = 2 and a = 5",
+      "model_answer": "Using the nth term ar^(n - 1): ar² = 20 and ar^5 = 160. Dividing the second equation by the first gives r³ = 160/20 = 8, so r = 2. Substituting back, a(2²) = 20, so 4a = 20 and a = 5.",
+      "marking_points": [
+        {
+          "text": "Writes ar² = 20 and ar^5 = 160",
+          "marks": 1,
+          "accepted_variants": [
+            "ar² = 20",
+            "ar^5 = 160"
+          ],
+          "feedback": "Use the formula for the nth term twice."
+        },
+        {
+          "text": "Divides to obtain r³ = 8",
+          "marks": 1,
+          "accepted_variants": [
+            "r³ = 8",
+            "r^3 = 8"
+          ],
+          "feedback": "Dividing eliminates a."
+        },
+        {
+          "text": "r = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "r = 2",
+            "2"
+          ],
+          "feedback": "Take the cube root of 8."
+        },
+        {
+          "text": "a = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 5",
+            "5"
+          ],
+          "feedback": "Substitute r = 2 into ar² = 20."
+        }
+      ],
+      "explanation": "ar² = 20 and ar^5 = 160 give r³ = 8, so r = 2 and then 4a = 20, so a = 5.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the sum of the first 10 terms of the geometric series 4 + 6 + 9 + ... , giving your answer to 2 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "453.32",
+      "numeric_answer": 453.32,
+      "tolerance": 0.01,
+      "explanation": "The common ratio is 6/4 = 1.5 and the first term is 4. Using S = a(r^n - 1)/(r - 1) with n = 10: S = 4(1.5^10 - 1)/(1.5 - 1) = 4(57.665039 - 1)/0.5 = 8 × 56.665039 = 453.320..., which is 453.32 to 2 decimal places.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A geometric series has first term 12 and common ratio 0.8. Find the smallest number of terms for which the sum of the series exceeds 55.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "S = a(1 - r^n)/(1 - r) = 12(1 - 0.8^n)/0.2 = 60(1 - 0.8^n). Requiring 60(1 - 0.8^n) > 55 gives 1 - 0.8^n > 11/12, so 0.8^n < 1/12. Taking logs, n log 0.8 < log(1/12), and since log 0.8 is negative the inequality reverses: n > log(1/12)/log(0.8) = 11.14. The smallest integer is n = 12. Check: 0.8^12 = 0.0687 < 0.0833 while 0.8^11 = 0.0859 > 0.0833.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A convergent geometric series has first term a and common ratio r. The sum of the first two terms is 9 and the sum to infinity is 25. Show that r² = 16/25. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "a(1 + r) = 9 and a = 25(1 - r) give 25(1 - r²) = 9, so r² = 16/25",
+      "model_answer": "The sum of the first two terms is a + ar = a(1 + r) = 9. The sum to infinity is a/(1 - r) = 25, so a = 25(1 - r). Substituting into the first equation gives 25(1 - r)(1 + r) = 9. Since (1 - r)(1 + r) = 1 - r², this is 25(1 - r²) = 9, so 1 - r² = 9/25 and therefore r² = 1 - 9/25 = 16/25 as required.",
+      "marking_points": [
+        {
+          "text": "Writes a(1 + r) = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "a + ar = 9",
+            "a(1 + r) = 9"
+          ],
+          "feedback": "The first two terms are a and ar."
+        },
+        {
+          "text": "Writes a/(1 - r) = 25, so a = 25(1 - r)",
+          "marks": 1,
+          "accepted_variants": [
+            "a/(1 - r) = 25",
+            "a = 25(1 - r)"
+          ],
+          "feedback": "Use the sum to infinity formula."
+        },
+        {
+          "text": "Substitutes to get 25(1 - r²) = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "25(1 - r²) = 9",
+            "25(1 - r)(1 + r) = 9"
+          ],
+          "feedback": "Use the difference of two squares."
+        },
+        {
+          "text": "Concludes r² = 16/25",
+          "marks": 1,
+          "accepted_variants": [
+            "r² = 16/25",
+            "r^2 = 16/25"
+          ],
+          "feedback": "Rearrange 1 - r² = 9/25."
+        }
+      ],
+      "explanation": "a(1 + r) = 9 and a = 25(1 - r) combine to give 25(1 - r²) = 9, so r² = 16/25 (and hence r = 4/5 or r = -4/5, both giving a convergent series).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A convergent geometric series has first term 40 and sum to infinity 250. Find the common ratio.",
+      "question_type": "calculation",
+      "correct_answer": "0.84",
+      "numeric_answer": 0.84,
+      "tolerance": 0.005,
+      "explanation": "The sum to infinity is S = a/(1 - r), so 250 = 40/(1 - r). Rearranging, 1 - r = 40/250 = 0.16, so r = 1 - 0.16 = 0.84. Since |0.84| < 1 the series does converge.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Circle the set of values of r for which the geometric series 1 + r + r² + r³ + ... converges.",
+      "question_type": "mcq",
+      "options": [
+        "A) -1 < r < 1",
+        "B) r > 1",
+        "C) r < 1",
+        "D) 0 < r < 1"
+      ],
+      "correct_answer": "A) -1 < r < 1",
+      "explanation": "A geometric series converges when the modulus of the common ratio is less than 1, that is |r| < 1, which is -1 < r < 1. Option C fails because values such as r = -2 satisfy r < 1 but give a divergent series.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Evaluate Σ (3r + 2) for r = 1 to r = 20.",
+      "question_type": "calculation",
+      "correct_answer": "670",
+      "numeric_answer": 670,
+      "tolerance": 0,
+      "explanation": "The sum splits as 3Σr + Σ2. Using Σr = n(n + 1)/2 with n = 20 gives Σr = 210, so 3Σr = 630. The constant 2 is added 20 times, giving 40. The total is 630 + 40 = 670. (Alternatively this is an arithmetic series with a = 5, d = 3, n = 20: S = 10(10 + 57) = 670.)",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Evaluate Σ 5 × 2^(r - 1) for r = 1 to r = 8.",
+      "question_type": "calculation",
+      "correct_answer": "1275",
+      "numeric_answer": 1275,
+      "tolerance": 0,
+      "explanation": "This is a geometric series with first term 5, common ratio 2 and 8 terms. S = a(r^n - 1)/(r - 1) = 5(2^8 - 1)/(2 - 1) = 5(256 - 1) = 5 × 255 = 1275.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Circle the value of Σ (2r - 1) for r = 1 to r = 12.",
+      "question_type": "mcq",
+      "options": [
+        "A) 144",
+        "B) 132",
+        "C) 156",
+        "D) 121"
+      ],
+      "correct_answer": "A) 144",
+      "explanation": "Σ(2r - 1) = 2Σr - 12. With Σr = 12 × 13/2 = 78, the sum is 2(78) - 12 = 156 - 12 = 144. (This is the sum of the first 12 odd numbers, which is 12².)",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A sequence is defined by u1 = 3 and u(n + 1) = 2u(n) - 1 for n ≥ 1. Find the value of u4.",
+      "question_type": "calculation",
+      "correct_answer": "17",
+      "numeric_answer": 17,
+      "tolerance": 0,
+      "explanation": "Applying the rule term by term: u2 = 2(3) - 1 = 5, u3 = 2(5) - 1 = 9, and u4 = 2(9) - 1 = 17.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sequence is defined by u1 = k and u(n + 1) = 3u(n) + 4 for n ≥ 1. Given that u3 = 61, find the value of k.",
+      "question_type": "calculation",
+      "correct_answer": "5",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "explanation": "u2 = 3k + 4, so u3 = 3(3k + 4) + 4 = 9k + 12 + 4 = 9k + 16. Setting 9k + 16 = 61 gives 9k = 45, so k = 5. Check: the sequence is 5, 19, 61.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A sequence is defined by u1 = 2 and u(n + 1) = u(n) + 3n for n ≥ 1. Find the sum of the first four terms of the sequence.",
+      "question_type": "calculation",
+      "correct_answer": "38",
+      "numeric_answer": 38,
+      "tolerance": 0,
+      "explanation": "u2 = 2 + 3(1) = 5, u3 = 5 + 3(2) = 11 and u4 = 11 + 3(3) = 20. The sum of the first four terms is 2 + 5 + 11 + 20 = 38.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A sequence is defined by u1 = 2 and u(n + 1) = 1 / (1 - u(n)) for n ≥ 1. (a) Find u2, u3 and u4. (b) State the period of the sequence. (c) Find the value of u50.",
+      "question_type": "structured",
+      "correct_answer": "u2 = -1, u3 = 1/2, u4 = 2; period 3; u50 = -1",
+      "model_answer": "u2 = 1/(1 - 2) = -1. u3 = 1/(1 - (-1)) = 1/2. u4 = 1/(1 - 1/2) = 1/(1/2) = 2, which is u1 again. The sequence therefore repeats every 3 terms, so its period is 3. Since 50 = 3 × 16 + 2, u50 is the same as u2, so u50 = -1.",
+      "marking_points": [
+        {
+          "text": "u2 = -1",
+          "marks": 1,
+          "accepted_variants": [
+            "-1",
+            "u2 = -1"
+          ],
+          "feedback": "Substitute u1 = 2 into the rule."
+        },
+        {
+          "text": "u3 = 1/2 and u4 = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "1/2",
+            "0.5",
+            "u4 = 2"
+          ],
+          "feedback": "Keep applying the rule; u4 returns to the first term."
+        },
+        {
+          "text": "Period is 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3",
+            "period 3"
+          ],
+          "feedback": "The terms repeat every 3 steps."
+        },
+        {
+          "text": "u50 = -1",
+          "marks": 1,
+          "accepted_variants": [
+            "-1",
+            "u50 = -1"
+          ],
+          "feedback": "50 leaves remainder 2 on division by 3, so u50 = u2."
+        }
+      ],
+      "explanation": "The sequence cycles 2, -1, 1/2, 2, -1, 1/2, ... so it is periodic with period 3. As 50 = 3 × 16 + 2, u50 matches u2 = -1.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Periodic sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sequence is periodic with period 4 and its first four terms are 5, -2, 7 and 1. Find the sum of the first 40 terms of the sequence.",
+      "question_type": "calculation",
+      "correct_answer": "110",
+      "numeric_answer": 110,
+      "tolerance": 0,
+      "explanation": "One complete cycle of four terms sums to 5 + (-2) + 7 + 1 = 11. Since 40 = 4 × 10, the first 40 terms consist of exactly 10 complete cycles, so the sum is 10 × 11 = 110.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Periodic sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A company sells 4000 units of a product in year 1. Sales are modelled as a geometric sequence in which sales increase by 6 per cent each year. Find the total number of units sold in the first 8 years, giving your answer to the nearest unit.",
+      "question_type": "calculation",
+      "correct_answer": "39590",
+      "numeric_answer": 39590,
+      "tolerance": 2,
+      "explanation": "The model is geometric with a = 4000 and r = 1.06. The total over 8 years is S = a(r^n - 1)/(r - 1) = 4000(1.06^8 - 1)/0.06. Since 1.06^8 = 1.5938481, this is 4000 × 0.5938481/0.06 = 4000 × 9.8974682 = 39589.87, which is 39590 units to the nearest unit.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Sequences in modelling",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A company's annual sales are modelled as a geometric sequence with first term 4000 units and common ratio 1.06, so that sales rise by exactly 6 per cent every year. State one limitation of this model.",
+      "question_type": "short_answer",
+      "correct_answer": "The model predicts sales growing without limit, whereas the market will eventually saturate",
+      "accepted_answers": [
+        "sales cannot keep growing without limit",
+        "the market will saturate",
+        "growth will not stay at exactly 6 per cent every year",
+        "the growth rate will not be exactly the same each year",
+        "it ignores competition",
+        "it ignores changes in the economy",
+        "it predicts unlimited growth"
+      ],
+      "explanation": "A geometric model with r > 1 grows without bound, so it predicts unrealistically large sales in the long run. In practice the percentage rise varies year to year and is limited by market size, competition and economic conditions.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Sequences in modelling",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A savings scheme pays £150 into an account in month 1, and each following month the payment is £8 more than the previous month. Find the total amount paid into the account over 3 years.",
+      "question_type": "calculation",
+      "correct_answer": "£10440",
+      "numeric_answer": 10440,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "The payments form an arithmetic series with a = 150, d = 8 and n = 36 (3 years of monthly payments). Using S = n/2 [2a + (n - 1)d]: S = 18[2(150) + 35(8)] = 18[300 + 280] = 18 × 580 = 10440. The total paid in is £10440.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sequences in modelling",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The first three terms of a geometric sequence are (k - 4), k and (k + 8), where k is a constant. Show that k = 8, and write down the common ratio of the sequence. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "k = 8 and the common ratio is 2",
+      "model_answer": "In a geometric sequence the ratio of consecutive terms is constant, so k / (k - 4) = (k + 8) / k. Cross multiplying gives k² = (k - 4)(k + 8) = k² + 8k - 4k - 32 = k² + 4k - 32. Subtracting k² from both sides gives 0 = 4k - 32, so 4k = 32 and k = 8 as required. The three terms are therefore 4, 8 and 16, so the common ratio is 8 ÷ 4 = 2.",
+      "marking_points": [
+        {
+          "text": "Sets up equal ratios: k / (k - 4) = (k + 8) / k",
+          "marks": 1,
+          "accepted_variants": [
+            "k/(k - 4) = (k + 8)/k",
+            "equal ratios",
+            "common ratio"
+          ],
+          "feedback": "Consecutive terms of a geometric sequence have a constant ratio."
+        },
+        {
+          "text": "Cross multiplies to k² = (k - 4)(k + 8)",
+          "marks": 1,
+          "accepted_variants": [
+            "k² = (k - 4)(k + 8)",
+            "k^2 = (k-4)(k+8)"
+          ],
+          "feedback": "Multiply both sides by k(k - 4)."
+        },
+        {
+          "text": "Expands and simplifies to 4k = 32, so k = 8",
+          "marks": 1,
+          "accepted_variants": [
+            "4k = 32",
+            "k = 8"
+          ],
+          "feedback": "The k² terms cancel, leaving a linear equation."
+        },
+        {
+          "text": "Common ratio is 2",
+          "marks": 1,
+          "accepted_variants": [
+            "2",
+            "r = 2"
+          ],
+          "feedback": "The terms are 4, 8 and 16."
+        }
+      ],
+      "explanation": "Equal ratios give k² = (k - 4)(k + 8) = k² + 4k - 32, so 4k = 32 and k = 8. The terms are then 4, 8, 16 and the common ratio is 2.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 3
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Magnetism and Electromagnetism",
+  "questions": [
+    {
+      "question_text": "Which of the following is a magnetic material?",
+      "question_type": "mcq",
+      "options": ["A) Copper", "B) Aluminium", "C) Iron", "D) Plastic"],
+      "correct_answer": "C) Iron",
+      "explanation": "The magnetic materials are iron, cobalt, nickel and steel. Copper, aluminium and plastic are not attracted to a magnet, so they are not magnetic materials.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Magnetic materials",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wire of length 0.2 m carries a current of 3 A at right angles to a magnetic field of flux density 0.5 T. Calculate the force on the wire.",
+      "question_type": "calculation",
+      "correct_answer": "0.3 N",
+      "numeric_answer": 0.3,
+      "tolerance": 0.01,
+      "unit": "N",
+      "explanation": "force on a conductor = magnetic flux density × current × length, F = B × I × L = 0.5 × 3 × 0.2 = 0.3 N.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "The motor effect",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A force of 1.2 N acts on a wire of length 0.3 m placed at right angles to a magnetic field of flux density 0.8 T. Calculate the current in the wire.",
+      "question_type": "calculation",
+      "correct_answer": "5 A",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "unit": "A",
+      "explanation": "F = B × I × L, so current = F ÷ (B × L) = 1.2 ÷ (0.8 × 0.3) = 1.2 ÷ 0.24 = 5 A.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "The motor effect",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A transformer has 200 turns on the primary coil and 50 turns on the secondary coil. The primary potential difference is 240 V. Calculate the secondary potential difference.",
+      "question_type": "calculation",
+      "correct_answer": "60 V",
+      "numeric_answer": 60,
+      "tolerance": 0,
+      "unit": "V",
+      "explanation": "For a transformer, Vp ÷ Vs = np ÷ ns. So Vs = Vp × (ns ÷ np) = 240 × (50 ÷ 200) = 240 × 0.25 = 60 V.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Transformers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student makes an electromagnet by winding a coil of wire around an iron core and connecting it to a battery. (a) State two things the student could do to increase the strength of the electromagnet. (b) State one advantage of an electromagnet compared with a permanent magnet.",
+      "question_type": "structured",
+      "correct_answer": "(a) Increase the current, and increase the number of turns on the coil. (b) An electromagnet can be switched on and off.",
+      "model_answer": "The student could increase the strength of the electromagnet by increasing the current in the coil and by increasing the number of turns on the coil. An advantage of an electromagnet is that its magnetism can be switched on and off, and its strength can be controlled by changing the current, which a permanent magnet cannot do.",
+      "marking_points": [
+        {"text": "Increase the current in the coil", "marks": 1, "accepted_variants": ["increase current", "more current", "higher current"], "feedback": "A larger current gives a stronger field."},
+        {"text": "Increase the number of turns on the coil", "marks": 1, "accepted_variants": ["more turns", "increase turns", "more coils"], "feedback": "More turns concentrate the field."},
+        {"text": "Advantage: the electromagnet can be switched on and off, or its strength can be controlled", "marks": 1, "accepted_variants": ["switched on and off", "turned on and off", "controlled", "temporary"], "feedback": "Control of the magnetism is the key advantage."}
+      ],
+      "explanation": "Two valid ways to strengthen the electromagnet and one valid advantage over a permanent magnet.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Electromagnets",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how a simple direct current electric motor works. In your answer, refer to the motor effect, the forces on the coil, and the purpose of the split-ring commutator.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A coil of wire carrying a current is placed in the magnetic field between the poles of a magnet. Because of the motor effect, each side of the coil experiences a force. The direction of the force can be found using Fleming's left-hand rule. The current flows in opposite directions along the two sides of the coil, so the forces on the two sides act in opposite directions, one pushing up and the other pushing down. This produces a turning effect that rotates the coil. The split-ring commutator reverses the direction of the current in the coil every half turn. This keeps the forces turning the coil in the same direction, so the coil continues to spin rather than stopping after half a turn.",
+      "marking_points": [
+        {"text": "A current in the coil in a magnetic field experiences a force because of the motor effect", "marks": 2},
+        {"text": "The forces on the two sides of the coil act in opposite directions, producing a turning effect that rotates the coil", "marks": 2},
+        {"text": "The split-ring commutator reverses the current every half turn so the coil keeps rotating in the same direction", "marks": 2}
+      ],
+      "explanation": "Credit the motor effect, opposite forces creating a turning effect, and the role of the commutator in maintaining rotation.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Electric motor",
+      "variation_number": 1
+    }
+  ]
+}

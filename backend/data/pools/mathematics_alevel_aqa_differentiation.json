@@ -1,0 +1,1009 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Differentiation",
+  "questions": [
+    {
+      "question_text": "Given y = 3x^4, find dy/dx.",
+      "question_type": "mcq",
+      "options": [
+        "A) 12x^3",
+        "B) 3x^3",
+        "C) 12x^4",
+        "D) 7x^3"
+      ],
+      "correct_answer": "A) 12x^3",
+      "explanation": "Using the power rule, multiply by the index and reduce the index by 1: dy/dx = 3 x 4 x^(4 - 1) = 12x^3.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Differentiating powers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve y = x^3 - 4x^2 + 5. Find the gradient of the curve at the point where x = 4.",
+      "question_type": "calculation",
+      "correct_answer": "16",
+      "numeric_answer": 16,
+      "tolerance": 0,
+      "explanation": "Differentiate: dy/dx = 3x^2 - 8x. At x = 4, dy/dx = 3(4^2) - 8(4) = 3(16) - 32 = 48 - 32 = 16.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Differentiating powers",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the x-coordinate of the stationary point of the curve y = x^2 - 6x + 5.",
+      "question_type": "calculation",
+      "correct_answer": "3",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "explanation": "At a stationary point dy/dx = 0. Here dy/dx = 2x - 6, so 2x - 6 = 0 gives x = 3.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Stationary points",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given y = (2x - 1)^4, find the value of dy/dx when x = 1.",
+      "question_type": "calculation",
+      "correct_answer": "8",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "explanation": "Using the chain rule, dy/dx = 4(2x - 1)^3 x 2 = 8(2x - 1)^3. At x = 1, this is 8(2 - 1)^3 = 8(1)^3 = 8.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Chain rule",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve y = x^2 - 4x + 7. Find the equation of the tangent to the curve at the point where x = 1.",
+      "question_type": "structured",
+      "correct_answer": "y = -2x + 6",
+      "model_answer": "When x = 1, y = 1 - 4 + 7 = 4, so the point is (1, 4). Differentiate: dy/dx = 2x - 4, which at x = 1 equals -2, the gradient of the tangent. The tangent is y - 4 = -2(x - 1), giving y = -2x + 2 + 4 = -2x + 6.",
+      "marking_points": [
+        {
+          "text": "Point of contact is (1, 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "(1, 4)",
+            "y = 4"
+          ],
+          "feedback": "Substitute x = 1 into the curve equation."
+        },
+        {
+          "text": "Gradient of tangent is -2",
+          "marks": 1,
+          "accepted_variants": [
+            "-2",
+            "gradient -2"
+          ],
+          "feedback": "Differentiate and substitute x = 1."
+        },
+        {
+          "text": "Equation y = -2x + 6",
+          "marks": 1,
+          "accepted_variants": [
+            "y = -2x + 6",
+            "y + 2x = 6"
+          ],
+          "feedback": "Use y - y1 = m(x - x1)."
+        }
+      ],
+      "explanation": "The point of contact is (1, 4) and the gradient there is -2. Using the point-gradient form gives the tangent y = -2x + 6.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Tangents and normals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve y = 2x^3 - 9x^2 + 12x. (a) Find dy/dx. (b) Find the coordinates of the two stationary points. (c) Determine the nature of each stationary point.",
+      "question_type": "structured",
+      "correct_answer": "dy/dx = 6x^2 - 18x + 12; maximum at (1, 5), minimum at (2, 4)",
+      "model_answer": "Differentiate: dy/dx = 6x^2 - 18x + 12 = 6(x - 1)(x - 2). Setting this to zero gives x = 1 and x = 2. When x = 1, y = 2 - 9 + 12 = 5, and when x = 2, y = 16 - 36 + 24 = 4, so the stationary points are (1, 5) and (2, 4). The second derivative is d2y/dx2 = 12x - 18. At x = 1 this is -6 (negative), so (1, 5) is a maximum. At x = 2 it is 6 (positive), so (2, 4) is a minimum.",
+      "marking_points": [
+        {
+          "text": "dy/dx = 6x^2 - 18x + 12",
+          "marks": 1,
+          "accepted_variants": [
+            "6x^2 - 18x + 12",
+            "6(x - 1)(x - 2)"
+          ],
+          "feedback": "Differentiate term by term."
+        },
+        {
+          "text": "Stationary points (1, 5) and (2, 4)",
+          "marks": 2,
+          "accepted_variants": [
+            "(1, 5)",
+            "(2, 4)",
+            "x = 1 and x = 2"
+          ],
+          "feedback": "Solve dy/dx = 0, then find the y-values."
+        },
+        {
+          "text": "Maximum at (1, 5), minimum at (2, 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "maximum at x = 1",
+            "minimum at x = 2",
+            "max min"
+          ],
+          "feedback": "Use the sign of the second derivative to classify each point."
+        }
+      ],
+      "explanation": "The derivative factorises to 6(x - 1)(x - 2), giving stationary points (1, 5) and (2, 4). The second derivative 12x - 18 is negative at x = 1 (maximum) and positive at x = 2 (minimum).",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Stationary points",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Given y = 6√x, find dy/dx. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 3/√x",
+        "B) 6/√x",
+        "C) 3√x",
+        "D) 12√x"
+      ],
+      "correct_answer": "A) 3/√x",
+      "explanation": "Write y = 6x^(1/2). The power rule gives dy/dx = 6 × (1/2) x^(-1/2) = 3x^(-1/2), which is 3/√x.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Differentiating powers",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A curve has equation y = 4x³ + 3/x. Find the value of dy/dx when x = 2.",
+      "question_type": "calculation",
+      "correct_answer": "47.25",
+      "numeric_answer": 47.25,
+      "tolerance": 0,
+      "explanation": "Write y = 4x³ + 3x^(-1). Differentiating gives dy/dx = 12x² - 3x^(-2) = 12x² - 3/x². When x = 2, dy/dx = 12 × 4 - 3/4 = 48 - 0.75 = 47.25.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Differentiating powers",
+      "variation_number": 4
+    },
+    {
+      "question_text": "The curve C has equation y = x³ - 3x² - 9x + 5. Find the coordinates of the stationary points of C and determine the nature of each.",
+      "question_type": "structured",
+      "correct_answer": "(3, -22) is a minimum and (-1, 10) is a maximum",
+      "model_answer": "Differentiating gives dy/dx = 3x² - 6x - 9 = 3(x - 3)(x + 1). Setting dy/dx = 0 gives x = 3 or x = -1. When x = 3, y = 27 - 27 - 27 + 5 = -22. When x = -1, y = -1 - 3 + 9 + 5 = 10. The second derivative is d²y/dx² = 6x - 6. At x = 3 it equals 12, which is positive, so (3, -22) is a minimum. At x = -1 it equals -12, which is negative, so (-1, 10) is a maximum.",
+      "marking_points": [
+        {
+          "text": "dy/dx = 3x² - 6x - 9",
+          "marks": 1,
+          "accepted_variants": [
+            "3x^2 - 6x - 9",
+            "3(x - 3)(x + 1)",
+            "3x² - 6x - 9"
+          ],
+          "feedback": "Differentiate term by term using the power rule."
+        },
+        {
+          "text": "Solve dy/dx = 0 to get x = 3 and x = -1",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 3",
+            "x = -1",
+            "x = 3 and x = -1"
+          ],
+          "feedback": "Factorise the quadratic and set each bracket to zero."
+        },
+        {
+          "text": "y-coordinates -22 and 10",
+          "marks": 1,
+          "accepted_variants": [
+            "-22",
+            "10",
+            "(3, -22)",
+            "(-1, 10)"
+          ],
+          "feedback": "Substitute each x back into the equation of the curve."
+        },
+        {
+          "text": "Use the second derivative d²y/dx² = 6x - 6",
+          "marks": 1,
+          "accepted_variants": [
+            "6x - 6",
+            "second derivative"
+          ],
+          "feedback": "Differentiate dy/dx again."
+        },
+        {
+          "text": "(3, -22) is a minimum and (-1, 10) is a maximum",
+          "marks": 1,
+          "accepted_variants": [
+            "minimum at (3, -22)",
+            "maximum at (-1, 10)",
+            "min max"
+          ],
+          "feedback": "A positive second derivative gives a minimum and a negative one gives a maximum."
+        }
+      ],
+      "explanation": "dy/dx = 3(x - 3)(x + 1) is zero at x = 3 and x = -1, giving the points (3, -22) and (-1, 10). The second derivative 6x - 6 is 12 at x = 3 (a minimum) and -12 at x = -1 (a maximum).",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Stationary points",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The curve C has equation y = x² - 5x + 3. The point P on C has x-coordinate 4. Find the equation of the normal to C at P, giving your answer in the form ax + by + c = 0 where a, b and c are integers.",
+      "question_type": "structured",
+      "correct_answer": "x + 3y - 1 = 0",
+      "model_answer": "When x = 4, y = 16 - 20 + 3 = -1, so P is the point (4, -1). Differentiating gives dy/dx = 2x - 5, which equals 3 at x = 4, so the tangent has gradient 3. The normal is perpendicular to the tangent, so its gradient is -1/3. Using y - y₁ = m(x - x₁) gives y + 1 = -(1/3)(x - 4). Multiplying through by 3 gives 3y + 3 = -x + 4, so x + 3y - 1 = 0.",
+      "marking_points": [
+        {
+          "text": "P is the point (4, -1)",
+          "marks": 1,
+          "accepted_variants": [
+            "(4, -1)",
+            "y = -1"
+          ],
+          "feedback": "Substitute x = 4 into the equation of the curve."
+        },
+        {
+          "text": "The gradient of the tangent at P is 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3",
+            "dy/dx = 2x - 5"
+          ],
+          "feedback": "Differentiate and substitute x = 4."
+        },
+        {
+          "text": "The gradient of the normal is -1/3",
+          "marks": 1,
+          "accepted_variants": [
+            "-1/3",
+            "negative reciprocal"
+          ],
+          "feedback": "Perpendicular gradients multiply to give -1."
+        },
+        {
+          "text": "x + 3y - 1 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "x + 3y - 1 = 0",
+            "x + 3y = 1"
+          ],
+          "feedback": "Clear the fraction and collect all terms on one side."
+        }
+      ],
+      "explanation": "P is (4, -1) and the tangent gradient there is 3, so the normal gradient is -1/3. The normal is y + 1 = -(1/3)(x - 4), which rearranges to x + 3y - 1 = 0.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Tangents and normals",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The tangent to the curve y = x³ - 4x at the point where x = 2 meets the y-axis at the point (0, k). Find the value of k.",
+      "question_type": "calculation",
+      "correct_answer": "-16",
+      "numeric_answer": -16,
+      "tolerance": 0,
+      "explanation": "When x = 2, y = 8 - 8 = 0, so the point of contact is (2, 0). Differentiating gives dy/dx = 3x² - 4, which equals 12 - 4 = 8 at x = 2. The tangent is y - 0 = 8(x - 2), that is y = 8x - 16. Setting x = 0 gives y = -16, so k = -16.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Tangents and normals",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A closed cylindrical can has radius r cm and height h cm. The volume of the can is 500 cm³. (a) Show that the total surface area A cm² of the can is given by A = 2πr² + 1000/r. (b) Find the value of r for which A is a minimum, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "A = 2πr² + 1000/r; r = 4.30 cm",
+      "model_answer": "(a) The volume of the cylinder is πr²h = 500, so h = 500/(πr²). A closed cylinder has two circular ends of area πr² each and a curved surface of area 2πrh, so A = 2πr² + 2πrh. Substituting for h gives A = 2πr² + 2πr × 500/(πr²) = 2πr² + 1000/r. (b) Write A = 2πr² + 1000r^(-1), so dA/dr = 4πr - 1000r^(-2) = 4πr - 1000/r². Setting dA/dr = 0 gives 4πr³ = 1000, so r³ = 250/π = 79.577 and r = 4.3013, which is 4.30 to 3 significant figures. The second derivative is d²A/dr² = 4π + 2000/r³, which is positive, so this value of r gives a minimum.",
+      "marking_points": [
+        {
+          "text": "Use πr²h = 500 to write h in terms of r",
+          "marks": 1,
+          "accepted_variants": [
+            "h = 500/(pi r^2)",
+            "h = 500/(πr²)"
+          ],
+          "feedback": "Rearrange the volume formula for a cylinder."
+        },
+        {
+          "text": "Write A = 2πr² + 2πrh",
+          "marks": 1,
+          "accepted_variants": [
+            "2πr² + 2πrh",
+            "2 pi r^2 + 2 pi r h"
+          ],
+          "feedback": "A closed cylinder has two ends and a curved surface."
+        },
+        {
+          "text": "Substitute and simplify to A = 2πr² + 1000/r",
+          "marks": 1,
+          "accepted_variants": [
+            "2πr² + 1000/r",
+            "1000/r"
+          ],
+          "feedback": "The π cancels when h is substituted."
+        },
+        {
+          "text": "dA/dr = 4πr - 1000/r²",
+          "marks": 1,
+          "accepted_variants": [
+            "4πr - 1000/r^2",
+            "4πr - 1000/r²"
+          ],
+          "feedback": "Differentiate, writing 1000/r as 1000r^(-1) first."
+        },
+        {
+          "text": "Solve 4πr³ = 1000 to get r³ = 250/π",
+          "marks": 1,
+          "accepted_variants": [
+            "r^3 = 250/pi",
+            "4πr³ = 1000",
+            "r³ = 79.577"
+          ],
+          "feedback": "Set the derivative to zero and multiply through by r²."
+        },
+        {
+          "text": "r = 4.30",
+          "marks": 1,
+          "accepted_variants": [
+            "4.30",
+            "4.3",
+            "4.3013"
+          ],
+          "feedback": "Take the cube root of 250/π."
+        }
+      ],
+      "explanation": "Substituting h = 500/(πr²) into A = 2πr² + 2πrh gives A = 2πr² + 1000/r. Then dA/dr = 4πr - 1000/r² is zero when r³ = 250/π = 79.577, so r = 4.30 to 3 significant figures.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Optimisation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An open-topped box has a square base of side x cm and height h cm. The volume of the box is 108 cm³. (a) Show that the total area A cm² of card used is A = x² + 432/x. (b) Find the minimum value of A, fully justifying that your value is a minimum.",
+      "question_type": "structured",
+      "correct_answer": "A = x² + 432/x; the minimum value is 108 cm²",
+      "model_answer": "(a) The volume is x²h = 108, so h = 108/x². The box has a square base of area x² and four rectangular sides each of area xh, so A = x² + 4xh. Substituting for h gives A = x² + 4x × 108/x² = x² + 432/x. (b) Write A = x² + 432x^(-1), so dA/dx = 2x - 432/x². Setting this to zero gives 2x³ = 432, so x³ = 216 and x = 6. Then A = 6² + 432/6 = 36 + 72 = 108. The second derivative is d²A/dx² = 2 + 864/x³, which at x = 6 equals 2 + 864/216 = 2 + 4 = 6. This is positive, so A = 108 cm² is a minimum.",
+      "marking_points": [
+        {
+          "text": "Use x²h = 108 to write h = 108/x²",
+          "marks": 1,
+          "accepted_variants": [
+            "h = 108/x^2",
+            "h = 108/x²"
+          ],
+          "feedback": "Rearrange the volume equation for the box."
+        },
+        {
+          "text": "Write A = x² + 4xh and substitute to reach A = x² + 432/x",
+          "marks": 1,
+          "accepted_variants": [
+            "x^2 + 4xh",
+            "x² + 432/x"
+          ],
+          "feedback": "The box is open-topped, so there is one base and four sides."
+        },
+        {
+          "text": "dA/dx = 2x - 432/x²",
+          "marks": 1,
+          "accepted_variants": [
+            "2x - 432/x^2",
+            "2x - 432/x²"
+          ],
+          "feedback": "Write 432/x as 432x^(-1) before differentiating."
+        },
+        {
+          "text": "Solve to get x = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 6",
+            "x^3 = 216",
+            "x³ = 216"
+          ],
+          "feedback": "Set the derivative to zero and multiply through by x²."
+        },
+        {
+          "text": "Minimum value A = 108 cm²",
+          "marks": 1,
+          "accepted_variants": [
+            "108",
+            "108 cm²",
+            "A = 108"
+          ],
+          "feedback": "Substitute x = 6 back into A = x² + 432/x."
+        },
+        {
+          "text": "Show d²A/dx² is positive at x = 6, so the value is a minimum",
+          "marks": 1,
+          "accepted_variants": [
+            "2 + 864/x^3",
+            "second derivative is 6",
+            "positive so minimum"
+          ],
+          "feedback": "A positive second derivative confirms a minimum."
+        }
+      ],
+      "explanation": "Substituting h = 108/x² into A = x² + 4xh gives A = x² + 432/x. Then dA/dx = 2x - 432/x² is zero when x³ = 216, so x = 6 and A = 36 + 72 = 108 cm². The second derivative 2 + 864/x³ equals 6 at x = 6, which is positive, so this is a minimum.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Optimisation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A farmer uses 200 m of fencing to enclose a rectangular field on three sides. The fourth side is an existing straight wall and needs no fencing. Find the maximum area, in m², that can be enclosed.",
+      "question_type": "calculation",
+      "correct_answer": "5000 m²",
+      "numeric_answer": 5000,
+      "tolerance": 0,
+      "unit": "m²",
+      "explanation": "Let each of the two sides perpendicular to the wall have length x m. The side parallel to the wall then has length (200 - 2x) m, so the area is A = x(200 - 2x) = 200x - 2x². Differentiating gives dA/dx = 200 - 4x, which is zero when x = 50. Since d²A/dx² = -4 is negative, this gives a maximum. The area is then 50 × (200 - 100) = 50 × 100 = 5000 m².",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Optimisation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The function f is defined by f(x) = x² - 3x. Using differentiation from first principles, show that f'(x) = 2x - 3. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "f'(x) = 2x - 3",
+      "model_answer": "By definition, f'(x) is the limit as h tends to 0 of [f(x + h) - f(x)]/h. Here f(x + h) = (x + h)² - 3(x + h) = x² + 2xh + h² - 3x - 3h. Subtracting f(x) = x² - 3x leaves f(x + h) - f(x) = 2xh + h² - 3h. Dividing by h gives 2x + h - 3. As h tends to 0 the term h vanishes, so the limit is 2x - 3. Therefore f'(x) = 2x - 3.",
+      "marking_points": [
+        {
+          "text": "State the first principles definition as a limit as h tends to 0",
+          "marks": 1,
+          "accepted_variants": [
+            "[f(x+h) - f(x)]/h",
+            "limit as h tends to 0"
+          ],
+          "feedback": "Quote the definition before starting the algebra."
+        },
+        {
+          "text": "Expand f(x + h) = x² + 2xh + h² - 3x - 3h",
+          "marks": 1,
+          "accepted_variants": [
+            "x^2 + 2xh + h^2 - 3x - 3h",
+            "(x + h)² - 3(x + h)"
+          ],
+          "feedback": "Expand the bracket carefully, including the -3(x + h) term."
+        },
+        {
+          "text": "Simplify the difference and divide by h to get 2x + h - 3",
+          "marks": 1,
+          "accepted_variants": [
+            "2x + h - 3",
+            "2xh + h^2 - 3h"
+          ],
+          "feedback": "Every term in the numerator has a factor of h."
+        },
+        {
+          "text": "Let h tend to 0 to reach 2x - 3",
+          "marks": 1,
+          "accepted_variants": [
+            "2x - 3",
+            "h tends to 0"
+          ],
+          "feedback": "State clearly that the limit is being taken."
+        }
+      ],
+      "explanation": "f(x + h) - f(x) = 2xh + h² - 3h, so the difference quotient is 2x + h - 3. Letting h tend to 0 gives f'(x) = 2x - 3.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Differentiation from first principles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Prove from first principles that the derivative of x³ with respect to x is 3x². Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "3x²",
+      "model_answer": "Let f(x) = x³. Then f(x + h) = (x + h)³ = x³ + 3x²h + 3xh² + h³, so f(x + h) - f(x) = 3x²h + 3xh² + h³. Dividing by h gives 3x² + 3xh + h². The derivative is the limit of this expression as h tends to 0. Both 3xh and h² tend to 0, so the limit is 3x². Therefore the derivative of x³ is 3x².",
+      "marking_points": [
+        {
+          "text": "Expand (x + h)³ = x³ + 3x²h + 3xh² + h³",
+          "marks": 1,
+          "accepted_variants": [
+            "x^3 + 3x^2h + 3xh^2 + h^3",
+            "(x + h)³"
+          ],
+          "feedback": "Use the binomial expansion for the cube of a bracket."
+        },
+        {
+          "text": "Form the difference quotient [f(x + h) - f(x)]/h = 3x² + 3xh + h²",
+          "marks": 1,
+          "accepted_variants": [
+            "3x^2 + 3xh + h^2",
+            "3x² + 3xh + h²"
+          ],
+          "feedback": "The x³ terms cancel, and every remaining term has a factor of h."
+        },
+        {
+          "text": "Let h tend to 0",
+          "marks": 1,
+          "accepted_variants": [
+            "h tends to 0",
+            "limit as h approaches 0"
+          ],
+          "feedback": "State the limiting process explicitly."
+        },
+        {
+          "text": "Conclude that the derivative is 3x²",
+          "marks": 1,
+          "accepted_variants": [
+            "3x^2",
+            "3x²"
+          ],
+          "feedback": "The two terms containing h vanish in the limit."
+        }
+      ],
+      "explanation": "Expanding gives [(x + h)³ - x³]/h = 3x² + 3xh + h². As h tends to 0 the last two terms vanish, leaving 3x².",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Differentiation from first principles",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve C has equation y = x³ - 6x² + 5. Find the set of values of x for which y is decreasing.",
+      "question_type": "short_answer",
+      "correct_answer": "0 < x < 4",
+      "accepted_answers": [
+        "0 < x < 4",
+        "0<x<4",
+        "x > 0 and x < 4",
+        "(0, 4)",
+        "between 0 and 4"
+      ],
+      "explanation": "y is decreasing where dy/dx < 0. Differentiating gives dy/dx = 3x² - 12x = 3x(x - 4). This is a positive quadratic with roots 0 and 4, so it is negative between the roots. Therefore y is decreasing for 0 < x < 4.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Increasing and decreasing functions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The function f is defined by f(x) = x² - 8x + 1. For which values of x is f increasing? Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) x > 4",
+        "B) x < 4",
+        "C) x > 8",
+        "D) x > 0"
+      ],
+      "correct_answer": "A) x > 4",
+      "explanation": "f is increasing where f'(x) > 0. Here f'(x) = 2x - 8, and 2x - 8 > 0 gives 2x > 8, so x > 4.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Increasing and decreasing functions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Given y = e^(3x), find dy/dx. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 3e^(3x)",
+        "B) e^(3x)",
+        "C) 3e^(2x)",
+        "D) (1/3)e^(3x)"
+      ],
+      "correct_answer": "A) 3e^(3x)",
+      "explanation": "The derivative of e^(kx) is k e^(kx). With k = 3 this gives dy/dx = 3e^(3x).",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Differentiating exponentials and trigonometric functions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given that y = 2 sin x + 3 cos x, where x is measured in radians, find the exact value of dy/dx when x = π/6. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "√3 - 3/2",
+      "model_answer": "The derivative of sin x is cos x and the derivative of cos x is -sin x, so dy/dx = 2 cos x - 3 sin x. At x = π/6 the exact values are cos (π/6) = √3/2 and sin (π/6) = 1/2. Substituting gives dy/dx = 2 × √3/2 - 3 × 1/2 = √3 - 3/2.",
+      "marking_points": [
+        {
+          "text": "dy/dx = 2 cos x - 3 sin x",
+          "marks": 1,
+          "accepted_variants": [
+            "2cos x - 3 sin x",
+            "2 cos x - 3 sin x"
+          ],
+          "feedback": "Remember the derivative of cos x carries a minus sign."
+        },
+        {
+          "text": "Use the exact values cos (π/6) = √3/2 and sin (π/6) = 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "root 3 over 2",
+            "√3/2",
+            "1/2"
+          ],
+          "feedback": "Work in radians and quote the exact surd values."
+        },
+        {
+          "text": "dy/dx = √3 - 3/2",
+          "marks": 1,
+          "accepted_variants": [
+            "√3 - 3/2",
+            "root 3 - 1.5",
+            "√3 - 1.5"
+          ],
+          "feedback": "Simplify 2 × √3/2 to √3."
+        }
+      ],
+      "explanation": "dy/dx = 2 cos x - 3 sin x. At x = π/6 this is 2(√3/2) - 3(1/2) = √3 - 3/2.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Differentiating exponentials and trigonometric functions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve with equation y = 5 ln x, where x > 0, has gradient 2 at the point P. Find the x-coordinate of P.",
+      "question_type": "calculation",
+      "correct_answer": "2.5",
+      "numeric_answer": 2.5,
+      "tolerance": 0,
+      "explanation": "The derivative of ln x is 1/x, so dy/dx = 5/x. Setting 5/x = 2 gives 2x = 5, so x = 5/2 = 2.5.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Differentiating exponentials and trigonometric functions",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Given y = (3x² + 1)⁵, find the value of dy/dx when x = 1.",
+      "question_type": "calculation",
+      "correct_answer": "7680",
+      "numeric_answer": 7680,
+      "tolerance": 0,
+      "explanation": "By the chain rule, dy/dx = 5(3x² + 1)⁴ × 6x = 30x(3x² + 1)⁴. When x = 1, 3x² + 1 = 4, so dy/dx = 30 × 1 × 4⁴ = 30 × 256 = 7680.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Chain rule",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Given that y = e^(x²), find the exact value of dy/dx when x = 2. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "4e⁴",
+      "model_answer": "Let u = x², so that y = e^u. Then du/dx = 2x and dy/du = e^u. By the chain rule, dy/dx = dy/du × du/dx = e^u × 2x = 2x e^(x²). When x = 2, dy/dx = 2 × 2 × e^4 = 4e⁴.",
+      "marking_points": [
+        {
+          "text": "Use the chain rule with u = x²",
+          "marks": 1,
+          "accepted_variants": [
+            "u = x^2",
+            "chain rule",
+            "u = x²"
+          ],
+          "feedback": "Identify the inside function first."
+        },
+        {
+          "text": "dy/dx = 2x e^(x²)",
+          "marks": 1,
+          "accepted_variants": [
+            "2x e^(x^2)",
+            "2xe^(x²)"
+          ],
+          "feedback": "Multiply the derivative of the outside function by the derivative of the inside function."
+        },
+        {
+          "text": "Substitute x = 2 to get 4e⁴",
+          "marks": 1,
+          "accepted_variants": [
+            "4e^4",
+            "4e⁴"
+          ],
+          "feedback": "2x = 4 and x² = 4 when x = 2."
+        }
+      ],
+      "explanation": "The chain rule gives dy/dx = 2x e^(x²). At x = 2 this is 4e⁴.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Chain rule",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Given y = x² sin x, find dy/dx. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 2x sin x + x² cos x",
+        "B) 2x cos x",
+        "C) 2x sin x - x² cos x",
+        "D) 2x cos x + x² sin x"
+      ],
+      "correct_answer": "A) 2x sin x + x² cos x",
+      "explanation": "Use the product rule with u = x² and v = sin x. Then du/dx = 2x and dv/dx = cos x, so dy/dx = u'v + uv' = 2x sin x + x² cos x.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Product rule",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given y = (2x + 1)e^(3x), find the value of dy/dx when x = 0.",
+      "question_type": "calculation",
+      "correct_answer": "5",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "explanation": "Use the product rule with u = 2x + 1 and v = e^(3x), so du/dx = 2 and dv/dx = 3e^(3x). Then dy/dx = 2e^(3x) + (2x + 1) × 3e^(3x) = e^(3x)(2 + 6x + 3) = e^(3x)(6x + 5). When x = 0, e^0 = 1 and 6x + 5 = 5, so dy/dx = 5.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Product rule",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Given that y = x³ ln x, where x > 0, show that dy/dx = x²(3 ln x + 1). Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "dy/dx = x²(3 ln x + 1)",
+      "model_answer": "Use the product rule with u = x³ and v = ln x. Then du/dx = 3x² and dv/dx = 1/x. The product rule gives dy/dx = u'v + uv' = 3x² ln x + x³ × 1/x = 3x² ln x + x². Taking out the common factor x² gives dy/dx = x²(3 ln x + 1).",
+      "marking_points": [
+        {
+          "text": "Apply the product rule with u = x³ and v = ln x",
+          "marks": 1,
+          "accepted_variants": [
+            "u = x^3",
+            "v = ln x",
+            "product rule"
+          ],
+          "feedback": "Write down u, v and their derivatives before substituting."
+        },
+        {
+          "text": "Obtain 3x² ln x + x³ × 1/x",
+          "marks": 1,
+          "accepted_variants": [
+            "3x^2 ln x + x^3/x",
+            "3x² ln x + x²"
+          ],
+          "feedback": "The derivative of ln x is 1/x."
+        },
+        {
+          "text": "Simplify and factorise to x²(3 ln x + 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "x^2(3 ln x + 1)",
+            "x²(3 ln x + 1)"
+          ],
+          "feedback": "x³ × 1/x simplifies to x², which is the common factor."
+        }
+      ],
+      "explanation": "The product rule gives 3x² ln x + x³(1/x) = 3x² ln x + x², which factorises to x²(3 ln x + 1).",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Product rule",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Given y = (2x + 3)/(x - 1), find the value of dy/dx when x = 3.",
+      "question_type": "calculation",
+      "correct_answer": "-1.25",
+      "numeric_answer": -1.25,
+      "tolerance": 0,
+      "explanation": "Use the quotient rule with u = 2x + 3 and v = x - 1, so du/dx = 2 and dv/dx = 1. Then dy/dx = (u'v - uv')/v² = [2(x - 1) - (2x + 3)]/(x - 1)² = (2x - 2 - 2x - 3)/(x - 1)² = -5/(x - 1)². When x = 3, dy/dx = -5/2² = -5/4 = -1.25.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Quotient rule",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given that y = (sin x)/x², where x ≠ 0, show that dy/dx = (x cos x - 2 sin x)/x³. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "dy/dx = (x cos x - 2 sin x)/x³",
+      "model_answer": "Use the quotient rule with u = sin x and v = x², so du/dx = cos x and dv/dx = 2x. Then dy/dx = (u'v - uv')/v² = (x² cos x - 2x sin x)/(x²)² = (x² cos x - 2x sin x)/x⁴. The numerator has a common factor of x, so this equals x(x cos x - 2 sin x)/x⁴ = (x cos x - 2 sin x)/x³.",
+      "marking_points": [
+        {
+          "text": "Apply the quotient rule with u = sin x and v = x²",
+          "marks": 1,
+          "accepted_variants": [
+            "u = sin x",
+            "v = x^2",
+            "quotient rule"
+          ],
+          "feedback": "Write down u, v, du/dx and dv/dx first."
+        },
+        {
+          "text": "Obtain the numerator x² cos x - 2x sin x over the denominator x⁴",
+          "marks": 1,
+          "accepted_variants": [
+            "x^2 cos x - 2x sin x",
+            "x⁴",
+            "x^4"
+          ],
+          "feedback": "The denominator of the quotient rule is v², which is (x²)² = x⁴."
+        },
+        {
+          "text": "Cancel a factor of x to reach the printed result",
+          "marks": 1,
+          "accepted_variants": [
+            "cancel x",
+            "(x cos x - 2 sin x)/x^3"
+          ],
+          "feedback": "Take x out of the numerator and cancel it with one factor of x in the denominator."
+        }
+      ],
+      "explanation": "The quotient rule gives (x² cos x - 2x sin x)/x⁴. Cancelling a factor of x from top and bottom gives (x cos x - 2 sin x)/x³.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Quotient rule",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A curve has equation x² + 3xy - y² = 9. Find dy/dx in terms of x and y.",
+      "question_type": "structured",
+      "correct_answer": "dy/dx = (2x + 3y)/(2y - 3x)",
+      "model_answer": "Differentiate every term with respect to x, treating y as a function of x. The term x² gives 2x. The term 3xy needs the product rule and gives 3y + 3x dy/dx. The term -y² gives -2y dy/dx. The right-hand side gives 0. So 2x + 3y + 3x dy/dx - 2y dy/dx = 0. Collecting the dy/dx terms gives dy/dx(3x - 2y) = -(2x + 3y), so dy/dx = -(2x + 3y)/(3x - 2y), which is the same as (2x + 3y)/(2y - 3x).",
+      "marking_points": [
+        {
+          "text": "Differentiate x² and -y² correctly, giving 2x and -2y dy/dx",
+          "marks": 1,
+          "accepted_variants": [
+            "2x",
+            "-2y dy/dx"
+          ],
+          "feedback": "Each y term picks up a factor of dy/dx by the chain rule."
+        },
+        {
+          "text": "Use the product rule on 3xy to get 3y + 3x dy/dx",
+          "marks": 1,
+          "accepted_variants": [
+            "3y + 3x dy/dx",
+            "product rule on 3xy"
+          ],
+          "feedback": "3xy is a product of two functions of x."
+        },
+        {
+          "text": "Collect the dy/dx terms on one side",
+          "marks": 1,
+          "accepted_variants": [
+            "dy/dx(3x - 2y)",
+            "factorise dy/dx"
+          ],
+          "feedback": "Group every term containing dy/dx and factorise."
+        },
+        {
+          "text": "dy/dx = (2x + 3y)/(2y - 3x)",
+          "marks": 1,
+          "accepted_variants": [
+            "(2x + 3y)/(2y - 3x)",
+            "-(2x + 3y)/(3x - 2y)"
+          ],
+          "feedback": "Divide through, taking care with the signs."
+        }
+      ],
+      "explanation": "Implicit differentiation gives 2x + 3y + 3x dy/dx - 2y dy/dx = 0, so dy/dx(3x - 2y) = -(2x + 3y) and dy/dx = (2x + 3y)/(2y - 3x).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Implicit differentiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve C has equation x² + y² - 4x + 6y = 12. Find the gradient of C at the point (5, 1).",
+      "question_type": "calculation",
+      "correct_answer": "-0.75",
+      "numeric_answer": -0.75,
+      "tolerance": 0,
+      "explanation": "First check the point lies on C: 25 + 1 - 20 + 6 = 12, so it does. Differentiating implicitly gives 2x + 2y dy/dx - 4 + 6 dy/dx = 0. Collecting terms gives dy/dx(2y + 6) = 4 - 2x, so dy/dx = (4 - 2x)/(2y + 6). At (5, 1) this is (4 - 10)/(2 + 6) = -6/8 = -0.75.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Implicit differentiation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A curve is defined by the parametric equations x = t² + 1 and y = t³ - 3t. Find the value of dy/dx when t = 2.",
+      "question_type": "calculation",
+      "correct_answer": "2.25",
+      "numeric_answer": 2.25,
+      "tolerance": 0,
+      "explanation": "Differentiating with respect to t gives dx/dt = 2t and dy/dt = 3t² - 3. Then dy/dx = (dy/dt) ÷ (dx/dt) = (3t² - 3)/(2t). When t = 2, dy/dx = (12 - 3)/4 = 9/4 = 2.25.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Parametric differentiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A curve has parametric equations x = 3 cos t and y = 2 sin t, where 0 ≤ t < 2π. Show that dy/dx = -(2 cos t)/(3 sin t), and hence find the gradient of the curve when t = π/3, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "dy/dx = -(2 cos t)/(3 sin t); the gradient is -0.385",
+      "model_answer": "Differentiating with respect to t gives dx/dt = -3 sin t and dy/dt = 2 cos t. Then dy/dx = (dy/dt) ÷ (dx/dt) = 2 cos t ÷ (-3 sin t) = -(2 cos t)/(3 sin t). When t = π/3, cos t = 1/2 and sin t = √3/2 = 0.86603, so dy/dx = -(2 × 0.5)/(3 × 0.86603) = -1/2.5981 = -0.38490, which is -0.385 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "dx/dt = -3 sin t and dy/dt = 2 cos t",
+          "marks": 1,
+          "accepted_variants": [
+            "-3 sin t",
+            "2 cos t"
+          ],
+          "feedback": "The derivative of cos t is -sin t."
+        },
+        {
+          "text": "Divide dy/dt by dx/dt to reach the printed result",
+          "marks": 1,
+          "accepted_variants": [
+            "dy/dt over dx/dt",
+            "-(2 cos t)/(3 sin t)"
+          ],
+          "feedback": "The chain rule gives dy/dx = (dy/dt) ÷ (dx/dt)."
+        },
+        {
+          "text": "Substitute t = π/3 using the exact trigonometric values",
+          "marks": 1,
+          "accepted_variants": [
+            "cos(pi/3) = 1/2",
+            "sin(pi/3) = √3/2"
+          ],
+          "feedback": "Work in radians."
+        },
+        {
+          "text": "Gradient -0.385",
+          "marks": 1,
+          "accepted_variants": [
+            "-0.385",
+            "-0.3849"
+          ],
+          "feedback": "Evaluate -1 ÷ (3 × 0.86603)."
+        }
+      ],
+      "explanation": "dx/dt = -3 sin t and dy/dt = 2 cos t, so dy/dx = -(2 cos t)/(3 sin t). At t = π/3 this is -1/(3 × 0.86603) = -0.385 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Parametric differentiation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A circular oil slick has radius r cm. The radius increases at the constant rate of 0.4 cm/s. Find the rate at which the area of the slick is increasing when the radius is 25 cm, giving your answer in cm²/s to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "62.8 cm²/s",
+      "numeric_answer": 62.8,
+      "tolerance": 0.1,
+      "unit": "cm²/s",
+      "explanation": "The area is A = πr², so dA/dr = 2πr. By the chain rule, dA/dt = dA/dr × dr/dt = 2πr × 0.4. When r = 25, dA/dt = 2π × 25 × 0.4 = 20π = 62.832, which is 62.8 cm²/s to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Connected rates of change",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A spherical balloon is inflated so that its volume increases at the constant rate of 30 cm³/s. The volume of a sphere of radius r cm is V = (4/3)πr³. Find the rate at which the radius is increasing at the instant when r = 5 cm, giving your answer in cm/s to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "0.0955 cm/s",
+      "model_answer": "Differentiating the volume with respect to r gives dV/dr = 4πr². By the chain rule, dV/dt = dV/dr × dr/dt, so dr/dt = (dV/dt) ÷ (dV/dr) = 30 ÷ (4πr²). When r = 5, 4πr² = 100π = 314.16, so dr/dt = 30 ÷ 314.16 = 0.095493, which is 0.0955 cm/s to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "dV/dr = 4πr²",
+          "marks": 1,
+          "accepted_variants": [
+            "4 pi r^2",
+            "4πr²"
+          ],
+          "feedback": "Differentiate (4/3)πr³ with respect to r."
+        },
+        {
+          "text": "Use the chain rule dV/dt = dV/dr × dr/dt",
+          "marks": 1,
+          "accepted_variants": [
+            "chain rule",
+            "dV/dt = dV/dr x dr/dt"
+          ],
+          "feedback": "Link the two rates through the shared variable r."
+        },
+        {
+          "text": "Substitute r = 5 to get dr/dt = 30/(100π)",
+          "marks": 1,
+          "accepted_variants": [
+            "30/(100 pi)",
+            "30/(100π)",
+            "100π"
+          ],
+          "feedback": "Work out 4π × 25 first."
+        },
+        {
+          "text": "dr/dt = 0.0955 cm/s",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0955",
+            "0.0955 cm/s",
+            "0.095493"
+          ],
+          "feedback": "Divide 30 by 314.16 and round to 3 significant figures."
+        }
+      ],
+      "explanation": "dV/dr = 4πr², so dr/dt = (dV/dt) ÷ (dV/dr) = 30/(4π × 25) = 30/(100π) = 0.0955 cm/s to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Connected rates of change",
+      "variation_number": 2
+    }
+  ]
+}

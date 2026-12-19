@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Bonding and Structure",
+  "questions": [
+    {
+      "question_text": "What is the shape and bond angle around the central atom in a molecule of boron trifluoride, BF3?",
+      "question_type": "mcq",
+      "options": [
+        "A) Trigonal planar, 120°",
+        "B) Trigonal pyramidal, 107°",
+        "C) Tetrahedral, 109.5°",
+        "D) Bent, 104.5°"
+      ],
+      "correct_answer": "A) Trigonal planar, 120°",
+      "explanation": "Boron in BF3 has three bonding pairs of electrons and no lone pairs. Three regions of electron density repel to positions as far apart as possible, giving a trigonal planar shape with bond angles of 120°.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Shapes of molecules",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a molecule of water, the oxygen atom has 6 electrons in its outer shell and forms 2 single covalent bonds to hydrogen atoms. Calculate the number of lone pairs of electrons on the oxygen atom.",
+      "question_type": "calculation",
+      "correct_answer": "2",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "explanation": "Oxygen contributes 1 electron to each of the 2 bonds, using 2 of its 6 outer electrons. This leaves 6 minus 2 = 4 non-bonding electrons, which pair up to give 4 / 2 = 2 lone pairs. This is a count, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Shapes of molecules",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the total number of electrons in one carbonate ion, CO3²⁻. (Atomic numbers: C = 6, O = 8)",
+      "question_type": "calculation",
+      "correct_answer": "32",
+      "numeric_answer": 32,
+      "tolerance": 0,
+      "explanation": "Electrons from the atoms = 6 (from C) + 3 x 8 (from O) = 6 + 24 = 30. The 2 minus charge means 2 extra electrons have been gained, so the total = 30 + 2 = 32. This is a count, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Covalent bonding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why water has a higher boiling point than hydrogen sulfide, H2S, even though both molecules have a similar shape.",
+      "question_type": "structured",
+      "correct_answer": "Water molecules form hydrogen bonds, which are stronger than the permanent dipole-dipole forces between H2S molecules, so more energy is needed to separate water molecules.",
+      "model_answer": "Water molecules are held together by hydrogen bonds because hydrogen is bonded to a very electronegative oxygen atom that also has a lone pair. Hydrogen sulfide has only weaker permanent dipole-dipole forces and London forces, because sulfur is much less electronegative than oxygen, so it does not form hydrogen bonds. Hydrogen bonds are stronger than these forces, so more energy is needed to separate the water molecules, giving water the higher boiling point.",
+      "marking_points": [
+        { "text": "Water molecules form hydrogen bonds", "marks": 1, "accepted_variants": ["hydrogen bonding", "hydrogen bonds", "H bonds"], "feedback": "Water contains O-H bonds and lone pairs, so it forms hydrogen bonds." },
+        { "text": "H2S has only weaker permanent dipole-dipole and London forces", "marks": 1, "accepted_variants": ["dipole-dipole", "no hydrogen bonding in H2S", "London forces", "weaker forces"], "feedback": "Sulfur is not electronegative enough for H2S to form hydrogen bonds." },
+        { "text": "Hydrogen bonds are stronger, so more energy is needed to separate water molecules", "marks": 1, "accepted_variants": ["more energy needed", "stronger forces", "higher boiling point"], "feedback": "Breaking the stronger hydrogen bonds requires more energy." }
+      ],
+      "explanation": "The key idea is that the intermolecular forces broken on boiling are stronger in water (hydrogen bonds) than in hydrogen sulfide (dipole-dipole and London forces).",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Intermolecular forces",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the bonding in a giant metallic lattice such as magnesium, and use it to explain why metals conduct electricity and are malleable.",
+      "question_type": "structured",
+      "correct_answer": "A lattice of positive ions in a sea of delocalised electrons; the electrons are free to move and carry charge, and layers of ions can slide over one another.",
+      "model_answer": "A metal consists of a regular lattice of positive metal ions surrounded by a sea of delocalised outer-shell electrons. There is a strong electrostatic attraction between the positive ions and the delocalised electrons, which holds the lattice together. The metal conducts electricity because the delocalised electrons are free to move through the structure and carry charge. The metal is malleable because the layers of positive ions can slide over one another while the delocalised electrons maintain the attraction, so the structure does not shatter.",
+      "marking_points": [
+        { "text": "Lattice of positive ions in a sea of delocalised electrons with electrostatic attraction between them", "marks": 1, "accepted_variants": ["delocalised electrons", "positive ions", "sea of electrons", "electrostatic attraction"], "feedback": "Describe positive ions and delocalised electrons held by electrostatic attraction." },
+        { "text": "Conducts because delocalised electrons are free to move and carry charge", "marks": 1, "accepted_variants": ["electrons move", "free electrons carry charge", "mobile electrons"], "feedback": "Mobile delocalised electrons carry the current." },
+        { "text": "Malleable because layers of ions slide over one another while attraction is maintained", "marks": 1, "accepted_variants": ["layers slide", "ions slide", "does not shatter"], "feedback": "Sliding layers keep the metallic bonding intact." }
+      ],
+      "explanation": "Both properties follow from the model of positive ions in a sea of delocalised electrons: mobile electrons give conduction and sliding layers give malleability.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Metallic bonding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Diamond and graphite are both giant covalent forms of carbon, yet graphite conducts electricity and is soft while diamond does not conduct and is very hard. Explain these differences in terms of their structure and bonding.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In diamond each carbon atom is joined to four other carbon atoms by strong covalent bonds in a rigid three dimensional tetrahedral network. There are no free electrons because all four outer electrons of each carbon are used in bonding, so diamond does not conduct electricity, and the strong covalent bonds throughout the structure make it very hard with a very high melting point. In graphite each carbon atom is bonded to only three others by strong covalent bonds, forming flat hexagonal layers. The fourth outer electron of each carbon is delocalised between the layers, so graphite conducts electricity. The layers are held together only by weak London forces, so they can slide over one another, which makes graphite soft and slippery.",
+      "marking_points": [
+        { "text": "Diamond: each carbon bonded to four others by strong covalent bonds in a 3D network, so hard with a high melting point", "marks": 2 },
+        { "text": "Diamond has no delocalised electrons (all four outer electrons bonded), so it does not conduct", "marks": 2 },
+        { "text": "Graphite: layers with each carbon bonded to three others and one delocalised electron per carbon that conducts; weak forces between layers let them slide, so it is soft", "marks": 2 }
+      ],
+      "explanation": "Full marks require the tetrahedral 3D network of diamond (hard, non-conducting), and the layered structure of graphite with a delocalised electron per carbon (conducts) and weak forces between layers (soft).",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Giant covalent structures",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Nuclear Physics",
+  "questions": [
+    {
+      "question_text": "Which type of nuclear radiation is the most strongly ionising?",
+      "question_type": "mcq",
+      "options": [
+        "A) alpha",
+        "B) beta",
+        "C) gamma",
+        "D) all are equally ionising"
+      ],
+      "correct_answer": "A) alpha",
+      "explanation": "Alpha particles carry a charge of +2e and are relatively slow and massive, so they interact strongly with matter and are the most ionising. They are also the least penetrating, being stopped by a sheet of paper.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Properties of radiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radioactive source has a half-life of 6.0 hours. Its initial activity is 800 Bq. Calculate its activity after 18 hours.",
+      "question_type": "calculation",
+      "correct_answer": "100 Bq",
+      "numeric_answer": 100,
+      "tolerance": 0,
+      "unit": "Bq",
+      "explanation": "18 hours is 18 ÷ 6.0 = 3 half-lives. The activity halves each half-life: 800 → 400 → 200 → 100 Bq. So the activity is 800 ÷ 2³ = 100 Bq.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Half-life",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (hours)",
+          "y_label": "Activity (Bq)"
+        }
+      }
+    },
+    {
+      "question_text": "Calculate the energy released when a mass of 3.0 × 10⁻³ kg is completely converted into energy. (Speed of light c = 3.0 × 10⁸ m/s.)",
+      "question_type": "calculation",
+      "correct_answer": "2.7 × 10¹⁴ J",
+      "numeric_answer": 270000000000000.0,
+      "tolerance": 5000000000000.0,
+      "unit": "J",
+      "explanation": "E = mc² = 3.0 × 10⁻³ × (3.0 × 10⁸)² = 3.0 × 10⁻³ × 9.0 × 10¹⁶ = 2.7 × 10¹⁴ J.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Mass and energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radioactive isotope has a half-life of 5.0 minutes. Calculate its decay constant in s⁻¹.",
+      "question_type": "calculation",
+      "correct_answer": "2.3 × 10⁻³ s⁻¹",
+      "numeric_answer": 0.00231,
+      "tolerance": 5e-05,
+      "unit": "s⁻¹",
+      "explanation": "Convert the half-life to seconds: 5.0 minutes = 300 s. λ = ln 2 ÷ t½ = 0.693 ÷ 300 = 2.31 × 10⁻³ s⁻¹.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Decay constant",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In the Rutherford alpha-particle scattering experiment, alpha particles were fired at a thin gold foil. State three observations that were made and what each one tells us about the structure of the atom.",
+      "question_type": "structured",
+      "correct_answer": "Most passed straight through (atom is mostly empty space); some were deflected (positive charge is concentrated); a very few bounced back (the nucleus is tiny, dense and positively charged).",
+      "model_answer": "Most of the alpha particles passed straight through the foil with little or no deflection, showing that the atom is mostly empty space. Some alpha particles were deflected through moderate angles, showing that the positive charge is concentrated in a small region. A very small number were deflected through more than 90 degrees, some almost straight back, showing that this central region, the nucleus, is very small, very dense and carries the positive charge and most of the mass of the atom.",
+      "marking_points": [
+        {
+          "text": "Most passed straight through, so the atom is mostly empty space",
+          "marks": 1,
+          "accepted_variants": [
+            "straight through",
+            "empty space",
+            "undeflected"
+          ],
+          "feedback": "The atom is largely empty."
+        },
+        {
+          "text": "Some were deflected, so the positive charge is concentrated",
+          "marks": 1,
+          "accepted_variants": [
+            "deflected",
+            "concentrated charge",
+            "positive charge"
+          ],
+          "feedback": "Charge is not spread out."
+        },
+        {
+          "text": "A very few bounced back, so the nucleus is small, dense and positive",
+          "marks": 1,
+          "accepted_variants": [
+            "bounced back",
+            "small dense nucleus",
+            "back-scattered"
+          ],
+          "feedback": "The nucleus is tiny but massive."
+        }
+      ],
+      "explanation": "Rewards each of the three observations paired with the correct conclusion about atomic structure.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Rutherford scattering",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by the binding energy of a nucleus, and use the shape of the binding energy per nucleon curve to explain how energy is released in both nuclear fission and nuclear fusion.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The binding energy of a nucleus is the energy needed to separate it completely into its individual protons and neutrons. It is equal to the mass defect of the nucleus multiplied by c², since the separated nucleons have more mass than the nucleus. The binding energy per nucleon is the binding energy divided by the number of nucleons and is a measure of stability: the greater the binding energy per nucleon, the more stable the nucleus. The curve of binding energy per nucleon against nucleon number rises steeply for light nuclei to a maximum near iron (around nucleon number 56) and then falls slowly for heavier nuclei. In fission, a heavy nucleus splits into two medium-sized nuclei that have a higher binding energy per nucleon, so energy is released. In fusion, two very light nuclei join to form a heavier nucleus with a higher binding energy per nucleon, again releasing energy. In both cases the products are more tightly bound, so the total mass decreases and energy is released.",
+      "marking_points": [
+        {
+          "text": "Binding energy is the energy to separate a nucleus into its nucleons (= mass defect × c²)",
+          "marks": 2
+        },
+        {
+          "text": "Binding energy per nucleon peaks near iron; higher value means more stable",
+          "marks": 2
+        },
+        {
+          "text": "Fission of heavy nuclei and fusion of light nuclei both move to higher binding energy per nucleon, releasing energy",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards the definition of binding energy, the shape and meaning of the per-nucleon curve, and the release of energy in both fission and fusion.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Binding energy",
+      "variation_number": 1
+    }
+  ]
+}

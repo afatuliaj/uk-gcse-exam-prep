@@ -1,0 +1,99 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Rates, Equilibrium and pH",
+  "questions": [
+    {
+      "question_text": "The rate equation for a reaction is rate = k[A][B]². What is the overall order of the reaction?",
+      "question_type": "mcq",
+      "options": [
+        "A) 1",
+        "B) 2",
+        "C) 3",
+        "D) 4"
+      ],
+      "correct_answer": "C) 3",
+      "explanation": "The overall order is the sum of the individual orders in the rate equation. The order with respect to A is 1 and with respect to B is 2, so the overall order is 1 + 2 = 3.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Orders of reaction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the pH of a 0.0500 mol/dm³ solution of hydrochloric acid, which is a strong monoprotic acid. Give your answer to two decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "pH = 1.30",
+      "numeric_answer": 1.3,
+      "tolerance": 0.02,
+      "explanation": "Hydrochloric acid is a strong acid, so it is fully dissociated and [H⁺] = 0.0500 mol/dm³. pH = -log[H⁺] = -log(0.0500) = 1.30. pH is defined as a logarithm, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "pH of strong acids",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A buffer solution contains 0.200 mol/dm³ ethanoic acid and 0.150 mol/dm³ sodium ethanoate. The acid dissociation constant Ka of ethanoic acid is 1.74 x 10⁻⁵ mol/dm³. Calculate the pH of the buffer to two decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "pH = 4.63",
+      "numeric_answer": 4.63,
+      "tolerance": 0.03,
+      "explanation": "For a buffer, [H⁺] = Ka x [acid] / [salt] = 1.74 x 10⁻⁵ x (0.200 / 0.150) = 1.74 x 10⁻⁵ x 1.333 = 2.32 x 10⁻⁵ mol/dm³. pH = -log[H⁺] = -log(2.32 x 10⁻⁵) = 4.63. pH has no unit.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Buffer calculations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The following initial-rate data were found for the reaction A + B gives products. Experiment 1: [A] = 0.10, [B] = 0.10, rate = 2.0 x 10⁻³ mol dm⁻³ s⁻¹. Experiment 2: [A] = 0.20, [B] = 0.10, rate = 4.0 x 10⁻³. Experiment 3: [A] = 0.20, [B] = 0.20, rate = 1.6 x 10⁻². Determine the order with respect to A and to B, write the rate equation, and calculate the rate constant k with its units.",
+      "question_type": "structured",
+      "correct_answer": "First order in A, second order in B; rate = k[A][B]²; k = 2.0 dm⁶ mol⁻² s⁻¹.",
+      "model_answer": "Comparing experiments 1 and 2, [A] doubles while [B] stays the same and the rate doubles, so the reaction is first order with respect to A. Comparing experiments 2 and 3, [B] doubles while [A] stays the same and the rate increases four-fold, so the reaction is second order with respect to B. The rate equation is rate = k[A][B]². Rearranging, k = rate / ([A][B]²) = 2.0 x 10⁻³ / (0.10 x 0.10²) = 2.0 x 10⁻³ / 0.001 = 2.0. The units are dm⁶ mol⁻² s⁻¹.",
+      "marking_points": [
+        { "text": "First order with respect to A (rate doubles when [A] doubles)", "marks": 1, "accepted_variants": ["first order in A", "order 1 for A"], "feedback": "Compare experiments where only [A] changes." },
+        { "text": "Second order with respect to B (rate quadruples when [B] doubles)", "marks": 1, "accepted_variants": ["second order in B", "order 2 for B"], "feedback": "Compare experiments where only [B] changes." },
+        { "text": "Rate equation: rate = k[A][B]²", "marks": 1, "accepted_variants": ["rate = k[A][B]^2", "k times A times B squared"], "feedback": "Combine the two orders into the rate equation." },
+        { "text": "k = 2.0 dm⁶ mol⁻² s⁻¹ (value and units)", "marks": 1, "accepted_variants": ["2.0", "k = 2", "dm6 mol-2 s-1"], "feedback": "Substitute one experiment and work out the units." }
+      ],
+      "explanation": "The orders are found by comparing experiments, then k is found by substitution, giving 2.0 dm⁶ mol⁻² s⁻¹.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Rate equations and rate constant",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the difference between a strong acid and a weak acid, state what is meant by pKa, and decide which of two acids, A with pKa 3.2 and B with pKa 4.8, is the stronger acid.",
+      "question_type": "structured",
+      "correct_answer": "A strong acid fully dissociates, a weak acid only partially; pKa = -log(Ka); A (pKa 3.2) is the stronger acid.",
+      "model_answer": "A strong acid is fully, or almost completely, dissociated into ions in aqueous solution, so nearly all of its molecules release a hydrogen ion. A weak acid is only partially dissociated, so at any time only a small fraction of its molecules have released a hydrogen ion, and an equilibrium exists. The quantity pKa is defined as pKa = -log(Ka), where Ka is the acid dissociation constant. A larger Ka means a stronger acid, which corresponds to a smaller pKa, so the lower the pKa the stronger the acid. Acid A has the lower pKa of 3.2, so acid A is the stronger acid.",
+      "marking_points": [
+        { "text": "A strong acid is fully dissociated; a weak acid is only partially dissociated", "marks": 1, "accepted_variants": ["fully ionised vs partially", "complete vs partial dissociation"], "feedback": "Compare complete and partial dissociation." },
+        { "text": "pKa = -log(Ka)", "marks": 1, "accepted_variants": ["pKa is minus log Ka", "-log Ka"], "feedback": "State the definition of pKa." },
+        { "text": "The lower the pKa, the stronger the acid, so A (pKa 3.2) is stronger", "marks": 1, "accepted_variants": ["A is stronger", "lower pKa stronger", "3.2 stronger"], "feedback": "A smaller pKa means a stronger acid." }
+      ],
+      "explanation": "Strong acids dissociate fully and weak acids partially; a lower pKa means a stronger acid, so acid A is stronger.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Acids and pKa",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A buffer solution can be made from a weak acid and its sodium salt. Explain how such a buffer is able to resist changes in pH when small amounts of acid or alkali are added. Refer to the equilibrium present and use equations.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A buffer made from a weak acid HA and its sodium salt contains a high concentration of the weak acid HA and a high concentration of its conjugate base A⁻ from the salt, giving large reserves of both. The equilibrium HA ⇌ H⁺ + A⁻ is present, and its position can shift to keep the hydrogen ion concentration almost constant. When a small amount of acid is added, the extra H⁺ ions react with the conjugate base, A⁻ + H⁺ gives HA, so most of the added hydrogen ions are removed and the pH changes very little. When a small amount of alkali is added, the hydroxide ions react with the acid, HA + OH⁻ gives A⁻ + H2O, and the acid HA also replenishes any hydrogen ions removed, so again the pH changes very little. Because the reserves of HA and A⁻ are large, their ratio changes only slightly, so the pH stays nearly constant.",
+      "marking_points": [
+        { "text": "The buffer contains a weak acid HA and a high concentration of its conjugate base A⁻ from the salt", "marks": 2 },
+        { "text": "The equilibrium HA ⇌ H⁺ + A⁻ is present and its position shifts to keep [H⁺] almost constant", "marks": 2 },
+        { "text": "Added acid is removed by A⁻ + H⁺ gives HA, so pH barely changes", "marks": 2 },
+        { "text": "Added alkali is removed by HA + OH⁻ gives A⁻ + H2O, so pH barely changes", "marks": 2 }
+      ],
+      "explanation": "The reservoir of weak acid and conjugate base removes added H⁺ or OH⁻, so the ratio of the two, and therefore the pH, changes only slightly.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Buffer action",
+      "variation_number": 2
+    }
+  ]
+}

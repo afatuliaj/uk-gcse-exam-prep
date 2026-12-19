@@ -1,0 +1,98 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Acid-base Equilibria",
+  "questions": [
+    {
+      "question_text": "According to the Bronsted-Lowry theory, an acid is a species that:",
+      "question_type": "mcq",
+      "options": [
+        "A) accepts a proton",
+        "B) donates a proton",
+        "C) accepts a lone pair of electrons",
+        "D) donates a lone pair of electrons"
+      ],
+      "correct_answer": "B) donates a proton",
+      "explanation": "A Bronsted-Lowry acid is a proton (hydrogen ion) donor, and a Bronsted-Lowry base is a proton acceptor. Donating and accepting lone pairs describes the Lewis definition, not the Bronsted-Lowry one.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Bronsted-Lowry acids and bases",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the pH of a 0.050 mol/dm³ solution of hydrochloric acid, HCl. Give your answer to 2 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "1.30",
+      "numeric_answer": 1.30,
+      "tolerance": 0.02,
+      "explanation": "Hydrochloric acid is a strong acid that fully dissociates, so the hydrogen ion concentration equals the acid concentration: [H⁺] = 0.050 mol/dm³. pH = -log[H⁺] = -log(0.050) = 1.30. pH is a logarithmic scale and has no unit.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "pH of strong acids",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the pH of a 0.100 mol/dm³ solution of ethanoic acid. (Ka = 1.75 x 10⁻⁵ mol/dm³) Give your answer to 2 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "2.88",
+      "numeric_answer": 2.88,
+      "tolerance": 0.02,
+      "explanation": "Ethanoic acid is a weak acid, so [H⁺] = square root of (Ka x concentration) = square root of (1.75 x 10⁻⁵ x 0.100) = square root of (1.75 x 10⁻⁶) = 1.32 x 10⁻³ mol/dm³. pH = -log(1.32 x 10⁻³) = 2.88.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Weak acids and Ka",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the pH of a 0.0500 mol/dm³ solution of sodium hydroxide, NaOH, at 298 K. (Kw = 1.0 x 10⁻¹⁴ mol² dm⁻⁶) Give your answer to 2 decimal places.",
+      "question_type": "structured",
+      "correct_answer": "12.70",
+      "model_answer": "Sodium hydroxide is a strong base that fully dissociates, so [OH⁻] = 0.0500 mol/dm³. Using Kw = [H⁺][OH⁻], [H⁺] = Kw / [OH⁻] = (1.0 x 10⁻¹⁴) / 0.0500 = 2.0 x 10⁻¹³ mol/dm³. pH = -log[H⁺] = -log(2.0 x 10⁻¹³) = 12.70.",
+      "marking_points": [
+        { "text": "[OH⁻] = 0.0500 mol/dm³ (strong base fully dissociates)", "marks": 1, "accepted_variants": ["0.0500", "0.05", "OH- = 0.05"], "feedback": "The hydroxide concentration equals the base concentration." },
+        { "text": "[H⁺] = Kw / [OH⁻] = 2.0 x 10⁻¹³ mol/dm³", "marks": 1, "accepted_variants": ["2.0 x 10^-13", "2e-13", "Kw over OH"], "feedback": "Use Kw to find the hydrogen ion concentration." },
+        { "text": "pH = -log[H⁺] = 12.70", "marks": 1, "accepted_variants": ["12.70", "12.7", "pH = 12.70"], "feedback": "Take the negative log of the hydrogen ion concentration." }
+      ],
+      "explanation": "For a strong base, find [OH⁻], use Kw to get [H⁺], then take the negative log to obtain a pH of 12.70.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "pH of strong bases",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A buffer solution is made from ethanoic acid and sodium ethanoate. Explain how this buffer resists a change in pH when a small amount of acid (H⁺ ions) is added.",
+      "question_type": "structured",
+      "correct_answer": "The ethanoate ions react with the added H⁺, removing it so the pH changes only slightly.",
+      "model_answer": "The buffer contains a large reservoir of ethanoic acid molecules and ethanoate ions. When a small amount of acid is added, the added hydrogen ions react with the ethanoate ions: CH3COO⁻ + H⁺ gives CH3COOH. This removes most of the added hydrogen ions from solution, so the hydrogen ion concentration and therefore the pH change only very slightly. There are enough ethanoate ions present to cope with the added acid.",
+      "marking_points": [
+        { "text": "The buffer contains a reservoir of ethanoate ions and ethanoic acid", "marks": 1, "accepted_variants": ["reservoir of ethanoate", "large amount of ethanoate", "weak acid and its salt"], "feedback": "State that both the weak acid and its conjugate base are present." },
+        { "text": "Added H⁺ reacts with ethanoate ions: CH3COO⁻ + H⁺ gives CH3COOH", "marks": 1, "accepted_variants": ["ethanoate reacts with H+", "CH3COO- + H+", "removes added acid"], "feedback": "The added hydrogen ions react with ethanoate ions." },
+        { "text": "So [H⁺] and pH change only slightly", "marks": 1, "accepted_variants": ["pH changes little", "small change in pH", "H+ removed"], "feedback": "The pH changes only very slightly because the H⁺ is removed." }
+      ],
+      "explanation": "A buffer works because the conjugate base removes added acid, keeping the hydrogen ion concentration and pH almost constant.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Buffers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by a buffer solution, describe how an acidic buffer can be prepared, and explain in terms of equilibrium how it resists changes in pH when small amounts of acid or alkali are added.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A buffer solution is one that resists changes in pH when small amounts of acid or alkali are added, or when it is diluted. An acidic buffer can be prepared by mixing a weak acid, such as ethanoic acid, with a solution of one of its salts, such as sodium ethanoate, which provides the conjugate base. The equilibrium present is CH3COOH ⇌ CH3COO⁻ + H⁺. When a small amount of acid is added, the extra hydrogen ions react with ethanoate ions, shifting the equilibrium to the left and removing most of the added acid, so the pH barely changes. When a small amount of alkali is added, the hydroxide ions react with hydrogen ions to form water, and more ethanoic acid dissociates to replace them, shifting the equilibrium to the right, so again the pH barely changes. The buffer works because it contains large reserves of both the weak acid and its conjugate base.",
+      "marking_points": [
+        { "text": "A buffer resists changes in pH when small amounts of acid or alkali are added", "marks": 1 },
+        { "text": "Prepared from a weak acid and its salt (conjugate base), for example ethanoic acid and sodium ethanoate", "marks": 2 },
+        { "text": "On adding acid, ethanoate ions remove the added H⁺, shifting equilibrium left", "marks": 2 },
+        { "text": "On adding alkali, OH⁻ reacts and more acid dissociates, shifting equilibrium right", "marks": 1 }
+      ],
+      "explanation": "A full answer defines a buffer, describes preparation from a weak acid and its salt, and explains the equilibrium shifts that resist pH change when acid or alkali is added.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Buffers",
+      "variation_number": 2
+    }
+  ]
+}

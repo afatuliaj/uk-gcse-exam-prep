@@ -1,0 +1,98 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Forces and Motion",
+  "questions": [
+    {
+      "question_text": "A skydiver is falling at terminal velocity. Which statement about the forces acting on the skydiver is correct?",
+      "question_type": "mcq",
+      "options": [
+        "A) The weight is greater than the air resistance",
+        "B) The air resistance is greater than the weight",
+        "C) The resultant force is zero, so the acceleration is zero",
+        "D) The resultant force is constant but not zero"
+      ],
+      "correct_answer": "C) The resultant force is zero, so the acceleration is zero",
+      "explanation": "At terminal velocity the air resistance has increased until it is equal in size to the weight. The two forces are balanced, so the resultant force is zero and, by Newton's first law, the skydiver falls at constant velocity with zero acceleration.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Newton's laws",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car accelerates uniformly from 8.0 m/s to 20 m/s in 6.0 s. Calculate the distance travelled during this time.",
+      "question_type": "calculation",
+      "correct_answer": "84 m",
+      "numeric_answer": 84,
+      "tolerance": 0.5,
+      "unit": "m",
+      "explanation": "Using s = (u + v)/2 x t = (8.0 + 20)/2 x 6.0 = 14 x 6.0 = 84 m. As a check, a = (20 - 8.0)/6.0 = 2.0 m/s^2 and s = ut + 1/2 a t^2 = 8.0 x 6.0 + 0.5 x 2.0 x 6.0^2 = 48 + 36 = 84 m.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Kinematics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A resultant force of 12 N acts on an object of mass 3.0 kg. Calculate the acceleration of the object.",
+      "question_type": "calculation",
+      "correct_answer": "4.0 m/s²",
+      "numeric_answer": 4.0,
+      "tolerance": 0.1,
+      "unit": "m/s²",
+      "explanation": "From Newton's second law, F = ma, so a = F / m = 12 / 3.0 = 4.0 m/s^2 in the direction of the resultant force.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Newton's laws",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A metal wire of original length 2.0 m and cross-sectional area 1.5 x 10^-7 m^2 extends by 1.2 mm when a force of 45 N is applied. Calculate the Young modulus of the metal.",
+      "question_type": "calculation",
+      "correct_answer": "5.0 x 10^11 Pa",
+      "numeric_answer": 500000000000,
+      "tolerance": 10000000000,
+      "unit": "Pa",
+      "explanation": "Stress = F / A = 45 / (1.5 x 10^-7) = 3.0 x 10^8 Pa. Strain = extension / original length = (1.2 x 10^-3) / 2.0 = 6.0 x 10^-4. Young modulus = stress / strain = (3.0 x 10^8) / (6.0 x 10^-4) = 5.0 x 10^11 Pa.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Young modulus",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Trolley A of mass 2.0 kg moving at 3.0 m/s collides with a stationary trolley B of mass 1.0 kg. The trolleys stick together after the collision. State the principle you use and calculate their common velocity immediately after the collision.",
+      "question_type": "structured",
+      "correct_answer": "2.0 m/s",
+      "model_answer": "By the principle of conservation of momentum, the total momentum before the collision equals the total momentum after it, because no external resultant force acts. Momentum before = 2.0 x 3.0 + 1.0 x 0 = 6.0 kg m/s. After the collision the combined mass is 2.0 + 1.0 = 3.0 kg moving at velocity v, so 3.0 v = 6.0. Therefore v = 6.0 / 3.0 = 2.0 m/s in the original direction of A.",
+      "marking_points": [
+        { "text": "State conservation of momentum (total momentum is conserved as there is no external resultant force)", "marks": 1, "accepted_variants": ["momentum conserved", "conservation of momentum", "no external force"], "feedback": "Momentum is conserved because no external resultant force acts." },
+        { "text": "Momentum before = 2.0 x 3.0 = 6.0 kg m/s", "marks": 1, "accepted_variants": ["6.0", "2 x 3", "6 kg m/s"], "feedback": "Only trolley A is moving, so momentum before = 6.0 kg m/s." },
+        { "text": "Combined mass is 3.0 kg, so 3.0 v = 6.0", "marks": 1, "accepted_variants": ["3.0 kg", "3v = 6", "total mass 3"], "feedback": "The trolleys stick together, giving a combined mass of 3.0 kg." },
+        { "text": "v = 2.0 m/s", "marks": 1, "accepted_variants": ["2.0", "2 m/s"], "feedback": "Dividing gives a common velocity of 2.0 m/s." }
+      ],
+      "explanation": "One mark for stating conservation of momentum, one for the momentum before, one for using the combined mass, and one for the final velocity of 2.0 m/s.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Momentum",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ball is thrown horizontally from the top of a cliff and lands in the sea below. Ignoring air resistance, describe and explain the horizontal and vertical motion of the ball and the shape of the path it follows.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Ignoring air resistance, there is no horizontal force on the ball, so by Newton's first law its horizontal velocity stays constant throughout the flight and it covers equal horizontal distances in equal times. Vertically, the only force acting is the ball's weight, so it accelerates downward at g. Its vertical velocity starts at zero and increases uniformly as it falls. The horizontal and vertical motions happen at the same time but are independent of each other. Combining a constant horizontal velocity with a steadily increasing vertical velocity produces a curved path that is a parabola. The time taken to reach the sea depends only on the vertical motion and the height of the cliff, not on the horizontal speed.",
+      "marking_points": [
+        { "text": "The horizontal velocity is constant because there is no horizontal force", "marks": 2 },
+        { "text": "Vertically the ball accelerates downward at g, its weight being the only force", "marks": 2 },
+        { "text": "The horizontal and vertical motions are independent of each other", "marks": 1 },
+        { "text": "The resulting path is a parabola", "marks": 1 }
+      ],
+      "explanation": "A full answer separates the constant horizontal motion from the accelerating vertical motion, states that the two are independent, and identifies the path as a parabola.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Projectile motion",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,950 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Integration",
+  "questions": [
+    {
+      "question_text": "Find the indefinite integral of 6x^2 with respect to x.",
+      "question_type": "mcq",
+      "options": [
+        "A) 2x^3 + c",
+        "B) 12x + c",
+        "C) 3x^3 + c",
+        "D) 6x^3 + c"
+      ],
+      "correct_answer": "A) 2x^3 + c",
+      "explanation": "To integrate a power, add 1 to the index and divide by the new index: the integral of 6x^2 is 6x^3 / 3 + c = 2x^3 + c. The constant of integration c must be included.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Evaluate the definite integral of (3x^2 + 1) with respect to x, between the limits x = 0 and x = 2.",
+      "question_type": "calculation",
+      "correct_answer": "10",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "explanation": "Integrate to get x^3 + x. Evaluating between 0 and 2 gives (2^3 + 2) - (0 + 0) = (8 + 2) - 0 = 10.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the area of the region bounded by the curve y = x^2, the x-axis, and the lines x = 1 and x = 4.",
+      "question_type": "calculation",
+      "correct_answer": "21",
+      "numeric_answer": 21,
+      "tolerance": 0,
+      "explanation": "Area = integral of x^2 between 1 and 4 = [x^3 / 3] from 1 to 4 = 64/3 - 1/3 = 63/3 = 21.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Area under a curve",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Evaluate the definite integral of (4x^3 - 2x) with respect to x, between the limits x = 1 and x = 2.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "Integrate to get x^4 - x^2. Evaluating between 1 and 2 gives (2^4 - 2^2) - (1^4 - 1^2) = (16 - 4) - (1 - 1) = 12 - 0 = 12.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A curve passes through the point (2, 5) and its gradient is given by dy/dx = 3x^2 - 4x. Find the equation of the curve.",
+      "question_type": "structured",
+      "correct_answer": "y = x^3 - 2x^2 + 5",
+      "model_answer": "Integrate the gradient function: y = integral of (3x^2 - 4x) dx = x^3 - 2x^2 + c. Substitute the point (2, 5): 5 = 2^3 - 2(2^2) + c = 8 - 8 + c, so c = 5. The equation of the curve is y = x^3 - 2x^2 + 5.",
+      "marking_points": [
+        {
+          "text": "Integrate to x^3 - 2x^2 + c",
+          "marks": 2,
+          "accepted_variants": [
+            "x^3 - 2x^2 + c",
+            "x^3 - 2x^2"
+          ],
+          "feedback": "Integrate each term and include the constant c."
+        },
+        {
+          "text": "Substitute (2, 5) to find c = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "c = 5",
+            "5 = 8 - 8 + c"
+          ],
+          "feedback": "Use the given point to evaluate c."
+        },
+        {
+          "text": "y = x^3 - 2x^2 + 5",
+          "marks": 1,
+          "accepted_variants": [
+            "y = x^3 - 2x^2 + 5"
+          ],
+          "feedback": "State the full equation with the value of c."
+        }
+      ],
+      "explanation": "Integrating the gradient gives x^3 - 2x^2 + c. The point (2, 5) fixes c = 5, so the curve is y = x^3 - 2x^2 + 5.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve y = x(4 - x) meets the x-axis at x = 0 and x = 4. Find the area enclosed between the curve and the x-axis, giving your answer as an exact fraction.",
+      "question_type": "structured",
+      "correct_answer": "32/3",
+      "model_answer": "Expand: y = 4x - x^2. The area is the integral of (4x - x^2) between 0 and 4 = [2x^2 - x^3 / 3] from 0 to 4 = (2 x 16 - 64/3) - 0 = 32 - 64/3 = 96/3 - 64/3 = 32/3.",
+      "marking_points": [
+        {
+          "text": "Expand to 4x - x^2 and integrate to 2x^2 - x^3/3",
+          "marks": 2,
+          "accepted_variants": [
+            "2x^2 - x^3/3",
+            "4x - x^2"
+          ],
+          "feedback": "Multiply out the bracket, then integrate term by term."
+        },
+        {
+          "text": "Substitute limits 0 and 4",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 4",
+            "32 - 64/3"
+          ],
+          "feedback": "Evaluate the integral at the upper and lower limits."
+        },
+        {
+          "text": "Area = 32/3",
+          "marks": 1,
+          "accepted_variants": [
+            "32/3",
+            "10.67",
+            "10 and two thirds"
+          ],
+          "feedback": "Combine the fractions: 96/3 - 64/3."
+        }
+      ],
+      "explanation": "Expanding and integrating gives 2x^2 - x^3/3. Evaluating between 0 and 4 gives 32 - 64/3 = 32/3.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Area under a curve",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find ∫ (4x³ - 6x) dx. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) x⁴ - 3x² + c",
+        "B) 12x² - 6 + c",
+        "C) x⁴ - 3x²",
+        "D) 4x⁴ - 6x² + c"
+      ],
+      "correct_answer": "A) x⁴ - 3x² + c",
+      "explanation": "Integrate each term by adding 1 to the index and dividing by the new index. The term 4x³ gives 4x⁴/4 = x⁴, and -6x gives -6x²/2 = -3x². The constant of integration must be included, so the answer is x⁴ - 3x² + c. Option C is the same expression without the constant, which loses a mark in an exam.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find ∫ (6√x - 4/x²) dx.",
+      "question_type": "structured",
+      "correct_answer": "4x^(3/2) + 4/x + c",
+      "model_answer": "Rewrite the integrand using indices as 6x^(1/2) - 4x^(-2). Integrating 6x^(1/2) gives 6x^(3/2) ÷ (3/2) = 4x^(3/2). Integrating -4x^(-2) gives -4x^(-1) ÷ (-1) = 4x^(-1), which is 4/x. So the integral is 4x^(3/2) + 4/x + c. Checking by differentiating, the derivative of 4x^(3/2) is 6x^(1/2) = 6√x and the derivative of 4x^(-1) is -4x^(-2) = -4/x².",
+      "marking_points": [
+        {
+          "text": "Rewrite the integrand as 6x^(1/2) - 4x^(-2)",
+          "marks": 1,
+          "accepted_variants": [
+            "6x^(1/2)",
+            "-4x^(-2)",
+            "index form"
+          ],
+          "feedback": "Convert roots and fractions into index form before integrating."
+        },
+        {
+          "text": "Integrate 6x^(1/2) to 4x^(3/2)",
+          "marks": 1,
+          "accepted_variants": [
+            "4x^(3/2)",
+            "4x^1.5"
+          ],
+          "feedback": "Add 1 to the index to get 3/2, then divide by 3/2."
+        },
+        {
+          "text": "Integrate -4x^(-2) to 4/x and include the constant of integration",
+          "marks": 1,
+          "accepted_variants": [
+            "4/x",
+            "4x^(-1)",
+            "+ c"
+          ],
+          "feedback": "Adding 1 to the index -2 gives -1, and dividing by -1 changes the sign."
+        }
+      ],
+      "explanation": "In index form the integrand is 6x^(1/2) - 4x^(-2), which integrates to 4x^(3/2) + 4x^(-1) + c, that is 4x^(3/2) + 4/x + c.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Evaluate ∫ (2x + 5/x²) dx between the limits x = 1 and x = 3, giving your answer as an exact fraction. Fully justify your answer.",
+      "question_type": "calculation",
+      "correct_answer": "34/3",
+      "numeric_answer": 11.3333,
+      "tolerance": 0.005,
+      "explanation": "Write the integrand as 2x + 5x^(-2). Integrating gives x² - 5x^(-1), that is x² - 5/x. At x = 3 this is 9 - 5/3 = 22/3, and at x = 1 it is 1 - 5 = -4. The definite integral is 22/3 - (-4) = 22/3 + 12/3 = 34/3.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Evaluate ∫ (3x² - 6x + 4) dx between the limits x = -1 and x = 2.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "Integrating gives x³ - 3x² + 4x. At x = 2 this is 8 - 12 + 8 = 4. At x = -1 it is -1 - 3 - 4 = -8. The definite integral is 4 - (-8) = 12.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 4
+    },
+    {
+      "question_text": "The curve with equation y = x² - 9 crosses the x-axis at x = -3 and at x = 3, and the curve lies entirely below the x-axis between these two values. Find the area of the region enclosed by the curve and the x-axis.",
+      "question_type": "structured",
+      "correct_answer": "36",
+      "model_answer": "Integrating x² - 9 gives x³/3 - 9x. At x = 3 this is 9 - 27 = -18, and at x = -3 it is -9 + 27 = 18. The definite integral from -3 to 3 is -18 - 18 = -36. The integral is negative because the whole region lies below the x-axis, so the area is the modulus of this value, which is 36 square units.",
+      "marking_points": [
+        {
+          "text": "Integrate to x³/3 - 9x",
+          "marks": 1,
+          "accepted_variants": [
+            "x^3/3 - 9x",
+            "x³/3 - 9x"
+          ],
+          "feedback": "Integrate each term using the power rule."
+        },
+        {
+          "text": "Substitute the limits -3 and 3",
+          "marks": 1,
+          "accepted_variants": [
+            "-18",
+            "18",
+            "limits"
+          ],
+          "feedback": "Evaluate the integrated expression at the upper limit and subtract its value at the lower limit."
+        },
+        {
+          "text": "Obtain the integral -36",
+          "marks": 1,
+          "accepted_variants": [
+            "-36"
+          ],
+          "feedback": "The result is negative because the region is below the axis."
+        },
+        {
+          "text": "State the area as 36, taking the modulus",
+          "marks": 1,
+          "accepted_variants": [
+            "36",
+            "area 36"
+          ],
+          "feedback": "An area is always positive, so take the modulus of a negative integral."
+        }
+      ],
+      "explanation": "The integral of x² - 9 from -3 to 3 is -36. Since the region lies below the x-axis the integral is negative, so the area is 36.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Area under a curve",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The line with equation y = x + 2 meets the curve with equation y = x² at the points where x = -1 and x = 2. Show that the area of the region enclosed between the line and the curve is 9/2.",
+      "question_type": "structured",
+      "correct_answer": "9/2",
+      "model_answer": "Between x = -1 and x = 2 the line lies above the curve, since at x = 0 the line gives 2 and the curve gives 0. The area is therefore the integral of (x + 2 - x²) between these limits. Integrating gives x²/2 + 2x - x³/3. At x = 2 this is 2 + 4 - 8/3 = 6 - 8/3 = 10/3. At x = -1 it is 1/2 - 2 + 1/3 = -7/6. The area is 10/3 - (-7/6) = 20/6 + 7/6 = 27/6 = 9/2.",
+      "marking_points": [
+        {
+          "text": "Integrate the difference, line minus curve, that is (x + 2 - x²)",
+          "marks": 1,
+          "accepted_variants": [
+            "x + 2 - x^2",
+            "x + 2 - x²",
+            "line minus curve"
+          ],
+          "feedback": "Subtract the lower function from the upper one before integrating."
+        },
+        {
+          "text": "Obtain x²/2 + 2x - x³/3",
+          "marks": 1,
+          "accepted_variants": [
+            "x^2/2 + 2x - x^3/3",
+            "x²/2 + 2x - x³/3"
+          ],
+          "feedback": "Integrate term by term."
+        },
+        {
+          "text": "Substitute the limits -1 and 2",
+          "marks": 1,
+          "accepted_variants": [
+            "10/3",
+            "-7/6",
+            "limits"
+          ],
+          "feedback": "Take care with the signs at the negative lower limit."
+        },
+        {
+          "text": "Reach 27/6 = 9/2",
+          "marks": 1,
+          "accepted_variants": [
+            "9/2",
+            "4.5",
+            "27/6"
+          ],
+          "feedback": "Use a common denominator of 6 to combine the two values."
+        }
+      ],
+      "explanation": "The area is the integral of (x + 2 - x²) from -1 to 2, which equals 10/3 + 7/6 = 27/6 = 9/2.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Area between curves",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curves with equations y = x² and y = 8 - x² intersect at the points where x = -2 and x = 2. Find the area of the region enclosed between the two curves, giving your answer as an exact fraction. Fully justify your answer.",
+      "question_type": "calculation",
+      "correct_answer": "64/3",
+      "numeric_answer": 21.3333,
+      "tolerance": 0.005,
+      "explanation": "Between the two intersections the curve y = 8 - x² lies above y = x², since at x = 0 they give 8 and 0. The area is the integral of (8 - x² - x²) = (8 - 2x²) from -2 to 2. Integrating gives 8x - 2x³/3. At x = 2 this is 16 - 16/3 = 32/3, and at x = -2 it is -16 + 16/3 = -32/3. The area is 32/3 - (-32/3) = 64/3.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Area between curves",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The line with equation y = 3x meets the curve with equation y = x³ - x at the origin and at the point where x = 2. Find the area of the region enclosed between the line and the curve for 0 ≤ x ≤ 2.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "For 0 < x < 2 the line lies above the curve, since at x = 1 the line gives 3 and the curve gives 0. The area is the integral of (3x - (x³ - x)) = (4x - x³) from 0 to 2. Integrating gives 2x² - x⁴/4. At x = 2 this is 8 - 4 = 4, and at x = 0 it is 0. The area is therefore 4.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Area between curves",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find ∫ e^(4x) dx. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) (1/4)e^(4x) + c",
+        "B) 4e^(4x) + c",
+        "C) e^(4x) + c",
+        "D) (1/5)e^(5x) + c"
+      ],
+      "correct_answer": "A) (1/4)e^(4x) + c",
+      "explanation": "The integral of e^(kx) is (1/k)e^(kx) + c. With k = 4 this gives (1/4)e^(4x) + c. Checking by differentiating, the derivative of (1/4)e^(4x) is (1/4) × 4e^(4x) = e^(4x).",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Integrating exponentials and trigonometric functions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Evaluate ∫ sin 3x dx between the limits x = 0 and x = π/3, where x is measured in radians. Give your answer as an exact fraction.",
+      "question_type": "calculation",
+      "correct_answer": "2/3",
+      "numeric_answer": 0.6667,
+      "tolerance": 0.005,
+      "explanation": "The integral of sin kx is -(1/k)cos kx, so the integral of sin 3x is -(1/3)cos 3x. At x = π/3 this is -(1/3)cos π = -(1/3)(-1) = 1/3. At x = 0 it is -(1/3)cos 0 = -1/3. The definite integral is 1/3 - (-1/3) = 2/3.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Integrating exponentials and trigonometric functions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Show that ∫ (3/x) dx between the limits x = 1 and x = e is equal to 3. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "3",
+      "model_answer": "The integral of 1/x is ln x, so the integral of 3/x is 3 ln x. Evaluating between the limits gives 3 ln e - 3 ln 1. Since ln e = 1 and ln 1 = 0, this equals 3 × 1 - 3 × 0 = 3.",
+      "marking_points": [
+        {
+          "text": "Integrate 3/x to 3 ln x",
+          "marks": 1,
+          "accepted_variants": [
+            "3 ln x",
+            "3lnx"
+          ],
+          "feedback": "The integral of 1/x is ln x, not a power of x."
+        },
+        {
+          "text": "Substitute the limits e and 1",
+          "marks": 1,
+          "accepted_variants": [
+            "3 ln e - 3 ln 1",
+            "limits e and 1"
+          ],
+          "feedback": "Evaluate at the upper limit and subtract the value at the lower limit."
+        },
+        {
+          "text": "Use ln e = 1 and ln 1 = 0 to reach 3",
+          "marks": 1,
+          "accepted_variants": [
+            "ln e = 1",
+            "ln 1 = 0",
+            "= 3"
+          ],
+          "feedback": "These two standard values finish the proof."
+        }
+      ],
+      "explanation": "3/x integrates to 3 ln x, and 3 ln e - 3 ln 1 = 3 - 0 = 3.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Integrating exponentials and trigonometric functions",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Use the substitution u = x² + 1 to find ∫ 2x(x² + 1)⁵ dx.",
+      "question_type": "structured",
+      "correct_answer": "(x² + 1)⁶/6 + c",
+      "model_answer": "With u = x² + 1, du/dx = 2x, so du = 2x dx. The integral becomes ∫ u⁵ du, which is u⁶/6 + c. Replacing u by x² + 1 gives (x² + 1)⁶/6 + c.",
+      "marking_points": [
+        {
+          "text": "State du = 2x dx",
+          "marks": 1,
+          "accepted_variants": [
+            "du = 2x dx",
+            "du/dx = 2x"
+          ],
+          "feedback": "Differentiate the substitution to link du and dx."
+        },
+        {
+          "text": "Rewrite the integral as ∫ u⁵ du",
+          "marks": 1,
+          "accepted_variants": [
+            "u^5 du",
+            "u⁵ du"
+          ],
+          "feedback": "The 2x dx in the original integral is exactly du."
+        },
+        {
+          "text": "Integrate to u⁶/6 + c",
+          "marks": 1,
+          "accepted_variants": [
+            "u^6/6",
+            "u⁶/6"
+          ],
+          "feedback": "Use the power rule on u."
+        },
+        {
+          "text": "Substitute back to (x² + 1)⁶/6 + c",
+          "marks": 1,
+          "accepted_variants": [
+            "(x^2 + 1)^6/6",
+            "(x² + 1)⁶/6"
+          ],
+          "feedback": "Always return to the original variable for an indefinite integral."
+        }
+      ],
+      "explanation": "The substitution turns the integral into ∫ u⁵ du = u⁶/6 + c, so the answer is (x² + 1)⁶/6 + c.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Integration by substitution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Use the substitution u = 2x - 1 to evaluate ∫ √(2x - 1) dx between the limits x = 1 and x = 5. Give your answer as an exact fraction.",
+      "question_type": "calculation",
+      "correct_answer": "26/3",
+      "numeric_answer": 8.6667,
+      "tolerance": 0.005,
+      "explanation": "With u = 2x - 1, du/dx = 2 so dx = du/2. The limits change too: when x = 1, u = 1, and when x = 5, u = 9. The integral becomes (1/2)∫ u^(1/2) du between u = 1 and u = 9, which integrates to (1/2) × (2/3)u^(3/2) = (1/3)u^(3/2). At u = 9 this is (1/3) × 27 = 9, and at u = 1 it is 1/3. The value is 9 - 1/3 = 26/3.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration by substitution",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Use the substitution u = cos x to evaluate ∫ sin x cos³ x dx between the limits x = 0 and x = π/2, where x is measured in radians.",
+      "question_type": "calculation",
+      "correct_answer": "1/4",
+      "numeric_answer": 0.25,
+      "tolerance": 0,
+      "explanation": "With u = cos x, du/dx = -sin x, so sin x dx = -du. The limits change: when x = 0, u = 1, and when x = π/2, u = 0. The integral becomes -∫ u³ du from u = 1 to u = 0. Swapping the limits removes the minus sign, giving ∫ u³ du from u = 0 to u = 1, which is [u⁴/4] evaluated from 0 to 1 = 1/4 - 0 = 1/4.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration by substitution",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Use integration by parts to show that ∫ x e^(2x) dx = (1/2)x e^(2x) - (1/4)e^(2x) + c.",
+      "question_type": "structured",
+      "correct_answer": "(1/2)x e^(2x) - (1/4)e^(2x) + c",
+      "model_answer": "Take u = x and dv/dx = e^(2x). Then du/dx = 1 and v = (1/2)e^(2x). The formula ∫ u (dv/dx) dx = uv - ∫ v (du/dx) dx gives ∫ x e^(2x) dx = (1/2)x e^(2x) - ∫ (1/2)e^(2x) dx. The remaining integral is (1/2) × (1/2)e^(2x) = (1/4)e^(2x), so the result is (1/2)x e^(2x) - (1/4)e^(2x) + c.",
+      "marking_points": [
+        {
+          "text": "Choose u = x and dv/dx = e^(2x)",
+          "marks": 1,
+          "accepted_variants": [
+            "u = x",
+            "dv/dx = e^(2x)"
+          ],
+          "feedback": "Choose u to be the part that simplifies when differentiated."
+        },
+        {
+          "text": "Obtain v = (1/2)e^(2x)",
+          "marks": 1,
+          "accepted_variants": [
+            "v = (1/2)e^(2x)",
+            "half e^(2x)"
+          ],
+          "feedback": "Integrating e^(2x) divides by 2."
+        },
+        {
+          "text": "Apply the formula to get (1/2)x e^(2x) - ∫ (1/2)e^(2x) dx",
+          "marks": 1,
+          "accepted_variants": [
+            "uv - integral of v du/dx",
+            "(1/2)x e^(2x) - ∫ (1/2)e^(2x) dx"
+          ],
+          "feedback": "Substitute into the integration by parts formula."
+        },
+        {
+          "text": "Integrate the remaining term to reach the printed result",
+          "marks": 1,
+          "accepted_variants": [
+            "(1/4)e^(2x)",
+            "- (1/4)e^(2x) + c"
+          ],
+          "feedback": "Integrating (1/2)e^(2x) gives (1/4)e^(2x)."
+        }
+      ],
+      "explanation": "With u = x and v = (1/2)e^(2x), integration by parts gives (1/2)x e^(2x) - ∫ (1/2)e^(2x) dx = (1/2)x e^(2x) - (1/4)e^(2x) + c.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Integration by parts",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Use integration by parts to evaluate ∫ x sin x dx between the limits x = 0 and x = π, where x is measured in radians. Give your answer as an exact value. Fully justify your answer.",
+      "question_type": "calculation",
+      "correct_answer": "π",
+      "numeric_answer": 3.14159,
+      "tolerance": 0.005,
+      "explanation": "Take u = x and dv/dx = sin x, so du/dx = 1 and v = -cos x. Integration by parts gives ∫ x sin x dx = -x cos x + ∫ cos x dx = -x cos x + sin x. At x = π this is -π × (-1) + 0 = π, and at x = 0 it is 0 + 0 = 0. The definite integral is therefore π.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration by parts",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Using integration by parts with u = ln x and dv/dx = 1, show that ∫ ln x dx = x ln x - x + c, for x > 0.",
+      "question_type": "structured",
+      "correct_answer": "x ln x - x + c",
+      "model_answer": "With u = ln x and dv/dx = 1, differentiating gives du/dx = 1/x and integrating gives v = x. The formula ∫ u (dv/dx) dx = uv - ∫ v (du/dx) dx gives ∫ ln x dx = x ln x - ∫ x × (1/x) dx = x ln x - ∫ 1 dx = x ln x - x + c.",
+      "marking_points": [
+        {
+          "text": "State du/dx = 1/x and v = x",
+          "marks": 1,
+          "accepted_variants": [
+            "du/dx = 1/x",
+            "v = x"
+          ],
+          "feedback": "Differentiate ln x and integrate 1."
+        },
+        {
+          "text": "Apply the formula to get x ln x - ∫ x × (1/x) dx",
+          "marks": 1,
+          "accepted_variants": [
+            "x ln x - integral of x times 1/x",
+            "x ln x - ∫ 1 dx"
+          ],
+          "feedback": "Substitute u, v and the derivatives into the parts formula."
+        },
+        {
+          "text": "Simplify the remaining integral and reach x ln x - x + c",
+          "marks": 1,
+          "accepted_variants": [
+            "x ln x - x + c",
+            "integral of 1 is x"
+          ],
+          "feedback": "x × (1/x) simplifies to 1, which integrates to x."
+        }
+      ],
+      "explanation": "Integration by parts with u = ln x and v = x gives x ln x - ∫ 1 dx = x ln x - x + c.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Integration by parts",
+      "variation_number": 3
+    },
+    {
+      "question_text": "(a) Express 5/((x - 1)(x + 4)) in partial fractions. (b) Hence find ∫ 5/((x - 1)(x + 4)) dx.",
+      "question_type": "structured",
+      "correct_answer": "1/(x - 1) - 1/(x + 4); the integral is ln|x - 1| - ln|x + 4| + c",
+      "model_answer": "(a) Write 5/((x - 1)(x + 4)) = A/(x - 1) + B/(x + 4). Multiplying by (x - 1)(x + 4) gives 5 = A(x + 4) + B(x - 1). Setting x = 1 gives 5 = 5A, so A = 1. Setting x = -4 gives 5 = -5B, so B = -1. The partial fractions are 1/(x - 1) - 1/(x + 4). (b) Integrating term by term gives ln|x - 1| - ln|x + 4| + c, which may also be written as ln|(x - 1)/(x + 4)| + c.",
+      "marking_points": [
+        {
+          "text": "Set up A/(x - 1) + B/(x + 4) and clear the denominators",
+          "marks": 1,
+          "accepted_variants": [
+            "5 = A(x + 4) + B(x - 1)",
+            "A/(x - 1) + B/(x + 4)"
+          ],
+          "feedback": "Each linear factor contributes one partial fraction with a constant numerator."
+        },
+        {
+          "text": "A = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 1"
+          ],
+          "feedback": "Substitute x = 1 to eliminate B."
+        },
+        {
+          "text": "B = -1",
+          "marks": 1,
+          "accepted_variants": [
+            "B = -1"
+          ],
+          "feedback": "Substitute x = -4 to eliminate A."
+        },
+        {
+          "text": "Integrate to ln|x - 1| - ln|x + 4| + c",
+          "marks": 2,
+          "accepted_variants": [
+            "ln|x - 1| - ln|x + 4| + c",
+            "ln((x-1)/(x+4)) + c"
+          ],
+          "feedback": "Each term of the form 1/(x + a) integrates to ln|x + a|."
+        }
+      ],
+      "explanation": "The partial fractions are 1/(x - 1) - 1/(x + 4), and each term integrates to a natural logarithm, giving ln|x - 1| - ln|x + 4| + c.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration using partial fractions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Show that ∫ 6/((x + 1)(x + 4)) dx between the limits x = 0 and x = 2 is equal to ln 4.",
+      "question_type": "structured",
+      "correct_answer": "ln 4",
+      "model_answer": "Write 6/((x + 1)(x + 4)) = A/(x + 1) + B/(x + 4), so 6 = A(x + 4) + B(x + 1). Setting x = -1 gives 6 = 3A, so A = 2. Setting x = -4 gives 6 = -3B, so B = -2. The integral is therefore ∫ [2/(x + 1) - 2/(x + 4)] dx = 2 ln(x + 1) - 2 ln(x + 4). At x = 2 this is 2 ln 3 - 2 ln 6, and at x = 0 it is 2 ln 1 - 2 ln 4 = -2 ln 4. Subtracting gives 2 ln 3 - 2 ln 6 + 2 ln 4 = 2 ln (3 × 4 ÷ 6) = 2 ln 2. Finally 2 ln 2 = ln 2² = ln 4.",
+      "marking_points": [
+        {
+          "text": "Set up the partial fractions with denominators (x + 1) and (x + 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "6 = A(x + 4) + B(x + 1)",
+            "A/(x + 1) + B/(x + 4)"
+          ],
+          "feedback": "Split the fraction over its two linear factors."
+        },
+        {
+          "text": "A = 2 and B = -2",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 2",
+            "B = -2"
+          ],
+          "feedback": "Substitute x = -1 and x = -4 in turn."
+        },
+        {
+          "text": "Integrate to 2 ln(x + 1) - 2 ln(x + 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "2 ln(x + 1) - 2 ln(x + 4)"
+          ],
+          "feedback": "Each term integrates to a multiple of a natural logarithm."
+        },
+        {
+          "text": "Substitute the limits 0 and 2",
+          "marks": 1,
+          "accepted_variants": [
+            "2 ln 3 - 2 ln 6",
+            "-2 ln 4",
+            "limits"
+          ],
+          "feedback": "Evaluate at x = 2 and subtract the value at x = 0."
+        },
+        {
+          "text": "Combine the logarithms to reach 2 ln 2 = ln 4",
+          "marks": 1,
+          "accepted_variants": [
+            "2 ln 2",
+            "ln 4"
+          ],
+          "feedback": "Use the laws of logarithms to collect the terms into a single logarithm."
+        }
+      ],
+      "explanation": "Partial fractions give 2/(x + 1) - 2/(x + 4), which integrates to 2 ln(x + 1) - 2 ln(x + 4). Between 0 and 2 this equals 2 ln 2, which is ln 4.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration using partial fractions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Use the trapezium rule with four strips of equal width to estimate ∫ √(1 + x³) dx between the limits x = 0 and x = 2. Give your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "3.28",
+      "numeric_answer": 3.28,
+      "tolerance": 0.02,
+      "explanation": "With four strips the width is h = (2 - 0) ÷ 4 = 0.5, and the ordinates are at x = 0, 0.5, 1, 1.5 and 2. The y-values are √1 = 1, √1.125 = 1.06066, √2 = 1.41421, √4.375 = 2.09165 and √9 = 3. The trapezium rule gives (h/2)[first + last + 2 × (sum of the middle ordinates)] = 0.25 × [1 + 3 + 2 × (1.06066 + 1.41421 + 2.09165)] = 0.25 × [4 + 2 × 4.56652] = 0.25 × 13.13305 = 3.2833, which is 3.28 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Trapezium rule",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The trapezium rule is to be used with five ordinates to estimate ∫ ln(x + 1) dx between the limits x = 1 and x = 3, with ordinates at x = 1, 1.5, 2, 2.5 and 3. (a) Find the estimate, giving your answer to 3 significant figures. (b) State, with a reason, whether the estimate is an overestimate or an underestimate of the true value.",
+      "question_type": "structured",
+      "correct_answer": "2.15; an underestimate, because the curve bends downwards so each chord lies below it",
+      "model_answer": "(a) Five ordinates give four strips, so h = (3 - 1) ÷ 4 = 0.5. The ordinates are ln 2 = 0.69315, ln 2.5 = 0.91629, ln 3 = 1.09861, ln 3.5 = 1.25276 and ln 4 = 1.38629. The trapezium rule gives 0.25 × [0.69315 + 1.38629 + 2 × (0.91629 + 1.09861 + 1.25276)] = 0.25 × [2.07944 + 2 × 3.26767] = 0.25 × 8.61478 = 2.1537, which is 2.15 to 3 significant figures. (b) The graph of y = ln(x + 1) bends downwards over this interval, so the straight chord joining the top of each pair of ordinates lies below the curve. Every trapezium is therefore smaller than the strip it replaces and the estimate is an underestimate.",
+      "marking_points": [
+        {
+          "text": "Use h = 0.5 and find the five ordinates",
+          "marks": 1,
+          "accepted_variants": [
+            "h = 0.5",
+            "ln 2, ln 2.5, ln 3, ln 3.5, ln 4"
+          ],
+          "feedback": "Five ordinates means four strips, so divide the interval by 4."
+        },
+        {
+          "text": "Correct use of the trapezium rule formula",
+          "marks": 1,
+          "accepted_variants": [
+            "(h/2)[y0 + yn + 2(y1 + y2 + y3)]",
+            "0.25 x [...]"
+          ],
+          "feedback": "Only the first and last ordinates are counted once."
+        },
+        {
+          "text": "Estimate 2.15",
+          "marks": 1,
+          "accepted_variants": [
+            "2.15",
+            "2.1537"
+          ],
+          "feedback": "Round the value 2.1537 to 3 significant figures."
+        },
+        {
+          "text": "State that it is an underestimate",
+          "marks": 1,
+          "accepted_variants": [
+            "underestimate",
+            "too small"
+          ],
+          "feedback": "Compare the chords with the curve."
+        },
+        {
+          "text": "Reason: the curve bends downwards, so the chords lie below it",
+          "marks": 1,
+          "accepted_variants": [
+            "curve bends downwards",
+            "chords lie below the curve",
+            "concave"
+          ],
+          "feedback": "The reason must refer to the shape of this curve."
+        }
+      ],
+      "explanation": "With h = 0.5 the trapezium rule gives 0.25 × 8.61478 = 2.1537, so 2.15 to 3 significant figures. The curve bends downwards, so each chord lies below the curve and the estimate is an underestimate.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Trapezium rule",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The trapezium rule is used with five ordinates to estimate ∫ f(x) dx between the limits x = 0 and x = 4. What is the width h of each strip? Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 1",
+        "B) 0.8",
+        "C) 0.5",
+        "D) 4"
+      ],
+      "correct_answer": "A) 1",
+      "explanation": "Five ordinates divide the interval into four strips, so h = (4 - 0) ÷ 4 = 1. A common error is to divide by the number of ordinates instead of the number of strips, which would give 0.8.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Trapezium rule",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve the differential equation dy/dx = 3x²y, given that y = 2 when x = 0. Give your answer in the form y = f(x).",
+      "question_type": "structured",
+      "correct_answer": "y = 2e^(x³)",
+      "model_answer": "Separate the variables: (1/y) dy = 3x² dx. Integrating both sides gives ln|y| = x³ + c. Taking exponentials gives y = e^(x³ + c) = A e^(x³), where A = e^c. Substituting x = 0 and y = 2 gives 2 = A e^0 = A, so A = 2. The solution is y = 2e^(x³).",
+      "marking_points": [
+        {
+          "text": "Separate the variables correctly",
+          "marks": 1,
+          "accepted_variants": [
+            "(1/y) dy = 3x^2 dx",
+            "dy/y = 3x² dx"
+          ],
+          "feedback": "Collect all the y terms on one side and all the x terms on the other."
+        },
+        {
+          "text": "Integrate both sides to ln|y| = x³ + c",
+          "marks": 2,
+          "accepted_variants": [
+            "ln y = x^3 + c",
+            "ln|y| = x³ + c"
+          ],
+          "feedback": "The integral of 1/y is ln|y| and the integral of 3x² is x³."
+        },
+        {
+          "text": "Write y = A e^(x³)",
+          "marks": 1,
+          "accepted_variants": [
+            "A e^(x^3)",
+            "y = Ae^(x³)"
+          ],
+          "feedback": "Take exponentials of both sides and combine the constant."
+        },
+        {
+          "text": "Use the condition to get A = 2 and state y = 2e^(x³)",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 2",
+            "y = 2e^(x³)"
+          ],
+          "feedback": "Substitute x = 0 and y = 2 and use e^0 = 1."
+        }
+      ],
+      "explanation": "Separating and integrating gives ln|y| = x³ + c, so y = Ae^(x³). The condition y = 2 at x = 0 gives A = 2, so y = 2e^(x³).",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Differential equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A quantity N changes according to the differential equation dN/dt = -0.4N, where t is the time in hours. Given that N = 500 when t = 0, find the value of N when t = 3, giving your answer to the nearest whole number.",
+      "question_type": "calculation",
+      "correct_answer": "151",
+      "numeric_answer": 151,
+      "tolerance": 1,
+      "explanation": "Separating the variables gives (1/N) dN = -0.4 dt, so ln N = -0.4t + c and N = A e^(-0.4t). When t = 0, N = 500, so A = 500 and N = 500 e^(-0.4t). When t = 3, N = 500 e^(-1.2) = 500 × 0.30119 = 150.60, which is 151 to the nearest whole number.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Differential equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the differential equation dy/dx = (2x + 1)/y, where y > 0, given that y = 3 when x = 1. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "y = √(2x² + 2x + 5)",
+      "model_answer": "Separate the variables: y dy = (2x + 1) dx. Integrating both sides gives y²/2 = x² + x + c. Multiplying through by 2 gives y² = 2x² + 2x + K, where K = 2c. Substituting x = 1 and y = 3 gives 9 = 2 + 2 + K, so K = 5. Therefore y² = 2x² + 2x + 5. Since y > 0 the positive root is taken, giving y = √(2x² + 2x + 5).",
+      "marking_points": [
+        {
+          "text": "Separate to y dy = (2x + 1) dx",
+          "marks": 1,
+          "accepted_variants": [
+            "y dy = (2x + 1) dx"
+          ],
+          "feedback": "Multiply both sides by y and by dx."
+        },
+        {
+          "text": "Integrate both sides to y²/2 = x² + x + c",
+          "marks": 2,
+          "accepted_variants": [
+            "y^2/2 = x^2 + x + c",
+            "y²/2 = x² + x + c"
+          ],
+          "feedback": "Integrate each side with respect to its own variable and include one constant."
+        },
+        {
+          "text": "Use the condition y = 3 at x = 1 to find the constant",
+          "marks": 1,
+          "accepted_variants": [
+            "K = 5",
+            "c = 2.5",
+            "9 = 2 + 2 + K"
+          ],
+          "feedback": "Substitute the given pair of values."
+        },
+        {
+          "text": "State y = √(2x² + 2x + 5), taking the positive root",
+          "marks": 1,
+          "accepted_variants": [
+            "y = sqrt(2x^2 + 2x + 5)",
+            "y = √(2x² + 2x + 5)"
+          ],
+          "feedback": "The question states y > 0, so only the positive square root is valid."
+        }
+      ],
+      "explanation": "Separating and integrating gives y²/2 = x² + x + c, so y² = 2x² + 2x + K. The condition gives K = 5, and since y > 0 the solution is y = √(2x² + 2x + 5).",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Differential equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The mass m grams of a substance decreases at a rate that is proportional to the mass present at time t hours. (a) Write down a differential equation relating m and t, using a positive constant k. (b) Show that m = m₀ e^(-kt), where m₀ is the mass when t = 0.",
+      "question_type": "structured",
+      "correct_answer": "dm/dt = -km, which leads to m = m₀ e^(-kt)",
+      "model_answer": "(a) The rate of change of mass is dm/dt. It is proportional to m, and the mass is decreasing, so the constant of proportionality must be negative: dm/dt = -km, where k > 0. (b) Separating the variables gives (1/m) dm = -k dt. Integrating both sides gives ln m = -kt + c. Taking exponentials gives m = e^(-kt + c) = A e^(-kt), where A = e^c. When t = 0, e^0 = 1, so m = A. The mass at t = 0 is m₀, so A = m₀ and therefore m = m₀ e^(-kt).",
+      "marking_points": [
+        {
+          "text": "dm/dt = -km, with the negative sign because the mass is decreasing",
+          "marks": 2,
+          "accepted_variants": [
+            "dm/dt = -km",
+            "dm/dt proportional to -m"
+          ],
+          "feedback": "State the rate as a derivative and justify the sign."
+        },
+        {
+          "text": "Separate the variables and integrate to ln m = -kt + c",
+          "marks": 2,
+          "accepted_variants": [
+            "ln m = -kt + c",
+            "(1/m) dm = -k dt"
+          ],
+          "feedback": "The integral of 1/m is ln m."
+        },
+        {
+          "text": "Apply the condition at t = 0 to reach m = m₀ e^(-kt)",
+          "marks": 1,
+          "accepted_variants": [
+            "A = m0",
+            "m = m₀ e^(-kt)"
+          ],
+          "feedback": "Use e^0 = 1 to identify the constant as the starting mass."
+        }
+      ],
+      "explanation": "The wording gives dm/dt = -km. Separating and integrating gives ln m = -kt + c, so m = A e^(-kt), and the condition at t = 0 identifies A as m₀.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Forming a differential equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Water leaks from a tank so that the depth h cm of the water falls at a rate proportional to the square root of the depth. Write down a differential equation modelling this situation, using a positive constant k.",
+      "question_type": "short_answer",
+      "correct_answer": "dh/dt = -k√h",
+      "accepted_answers": [
+        "dh/dt = -k√h",
+        "dh/dt = -k root h",
+        "dh/dt = -kh^(1/2)",
+        "dh/dt=-k√h",
+        "dh/dt = -k sqrt(h)",
+        "dh/dt = -k sqrt h"
+      ],
+      "explanation": "The rate of change of depth is dh/dt. It is proportional to √h, and the depth is falling, so the constant of proportionality is negative: dh/dt = -k√h with k > 0. The negative sign is essential because h is decreasing.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Forming a differential equation",
+      "variation_number": 2
+    }
+  ]
+}

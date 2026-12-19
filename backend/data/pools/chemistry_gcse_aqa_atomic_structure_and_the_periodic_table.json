@@ -1,0 +1,93 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Atomic Structure and the Periodic Table",
+  "questions": [
+    {
+      "question_text": "An atom of sodium contains 11 protons and 12 neutrons. What is its mass number?",
+      "question_type": "mcq",
+      "options": ["A) 11", "B) 12", "C) 23", "D) 1"],
+      "correct_answer": "C) 23",
+      "explanation": "The mass number is the total number of protons and neutrons in the nucleus: 11 + 12 = 23.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Mass Number and Atomic Number",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Chlorine has two isotopes. 75% of chlorine atoms are chlorine-35 and 25% are chlorine-37. Calculate the relative atomic mass of chlorine.",
+      "question_type": "calculation",
+      "correct_answer": "35.5",
+      "numeric_answer": 35.5,
+      "tolerance": 0.1,
+      "explanation": "Relative atomic mass = ((75 × 35) + (25 × 37)) ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = 35.5. It is a ratio of masses, so it has no unit.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Relative Atomic Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An atom of iron has a mass number of 56 and contains 26 protons. How many neutrons does it contain?",
+      "question_type": "calculation",
+      "correct_answer": "30",
+      "numeric_answer": 30,
+      "tolerance": 0,
+      "explanation": "Number of neutrons = mass number − atomic number = 56 − 26 = 30. It is a count of particles, so it has no unit.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Subatomic Particles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In the early 20th century the alpha particle scattering experiment was carried out. Describe how its results led scientists to the nuclear model of the atom.",
+      "question_type": "structured",
+      "correct_answer": "Most alpha particles passed straight through, so the atom is mostly empty space; some were deflected, so the centre is positively charged; a few bounced back, so the mass is concentrated in a tiny nucleus.",
+      "model_answer": "Most of the alpha particles passed straight through the gold foil, showing that the atom is mostly empty space. Some were deflected, showing that the centre has a concentrated positive charge. A very small number bounced almost straight back, showing that the mass of the atom is concentrated in a tiny, dense nucleus.",
+      "marking_points": [
+        {"text": "Most alpha particles passed straight through, so the atom is mostly empty space", "marks": 1, "accepted_variants": ["passed through", "mostly empty space", "went straight through"], "feedback": "Most alpha particles were undeflected, so most of the atom is empty space."},
+        {"text": "Some alpha particles were deflected, so the nucleus is positively charged", "marks": 1, "accepted_variants": ["deflected", "positive charge", "positively charged"], "feedback": "Deflection showed a concentrated positive charge in the centre."},
+        {"text": "A few alpha particles bounced back, so the mass is concentrated in a small nucleus", "marks": 1, "accepted_variants": ["bounced back", "dense nucleus", "mass concentrated", "small nucleus"], "feedback": "The rebound showed a tiny, dense, massive nucleus."}
+      ],
+      "explanation": "Three linked observation-and-conclusion pairs from the Rutherford scattering results.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Development of the Atomic Model",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The modern periodic table is arranged in order of atomic (proton) number. Explain why elements in the same group have similar chemical properties. Use Group 1 as an example.",
+      "question_type": "structured",
+      "correct_answer": "Elements in the same group have the same number of electrons in their outer shell; the outer electrons control chemical reactions, so Group 1 elements all have 1 outer electron and all react by losing that electron.",
+      "model_answer": "Elements in the same group have the same number of electrons in their outer shell. It is the outer shell electrons that take part in chemical reactions, so elements with the same outer arrangement react in similar ways. For example, every Group 1 element has one electron in its outer shell and reacts by losing that one electron to form a 1+ ion.",
+      "marking_points": [
+        {"text": "Same number of electrons in the outer shell", "marks": 1, "accepted_variants": ["same number of outer electrons", "same outer shell", "same outer electrons"], "feedback": "Group number equals the number of outer shell electrons."},
+        {"text": "Outer shell electrons determine how an element reacts", "marks": 1, "accepted_variants": ["outer electrons react", "outer electrons involved in reactions", "outer electrons control properties"], "feedback": "Chemical properties depend on the outer electrons."},
+        {"text": "Group 1 elements each have 1 outer electron and react by losing it", "marks": 1, "accepted_variants": ["one outer electron", "lose one electron", "1 outer electron"], "feedback": "All Group 1 metals lose one electron to form a 1+ ion."}
+      ],
+      "explanation": "Two general points about outer electrons plus a correct Group 1 example.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "The Periodic Table",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the modern (nuclear) model of the atom. Include the three subatomic particles, their relative masses and charges, and how they are arranged. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "An atom has a central nucleus that contains protons and neutrons. Protons and neutrons each have a relative mass of 1. A proton has a relative charge of +1 and a neutron has no charge (0). Electrons move around the nucleus in shells (energy levels). An electron has a very small relative mass (about 1/1836, taken as negligible) and a relative charge of −1. In a neutral atom the number of protons equals the number of electrons, so the charges cancel and the atom has no overall charge. The nucleus is tiny compared with the overall size of the atom, which has a radius of about 0.1 nm.",
+      "marking_points": [
+        {"text": "Central nucleus contains protons and neutrons, each with relative mass 1", "marks": 2},
+        {"text": "Proton relative charge +1 and neutron relative charge 0 (neutral)", "marks": 1},
+        {"text": "Electrons are arranged in shells around the nucleus, relative charge −1 and negligible mass", "marks": 2},
+        {"text": "Number of protons equals number of electrons so the atom is neutral, and the nucleus is very small compared with the atom", "marks": 1}
+      ],
+      "explanation": "Credit particle location, relative masses, relative charges, arrangement in shells, and overall neutrality.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Atomic Structure",
+      "variation_number": 1
+    }
+  ]
+}

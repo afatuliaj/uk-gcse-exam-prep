@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Chemical Analysis",
+  "questions": [
+    {
+      "question_text": "Which gas relights a glowing splint?",
+      "question_type": "mcq",
+      "options": ["A) Hydrogen", "B) Oxygen", "C) Carbon dioxide", "D) Chlorine"],
+      "correct_answer": "B) Oxygen",
+      "explanation": "Oxygen relights a glowing splint. Hydrogen gives a squeaky pop with a lit splint, carbon dioxide turns limewater milky, and chlorine bleaches damp litmus paper.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Tests for gases",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a chromatography experiment, a coloured spot moves 3.2 cm and the solvent front moves 8.0 cm. Calculate the Rf value of the spot.",
+      "question_type": "calculation",
+      "correct_answer": "0.4",
+      "numeric_answer": 0.4,
+      "tolerance": 0.01,
+      "explanation": "Rf = distance moved by the spot ÷ distance moved by the solvent = 3.2 ÷ 8.0 = 0.4. An Rf value is a ratio, so it has no unit.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Chromatography",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A solution contains 12 g of sodium chloride dissolved in 500 cm³ of water. Calculate the concentration of the solution in g/dm³.",
+      "question_type": "calculation",
+      "correct_answer": "24 g/dm³",
+      "numeric_answer": 24,
+      "tolerance": 0,
+      "unit": "g/dm³",
+      "explanation": "Convert the volume to dm³: 500 cm³ ÷ 1000 = 0.5 dm³. Concentration = mass ÷ volume = 12 ÷ 0.5 = 24 g/dm³.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Concentration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student carries out flame tests on four compounds. State the flame colour produced by each of the following metal ions: lithium, sodium, potassium and calcium.",
+      "question_type": "structured",
+      "correct_answer": "Lithium: crimson (red); sodium: yellow; potassium: lilac; calcium: orange-red.",
+      "model_answer": "Lithium ions give a crimson (red) flame. Sodium ions give a yellow flame. Potassium ions give a lilac (purple) flame. Calcium ions give an orange-red flame.",
+      "marking_points": [
+        {"text": "Lithium gives a crimson / red flame", "marks": 1, "accepted_variants": ["crimson", "red"], "feedback": "Lithium ions burn crimson."},
+        {"text": "Sodium gives a yellow flame", "marks": 1, "accepted_variants": ["yellow"], "feedback": "Sodium ions burn yellow."},
+        {"text": "Potassium gives a lilac / purple flame", "marks": 1, "accepted_variants": ["lilac", "purple"], "feedback": "Potassium ions burn lilac."},
+        {"text": "Calcium gives an orange-red flame", "marks": 1, "accepted_variants": ["orange-red", "orange red", "brick red"], "feedback": "Calcium ions burn orange-red."}
+      ],
+      "explanation": "Each metal ion produces a characteristic flame colour in a flame test.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Flame tests",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the chemical test for carbonate ions and the chemical test for sulfate ions, giving the expected result of each.",
+      "question_type": "structured",
+      "correct_answer": "Carbonate: add dilute acid, it fizzes and the gas turns limewater milky. Sulfate: add dilute hydrochloric acid then barium chloride, and a white precipitate forms.",
+      "model_answer": "To test for carbonate ions, add dilute acid to the substance. It fizzes and produces carbon dioxide gas, which turns limewater milky (cloudy). To test for sulfate ions, add dilute hydrochloric acid and then barium chloride solution. A white precipitate of barium sulfate forms if sulfate ions are present.",
+      "marking_points": [
+        {"text": "Carbonate: add dilute acid and it fizzes / produces gas", "marks": 1, "accepted_variants": ["add acid", "fizzes", "effervescence"], "feedback": "Carbonates react with acid to give a gas."},
+        {"text": "The gas turns limewater milky (carbon dioxide)", "marks": 1, "accepted_variants": ["limewater milky", "limewater cloudy", "carbon dioxide"], "feedback": "Limewater confirms carbon dioxide."},
+        {"text": "Sulfate: add dilute hydrochloric acid then barium chloride solution", "marks": 1, "accepted_variants": ["barium chloride", "hydrochloric acid then barium chloride"], "feedback": "Barium chloride is the reagent for sulfate ions."},
+        {"text": "A white precipitate (barium sulfate) forms", "marks": 1, "accepted_variants": ["white precipitate", "white ppt", "barium sulfate"], "feedback": "A white precipitate confirms sulfate ions."}
+      ],
+      "explanation": "Carbonates fizz with acid to give CO₂ (limewater milky); sulfates give a white precipitate with acidified barium chloride.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Tests for ions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the difference between a pure substance and a formulation, and describe how paper chromatography can be used to analyse the dyes in a food colouring, including how Rf values are used. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A pure substance contains only one element or compound and melts at one sharp temperature. A formulation is a mixture made in carefully measured quantities for a purpose, such as a paint or a fuel. To analyse a food colouring, put a small spot of it on a pencil baseline near the bottom of the chromatography paper. Place the paper in a solvent so the solvent level is below the spot. As the solvent moves up the paper, it carries the dyes different distances depending on how soluble they are and how strongly they are attracted to the paper. If the colouring separates into several spots, it is a mixture of dyes, and the number of spots gives the number of dyes. The Rf value of each spot is calculated as the distance moved by the spot divided by the distance moved by the solvent, and this can be compared with known values to identify the dyes.",
+      "marking_points": [
+        {"text": "A pure substance is a single element or compound with a sharp melting point", "marks": 1},
+        {"text": "A formulation is a mixture made in measured quantities for a purpose", "marks": 1},
+        {"text": "Spot the colouring on a pencil baseline and place in solvent below the spot", "marks": 1},
+        {"text": "The solvent carries the dyes different distances; separate spots show a mixture", "marks": 2},
+        {"text": "Rf = distance moved by spot ÷ distance moved by solvent, compared with known values to identify", "marks": 1}
+      ],
+      "explanation": "Credit the pure/formulation definitions and a correct chromatography method including the Rf calculation and its use.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Pure substances and formulations",
+      "variation_number": 1
+    }
+  ]
+}

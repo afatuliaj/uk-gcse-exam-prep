@@ -1,0 +1,196 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Chemical Equilibria and Le Chatelier's Principle",
+  "questions": [
+    {
+      "question_text": "For the exothermic reaction N2(g) + 3H2(g) ⇌ 2NH3(g), what is the effect of increasing the temperature on the equilibrium yield of ammonia?",
+      "question_type": "mcq",
+      "options": [
+        "A) The yield of ammonia increases",
+        "B) The yield of ammonia decreases",
+        "C) The yield of ammonia stays the same",
+        "D) The reaction stops"
+      ],
+      "correct_answer": "B) The yield of ammonia decreases",
+      "explanation": "The forward reaction is exothermic. Increasing the temperature shifts the equilibrium in the endothermic (reverse) direction to oppose the change, so less ammonia is formed and the yield decreases.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Le Chatelier's principle",
+      "variation_number": 1,
+      "diagram_kind": "reaction_profile",
+      "diagram_spec": {
+        "type": "reaction_profile",
+        "params": {
+          "type": "exothermic",
+          "reactants": "N₂ + 3H₂",
+          "products": "2NH₃"
+        }
+      }
+    },
+    {
+      "question_text": "An equilibrium mixture of gases contains 2.0 mol of N2, 6.0 mol of H2 and 4.0 mol of NH3. Calculate the mole fraction of ammonia.",
+      "question_type": "calculation",
+      "correct_answer": "0.333",
+      "numeric_answer": 0.333,
+      "tolerance": 0.005,
+      "explanation": "Mole fraction = moles of that gas / total moles. Total moles = 2.0 + 6.0 + 4.0 = 12.0. Mole fraction of NH3 = 4.0 / 12.0 = 0.333. A mole fraction is a ratio, so it has no unit.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Mole fractions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In the same equilibrium mixture (2.0 mol N2, 6.0 mol H2, 4.0 mol NH3), the total pressure is 300 kPa. Calculate the partial pressure of ammonia in kPa.",
+      "question_type": "calculation",
+      "correct_answer": "100 kPa",
+      "numeric_answer": 100,
+      "tolerance": 1,
+      "unit": "kPa",
+      "explanation": "Partial pressure = mole fraction x total pressure. The mole fraction of NH3 is 4.0 / 12.0 = 0.333. Partial pressure = 0.333 x 300 = 100 kPa.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Partial pressures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In the Contact process, sulfur dioxide reacts with oxygen: 2SO2(g) + O2(g) ⇌ 2SO3(g), with an enthalpy change of -197 kJ/mol. Explain the effect on the equilibrium yield of SO3 of (a) increasing the pressure and (b) increasing the temperature.",
+      "question_type": "structured",
+      "correct_answer": "Higher pressure increases the yield; higher temperature decreases the yield.",
+      "model_answer": "(a) There are three moles of gas on the left and two moles on the right. Increasing the pressure shifts the equilibrium towards the side with fewer gas moles, which is the SO3 side, so the yield of SO3 increases. (b) The forward reaction is exothermic. Increasing the temperature shifts the equilibrium in the endothermic (reverse) direction, so the yield of SO3 decreases.",
+      "marking_points": [
+        {
+          "text": "Increasing pressure shifts equilibrium to the side with fewer gas moles (SO3 side)",
+          "marks": 1,
+          "accepted_variants": [
+            "fewer moles of gas",
+            "fewer gas molecules",
+            "towards SO3",
+            "right side"
+          ],
+          "feedback": "Higher pressure favours the side with fewer gas moles."
+        },
+        {
+          "text": "So the yield of SO3 increases",
+          "marks": 1,
+          "accepted_variants": [
+            "yield increases",
+            "more SO3"
+          ],
+          "feedback": "State that the yield of SO3 rises."
+        },
+        {
+          "text": "Increasing temperature shifts equilibrium in the endothermic (reverse) direction, so yield of SO3 decreases",
+          "marks": 2,
+          "accepted_variants": [
+            "endothermic direction",
+            "reverse reaction",
+            "yield decreases",
+            "less SO3"
+          ],
+          "feedback": "Higher temperature favours the endothermic reverse reaction, lowering yield."
+        }
+      ],
+      "explanation": "Le Chatelier's principle predicts that raising pressure favours fewer gas moles (more SO3), while raising temperature favours the endothermic direction (less SO3).",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Le Chatelier's principle",
+      "variation_number": 2,
+      "diagram_kind": "reaction_profile",
+      "diagram_spec": {
+        "type": "reaction_profile",
+        "params": {
+          "type": "exothermic",
+          "reactants": "2SO₂ + O₂",
+          "products": "2SO₃",
+          "enthalpy_change": "-197 kJ/mol"
+        }
+      }
+    },
+    {
+      "question_text": "In the Haber process, a temperature of about 450 °C and a pressure of about 200 atmospheres are used with an iron catalyst. Explain why these conditions are described as a compromise, and state the effect of the catalyst on the position of equilibrium.",
+      "question_type": "structured",
+      "correct_answer": "Lower temperature gives higher yield but slower rate, and high pressure is costly; the catalyst speeds up the rate but does not change the position of equilibrium.",
+      "model_answer": "A low temperature would give a higher equilibrium yield of ammonia because the forward reaction is exothermic, but at a low temperature the rate is too slow. A higher temperature increases the rate but lowers the yield, so 450 °C is a compromise between a reasonable yield and a reasonable rate. A high pressure increases both the yield and the rate, but very high pressures are expensive and hazardous, so 200 atmospheres is a compromise. The iron catalyst increases the rate of reaction but has no effect on the position of equilibrium or the final yield.",
+      "marking_points": [
+        {
+          "text": "Temperature is a compromise: low temperature gives higher yield but slower rate",
+          "marks": 1,
+          "accepted_variants": [
+            "compromise temperature",
+            "yield versus rate",
+            "low temperature slow"
+          ],
+          "feedback": "Explain the yield against rate compromise for temperature."
+        },
+        {
+          "text": "Pressure is a compromise: high pressure gives higher yield but is expensive or hazardous",
+          "marks": 1,
+          "accepted_variants": [
+            "compromise pressure",
+            "expensive",
+            "hazardous",
+            "cost"
+          ],
+          "feedback": "Explain the cost against yield compromise for pressure."
+        },
+        {
+          "text": "Catalyst increases rate but does not change the position of equilibrium or yield",
+          "marks": 1,
+          "accepted_variants": [
+            "no effect on equilibrium",
+            "no effect on yield",
+            "increases rate only"
+          ],
+          "feedback": "State the catalyst speeds up the rate without changing yield."
+        }
+      ],
+      "explanation": "Compromise conditions balance yield, rate and cost. The catalyst affects only the rate, not the equilibrium position.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Industrial processes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by a dynamic equilibrium, and use Le Chatelier's principle to explain how changes in concentration, pressure and temperature affect the position of the equilibrium N2(g) + 3H2(g) ⇌ 2NH3(g), which has an enthalpy change of -92 kJ/mol.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A dynamic equilibrium is reached in a closed system when the rate of the forward reaction equals the rate of the reverse reaction, so the concentrations of reactants and products stay constant even though both reactions continue. Le Chatelier's principle states that if a change is made, the position of equilibrium shifts to oppose that change. Increasing the concentration of nitrogen or hydrogen shifts the equilibrium to the right, increasing the yield of ammonia. Increasing the pressure shifts the equilibrium towards the side with fewer gas moles, which is the ammonia side (four moles of gas become two), increasing the yield. Because the forward reaction is exothermic, increasing the temperature shifts the equilibrium in the endothermic reverse direction, decreasing the yield of ammonia, while decreasing the temperature increases the yield but lowers the rate.",
+      "marking_points": [
+        {
+          "text": "Dynamic equilibrium: forward and reverse rates equal, concentrations constant in a closed system",
+          "marks": 2
+        },
+        {
+          "text": "Increasing concentration of reactants shifts equilibrium right, increasing yield",
+          "marks": 1
+        },
+        {
+          "text": "Increasing pressure shifts equilibrium to fewer gas moles (ammonia side), increasing yield",
+          "marks": 2
+        },
+        {
+          "text": "Increasing temperature shifts equilibrium in the endothermic reverse direction, decreasing yield",
+          "marks": 1
+        }
+      ],
+      "explanation": "A full answer defines dynamic equilibrium and applies Le Chatelier's principle correctly to concentration, pressure and temperature for the ammonia equilibrium.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Dynamic equilibrium",
+      "variation_number": 1,
+      "diagram_kind": "reaction_profile",
+      "diagram_spec": {
+        "type": "reaction_profile",
+        "params": {
+          "type": "exothermic",
+          "reactants": "N₂ + 3H₂",
+          "products": "2NH₃",
+          "enthalpy_change": "-92 kJ/mol"
+        }
+      }
+    }
+  ]
+}

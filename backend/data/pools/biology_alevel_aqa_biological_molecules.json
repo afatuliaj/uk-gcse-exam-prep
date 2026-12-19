@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Biological Molecules",
+  "questions": [
+    {
+      "question_text": "Maltose is a disaccharide formed when two alpha glucose molecules join together in a condensation reaction. Which type of bond joins the two monomers together?",
+      "question_type": "mcq",
+      "options": ["A) Ester bond", "B) Peptide bond", "C) Glycosidic bond", "D) Hydrogen bond"],
+      "correct_answer": "C) Glycosidic bond",
+      "explanation": "A condensation reaction between two monosaccharides removes a molecule of water and forms a glycosidic bond. In maltose this is a 1,4 glycosidic bond. Ester bonds join glycerol to fatty acids and peptide bonds join amino acids.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Carbohydrates",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the reagent used in the biochemical test for proteins.",
+      "question_type": "short_answer",
+      "correct_answer": "Biuret reagent",
+      "accepted_answers": ["biuret", "biuret reagent", "biuret solution", "biuret test"],
+      "explanation": "The Biuret test detects peptide bonds. A positive result is a colour change from blue to purple (lilac). No heating is required.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Biochemical tests",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the two monosaccharides that join together by a condensation reaction to form a molecule of sucrose.",
+      "question_type": "short_answer",
+      "correct_answer": "Glucose and fructose",
+      "accepted_answers": ["glucose and fructose", "fructose and glucose", "glucose, fructose", "alpha glucose and fructose"],
+      "explanation": "Sucrose is a disaccharide formed from one glucose molecule and one fructose molecule joined by a glycosidic bond. Sucrose is a non-reducing sugar.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Carbohydrates",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A triglyceride is formed from glycerol and three fatty acids. Describe how a triglyceride is formed and explain one way in which its structure suits it for use as an energy store.",
+      "question_type": "structured",
+      "correct_answer": "Ester bonds form by condensation between glycerol and three fatty acids; long hydrocarbon tails store a large amount of energy.",
+      "model_answer": "Each fatty acid joins to the glycerol by an ester bond, formed in a condensation reaction that releases a water molecule (three water molecules in total). The long hydrocarbon tails of the fatty acids contain many carbon to hydrogen bonds, so oxidising a triglyceride releases a large amount of energy per gram, making it a good long-term energy store.",
+      "marking_points": [
+        { "text": "Ester bond(s) form between glycerol and fatty acids", "marks": 1, "accepted_variants": ["ester bond", "ester"], "feedback": "The bond joining glycerol to each fatty acid is an ester bond." },
+        { "text": "Formed by condensation reaction(s), releasing water", "marks": 1, "accepted_variants": ["condensation", "water removed", "water released"], "feedback": "Three condensation reactions release three water molecules." },
+        { "text": "Long hydrocarbon tails contain many C to H bonds, releasing much energy when oxidised", "marks": 1, "accepted_variants": ["hydrocarbon", "C-H bonds", "energy per gram", "energy dense"], "feedback": "The many carbon to hydrogen bonds make triglycerides energy rich." }
+      ],
+      "explanation": "One mark for the ester bond, one for condensation and loss of water, one for linking the hydrocarbon tails to energy storage.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Lipids",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how a competitive inhibitor reduces the rate of an enzyme-controlled reaction, and describe the effect of increasing the substrate concentration on this inhibition.",
+      "question_type": "structured",
+      "correct_answer": "A competitive inhibitor has a shape similar to the substrate, binds to the active site and blocks substrate binding; increasing substrate concentration reduces the inhibition.",
+      "model_answer": "A competitive inhibitor has a molecular shape that is complementary to the enzyme's active site because it is similar to the substrate. It binds to the active site, forming an enzyme-inhibitor complex, so substrate molecules cannot bind and fewer enzyme-substrate complexes form, lowering the rate. Increasing the substrate concentration means substrate outcompetes the inhibitor for the active sites, so the effect of the inhibitor is reduced and the rate increases.",
+      "marking_points": [
+        { "text": "Inhibitor has a similar shape to the substrate, complementary to the active site", "marks": 1, "accepted_variants": ["similar shape to substrate", "complementary to active site", "similar to substrate"], "feedback": "It mimics the substrate shape." },
+        { "text": "Binds to the active site, forming an enzyme-inhibitor complex", "marks": 1, "accepted_variants": ["binds active site", "enzyme-inhibitor complex", "occupies active site"], "feedback": "It occupies the active site." },
+        { "text": "Prevents substrate binding, so fewer enzyme-substrate complexes form", "marks": 1, "accepted_variants": ["blocks substrate", "fewer enzyme-substrate complexes", "substrate cannot bind"], "feedback": "Substrate is blocked from the active site." },
+        { "text": "Increasing substrate concentration reduces the inhibition and outcompetes the inhibitor", "marks": 1, "accepted_variants": ["more substrate reduces effect", "outcompetes inhibitor", "rate increases with substrate"], "feedback": "Excess substrate overcomes competitive inhibition." }
+      ],
+      "explanation": "Four marks: similar shape, binding at the active site, blocking substrate, and the effect of raising substrate concentration.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Enzymes",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Proteins carry out many functions in living organisms. Describe the four levels of protein structure and explain how the structure of proteins is related to their functions.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The primary structure is the sequence of amino acids in the polypeptide, joined by peptide bonds formed in condensation reactions. The secondary structure is the folding of the chain into alpha helices or beta pleated sheets, held in place by hydrogen bonds. The tertiary structure is the overall three-dimensional shape, held by hydrogen bonds, ionic bonds and disulfide bridges between R groups. The quaternary structure describes proteins made of more than one polypeptide chain, sometimes with a prosthetic group. Structure relates to function: enzymes have a specific tertiary shape giving an active site complementary to their substrate; haemoglobin has a quaternary structure with four haem groups that bind oxygen; collagen is a strong fibrous protein used for support.",
+      "marking_points": [
+        { "text": "Primary structure is the sequence of amino acids joined by peptide bonds", "marks": 2 },
+        { "text": "Secondary structure is alpha helices and beta pleated sheets held by hydrogen bonds", "marks": 1 },
+        { "text": "Tertiary structure is the 3D shape held by hydrogen bonds, ionic bonds and disulfide bridges", "marks": 2 },
+        { "text": "Quaternary structure described and a clear structure to function link given (e.g. enzyme active site, haemoglobin, collagen)", "marks": 2 }
+      ],
+      "explanation": "Credit accurate description of each structural level and at least one clear link between structure and function.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Proteins",
+      "variation_number": 6
+    }
+  ]
+}

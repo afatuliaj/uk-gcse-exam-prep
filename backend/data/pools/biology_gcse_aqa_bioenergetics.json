@@ -1,0 +1,87 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Bioenergetics",
+  "questions": [
+    {
+      "question_text": "What are the two products of photosynthesis?",
+      "question_type": "mcq",
+      "options": ["A) Carbon dioxide and water", "B) Glucose and oxygen", "C) Glucose and carbon dioxide", "D) Oxygen and water"],
+      "correct_answer": "B) Glucose and oxygen",
+      "explanation": "Photosynthesis uses light energy: carbon dioxide + water produces glucose + oxygen. Carbon dioxide and water are the raw materials, not the products.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Photosynthesis",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In an experiment, a pondweed released 60 cm³ of oxygen in 5 minutes. Calculate the rate of oxygen production in cm³ per minute.",
+      "question_type": "calculation",
+      "correct_answer": "12 cm³/min",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "unit": "cm³/min",
+      "explanation": "rate = volume ÷ time = 60 cm³ ÷ 5 min = 12 cm³/min.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Rate of photosynthesis",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the process by which cells release energy from glucose using oxygen.",
+      "question_type": "short_answer",
+      "correct_answer": "aerobic respiration",
+      "accepted_answers": ["aerobic respiration", "respiration"],
+      "explanation": "Aerobic respiration transfers energy from glucose using oxygen: glucose + oxygen produces carbon dioxide + water. It happens in the mitochondria.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Aerobic respiration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the substance produced when human muscle cells respire anaerobically during vigorous exercise.",
+      "question_type": "short_answer",
+      "correct_answer": "lactic acid",
+      "accepted_answers": ["lactic acid", "lactate"],
+      "explanation": "Anaerobic respiration in muscles transfers energy from glucose without oxygen and produces lactic acid. This releases much less energy per glucose molecule than aerobic respiration.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Anaerobic respiration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A plant makes glucose during photosynthesis. State three ways the plant uses this glucose.",
+      "question_type": "structured",
+      "correct_answer": "used in respiration, stored as starch, used to make cellulose, amino acids or oils",
+      "model_answer": "The glucose can be used in respiration to release energy. It can be converted into starch and stored. It can also be used to make cellulose for cell walls, to make amino acids (by combining with nitrate ions) for proteins, or stored as lipids (oils and fats) in seeds.",
+      "marking_points": [
+        {"text": "Used in respiration to release energy", "marks": 1, "accepted_variants": ["respiration", "release energy"], "feedback": "Glucose is the fuel for respiration."},
+        {"text": "Converted to starch for storage", "marks": 1, "accepted_variants": ["stored as starch", "starch"], "feedback": "Starch is the plant storage carbohydrate."},
+        {"text": "Used to make cellulose, amino acids (with nitrate) or stored as oils and fats", "marks": 1, "accepted_variants": ["cellulose", "amino acids", "proteins", "oils", "fats", "lipids"], "feedback": "Any one further use is credited."}
+      ],
+      "explanation": "Credit any three correct uses of glucose in the plant.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Uses of glucose",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how light intensity, carbon dioxide concentration and temperature can each limit the rate of photosynthesis.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A limiting factor is the factor that is in shortest supply and so limits the rate of photosynthesis at a given time. As light intensity increases, the rate of photosynthesis increases, until light is no longer the limiting factor and the graph levels off. In the same way, increasing carbon dioxide concentration increases the rate until another factor becomes limiting. Temperature affects the enzymes controlling photosynthesis: as temperature rises the rate increases up to an optimum, but if the temperature becomes too high the enzymes denature and the rate falls. In practice only one factor limits the rate at any one time, and light intensity also follows the inverse square law. A good answer explains each factor and how it changes the rate.",
+      "marking_points": [
+        {"text": "A limiting factor is the factor in shortest supply that limits the rate", "marks": 2},
+        {"text": "Increasing light intensity or carbon dioxide concentration increases the rate until another factor becomes limiting", "marks": 2},
+        {"text": "Temperature increases the rate up to an optimum, then enzymes denature and the rate falls", "marks": 2}
+      ],
+      "explanation": "Credit the meaning of a limiting factor, the effect of light and carbon dioxide, and the effect of temperature including enzyme denaturation.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Limiting factors",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Magnetism",
+  "questions": [
+    {
+      "question_text": "Which of the following is a magnetic material?",
+      "question_type": "mcq",
+      "options": ["A) Copper", "B) Aluminium", "C) Iron", "D) Brass"],
+      "correct_answer": "C) Iron",
+      "explanation": "Iron is a magnetic material and is attracted to a magnet. Copper, aluminium and brass are not magnetic materials, so they are not attracted to a magnet.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Magnetic materials",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wire of length 0.2 m carries a current of 3 A at right angles to a magnetic field of flux density 0.5 T. Calculate the force on the wire.",
+      "question_type": "calculation",
+      "correct_answer": "0.3 N",
+      "numeric_answer": 0.3,
+      "tolerance": 0.01,
+      "unit": "N",
+      "explanation": "force = magnetic flux density × current × length = 0.5 × 3 × 0.2 = 0.3 N.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Motor effect",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A transformer has 200 turns on the primary coil and 50 turns on the secondary coil. The primary potential difference is 240 V. Calculate the secondary potential difference.",
+      "question_type": "calculation",
+      "correct_answer": "60 V",
+      "numeric_answer": 60,
+      "tolerance": 0,
+      "unit": "V",
+      "explanation": "primary p.d. ÷ secondary p.d. = primary turns ÷ secondary turns. So secondary p.d. = primary p.d. × secondary turns ÷ primary turns = 240 × 50 ÷ 200 = 60 V.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Transformers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A force of 0.6 N acts on a wire of length 0.4 m placed at right angles to a magnetic field of flux density 0.5 T. Calculate the current in the wire.",
+      "question_type": "calculation",
+      "correct_answer": "3 A",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "unit": "A",
+      "explanation": "force = magnetic flux density × current × length, so current = force ÷ (magnetic flux density × length) = 0.6 ÷ (0.5 × 0.4) = 0.6 ÷ 0.2 = 3 A.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Motor effect",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Electromagnets are used in many devices. (a) Explain the difference between a permanent magnet and an induced magnet. (b) State two ways in which the strength of an electromagnet can be increased.",
+      "question_type": "structured",
+      "correct_answer": "(a) A permanent magnet produces its own magnetic field all the time, while an induced magnet is only magnetic when it is placed in a magnetic field and loses most of its magnetism when removed. (b) Increase the current, increase the number of turns on the coil, or add an iron core.",
+      "model_answer": "A permanent magnet produces its own magnetic field all the time and cannot be switched off. An induced magnet only becomes magnetic when it is placed in a magnetic field, and it loses most or all of its magnetism when it is removed from the field. The strength of an electromagnet can be increased by increasing the current through the coil and by increasing the number of turns on the coil, or by adding an iron core.",
+      "marking_points": [
+        {"text": "A permanent magnet produces its own magnetic field all the time", "marks": 1, "accepted_variants": ["always magnetic", "own field", "cannot be switched off", "permanent field"], "feedback": "Permanent magnets are always magnetic."},
+        {"text": "An induced magnet is only magnetic while in a magnetic field and is temporary", "marks": 1, "accepted_variants": ["temporary", "only in a field", "loses magnetism", "not permanent"], "feedback": "Induced magnetism is temporary."},
+        {"text": "Increase the current through the coil", "marks": 1, "accepted_variants": ["more current", "bigger current", "increase current"], "feedback": "A larger current gives a stronger electromagnet."},
+        {"text": "Increase the number of turns on the coil or add an iron core", "marks": 1, "accepted_variants": ["more turns", "more coils", "iron core", "add a core"], "feedback": "More turns or an iron core strengthen the field."}
+      ],
+      "explanation": "Two marks for contrasting permanent and induced magnets, and two marks for two valid ways to strengthen an electromagnet.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Electromagnets",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how a simple direct current electric motor works. In your answer refer to the motor effect, the direction of the forces on the coil, and how the coil is made to keep turning in the same direction.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A current is passed through a coil of wire that sits between the poles of a magnet. Because a current-carrying wire in a magnetic field experiences a force, this is called the motor effect, each side of the coil feels a force. The current flows in opposite directions on the two opposite sides of the coil, so the forces on those two sides act in opposite directions. This pair of forces produces a turning effect that makes the coil rotate. A split-ring commutator reverses the direction of the current through the coil every half turn. This keeps the force on each side acting the correct way, so the coil continues to rotate in the same direction.",
+      "marking_points": [
+        {"text": "A current-carrying wire in a magnetic field experiences a force (the motor effect)", "marks": 2},
+        {"text": "The forces on the two opposite sides of the coil act in opposite directions, producing a turning effect that rotates the coil", "marks": 2},
+        {"text": "The split-ring commutator reverses the current every half turn so the coil keeps turning in the same direction", "marks": 2}
+      ],
+      "explanation": "Credit the motor effect, opposite forces creating rotation, and the role of the split-ring commutator.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Electric motors",
+      "variation_number": 1
+    }
+  ]
+}

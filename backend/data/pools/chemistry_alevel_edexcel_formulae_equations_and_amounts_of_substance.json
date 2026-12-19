@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Formulae, Equations and Amounts of Substance",
+  "questions": [
+    {
+      "question_text": "How many chloride ions are present in 0.50 mol of magnesium chloride, MgCl2? (Avogadro constant = 6.02 x 10²³ mol⁻¹)",
+      "question_type": "mcq",
+      "options": [
+        "A) 3.01 x 10²³",
+        "B) 6.02 x 10²³",
+        "C) 1.20 x 10²⁴",
+        "D) 3.01 x 10²⁴"
+      ],
+      "correct_answer": "B) 6.02 x 10²³",
+      "explanation": "Each formula unit of MgCl2 contains 2 chloride ions, so 0.50 mol of MgCl2 contains 0.50 x 2 = 1.0 mol of chloride ions. Number of ions = amount x Avogadro constant = 1.0 x 6.02 x 10²³ = 6.02 x 10²³.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "The Avogadro constant",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a titration, 25.0 cm³ of a sodium hydroxide solution required 22.5 cm³ of 0.100 mol/dm³ hydrochloric acid for complete neutralisation. Calculate the concentration of the sodium hydroxide solution. NaOH + HCl gives NaCl + H2O.",
+      "question_type": "calculation",
+      "correct_answer": "0.0900 mol/dm³",
+      "numeric_answer": 0.09,
+      "tolerance": 0.001,
+      "unit": "mol/dm³",
+      "explanation": "Amount of HCl = concentration x volume = 0.100 x (22.5 / 1000) = 2.25 x 10⁻³ mol. The ratio NaOH to HCl is 1 to 1, so amount of NaOH = 2.25 x 10⁻³ mol. Concentration of NaOH = amount / volume = 2.25 x 10⁻³ / (25.0 / 1000) = 2.25 x 10⁻³ / 0.0250 = 0.0900 mol/dm³.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Titration calculations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Magnesium burns completely in oxygen: 2Mg + O2 gives 2MgO. Calculate the mass of magnesium oxide formed when 6.0 g of magnesium is burned. (Ar: Mg = 24.0, O = 16.0)",
+      "question_type": "calculation",
+      "correct_answer": "10.0 g",
+      "numeric_answer": 10.0,
+      "tolerance": 0.1,
+      "unit": "g",
+      "explanation": "Amount of Mg = mass / Ar = 6.0 / 24.0 = 0.25 mol. The ratio Mg to MgO is 2 to 2, that is 1 to 1, so amount of MgO = 0.25 mol. Mr of MgO = 24.0 + 16.0 = 40.0, so mass of MgO = amount x Mr = 0.25 x 40.0 = 10.0 g.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Reacting masses",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A hydrocarbon contains 85.7% carbon and 14.3% hydrogen by mass and has a relative molecular mass of 56.0. Determine its empirical formula and its molecular formula. (Ar: C = 12.0, H = 1.0)",
+      "question_type": "structured",
+      "correct_answer": "Empirical formula CH2, molecular formula C4H8.",
+      "model_answer": "Divide each percentage by the relevant Ar: C = 85.7 / 12.0 = 7.14 and H = 14.3 / 1.0 = 14.3. Divide by the smaller value (7.14): C = 1 and H = 2.00, so the empirical formula is CH2. The empirical formula mass is 12.0 + (2 x 1.0) = 14.0. The number of empirical units in the molecule = 56.0 / 14.0 = 4, so the molecular formula is C4H8.",
+      "marking_points": [
+        { "text": "Divide percentages by Ar to get C = 7.14 and H = 14.3, giving a ratio of 1 to 2", "marks": 1, "accepted_variants": ["7.14", "14.3", "ratio 1:2", "1 to 2"], "feedback": "Convert mass percentages to moles and simplify the ratio." },
+        { "text": "Empirical formula CH2", "marks": 1, "accepted_variants": ["CH2", "ch2"], "feedback": "The simplest ratio gives CH2." },
+        { "text": "Molecular formula C4H8 (56.0 / 14.0 = 4)", "marks": 1, "accepted_variants": ["C4H8", "c4h8", "4 units"], "feedback": "Divide Mr by the empirical mass to scale up to C4H8." }
+      ],
+      "explanation": "The empirical formula is the simplest ratio (CH2, mass 14.0). Dividing the relative molecular mass 56.0 by 14.0 gives 4, so the molecular formula is C4H8.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Empirical and molecular formulae",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Hydrated sodium carbonate has the formula Na2CO3·xH2O. A 2.86 g sample was heated to constant mass and formed 1.06 g of anhydrous sodium carbonate, Na2CO3. Calculate the value of x. (Mr: Na2CO3 = 106.0, H2O = 18.0)",
+      "question_type": "structured",
+      "correct_answer": "x = 10",
+      "model_answer": "Mass of water lost = 2.86 minus 1.06 = 1.80 g. Amount of Na2CO3 = 1.06 / 106.0 = 0.0100 mol. Amount of H2O = 1.80 / 18.0 = 0.100 mol. The ratio of water to Na2CO3 = 0.100 / 0.0100 = 10, so x = 10 and the formula is Na2CO3·10H2O.",
+      "marking_points": [
+        { "text": "Mass of water lost = 2.86 minus 1.06 = 1.80 g", "marks": 1, "accepted_variants": ["1.80", "1.8 g", "mass of water 1.80"], "feedback": "Water lost is the fall in mass on heating." },
+        { "text": "Amount of Na2CO3 = 0.0100 mol and amount of H2O = 0.100 mol", "marks": 1, "accepted_variants": ["0.01 mol Na2CO3", "0.1 mol water", "0.0100 and 0.100"], "feedback": "Divide each mass by its Mr to get the amounts in mol." },
+        { "text": "Ratio gives x = 10", "marks": 1, "accepted_variants": ["x = 10", "x is 10", "10"], "feedback": "Divide the moles of water by the moles of Na2CO3 to find x." }
+      ],
+      "explanation": "The water driven off is the mass loss (1.80 g). Converting the anhydrous solid (0.0100 mol) and the water (0.100 mol) to moles and taking the ratio gives x = 10.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Water of crystallisation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the terms percentage yield and atom economy. Discuss why a reaction can have a high atom economy but a low percentage yield, and why chemists try to maximise both.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Percentage yield is the actual mass of product obtained divided by the theoretical (maximum) mass predicted by the equation, multiplied by 100. Atom economy is the relative formula mass of the desired product divided by the total relative formula mass of all products, multiplied by 100. A reaction can have a high atom economy but a low percentage yield because atom economy is fixed by the balanced equation, showing how many of the reactant atoms end up in the desired product, while the percentage yield is reduced by practical factors such as reversible reactions not going to completion, competing side reactions, and losses during handling and purification. Chemists try to maximise both because a high atom economy and a high yield mean less waste, more efficient use of raw materials, lower costs and a more sustainable, less polluting process.",
+      "marking_points": [
+        { "text": "Percentage yield = (actual yield / theoretical yield) x 100", "marks": 1 },
+        { "text": "Atom economy = (Mr of desired product / total Mr of all products) x 100", "marks": 1 },
+        { "text": "Atom economy is fixed by the equation, while yield is lowered by reversible reactions, side reactions and practical losses", "marks": 2 },
+        { "text": "Maximising both reduces waste and cost and improves sustainability", "marks": 2 }
+      ],
+      "explanation": "Full marks need correct definitions of both quantities, a clear reason why they differ (equation-based versus practical losses), and the economic and environmental benefits of maximising them.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Yield and atom economy",
+      "variation_number": 1
+    }
+  ]
+}

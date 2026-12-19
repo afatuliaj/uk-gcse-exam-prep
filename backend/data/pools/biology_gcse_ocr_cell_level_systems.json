@@ -1,0 +1,188 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Cell Level Systems",
+  "questions": [
+    {
+      "question_text": "Which organelle is the site of aerobic respiration in animal and plant cells?",
+      "question_type": "mcq",
+      "options": [
+        "A) Ribosome",
+        "B) Nucleus",
+        "C) Mitochondria",
+        "D) Chloroplast"
+      ],
+      "correct_answer": "C) Mitochondria",
+      "explanation": "Aerobic respiration takes place in the mitochondria, which release energy from glucose. The nucleus controls the cell, ribosomes make proteins, and chloroplasts carry out photosynthesis.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Cell structures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the region of an enzyme where the substrate binds during a reaction.",
+      "question_type": "short_answer",
+      "correct_answer": "Active site",
+      "accepted_answers": [
+        "active site",
+        "the active site"
+      ],
+      "explanation": "The substrate binds to the active site, which has a shape complementary to the substrate (lock and key model).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Enzymes",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A microscope image of a cell is 60 mm wide. The actual cell is 0.03 mm wide. Calculate the magnification of the image.",
+      "question_type": "short_answer",
+      "correct_answer": "×2000",
+      "accepted_answers": [
+        "2000",
+        "x2000",
+        "×2000",
+        "2000x",
+        "2000 times",
+        "times 2000"
+      ],
+      "explanation": "magnification = image size ÷ actual size = 60 ÷ 0.03 = 2000, so the magnification is ×2000. Both measurements must be in the same units before dividing.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Microscopy",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Respiration transfers energy in all living cells. (a) Name the two products of aerobic respiration. (b) Name the product of anaerobic respiration in human muscle cells.",
+      "question_type": "structured",
+      "correct_answer": "carbon dioxide and water; lactic acid",
+      "model_answer": "Aerobic respiration produces carbon dioxide and water. Anaerobic respiration in human muscle cells produces lactic acid.",
+      "marking_points": [
+        {
+          "text": "carbon dioxide",
+          "marks": 1,
+          "accepted_variants": [
+            "carbon dioxide",
+            "CO2"
+          ],
+          "feedback": "Aerobic respiration produces carbon dioxide as a waste product."
+        },
+        {
+          "text": "water",
+          "marks": 1,
+          "accepted_variants": [
+            "water",
+            "H2O"
+          ],
+          "feedback": "Water is the second product of aerobic respiration."
+        },
+        {
+          "text": "lactic acid",
+          "marks": 1,
+          "accepted_variants": [
+            "lactic acid",
+            "lactate"
+          ],
+          "feedback": "In muscle, anaerobic respiration produces lactic acid, not carbon dioxide and water."
+        }
+      ],
+      "explanation": "Aerobic: glucose + oxygen goes to carbon dioxide + water. Anaerobic in animals: glucose goes to lactic acid.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Respiration",
+      "variation_number": 4
+    },
+    {
+      "question_text": "A student measures the rate of an enzyme-controlled reaction at different temperatures. Explain why the rate increases from 10 °C to 40 °C but then falls sharply above about 45 °C.",
+      "question_type": "structured",
+      "correct_answer": "Higher temperature gives more successful collisions until the enzyme denatures above its optimum.",
+      "model_answer": "As temperature rises from 10 °C to 40 °C the enzyme and substrate molecules gain more kinetic energy and move faster, so there are more frequent successful collisions and the rate increases. Above the optimum temperature the enzyme denatures: the active site changes shape so the substrate no longer fits, and the rate falls sharply.",
+      "marking_points": [
+        {
+          "text": "molecules gain more kinetic energy and move faster",
+          "marks": 1,
+          "accepted_variants": [
+            "kinetic energy",
+            "move faster",
+            "more energy"
+          ],
+          "feedback": "Heat increases the kinetic energy of the particles."
+        },
+        {
+          "text": "more frequent successful collisions between enzyme and substrate",
+          "marks": 1,
+          "accepted_variants": [
+            "more collisions",
+            "collide more often",
+            "successful collisions"
+          ],
+          "feedback": "Faster particles collide more often with enough energy to react."
+        },
+        {
+          "text": "above the optimum the enzyme denatures",
+          "marks": 1,
+          "accepted_variants": [
+            "denature",
+            "denatured",
+            "denatures"
+          ],
+          "feedback": "High temperatures denature the enzyme."
+        },
+        {
+          "text": "the active site changes shape so the substrate no longer fits",
+          "marks": 1,
+          "accepted_variants": [
+            "active site changes shape",
+            "no longer fits",
+            "shape changes"
+          ],
+          "feedback": "A denatured active site can no longer bind the substrate."
+        }
+      ],
+      "explanation": "Rate rises with temperature due to more collisions, then falls when the enzyme denatures above its optimum.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Enzymes",
+      "variation_number": 5,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "peak",
+          "x_label": "Temperature (°C)",
+          "y_label": "Rate of reaction"
+        }
+      }
+    },
+    {
+      "question_text": "Photosynthesis is essential for life on Earth. Describe the process of photosynthesis and explain how light intensity, carbon dioxide concentration and temperature affect its rate.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Photosynthesis takes place in the chloroplasts of plant cells and uses light energy absorbed by chlorophyll. Carbon dioxide and water are converted into glucose and oxygen: carbon dioxide + water goes to glucose + oxygen. Increasing light intensity increases the rate until some other factor becomes limiting. Increasing carbon dioxide concentration also increases the rate until it too is limited by another factor. Increasing temperature speeds up the rate because the enzymes involved work faster, but if the temperature is too high the enzymes denature and the rate falls. Each of these is a limiting factor because the slowest one caps the overall rate.",
+      "marking_points": [
+        {
+          "text": "Correct word equation: carbon dioxide + water goes to glucose + oxygen",
+          "marks": 2
+        },
+        {
+          "text": "Occurs in chloroplasts and uses light energy absorbed by chlorophyll",
+          "marks": 1
+        },
+        {
+          "text": "Increasing light intensity increases rate until another factor is limiting",
+          "marks": 1
+        },
+        {
+          "text": "Increasing carbon dioxide increases rate, and temperature increases rate until enzymes denature",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit a correct equation, the role of chlorophyll and chloroplasts, and the effect of the three limiting factors.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Photosynthesis",
+      "variation_number": 6
+    }
+  ]
+}

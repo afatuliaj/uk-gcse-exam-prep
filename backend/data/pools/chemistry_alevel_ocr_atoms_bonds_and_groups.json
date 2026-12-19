@@ -1,0 +1,99 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Atoms, Bonds and Groups",
+  "questions": [
+    {
+      "question_text": "What is the shape and approximate bond angle of a molecule of ammonia, NH3?",
+      "question_type": "mcq",
+      "options": [
+        "A) Trigonal planar, 120°",
+        "B) Tetrahedral, 109.5°",
+        "C) Pyramidal, 107°",
+        "D) Non-linear (bent), 104.5°"
+      ],
+      "correct_answer": "C) Pyramidal, 107°",
+      "explanation": "Nitrogen in NH3 has three bonding pairs and one lone pair, so there are four electron regions. The lone pair repels more strongly than bonding pairs, giving a pyramidal shape with a bond angle of about 107°, slightly less than the 109.5° of a tetrahedron.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Shapes of molecules",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Chlorine has two isotopes: 75.0% of ³⁵Cl (mass 35) and 25.0% of ³⁷Cl (mass 37). Calculate the relative atomic mass of chlorine to one decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "35.5",
+      "numeric_answer": 35.5,
+      "tolerance": 0.1,
+      "explanation": "Relative atomic mass = sum of (isotopic mass x abundance) / total abundance = (35 x 75.0 + 37 x 25.0) / 100 = (2625 + 925) / 100 = 3550 / 100 = 35.5. Relative atomic mass is a ratio, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Isotopes and relative atomic mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the mass of magnesium oxide formed when 4.86 g of magnesium is burned completely in oxygen. The equation is 2Mg + O2 gives 2MgO. (Ar: Mg = 24.3, O = 16.0)",
+      "question_type": "calculation",
+      "correct_answer": "8.06 g",
+      "numeric_answer": 8.06,
+      "tolerance": 0.05,
+      "unit": "g",
+      "explanation": "Moles of Mg = mass / Ar = 4.86 / 24.3 = 0.200 mol. The ratio Mg : MgO is 1 : 1, so moles of MgO = 0.200 mol. Mr of MgO = 24.3 + 16.0 = 40.3. Mass of MgO = moles x Mr = 0.200 x 40.3 = 8.06 g.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Reacting masses",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe and explain the trend in reactivity of the Group 2 elements with water on going down the group from magnesium to barium.",
+      "question_type": "structured",
+      "correct_answer": "Reactivity increases down the group because the outer electrons are lost more easily.",
+      "model_answer": "Reactivity with water increases down Group 2, from magnesium reacting only slowly to barium reacting readily. Going down the group, the atomic radius increases and there are more inner shells, so shielding increases. This means the two outer electrons are less strongly attracted to the nucleus, so the first and second ionisation energies decrease and the outer electrons are lost more easily. Losing the outer electrons is the key step in these reactions, so the metals become more reactive down the group.",
+      "marking_points": [
+        { "text": "Reactivity increases down the group (Mg to Ba)", "marks": 1, "accepted_variants": ["increases down the group", "Ba more reactive than Mg"], "feedback": "State that reactivity increases going down." },
+        { "text": "Atomic radius and shielding increase, so the outer electrons are less strongly held", "marks": 1, "accepted_variants": ["more shielding", "bigger radius", "electrons further from nucleus"], "feedback": "Link to increasing radius and shielding." },
+        { "text": "Ionisation energies decrease, so the outer electrons are lost more easily", "marks": 1, "accepted_variants": ["ionisation energy decreases", "electrons lost more easily", "easier to lose electrons"], "feedback": "Lower ionisation energy means easier reaction." }
+      ],
+      "explanation": "Increasing radius and shielding lower the ionisation energies down the group, so the metals lose their outer electrons and react more readily.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Group 2 elements",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain, in terms of structure and bonding, why sodium chloride has a high melting point and conducts electricity when molten but not when solid, and why magnesium oxide has an even higher melting point than sodium chloride.",
+      "question_type": "structured",
+      "correct_answer": "Both are giant ionic lattices; ions move only when molten; MgO has more highly charged ions, so stronger attraction and a higher melting point.",
+      "model_answer": "Sodium chloride is a giant ionic lattice held together by strong electrostatic forces of attraction between the oppositely charged Na⁺ and Cl⁻ ions. A large amount of energy is needed to overcome these forces, so the melting point is high. When molten, the ions are free to move and can carry charge, so it conducts, but in the solid the ions are fixed in the lattice and cannot move, so it does not conduct. Magnesium oxide contains Mg²⁺ and O²⁻ ions, which are more highly charged than Na⁺ and Cl⁻. The electrostatic attractions are therefore stronger, so even more energy is needed to melt it and its melting point is higher.",
+      "marking_points": [
+        { "text": "NaCl is a giant ionic lattice with strong electrostatic attraction between oppositely charged ions, so high melting point", "marks": 1, "accepted_variants": ["giant ionic lattice", "strong electrostatic forces", "lots of energy to break"], "feedback": "Describe the giant ionic lattice and strong forces." },
+        { "text": "Molten: ions free to move and carry charge; solid: ions fixed so cannot conduct", "marks": 1, "accepted_variants": ["ions free to move when molten", "ions fixed in solid", "mobile ions carry charge"], "feedback": "Conduction needs mobile ions." },
+        { "text": "MgO has more highly charged ions, Mg²⁺ and O²⁻", "marks": 1, "accepted_variants": ["2+ and 2- ions", "higher charges", "Mg2+ and O2-"], "feedback": "Note the higher ionic charges in MgO." },
+        { "text": "Stronger electrostatic attraction needs more energy, so higher melting point", "marks": 1, "accepted_variants": ["stronger attraction", "more energy needed", "higher melting point"], "feedback": "Higher charges give stronger attraction." }
+      ],
+      "explanation": "Both are ionic lattices; conduction requires mobile ions; the higher charges in MgO give stronger attraction and a higher melting point.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Ionic bonding and structure",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how the trend in the first ionisation energies of the Period 3 elements from sodium to argon provides evidence for the arrangement of electrons in sub-shells. Refer to the general trend and to the two points where the value falls.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Across Period 3 the first ionisation energy generally increases, because the nuclear charge increases while the electrons are removed from the same shell with similar shielding, so the atomic radius decreases and the outer electron is held more strongly. There is a small fall from magnesium to aluminium: aluminium's outermost electron is in a 3p sub-shell, which is at a slightly higher energy and is better shielded than the 3s electrons in magnesium, so it is easier to remove. There is also a fall from phosphorus to sulfur: in sulfur two electrons are paired in one 3p orbital and repel each other, so one of them is easier to remove than the unpaired 3p electrons in phosphorus. These two dips are evidence for the existence of s and p sub-shells and for the pairing of electrons in orbitals.",
+      "marking_points": [
+        { "text": "General increase across the period: greater nuclear charge, similar shielding, smaller radius, outer electron held more strongly", "marks": 2 },
+        { "text": "Fall from Mg to Al: Al's outer electron is in a higher-energy 3p sub-shell, so easier to remove", "marks": 2 },
+        { "text": "Fall from P to S: paired electrons in a 3p orbital of sulfur repel, so one is easier to remove", "marks": 2 }
+      ],
+      "explanation": "The overall rise reflects increasing nuclear attraction; the dips at Al and S are evidence for the 3p sub-shell and for electron pairing within orbitals.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Ionisation energies and periodicity",
+      "variation_number": 2
+    }
+  ]
+}

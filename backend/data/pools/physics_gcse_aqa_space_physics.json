@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Space Physics",
+  "questions": [
+    {
+      "question_text": "What type of force keeps a planet in orbit around the Sun?",
+      "question_type": "mcq",
+      "options": ["A) Friction", "B) Gravitational", "C) Magnetic", "D) Electrostatic"],
+      "correct_answer": "B) Gravitational",
+      "explanation": "The gravitational force of the Sun acts on the planet and provides the centripetal force that continually changes the planet's direction, keeping it in orbit.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The solar system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Light from the Sun takes 500 s to reach the Earth. Light travels at 3 × 10⁸ m/s. Calculate the distance from the Sun to the Earth.",
+      "question_type": "calculation",
+      "correct_answer": "1.5 × 10¹¹ m",
+      "numeric_answer": 150000000000,
+      "tolerance": 1000000,
+      "unit": "m",
+      "explanation": "distance = speed × time = (3 × 10⁸) × 500 = 1.5 × 10¹¹ m, which is 150000000000 m.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Distances in space",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A satellite travels a distance of 4.2 × 10⁷ m in one complete orbit of the Earth. It takes 6000 s to complete one orbit. Calculate its orbital speed.",
+      "question_type": "calculation",
+      "correct_answer": "7000 m/s",
+      "numeric_answer": 7000,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "orbital speed = distance travelled ÷ time taken = (4.2 × 10⁷) ÷ 6000 = 7000 m/s.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Orbital motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An astronaut has a mass of 80 kg. On the Moon the gravitational field strength is 1.6 N/kg. Calculate the weight of the astronaut on the Moon.",
+      "question_type": "calculation",
+      "correct_answer": "128 N",
+      "numeric_answer": 128,
+      "tolerance": 0,
+      "unit": "N",
+      "explanation": "weight = mass × gravitational field strength, W = m × g = 80 × 1.6 = 128 N.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Gravity in space",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Astronomers have observed that light from distant galaxies is red-shifted. (a) State what is meant by red-shift. (b) State what red-shift tells us about the movement of distant galaxies. (c) Explain how the observation that more distant galaxies have greater red-shifts supports the Big Bang theory.",
+      "question_type": "structured",
+      "correct_answer": "(a) The observed wavelength of light from a galaxy is increased, shifted towards the red end of the spectrum. (b) Distant galaxies are moving away from us. (c) More distant galaxies move away faster, which shows the universe is expanding and supports the idea that it began from a single point.",
+      "model_answer": "Red-shift means that the wavelength of the light observed from a distant galaxy is longer than expected, so it is shifted towards the red end of the spectrum. This tells us that distant galaxies are moving away from us. The observation that more distant galaxies have greater red-shifts shows that the more distant galaxies are moving away faster. This suggests that the whole universe is expanding, which supports the Big Bang theory that the universe started from a single very small, hot and dense point and has been expanding ever since.",
+      "marking_points": [
+        {"text": "Red-shift is an increase in the observed wavelength, shifted towards the red end of the spectrum", "marks": 1, "accepted_variants": ["increase in wavelength", "longer wavelength", "shifted to red", "towards red end"], "feedback": "The wavelength appears stretched."},
+        {"text": "It shows that distant galaxies are moving away from us", "marks": 1, "accepted_variants": ["moving away", "receding", "away from us"], "feedback": "Red-shift indicates recession."},
+        {"text": "More distant galaxies have greater red-shift, so they are moving away faster", "marks": 1, "accepted_variants": ["faster", "greater speed", "further move faster"], "feedback": "Greater red-shift means greater speed."},
+        {"text": "This shows the universe is expanding, supporting the Big Bang theory", "marks": 1, "accepted_variants": ["universe expanding", "expansion", "big bang", "started from a point"], "feedback": "An expanding universe supports the Big Bang."}
+      ],
+      "explanation": "One mark for defining red-shift, one for galaxies moving away, and two for linking greater red-shift with faster recession and an expanding universe.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Red-shift and the Big Bang",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the life cycle of a star that is much more massive than the Sun, from its formation to its final stage.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A star forms from a cloud of dust and gas called a nebula. Gravity pulls the dust and gas together to form a protostar, which heats up as it is compressed. When it becomes hot enough, nuclear fusion of hydrogen into helium begins and a main sequence star is formed. The star is stable during the main sequence stage because the outward pressure from fusion balances the inward force of gravity. When the hydrogen begins to run out, a very massive star swells to become a red super giant and fuses heavier elements. It then explodes in a supernova, throwing the outer layers and heavier elements out into space. The core that is left behind forms a neutron star, or, if the star was massive enough, it collapses to form a black hole.",
+      "marking_points": [
+        {"text": "A star forms from a cloud of dust and gas (a nebula) pulled together by gravity to form a protostar", "marks": 2},
+        {"text": "Hydrogen fuses into helium and the star is stable on the main sequence, with fusion pressure balancing gravity", "marks": 2},
+        {"text": "A massive star becomes a red super giant, explodes as a supernova, then forms a neutron star or a black hole", "marks": 2}
+      ],
+      "explanation": "Credit formation from a nebula, a stable main sequence with fusion balancing gravity, and the massive-star ending of supernova then neutron star or black hole.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Life cycle of a star",
+      "variation_number": 1
+    }
+  ]
+}

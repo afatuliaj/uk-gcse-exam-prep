@@ -1,0 +1,187 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Genetics, Populations, Evolution and Ecosystems",
+  "questions": [
+    {
+      "question_text": "Two heterozygous tall pea plants (Tt) are crossed. The allele for tall (T) is dominant to the allele for short (t). What is the expected ratio of tall to short offspring?",
+      "question_type": "mcq",
+      "options": [
+        "A) 1 tall : 1 short",
+        "B) 3 tall : 1 short",
+        "C) 1 tall : 2 short",
+        "D) 9 tall : 7 short"
+      ],
+      "correct_answer": "B) 3 tall : 1 short",
+      "explanation": "A cross between two heterozygotes (Tt x Tt) gives genotypes in the ratio 1 TT : 2 Tt : 1 tt. Because T is dominant, TT and Tt are both tall, giving a 3 tall : 1 short phenotypic ratio.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Inheritance",
+      "variation_number": 1,
+      "diagram_kind": "punnett",
+      "diagram_spec": {
+        "type": "punnett",
+        "params": {
+          "parent1": "Tt",
+          "parent2": "Tt",
+          "blank": true
+        }
+      }
+    },
+    {
+      "question_text": "Name the type of natural selection that favours average phenotypes and selects against both extremes.",
+      "question_type": "short_answer",
+      "correct_answer": "Stabilising selection",
+      "accepted_answers": [
+        "stabilising selection",
+        "stabilizing selection",
+        "stabilising",
+        "stabilizing"
+      ],
+      "explanation": "Stabilising selection favours individuals with phenotypes close to the mean and acts against both extremes. It tends to occur in a stable environment and reduces the range of variation, for example in human birth mass.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Evolution and natural selection",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In a large population, an inherited condition caused by a recessive allele affects 1 in 400 people (a frequency of 0.0025). Assuming Hardy-Weinberg equilibrium, calculate the proportion of the population expected to be carriers (heterozygous) for the condition.",
+      "question_type": "calculation",
+      "correct_answer": "0.095",
+      "numeric_answer": 0.095,
+      "tolerance": 0.002,
+      "explanation": "The frequency of affected individuals is q squared = 0.0025, so q = square root of 0.0025 = 0.05. Then p = 1 - q = 1 - 0.05 = 0.95. The frequency of carriers (heterozygotes) is 2pq = 2 x 0.95 x 0.05 = 0.095. This is a proportion, so it has no unit (equivalent to 9.5 per cent).",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Populations and Hardy-Weinberg",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe and explain the relationship between the population sizes of a predator and its prey over a period of time.",
+      "question_type": "structured",
+      "correct_answer": "When prey numbers rise the predators have more food so their numbers rise; more predators eat more prey so prey numbers fall; then predators have less food and their numbers fall, allowing prey to recover.",
+      "model_answer": "When the prey population increases there is more food available for the predators, so the predator population also increases. As there are now more predators, more prey are eaten, so the prey population falls. With fewer prey there is less food for the predators, so the predator population then falls. This reduced predation allows the prey population to increase again, and the cycle repeats. The changes in predator numbers lag slightly behind the changes in prey numbers.",
+      "marking_points": [
+        {
+          "text": "An increase in prey provides more food, so the predator population increases",
+          "marks": 1,
+          "accepted_variants": [
+            "more prey more food",
+            "predator numbers rise",
+            "more food for predators"
+          ],
+          "feedback": "More prey supports more predators."
+        },
+        {
+          "text": "More predators eat more prey, so the prey population then falls",
+          "marks": 1,
+          "accepted_variants": [
+            "more predators reduce prey",
+            "prey numbers fall",
+            "increased predation"
+          ],
+          "feedback": "Increased predation reduces the prey."
+        },
+        {
+          "text": "Fewer prey means less food, so the predator population falls and the cycle repeats (predator peaks lag behind prey)",
+          "marks": 1,
+          "accepted_variants": [
+            "fewer prey so predators fall",
+            "predator numbers lag",
+            "cycle repeats"
+          ],
+          "feedback": "The two populations oscillate out of phase."
+        }
+      ],
+      "explanation": "Three marks for the linked cycle of rising prey, rising then falling predators, and the lag between the two populations.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Populations in ecosystems",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe the process of primary succession, from bare rock to a stable climax community.",
+      "question_type": "structured",
+      "correct_answer": "Pioneer species colonise bare rock; they weather it and form soil when they die; less hostile conditions allow other species to colonise and biodiversity increases; eventually a stable climax community forms.",
+      "model_answer": "Primary succession begins when pioneer species, such as lichens or algae, colonise bare rock because they are adapted to the harsh conditions. The pioneers help to weather the rock, and when they die they are decomposed to form humus, which builds up a thin soil. This makes conditions less hostile, so new species such as mosses and then grasses and small plants can colonise, and biodiversity increases. Each community changes the environment, making it more suitable for the next community, until a stable climax community, such as woodland, is reached.",
+      "marking_points": [
+        {
+          "text": "Pioneer species colonise the bare rock and are adapted to the harsh conditions",
+          "marks": 1,
+          "accepted_variants": [
+            "pioneer species",
+            "lichens colonise",
+            "first to colonise"
+          ],
+          "feedback": "Pioneers are the first colonisers of bare rock."
+        },
+        {
+          "text": "Pioneers weather the rock and form soil or humus when they die",
+          "marks": 1,
+          "accepted_variants": [
+            "form soil",
+            "weather the rock",
+            "humus formed"
+          ],
+          "feedback": "Dead pioneers help build soil."
+        },
+        {
+          "text": "Less hostile conditions allow new species to colonise and biodiversity increases",
+          "marks": 1,
+          "accepted_variants": [
+            "new species colonise",
+            "biodiversity increases",
+            "conditions less hostile"
+          ],
+          "feedback": "Improved conditions support more species."
+        },
+        {
+          "text": "A stable climax community is eventually reached, with each stage changing conditions for the next",
+          "marks": 1,
+          "accepted_variants": [
+            "climax community",
+            "stable community",
+            "changes conditions for the next"
+          ],
+          "feedback": "Succession ends at a climax community."
+        }
+      ],
+      "explanation": "Four marks: pioneer species, soil formation, colonisation by new species with rising biodiversity, and the final climax community.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Succession",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Explain how one population of a species can, over a long period of time, give rise to two new species by allopatric speciation.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In allopatric speciation the population is divided by a geographical barrier, such as a river, mountain range or stretch of sea, which prevents the two groups from interbreeding, so there is no gene flow between them. The two populations then experience different environmental conditions and so different selection pressures. Different mutations arise in each population, and natural selection favours different alleles, so the allele frequencies change in different ways in the two populations. Over many generations the two populations become so genetically different that, even if they meet again, they can no longer interbreed to produce fertile offspring. They are now reproductively isolated and are classed as two separate species.",
+      "marking_points": [
+        {
+          "text": "The population is separated by a geographical barrier, preventing interbreeding and gene flow",
+          "marks": 2
+        },
+        {
+          "text": "The two populations experience different environmental conditions and different selection pressures",
+          "marks": 1
+        },
+        {
+          "text": "Different mutations and natural selection change the allele frequencies differently in each population",
+          "marks": 2
+        },
+        {
+          "text": "Over many generations they become reproductively isolated and can no longer interbreed to produce fertile offspring, forming two species",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit geographical isolation, different selection pressures, differential changes in allele frequency, and the resulting reproductive isolation and formation of two species.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Speciation",
+      "variation_number": 6
+    }
+  ]
+}

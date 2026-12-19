@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Waves",
+  "questions": [
+    {
+      "question_text": "Which of the following is a longitudinal wave?",
+      "question_type": "mcq",
+      "options": ["A) A light wave", "B) Ripples on water", "C) A sound wave", "D) A radio wave"],
+      "correct_answer": "C) A sound wave",
+      "explanation": "In a longitudinal wave the oscillations are parallel to the direction of energy transfer. Sound is longitudinal. Light, water ripples and radio waves are transverse, where the oscillations are perpendicular to the direction of energy transfer.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Types of wave",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wave has a frequency of 50 Hz and a wavelength of 6 m. Calculate its wave speed.",
+      "question_type": "calculation",
+      "correct_answer": "300 m/s",
+      "numeric_answer": 300,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "wave speed = frequency × wavelength, v = f × λ = 50 × 6 = 300 m/s.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Wave speed",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wave has a frequency of 25 Hz. Calculate its period.",
+      "question_type": "calculation",
+      "correct_answer": "0.04 s",
+      "numeric_answer": 0.04,
+      "tolerance": 0.001,
+      "unit": "s",
+      "explanation": "period = 1 ÷ frequency, T = 1 ÷ f = 1 ÷ 25 = 0.04 s.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Period",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sound wave travels at 340 m/s and has a wavelength of 0.85 m. Calculate its frequency.",
+      "question_type": "calculation",
+      "correct_answer": "400 Hz",
+      "numeric_answer": 400,
+      "tolerance": 0,
+      "unit": "Hz",
+      "explanation": "wave speed = frequency × wavelength, so frequency = wave speed ÷ wavelength, f = v ÷ λ = 340 ÷ 0.85 = 400 Hz.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The electromagnetic spectrum is a continuous spectrum of transverse waves. (a) Name the electromagnetic wave that has the longest wavelength. (b) Name the electromagnetic wave that has the highest frequency. (c) State one use of microwaves and one use of infrared.",
+      "question_type": "structured",
+      "correct_answer": "(a) Radio waves. (b) Gamma rays. (c) Microwaves are used for cooking or satellite communications; infrared is used for cooking, thermal imaging or remote controls.",
+      "model_answer": "The electromagnetic wave with the longest wavelength is radio waves. The wave with the highest frequency is gamma rays. Microwaves are used for satellite communications and for heating food, and infrared is used in thermal imaging cameras, grills and television remote controls.",
+      "marking_points": [
+        {"text": "Longest wavelength is radio waves", "marks": 1, "accepted_variants": ["radio", "radio waves"], "feedback": "Radio waves sit at the long wavelength, low frequency end."},
+        {"text": "Highest frequency is gamma rays", "marks": 1, "accepted_variants": ["gamma", "gamma rays"], "feedback": "Gamma rays have the shortest wavelength and highest frequency."},
+        {"text": "A correct use of microwaves, for example cooking or satellite or mobile phone communications", "marks": 1, "accepted_variants": ["cooking", "heating food", "satellite", "communication", "mobile phone"], "feedback": "Any valid use of microwaves."},
+        {"text": "A correct use of infrared, for example thermal imaging, grills or remote controls", "marks": 1, "accepted_variants": ["thermal imaging", "heating", "cooking", "grill", "remote control", "optical fibre"], "feedback": "Any valid use of infrared."}
+      ],
+      "explanation": "One mark each for the two named waves and one valid use of microwaves and of infrared.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Electromagnetic spectrum",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The electromagnetic spectrum is divided into seven regions. Describe how the properties of the waves change across the spectrum, give a use for some of the regions, and explain why some electromagnetic waves are hazardous to people.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The seven regions, in order of increasing frequency and decreasing wavelength, are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. As frequency increases across the spectrum the energy carried by the waves also increases. The regions have many uses, for example radio waves for broadcasting, microwaves for cooking and communications, infrared for heating and thermal imaging, visible light for seeing and photography, ultraviolet for security marking, X-rays for medical images and gamma rays for sterilising equipment and treating cancer. The higher frequency waves are the most hazardous. Ultraviolet, X-rays and gamma rays carry enough energy to be ionising, so they can damage cells and change the DNA inside them, which can lead to skin damage or cancer.",
+      "marking_points": [
+        {"text": "Correct order with frequency increasing and wavelength decreasing from radio waves to gamma rays", "marks": 2},
+        {"text": "Gives at least two correct uses of named regions of the spectrum", "marks": 2},
+        {"text": "Explains that higher frequency waves such as ultraviolet, X-rays and gamma rays are ionising and can damage cells or DNA and cause cancer", "marks": 2}
+      ],
+      "explanation": "Credit the trend across the spectrum, valid uses, and a clear link between higher frequency, ionisation and harm to cells.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Uses and dangers of electromagnetic waves",
+      "variation_number": 1
+    }
+  ]
+}

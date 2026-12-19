@@ -1,0 +1,92 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Key Concepts in Chemistry",
+  "questions": [
+    {
+      "question_text": "Which of the following substances is a mixture?",
+      "question_type": "mcq",
+      "options": ["A) Water", "B) Air", "C) Carbon dioxide", "D) Sodium chloride"],
+      "correct_answer": "B) Air",
+      "explanation": "Air is a mixture of gases (mainly nitrogen and oxygen) that are not chemically combined, so it can be separated by physical means. Water, carbon dioxide and sodium chloride are all compounds.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Elements, Compounds and Mixtures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the relative formula mass (Mr) of calcium carbonate, CaCO₃. (Ar: Ca = 40, C = 12, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "100",
+      "numeric_answer": 100,
+      "tolerance": 0,
+      "explanation": "Mr = 40 + 12 + (3 × 16) = 40 + 12 + 48 = 100. Relative formula mass is the sum of the relative atomic masses of every atom in the formula, so it has no units.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative Formula Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Methane burns completely in oxygen to form carbon dioxide and water. In an experiment, 8 g of methane reacts with 32 g of oxygen and 22 g of carbon dioxide is produced. Calculate the mass of water formed.",
+      "question_type": "calculation",
+      "correct_answer": "18 g",
+      "numeric_answer": 18,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "By conservation of mass, total mass of reactants = total mass of products. Reactants = 8 + 32 = 40 g. Products = 22 g of carbon dioxide plus the mass of water. Mass of water = 40 - 22 = 18 g.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Conservation of Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the difference between an element, a compound and a mixture.",
+      "question_type": "structured",
+      "correct_answer": "An element contains only one type of atom; a compound contains two or more elements chemically combined; a mixture contains two or more substances that are not chemically joined.",
+      "model_answer": "An element is a substance made of only one type of atom and cannot be broken down into simpler substances. A compound contains two or more different elements chemically combined in fixed proportions, and can only be separated by chemical reactions. A mixture contains two or more substances (elements or compounds) that are not chemically joined together, so it can be separated by physical methods.",
+      "marking_points": [
+        {"text": "Element is made of only one type of atom", "marks": 1, "accepted_variants": ["one type of atom", "single type of atom", "one kind of atom"], "feedback": "An element contains only one type of atom."},
+        {"text": "Compound is two or more elements chemically combined", "marks": 1, "accepted_variants": ["chemically combined", "chemically bonded", "chemically joined"], "feedback": "A compound is elements chemically bonded together."},
+        {"text": "Mixture is two or more substances not chemically combined", "marks": 1, "accepted_variants": ["not chemically combined", "not chemically joined", "physically mixed"], "feedback": "In a mixture the substances are not chemically bonded."}
+      ],
+      "explanation": "One mark each for correctly describing an element, a compound and a mixture.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Elements, Compounds and Mixtures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Ammonia is made from nitrogen and hydrogen. (a) Balance the symbol equation: N₂ + H₂ → NH₃. (b) Explain why the total mass of the reactants is equal to the total mass of the products.",
+      "question_type": "structured",
+      "correct_answer": "N₂ + 3H₂ → 2NH₃; mass is conserved because no atoms are created or destroyed, they are only rearranged.",
+      "model_answer": "The balanced equation is N₂ + 3H₂ → 2NH₃. The total mass of the reactants equals the total mass of the products because atoms are not created or destroyed in a chemical reaction. They are only rearranged, so the same number of each type of atom is present before and after the reaction.",
+      "marking_points": [
+        {"text": "Correctly balanced equation N₂ + 3H₂ → 2NH₃", "marks": 2, "accepted_variants": ["N2 + 3H2 -> 2NH3", "3H2", "2NH3"], "feedback": "Balance to N₂ + 3H₂ → 2NH₃."},
+        {"text": "Mass conserved because no atoms are created or destroyed, only rearranged", "marks": 1, "accepted_variants": ["atoms not created or destroyed", "atoms rearranged", "same atoms"], "feedback": "Atoms are only rearranged, so mass is conserved."}
+      ],
+      "explanation": "Two marks for the fully balanced equation, one mark for explaining conservation of mass.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Balancing Equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Elements, compounds and mixtures behave differently. Describe the differences between elements, compounds and mixtures, using examples, and explain how these differences affect how the substances can be separated. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "An element is made of only one type of atom, for example oxygen or copper, and cannot be broken down chemically. A compound is two or more elements chemically combined in fixed proportions, for example water or carbon dioxide, and can only be separated into its elements by chemical reactions or electrolysis. A mixture, such as air or salty water, contains substances that are not chemically joined, so the substances keep their own properties and can be separated by physical methods such as filtration, crystallisation, distillation or chromatography. Because the particles in a mixture are not bonded together, only physical methods are needed, whereas breaking up a compound needs a chemical change.",
+      "marking_points": [
+        {"text": "Element defined (one type of atom) with example; compound defined (elements chemically combined) with example", "marks": 2},
+        {"text": "Mixture defined as substances not chemically joined that keep their own properties, with example", "marks": 2},
+        {"text": "Mixtures separated by physical methods (filtration, distillation, crystallisation, chromatography) but compounds need chemical reactions or electrolysis", "marks": 2}
+      ],
+      "explanation": "Credit clear definitions with examples and a correct link between bonding and how each can be separated.",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Elements, Compounds and Mixtures",
+      "variation_number": 1
+    }
+  ]
+}

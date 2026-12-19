@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Measurements and Their Errors",
+  "questions": [
+    {
+      "question_text": "Which of the following is an SI base unit?",
+      "question_type": "mcq",
+      "options": ["A) newton", "B) joule", "C) kilogram", "D) watt"],
+      "correct_answer": "C) kilogram",
+      "explanation": "The kilogram is one of the seven SI base units. The newton, joule and watt are derived units (kg m/s², kg m²/s² and kg m²/s³ respectively).",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "SI units",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radio transmitter broadcasts at a frequency of 2.5 GHz. Express this frequency in hertz.",
+      "question_type": "calculation",
+      "correct_answer": "2.5 × 10⁹ Hz",
+      "numeric_answer": 2500000000,
+      "tolerance": 0,
+      "unit": "Hz",
+      "explanation": "The prefix giga (G) means × 10⁹, so 2.5 GHz = 2.5 × 10⁹ Hz = 2 500 000 000 Hz.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "SI prefixes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student measures the diameter of a wire five times and records the values 0.38, 0.40, 0.39, 0.41 and 0.42 mm. Calculate the mean diameter.",
+      "question_type": "calculation",
+      "correct_answer": "0.40 mm",
+      "numeric_answer": 0.40,
+      "tolerance": 0,
+      "unit": "mm",
+      "explanation": "mean = (0.38 + 0.40 + 0.39 + 0.41 + 0.42) ÷ 5 = 2.00 ÷ 5 = 0.40 mm.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Uncertainties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A metal block has a mass of 50.0 g (± 0.5 g) and a volume of 20.0 cm³ (± 0.4 cm³). Calculate the percentage uncertainty in its density.",
+      "question_type": "calculation",
+      "correct_answer": "3.0 %",
+      "numeric_answer": 3.0,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Density = mass ÷ volume, so for a quotient the percentage uncertainties add. mass: (0.5 ÷ 50.0) × 100 = 1.0 %. volume: (0.4 ÷ 20.0) × 100 = 2.0 %. Total = 1.0 % + 2.0 % = 3.0 %.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Combining uncertainties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State the difference between a random error and a systematic error, and give one way of reducing each.",
+      "question_type": "structured",
+      "correct_answer": "Random errors scatter readings either side of the true value and are reduced by repeating and averaging; systematic errors shift all readings the same way and are reduced by checking calibration and zero.",
+      "model_answer": "A random error causes readings to vary unpredictably above and below the true value, so repeating the measurement and taking a mean reduces its effect. A systematic error shifts every reading in the same direction by a similar amount (for example a zero error on an instrument), so it is reduced by calibrating the instrument and checking for a zero error before use.",
+      "marking_points": [
+        {"text": "Random error scatters readings unpredictably either side of the true value", "marks": 1, "accepted_variants": ["random", "scatter", "unpredictable", "either side"], "feedback": "Random errors have no fixed pattern."},
+        {"text": "Reduce random error by repeating readings and taking a mean", "marks": 1, "accepted_variants": ["repeat", "average", "mean", "more readings"], "feedback": "Averaging cancels random scatter."},
+        {"text": "Systematic error shifts all readings the same way (e.g. zero error)", "marks": 1, "accepted_variants": ["systematic", "same direction", "zero error", "offset"], "feedback": "Systematic errors are consistent."},
+        {"text": "Reduce systematic error by calibrating and checking the zero", "marks": 1, "accepted_variants": ["calibrate", "zero check", "recalibrate"], "feedback": "Calibration removes a consistent offset."}
+      ],
+      "explanation": "Random errors are reduced by repeats and averaging; systematic errors by calibration and zero checks.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Errors and uncertainties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student wants to measure the density of a small, irregularly shaped metal object as accurately as possible. Describe an experiment they could carry out, explaining the measurements they would take and how they would reduce the uncertainty in their result.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Measure the mass of the object on a digital balance of suitable resolution. Find its volume by lowering it on a thread into a measuring cylinder or eureka can partly filled with water and recording the volume of water displaced. Calculate density using density = mass ÷ volume. To reduce uncertainty, choose instruments with a fine resolution relative to the quantity measured, repeat the volume measurement and take a mean, and read the water level at eye level to avoid parallax.",
+      "marking_points": [
+        {"text": "Measure mass with a balance of suitable resolution", "marks": 2},
+        {"text": "Measure volume by water displacement (measuring cylinder or eureka can)", "marks": 2},
+        {"text": "Reduce uncertainty by repeats and averaging, avoiding parallax, using fine-resolution instruments", "marks": 2}
+      ],
+      "explanation": "Rewards a valid mass method, a valid volume method, and specific uncertainty-reduction steps.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Practical measurement",
+      "variation_number": 1
+    }
+  ]
+}

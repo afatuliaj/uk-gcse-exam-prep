@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Natural Selection and Genetic Modification",
+  "questions": [
+    {
+      "question_text": "Which scientist is credited with the theory of evolution by natural selection, set out in the book On the Origin of Species?",
+      "question_type": "mcq",
+      "options": ["A) Charles Darwin", "B) Gregor Mendel", "C) Carl Woese", "D) Carl Linnaeus"],
+      "correct_answer": "A) Charles Darwin",
+      "explanation": "Charles Darwin proposed the theory of evolution by natural selection and published On the Origin of Species in 1859. Mendel studied inheritance, Woese proposed the three domains, and Linnaeus devised the binomial classification system.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Evolution and natural selection",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the process in which humans choose animals or plants with desired characteristics and breed them together over many generations.",
+      "question_type": "short_answer",
+      "correct_answer": "selective breeding",
+      "accepted_answers": ["selective breeding", "artificial selection"],
+      "explanation": "Selective breeding (artificial selection) is when humans choose parent organisms with useful characteristics and breed them, so that the desired features become more common in later generations.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Selective breeding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Antibiotic resistant bacteria such as MRSA provide evidence for evolution. Name the process by which resistant bacteria become more common in a population.",
+      "question_type": "short_answer",
+      "correct_answer": "natural selection",
+      "accepted_answers": ["natural selection", "evolution by natural selection"],
+      "explanation": "Resistant bacteria survive treatment with an antibiotic and reproduce, passing on the resistance allele. Over generations the proportion of resistant bacteria increases by natural selection.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Evidence for evolution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how a population of bacteria can become resistant to an antibiotic by natural selection.",
+      "question_type": "structured",
+      "correct_answer": "variation from mutation means some bacteria are resistant; these survive the antibiotic and reproduce, passing on resistance, so resistant bacteria increase over generations",
+      "model_answer": "There is variation within a population of bacteria, and a random mutation can make some bacteria resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed but the resistant ones survive. The surviving resistant bacteria reproduce and pass on the allele for resistance to their offspring. Over many generations the proportion of resistant bacteria in the population increases.",
+      "marking_points": [
+        {"text": "There is variation, and a random mutation makes some bacteria resistant", "marks": 1, "accepted_variants": ["variation", "mutation", "some are resistant"], "feedback": "Resistance arises by chance through mutation."},
+        {"text": "When the antibiotic is used, resistant bacteria survive while others die", "marks": 1, "accepted_variants": ["resistant survive", "non-resistant die", "survival of the fittest"], "feedback": "The antibiotic is the selection pressure."},
+        {"text": "Survivors reproduce and pass on the resistance allele", "marks": 1, "accepted_variants": ["reproduce", "pass on allele", "pass on gene"], "feedback": "Advantageous alleles are inherited."},
+        {"text": "Over many generations the proportion of resistant bacteria increases", "marks": 1, "accepted_variants": ["over generations", "resistant increase", "population becomes resistant"], "feedback": "The frequency of the resistance allele rises."}
+      ],
+      "explanation": "One mark each for variation or mutation, selection by the antibiotic, inheritance, and the increase over generations.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Evidence for evolution",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Describe the main stages of genetic engineering used to produce a human protein, such as insulin, in bacteria.",
+      "question_type": "structured",
+      "correct_answer": "the gene is cut out with a restriction enzyme, inserted into a vector (plasmid), put into a bacterium, and the bacteria multiply and make the protein",
+      "model_answer": "The gene for the human protein, such as the insulin gene, is cut out of human DNA using a restriction enzyme. The gene is then inserted into a vector, usually a plasmid, which acts as a carrier. The vector carries the gene into a bacterium (the host cell). The genetically modified bacteria are then grown, and as they multiply they produce large amounts of the protein.",
+      "marking_points": [
+        {"text": "The required gene is cut out using a restriction enzyme", "marks": 1, "accepted_variants": ["restriction enzyme", "cut out the gene", "isolate the gene"], "feedback": "Restriction enzymes cut DNA at specific points."},
+        {"text": "The gene is inserted into a vector (a plasmid) and placed into a bacterium", "marks": 1, "accepted_variants": ["vector", "plasmid", "insert into bacterium"], "feedback": "The plasmid carries the gene into the host."},
+        {"text": "The bacteria multiply and produce the protein (insulin)", "marks": 1, "accepted_variants": ["bacteria multiply", "produce insulin", "make the protein"], "feedback": "Growing the bacteria scales up production."}
+      ],
+      "explanation": "One mark for cutting the gene with a restriction enzyme, one for the vector or plasmid transfer, one for producing the protein.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Genetic engineering",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Genetic modification is used to produce genetically modified (GM) crops. Describe what genetic modification is and evaluate the benefits and risks of growing GM crops.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Genetic modification means transferring a gene from one organism into another so that it has a desired characteristic. GM crops can bring benefits: they can give higher yields, be resistant to pests or herbicides so fewer chemicals are needed, and be given extra nutrients, such as vitamin A in golden rice, which can improve health. However, there are risks and concerns. Some people worry that GM crops could reduce biodiversity or affect wild plants and insects, that there may be unknown effects on human health, and that farmers may become dependent on buying seeds from large companies. A good answer weighs these benefits against the risks and reaches a balanced conclusion.",
+      "marking_points": [
+        {"text": "Genetic modification is transferring a gene from one organism to another to give a desired characteristic", "marks": 1},
+        {"text": "Benefits: higher yields, pest or herbicide resistance, or added nutrients such as vitamin A", "marks": 2},
+        {"text": "Risks or concerns: effects on biodiversity or wildlife, possible health concerns, or cost to farmers", "marks": 2},
+        {"text": "A balanced judgement weighing benefits against risks", "marks": 1}
+      ],
+      "explanation": "Credit a clear definition, at least two benefits, at least two risks, and a reasoned conclusion.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Genetic engineering",
+      "variation_number": 2
+    }
+  ]
+}

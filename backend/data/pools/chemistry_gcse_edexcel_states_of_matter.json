@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "States of Matter",
+  "questions": [
+    {
+      "question_text": "Which change of state is called sublimation?",
+      "question_type": "mcq",
+      "options": ["A) Solid to liquid", "B) Liquid to gas", "C) Solid to gas", "D) Gas to liquid"],
+      "correct_answer": "C) Solid to gas",
+      "explanation": "Sublimation is when a solid turns directly into a gas without becoming a liquid first. Solid to liquid is melting, liquid to gas is boiling or evaporation, and gas to liquid is condensing.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Changes of State",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A pure substance has a melting point of -7 °C and a boiling point of 59 °C. Calculate the size of the temperature range over which the substance is a liquid.",
+      "question_type": "calculation",
+      "correct_answer": "66 °C",
+      "numeric_answer": 66,
+      "tolerance": 0,
+      "unit": "°C",
+      "explanation": "A substance is a liquid between its melting point and its boiling point. Range = boiling point - melting point = 59 - (-7) = 59 + 7 = 66 °C.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Melting and Boiling Points",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Sodium chloride has a melting point of 801 °C and a boiling point of 1413 °C. Calculate the temperature range over which sodium chloride is a liquid.",
+      "question_type": "calculation",
+      "correct_answer": "612 °C",
+      "numeric_answer": 612,
+      "tolerance": 0,
+      "unit": "°C",
+      "explanation": "Range = boiling point - melting point = 1413 - 801 = 612 °C.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Melting and Boiling Points",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the arrangement and movement of the particles in a solid, in a liquid and in a gas.",
+      "question_type": "structured",
+      "correct_answer": "Solid: particles close together in a regular pattern, vibrating in fixed positions. Liquid: particles close together but randomly arranged, moving around each other. Gas: particles far apart and random, moving quickly in all directions.",
+      "model_answer": "In a solid the particles are close together in a regular, fixed arrangement and can only vibrate about fixed positions. In a liquid the particles are still close together but are arranged randomly, and they can move around and slide past each other. In a gas the particles are far apart and arranged randomly, and they move quickly in all directions.",
+      "marking_points": [
+        {"text": "Solid: particles close together, regular arrangement, vibrate in fixed positions", "marks": 1, "accepted_variants": ["fixed positions", "regular arrangement", "vibrate"], "feedback": "Solid particles are in fixed positions and only vibrate."},
+        {"text": "Liquid: particles close together, random arrangement, move around each other", "marks": 1, "accepted_variants": ["move around each other", "slide past", "random"], "feedback": "Liquid particles touch but can move past each other."},
+        {"text": "Gas: particles far apart, random, move quickly in all directions", "marks": 1, "accepted_variants": ["far apart", "move quickly", "all directions"], "feedback": "Gas particles are far apart and move quickly."}
+      ],
+      "explanation": "One mark for each state correctly described in terms of arrangement and movement.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Particle Model",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Using the particle model, explain what happens to the particles when solid ice is heated so that it melts, and then when the liquid water is heated further so that it boils.",
+      "question_type": "structured",
+      "correct_answer": "Melting: the particles gain energy and vibrate more until the forces holding them in place are overcome, so they can move around each other. Boiling: the particles gain more energy until they can separate completely and move freely as a gas.",
+      "model_answer": "When ice is heated the particles gain energy and vibrate more. At the melting point the forces of attraction between the particles are partly overcome, so the particles can move around each other and the solid becomes a liquid. When the water is heated further the particles gain even more energy and move faster. At the boiling point the forces between the particles are overcome completely, so the particles separate and move freely as a gas.",
+      "marking_points": [
+        {"text": "Particles gain energy from heating and vibrate or move more", "marks": 1, "accepted_variants": ["gain energy", "gain heat energy", "vibrate more"], "feedback": "Heating transfers energy to the particles."},
+        {"text": "Melting: forces between particles partly overcome so particles can move around each other", "marks": 1, "accepted_variants": ["forces overcome", "move around each other", "move past"], "feedback": "Melting overcomes some of the forces between particles."},
+        {"text": "Boiling: particles gain even more energy", "marks": 1, "accepted_variants": ["more energy", "even more energy", "faster"], "feedback": "More energy is needed to boil the liquid."},
+        {"text": "Boiling: forces overcome completely so particles separate and move freely as a gas", "marks": 1, "accepted_variants": ["separate completely", "move freely", "far apart"], "feedback": "Boiling fully separates the particles."}
+      ],
+      "explanation": "Credit energy gain, partial overcoming of forces on melting, further energy, and full separation on boiling.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Changes of State",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The particle model can be used to describe the three states of matter and the changes between them. Describe the particle model for solids, liquids and gases, and explain the energy changes that take place when a solid is heated until it melts and then boils. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In a solid the particles are close together in a regular arrangement and vibrate in fixed positions. In a liquid the particles are close together but randomly arranged and can move around each other. In a gas the particles are far apart, randomly arranged and move quickly in all directions. When a solid is heated the particles gain energy and vibrate more; at the melting point the forces between the particles are overcome enough for them to move around, forming a liquid. Heating the liquid gives the particles more energy until, at the boiling point, the forces between them are overcome completely and they escape as a gas. Energy is taken in during melting and boiling, and released during condensing and freezing. Changes of state are physical changes because no new substances are made.",
+      "marking_points": [
+        {"text": "Solid particles: close together, regular, vibrate in fixed positions", "marks": 1},
+        {"text": "Liquid particles: close together, random, move around each other", "marks": 1},
+        {"text": "Gas particles: far apart, random, move quickly", "marks": 1},
+        {"text": "Heating gives particles energy; melting and boiling overcome the forces between particles", "marks": 2},
+        {"text": "Energy is taken in on melting and boiling, released on freezing and condensing; changes of state are physical", "marks": 1}
+      ],
+      "explanation": "Credit correct descriptions of the three states and a clear account of the energy changes during melting and boiling.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Particle Model",
+      "variation_number": 1
+    }
+  ]
+}

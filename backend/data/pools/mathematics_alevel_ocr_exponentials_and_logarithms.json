@@ -1,0 +1,937 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Exponentials and Logarithms",
+  "questions": [
+    {
+      "question_text": "Evaluate log₂ 32.",
+      "question_type": "calculation",
+      "correct_answer": "5",
+      "explanation": "log₂ 32 is the power to which 2 must be raised to give 32. Since 2⁵ = 32, log₂ 32 = 5.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 1,
+      "numeric_answer": 5.0,
+      "tolerance": 0.005
+    },
+    {
+      "question_text": "Solve the equation 3ˣ = 81.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "Write 81 as a power of 3: 81 = 3⁴. So 3ˣ = 3⁴ and therefore x = 4.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the equation 5ˣ = 20, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "1.86",
+      "numeric_answer": 1.86,
+      "tolerance": 0.01,
+      "explanation": "Take logarithms of both sides: x = log 20 / log 5 = 1.30103 / 0.69897 = 1.8614, which is 1.86 to 3 s.f.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the equation ln(2x + 1) = 3, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "9.54",
+      "numeric_answer": 9.54,
+      "tolerance": 0.01,
+      "explanation": "Exponentiate both sides: 2x + 1 = e³ = 20.0855. So 2x = 19.0855 and x = 9.5428, which is 9.54 to 3 s.f.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Solving logarithmic equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given that log₁₀ 2 = 0.301 and log₁₀ 3 = 0.477, find log₁₀ 12 without using a calculator's log function directly.",
+      "question_type": "structured",
+      "correct_answer": "1.079",
+      "model_answer": "Write 12 = 2² × 3. Then log 12 = log(2² × 3) = 2 log 2 + log 3 = 2(0.301) + 0.477 = 0.602 + 0.477 = 1.079.",
+      "marking_points": [
+        {
+          "text": "Writes 12 = 2² × 3",
+          "marks": 1,
+          "accepted_variants": [
+            "12 = 2² × 3",
+            "12 = 4 × 3",
+            "2^2 x 3"
+          ]
+        },
+        {
+          "text": "Uses log laws: 2 log 2 + log 3",
+          "marks": 1,
+          "accepted_variants": [
+            "2 log 2 + log 3",
+            "2(0.301) + 0.477",
+            "log laws"
+          ]
+        },
+        {
+          "text": "1.079",
+          "marks": 1,
+          "accepted_variants": [
+            "1.079",
+            "1.08"
+          ]
+        }
+      ],
+      "explanation": "Using the laws of logarithms, log 12 = 2 log 2 + log 3 = 1.079.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The value £V of a car after t years is modelled by V = 15000 × 0.85ᵗ. (a) Find the value of the car after 3 years. (b) Find, to the nearest year, when the value first falls below £6000.",
+      "question_type": "structured",
+      "correct_answer": "(a) £9211.88  (b) 6 years",
+      "model_answer": "(a) V = 15000 × 0.85³ = 15000 × 0.614125 = £9211.88. (b) Set 15000 × 0.85ᵗ = 6000, so 0.85ᵗ = 0.4. Taking logs, t = log 0.4 / log 0.85 = (−0.39794)/(−0.070581) = 5.64. The value first falls below £6000 during year 6, so t = 6 years.",
+      "marking_points": [
+        {
+          "text": "(a) 15000 × 0.85³ = £9211.88 (accept £9212)",
+          "marks": 1,
+          "accepted_variants": [
+            "9211.88",
+            "9212",
+            "£9211.88"
+          ]
+        },
+        {
+          "text": "(b) Forms 0.85ᵗ = 0.4",
+          "marks": 1,
+          "accepted_variants": [
+            "0.85^t = 0.4",
+            "0.85ᵗ = 0.4"
+          ]
+        },
+        {
+          "text": "Takes logs: t = log 0.4 / log 0.85 = 5.64",
+          "marks": 1,
+          "accepted_variants": [
+            "5.64",
+            "log 0.4 / log 0.85",
+            "5.6"
+          ]
+        },
+        {
+          "text": "Concludes t = 6 years",
+          "marks": 1,
+          "accepted_variants": [
+            "6",
+            "6 years",
+            "t = 6"
+          ]
+        }
+      ],
+      "explanation": "0.85³ = 0.614125 gives £9211.88; solving 0.85ᵗ = 0.4 gives t = 5.64, so it first drops below £6000 at t = 6 years.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given that log₃ x = 2 log₃ 5 + log₃ 2, find the value of x.",
+      "question_type": "calculation",
+      "correct_answer": "50",
+      "numeric_answer": 50,
+      "tolerance": 0,
+      "explanation": "2 log₃ 5 = log₃ 5² = log₃ 25. Then log₃ 25 + log₃ 2 = log₃ (25 × 2) = log₃ 50. So log₃ x = log₃ 50 and therefore x = 50.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Write 2 log₅ 3 + ½ log₅ 16 − log₅ 6 as a single logarithm log₅ k, and state the value of k.",
+      "question_type": "calculation",
+      "correct_answer": "k = 6",
+      "numeric_answer": 6,
+      "tolerance": 0,
+      "explanation": "2 log₅ 3 = log₅ 9 and ½ log₅ 16 = log₅ √16 = log₅ 4. Adding gives log₅ (9 × 4) = log₅ 36. Subtracting log₅ 6 gives log₅ (36 ÷ 6) = log₅ 6, so k = 6.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Show that log₄ 8 = 3/2.",
+      "question_type": "structured",
+      "correct_answer": "log₄ 8 = 3/2",
+      "model_answer": "Let x = log₄ 8, so that 4ˣ = 8. Writing both sides as powers of 2 gives (2²)ˣ = 2³, that is 2²ˣ = 2³. Equating the indices gives 2x = 3, so x = 3/2. Hence log₄ 8 = 3/2.",
+      "marking_points": [
+        {
+          "text": "Sets x = log₄ 8 and writes 4ˣ = 8",
+          "marks": 1,
+          "accepted_variants": [
+            "4^x = 8",
+            "4ˣ = 8",
+            "x = log base 4 of 8"
+          ],
+          "feedback": "Convert the logarithm to index form first."
+        },
+        {
+          "text": "Writes both sides as powers of 2: 2²ˣ = 2³",
+          "marks": 1,
+          "accepted_variants": [
+            "2^2x = 2^3",
+            "2²ˣ = 2³",
+            "(2²)ˣ = 2³",
+            "powers of 2"
+          ],
+          "feedback": "4 = 2², so 4ˣ = 2²ˣ."
+        },
+        {
+          "text": "Equates indices, 2x = 3, so x = 3/2",
+          "marks": 1,
+          "accepted_variants": [
+            "2x = 3",
+            "x = 3/2",
+            "1.5"
+          ],
+          "feedback": "Equal powers of the same base have equal indices."
+        }
+      ],
+      "explanation": "Let x = log₄ 8, so 4ˣ = 8. Since 4 = 2², this is 2²ˣ = 2³, giving 2x = 3 and x = 3/2.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Laws of logarithms",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Solve the equation log₂(x + 3) + log₂(x − 3) = 4.",
+      "question_type": "calculation",
+      "correct_answer": "5",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "explanation": "Combine the logarithms: log₂[(x + 3)(x − 3)] = 4, so (x + 3)(x − 3) = 2⁴ = 16, giving x² − 9 = 16 and x² = 25. So x = 5 or x = −5. The logarithms require x + 3 > 0 and x − 3 > 0, so x > 3 and x = −5 must be rejected. Hence x = 5.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Solving logarithmic equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the equation 2 log₃ x − log₃(x − 2) = 2, giving all solutions.",
+      "question_type": "structured",
+      "correct_answer": "x = 3 and x = 6",
+      "model_answer": "2 log₃ x = log₃ x², so the equation becomes log₃ (x² / (x − 2)) = 2. Therefore x² / (x − 2) = 3² = 9, giving x² = 9(x − 2) = 9x − 18, so x² − 9x + 18 = 0. Factorising gives (x − 3)(x − 6) = 0, so x = 3 or x = 6. Both satisfy x > 2, so both are valid.",
+      "marking_points": [
+        {
+          "text": "Combines to log₃ (x² / (x − 2)) = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "log₃(x²/(x−2)) = 2",
+            "x^2/(x-2)",
+            "combines the logarithms"
+          ],
+          "feedback": "Use 2 log x = log x² then the subtraction law."
+        },
+        {
+          "text": "Removes logarithms: x² = 9(x − 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "x² = 9(x − 2)",
+            "x^2 = 9x - 18",
+            "= 3²"
+          ],
+          "feedback": "log₃ A = 2 means A = 3² = 9."
+        },
+        {
+          "text": "Forms and factorises x² − 9x + 18 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "x² − 9x + 18 = 0",
+            "(x − 3)(x − 6)",
+            "x^2-9x+18=0"
+          ],
+          "feedback": "Collect all terms on one side."
+        },
+        {
+          "text": "x = 3 and x = 6, both valid since x > 2",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 3 and x = 6",
+            "3 and 6",
+            "3, 6"
+          ],
+          "feedback": "Check both roots against the domain x > 2."
+        }
+      ],
+      "explanation": "log₃ (x²/(x − 2)) = 2 gives x² = 9(x − 2), so x² − 9x + 18 = 0 and (x − 3)(x − 6) = 0. Both x = 3 and x = 6 exceed 2, so both are solutions.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Solving logarithmic equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Solve the equation ln(3x − 2) = 1 + ln x, giving your answer as an exact value.",
+      "question_type": "short_answer",
+      "correct_answer": "x = 2/(3 − e)",
+      "accepted_answers": [
+        "2/(3 − e)",
+        "2/(3-e)",
+        "x = 2/(3 − e)",
+        "x = 2/(3-e)",
+        "2/(3 minus e)"
+      ],
+      "explanation": "Subtract ln x from both sides: ln(3x − 2) − ln x = 1, so ln((3x − 2)/x) = 1. Exponentiating gives (3x − 2)/x = e, so 3x − 2 = ex. Collecting terms, 3x − ex = 2, that is x(3 − e) = 2, so x = 2/(3 − e). As a check, 3 − e ≈ 0.2817, so x ≈ 7.10, and 3x − 2 ≈ 19.3 > 0 as required.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Solving logarithmic equations",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Solve the equation 4^(2x − 1) = 7^(x + 2), giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "6.38",
+      "numeric_answer": 6.38,
+      "tolerance": 0.01,
+      "explanation": "Take natural logarithms of both sides: (2x − 1) ln 4 = (x + 2) ln 7. Expanding, 2x ln 4 − ln 4 = x ln 7 + 2 ln 7, so x(2 ln 4 − ln 7) = 2 ln 7 + ln 4. Therefore x = (2 ln 7 + ln 4)/(2 ln 4 − ln 7) = 5.27811/0.82668 = 6.3847, which is 6.38 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Solve the equation e^(2x) − 5e^x + 6 = 0, giving both answers in exact form.",
+      "question_type": "short_answer",
+      "correct_answer": "x = ln 2 and x = ln 3",
+      "accepted_answers": [
+        "ln 2 and ln 3",
+        "x = ln 2, x = ln 3",
+        "ln2, ln3",
+        "ln 2, ln 3",
+        "x = ln2 and x = ln3"
+      ],
+      "explanation": "Let y = eˣ, so e^(2x) = y². The equation becomes y² − 5y + 6 = 0, which factorises as (y − 2)(y − 3) = 0, giving y = 2 or y = 3. Then eˣ = 2 gives x = ln 2, and eˣ = 3 gives x = ln 3. Both are valid since eˣ > 0 in each case.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 4
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Solve the equation 2^(2x + 1) − 9(2ˣ) + 4 = 0, giving both values of x exactly.",
+      "question_type": "structured",
+      "correct_answer": "x = −1 and x = 2",
+      "model_answer": "Write 2^(2x + 1) = 2 × 2^(2x) = 2(2ˣ)². Letting y = 2ˣ, the equation becomes 2y² − 9y + 4 = 0. Factorising gives (2y − 1)(y − 4) = 0, so y = ½ or y = 4. Then 2ˣ = ½ = 2⁻¹ gives x = −1, and 2ˣ = 4 = 2² gives x = 2. Checking x = 2: 2⁵ − 9(4) + 4 = 32 − 36 + 4 = 0. Checking x = −1: 2⁻¹ − 9(2⁻¹) + 4 = 0.5 − 4.5 + 4 = 0.",
+      "marking_points": [
+        {
+          "text": "Writes 2^(2x + 1) as 2(2ˣ)²",
+          "marks": 1,
+          "accepted_variants": [
+            "2 × 2^(2x)",
+            "2(2ˣ)²",
+            "2 times 2^2x"
+          ],
+          "feedback": "Split the index: 2^(2x+1) = 2^(2x) × 2¹."
+        },
+        {
+          "text": "Substitutes y = 2ˣ to give 2y² − 9y + 4 = 0",
+          "marks": 2,
+          "accepted_variants": [
+            "2y² − 9y + 4 = 0",
+            "2y^2-9y+4=0",
+            "y = 2^x"
+          ],
+          "feedback": "A substitution turns this into a quadratic."
+        },
+        {
+          "text": "Factorises (2y − 1)(y − 4) = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "(2y − 1)(y − 4)",
+            "(2y-1)(y-4)",
+            "y = 1/2 or 4"
+          ],
+          "feedback": "Factorise or use the quadratic formula."
+        },
+        {
+          "text": "y = ½ gives 2ˣ = 2⁻¹, so x = −1",
+          "marks": 2,
+          "accepted_variants": [
+            "x = −1",
+            "x = -1",
+            "2^x = 1/2"
+          ],
+          "feedback": "Write ½ as a power of 2."
+        },
+        {
+          "text": "y = 4 gives 2ˣ = 2², so x = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 2",
+            "2^x = 4"
+          ],
+          "feedback": "Write 4 as a power of 2."
+        }
+      ],
+      "explanation": "With y = 2ˣ the equation is 2y² − 9y + 4 = 0, so (2y − 1)(y − 4) = 0 and y = ½ or 4. Hence 2ˣ = 2⁻¹ giving x = −1, and 2ˣ = 2² giving x = 2.",
+      "marks": 7,
+      "difficulty": "AS",
+      "subcategory": "Solving exponential equations",
+      "variation_number": 5
+    },
+    {
+      "question_text": "The variables x and y are related by y = axⁿ, where a and n are constants. When log₁₀ y is plotted against log₁₀ x, a straight line of gradient 1.4 passing through (0, 0.6) is obtained. Find the values of n and a, giving a to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "n = 1.4 and a = 3.98 (3 s.f.)",
+      "model_answer": "Taking logarithms of y = axⁿ gives log₁₀ y = log₁₀ a + n log₁₀ x. This is a straight line with log₁₀ y against log₁₀ x, gradient n and vertical intercept log₁₀ a. So n = 1.4 and log₁₀ a = 0.6, giving a = 10^0.6 = 3.98107 = 3.98 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Takes logs: log₁₀ y = log₁₀ a + n log₁₀ x",
+          "marks": 1,
+          "accepted_variants": [
+            "log y = log a + n log x",
+            "takes logarithms of both sides"
+          ],
+          "feedback": "Take log₁₀ of both sides of y = axⁿ."
+        },
+        {
+          "text": "Identifies the gradient as n, so n = 1.4",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 1.4",
+            "gradient is n"
+          ],
+          "feedback": "Compare with Y = mX + c."
+        },
+        {
+          "text": "Identifies the intercept as log₁₀ a = 0.6",
+          "marks": 1,
+          "accepted_variants": [
+            "log a = 0.6",
+            "log₁₀ a = 0.6",
+            "intercept is log a"
+          ],
+          "feedback": "The intercept on the vertical axis is log₁₀ a."
+        },
+        {
+          "text": "a = 10^0.6 = 3.98 (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "3.98",
+            "10^0.6",
+            "a = 3.98"
+          ],
+          "feedback": "Undo the logarithm with a power of 10."
+        }
+      ],
+      "explanation": "log₁₀ y = log₁₀ a + n log₁₀ x, so the gradient gives n = 1.4 and the intercept gives log₁₀ a = 0.6, hence a = 10^0.6 = 3.98 (3 s.f.).",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Reduction to linear form",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The variables P and t are related by P = Abᵗ, where A and b are constants. Values of t and log₁₀ P give a straight line with equation log₁₀ P = 0.12t + 1.85. Find the value of b, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "1.32",
+      "numeric_answer": 1.32,
+      "tolerance": 0.01,
+      "explanation": "Taking logarithms of P = Abᵗ gives log₁₀ P = log₁₀ A + t log₁₀ b. Comparing with log₁₀ P = 0.12t + 1.85, the gradient gives log₁₀ b = 0.12, so b = 10^0.12 = 1.31826, which is 1.32 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Reduction to linear form",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In an experiment the mass m grams of a substance at time t minutes is thought to satisfy m = kaᵗ, where k and a are positive constants. Show that plotting ln m against t should give a straight line, and state the gradient and the intercept on the vertical axis in terms of a and k.",
+      "question_type": "structured",
+      "correct_answer": "ln m = ln k + t ln a, so the gradient is ln a and the intercept is ln k",
+      "model_answer": "Taking natural logarithms of m = kaᵗ gives ln m = ln k + ln(aᵗ) = ln k + t ln a. Writing Y = ln m and X = t, this is Y = (ln a)X + ln k, which is the equation of a straight line. The gradient is ln a and the intercept on the vertical axis is ln k.",
+      "marking_points": [
+        {
+          "text": "Takes natural logarithms: ln m = ln k + t ln a",
+          "marks": 1,
+          "accepted_variants": [
+            "ln m = ln k + t ln a",
+            "takes ln of both sides"
+          ],
+          "feedback": "Use ln(xy) = ln x + ln y and ln(aᵗ) = t ln a."
+        },
+        {
+          "text": "States that this is linear in t, of the form Y = mX + c",
+          "marks": 1,
+          "accepted_variants": [
+            "linear in t",
+            "Y = mX + c",
+            "straight line"
+          ],
+          "feedback": "Compare the result with the equation of a straight line."
+        },
+        {
+          "text": "Gradient ln a and intercept ln k",
+          "marks": 1,
+          "accepted_variants": [
+            "gradient ln a",
+            "intercept ln k",
+            "ln a and ln k"
+          ],
+          "feedback": "The coefficient of t is the gradient; the constant term is the intercept."
+        }
+      ],
+      "explanation": "ln m = ln k + t ln a is of the form Y = mX + c with Y = ln m and X = t, so the graph is a straight line with gradient ln a and vertical intercept ln k.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Reduction to linear form",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The number of bacteria N in a culture at time t hours is modelled by N = 400e^(0.15t). Find the number of bacteria after 12 hours, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "2420",
+      "numeric_answer": 2420,
+      "tolerance": 5,
+      "explanation": "At t = 12, N = 400e^(0.15 × 12) = 400e^1.8 = 400 × 6.04965 = 2419.86, which is 2420 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The temperature θ °C of a cooling liquid t minutes after it is removed from a heater is modelled by θ = 18 + 62e^(−0.08t). Find the time taken for the temperature to fall to 35 °C, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "16.2 minutes",
+      "numeric_answer": 16.2,
+      "tolerance": 0.1,
+      "unit": "minutes",
+      "explanation": "Set 35 = 18 + 62e^(−0.08t), so 17 = 62e^(−0.08t) and e^(−0.08t) = 17/62 = 0.274194. Taking natural logarithms, −0.08t = ln 0.274194 = −1.293921, so t = 1.293921 ÷ 0.08 = 16.174, which is 16.2 minutes to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The mass m grams of a radioactive sample at time t years is modelled by m = 250e^(−0.04t). Find the rate at which the mass is decreasing when t = 10, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "6.70 g per year",
+      "numeric_answer": 6.7,
+      "tolerance": 0.02,
+      "unit": "g per year",
+      "explanation": "Differentiating, dm/dt = 250 × (−0.04)e^(−0.04t) = −10e^(−0.04t). At t = 10, dm/dt = −10e^(−0.4) = −10 × 0.367879 = −6.70320. The mass is therefore decreasing at 6.70 g per year to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 4
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. The mass m grams of a chemical at time t hours is modelled by m = Ae^(−kt), where A and k are positive constants. When t = 0 the mass is 500 g, and when t = 8 the mass is 180 g. Find the value of A, find k to 3 significant figures, and find the time at which the mass first falls below 50 g, giving this time to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "A = 500, k = 0.128 (3 s.f.), t = 18.0 hours (3 s.f.)",
+      "model_answer": "At t = 0, m = Ae⁰ = A = 500. At t = 8, 180 = 500e^(−8k), so e^(−8k) = 180/500 = 0.36. Taking natural logarithms, −8k = ln 0.36 = −1.021651, so k = 0.127706 = 0.128 to 3 significant figures. The mass reaches 50 g when 500e^(−kt) = 50, that is e^(−kt) = 0.1, so kt = ln 10 = 2.302585 and t = 2.302585 ÷ 0.127706 = 18.030. The mass first falls below 50 g at t = 18.0 hours to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Uses t = 0 to obtain A = 500",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 500",
+            "500"
+          ],
+          "feedback": "At t = 0 the exponential factor is 1."
+        },
+        {
+          "text": "Forms 180 = 500e^(−8k)",
+          "marks": 1,
+          "accepted_variants": [
+            "180 = 500e^(−8k)",
+            "180 = 500e^-8k"
+          ],
+          "feedback": "Substitute the second pair of values."
+        },
+        {
+          "text": "Rearranges to e^(−8k) = 0.36",
+          "marks": 1,
+          "accepted_variants": [
+            "e^(−8k) = 0.36",
+            "0.36",
+            "180/500"
+          ],
+          "feedback": "Divide both sides by 500."
+        },
+        {
+          "text": "Takes logarithms to give k = −(ln 0.36)/8 = 0.128 (3 s.f.)",
+          "marks": 2,
+          "accepted_variants": [
+            "k = 0.128",
+            "0.1277",
+            "-(ln 0.36)/8"
+          ],
+          "feedback": "Take ln of both sides, then divide by −8."
+        },
+        {
+          "text": "Forms 500e^(−kt) = 50, so e^(−kt) = 0.1",
+          "marks": 1,
+          "accepted_variants": [
+            "e^(−kt) = 0.1",
+            "500e^(-kt) = 50",
+            "0.1"
+          ],
+          "feedback": "Set the model equal to 50 and divide by 500."
+        },
+        {
+          "text": "Obtains t = (ln 10)/k",
+          "marks": 1,
+          "accepted_variants": [
+            "t = ln10/k",
+            "(ln 10)/k",
+            "kt = ln 10"
+          ],
+          "feedback": "ln(0.1) = −ln 10."
+        },
+        {
+          "text": "t = 18.0 hours (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "18.0",
+            "18.0 hours",
+            "18"
+          ],
+          "feedback": "Divide ln 10 by your value of k."
+        }
+      ],
+      "explanation": "A = 500 from t = 0. Then 180 = 500e^(−8k) gives e^(−8k) = 0.36 and k = −(ln 0.36)/8 = 0.128 (3 s.f.). Setting 500e^(−kt) = 50 gives e^(−kt) = 0.1, so t = (ln 10)/k = 18.030 = 18.0 hours (3 s.f.).",
+      "marks": 8,
+      "difficulty": "AS",
+      "subcategory": "Exponential growth and decay",
+      "variation_number": 5
+    },
+    {
+      "question_text": "The population P of a town t years after 2010 is modelled by P = 24000 × 1.018ᵗ. (a) State what the number 24000 represents in this model. (b) State what the number 1.018 tells you about the population.",
+      "question_type": "structured",
+      "correct_answer": "(a) the population in 2010; (b) the population rises by 1.8 per cent each year",
+      "model_answer": "(a) When t = 0 the model gives P = 24000 × 1 = 24000, so 24000 is the population of the town in 2010. (b) Each year the population is multiplied by 1.018, so the population increases by 1.8 per cent per year.",
+      "marking_points": [
+        {
+          "text": "24000 is the population in 2010, that is when t = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "initial population",
+            "population in 2010",
+            "population when t = 0"
+          ],
+          "feedback": "Substitute t = 0 into the model."
+        },
+        {
+          "text": "1.018 means the population grows by 1.8 per cent each year",
+          "marks": 1,
+          "accepted_variants": [
+            "1.8 per cent increase per year",
+            "1.8% growth each year",
+            "multiplier for a 1.8 per cent rise"
+          ],
+          "feedback": "A multiplier of 1.018 is a 1.8 per cent increase."
+        }
+      ],
+      "explanation": "At t = 0, P = 24000, so 24000 is the 2010 population. The multiplier 1.018 corresponds to an annual increase of 1.8 per cent.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Interpreting model parameters",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The value £V of a machine t years after purchase is modelled by V = 8000e^(−0.25t). Interpret the value of the constant 0.25 in the context of this model.",
+      "question_type": "short_answer",
+      "correct_answer": "It is the continuous rate at which the value falls; since e^(−0.25) = 0.779, the machine loses about 22.1 per cent of its value each year.",
+      "accepted_answers": [
+        "the rate of decay of the value",
+        "the continuous proportional rate at which the value falls",
+        "the rate at which the value decreases each year",
+        "decay constant",
+        "the value falls by about 22.1 per cent per year"
+      ],
+      "explanation": "In V = 8000e^(−0.25t) the constant 0.25 controls how fast the value falls: a larger constant means faster depreciation. Over one year the value is multiplied by e^(−0.25) = 0.7788, a fall of about 22.1 per cent.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Interpreting model parameters",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A cup of tea cools according to the model θ = 21 + 58e^(−0.09t), where θ °C is the temperature after t minutes. (a) State the temperature of the tea at the moment it is made. (b) State the temperature of the room, according to this model.",
+      "question_type": "structured",
+      "correct_answer": "(a) 79 °C; (b) 21 °C",
+      "model_answer": "(a) When t = 0, θ = 21 + 58e⁰ = 21 + 58 = 79 °C. (b) As t increases, e^(−0.09t) tends to 0, so θ tends to 21. The model therefore takes the room temperature to be 21 °C.",
+      "marking_points": [
+        {
+          "text": "Substitutes t = 0 to give 79 °C",
+          "marks": 1,
+          "accepted_variants": [
+            "79",
+            "79 °C",
+            "21 + 58"
+          ],
+          "feedback": "At t = 0 the exponential term equals 1."
+        },
+        {
+          "text": "As t increases the exponential term tends to 0, so the room is at 21 °C",
+          "marks": 1,
+          "accepted_variants": [
+            "21",
+            "21 °C",
+            "tends to 21"
+          ],
+          "feedback": "Consider the long-term behaviour of e^(−0.09t)."
+        }
+      ],
+      "explanation": "At t = 0, θ = 21 + 58 = 79 °C. As t grows, 58e^(−0.09t) tends to 0 and θ tends to the room temperature of 21 °C.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Interpreting model parameters",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The population P of rabbits on an island t years after they were introduced is modelled by P = 30 × 1.6ᵗ. Explain why this model cannot remain valid for large values of t.",
+      "question_type": "short_answer",
+      "correct_answer": "The model gives unlimited growth, but the island has limited food and space, so the rabbit population must eventually level off or fall.",
+      "accepted_answers": [
+        "the population would grow without limit",
+        "unlimited growth is impossible on an island",
+        "the island has limited food and space",
+        "the island cannot support an unlimited number of rabbits",
+        "growth must slow down as resources run out"
+      ],
+      "explanation": "1.6ᵗ increases without bound, so the model predicts an infinite rabbit population. The island has a finite area and a finite food supply, so in reality growth must slow and the population must level off or fall.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Limitations of a model",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The value £V of a car t years after purchase is modelled by V = 18000 × 0.82ᵗ. State one limitation of this model.",
+      "question_type": "short_answer",
+      "correct_answer": "The model predicts the car always has a positive value, so it never reaches scrap value.",
+      "accepted_answers": [
+        "the value never reaches zero",
+        "the car always has some value according to the model",
+        "it assumes the same percentage fall every year",
+        "it ignores mileage and condition",
+        "it ignores accidents or damage"
+      ],
+      "explanation": "0.82ᵗ is positive for every t, so the model gives a car that is worth something forever. It also assumes an identical 18 per cent fall each year and takes no account of mileage, condition or damage.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Limitations of a model",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The mass m grams of a radioactive isotope after t days is given by m = 60e^(−0.021t). Find the half-life of the isotope, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "33.0 days",
+      "numeric_answer": 33.0,
+      "tolerance": 0.1,
+      "unit": "days",
+      "explanation": "The half-life is the time for the mass to fall to 30 g. Setting 30 = 60e^(−0.021t) gives e^(−0.021t) = 0.5, so −0.021t = ln 0.5 = −0.693147 and t = 0.693147 ÷ 0.021 = 33.007, which is 33.0 days to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Half-life and doubling time",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A colony of bacteria grows according to N = 5000 × 2^(t/6), where t is measured in hours. Find the time taken for the colony to reach 40000, and state the doubling time of the colony.",
+      "question_type": "structured",
+      "correct_answer": "t = 18 hours; doubling time 6 hours",
+      "model_answer": "Setting 5000 × 2^(t/6) = 40000 gives 2^(t/6) = 8. Since 8 = 2³, t/6 = 3 and t = 18 hours. The colony doubles when 2^(t/6) = 2, that is t/6 = 1, so the doubling time is 6 hours.",
+      "marking_points": [
+        {
+          "text": "Forms 2^(t/6) = 8",
+          "marks": 1,
+          "accepted_variants": [
+            "2^(t/6) = 8",
+            "40000/5000 = 8"
+          ],
+          "feedback": "Divide both sides by 5000."
+        },
+        {
+          "text": "Recognises 8 = 2³, so t/6 = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "8 = 2³",
+            "t/6 = 3"
+          ],
+          "feedback": "Write 8 as a power of 2."
+        },
+        {
+          "text": "t = 18 hours",
+          "marks": 1,
+          "accepted_variants": [
+            "18",
+            "18 hours",
+            "t = 18"
+          ],
+          "feedback": "Multiply by 6."
+        },
+        {
+          "text": "Doubling time is 6 hours",
+          "marks": 1,
+          "accepted_variants": [
+            "6",
+            "6 hours",
+            "doubling time 6"
+          ],
+          "feedback": "The index t/6 increases by 1 every 6 hours."
+        }
+      ],
+      "explanation": "2^(t/6) = 8 = 2³ gives t = 18 hours. The population doubles whenever t/6 increases by 1, so the doubling time is 6 hours.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Half-life and doubling time",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The number of users N of an app t months after launch is modelled by N = 12000e^(0.045t). Show that the doubling time of the number of users is (ln 2)/0.045 months, and hence find this time to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "doubling time = (ln 2)/0.045 = 15.4 months (3 s.f.)",
+      "model_answer": "The number of users doubles when N = 24000, so 12000e^(0.045t) = 24000, giving e^(0.045t) = 2. Taking natural logarithms, 0.045t = ln 2, so t = (ln 2)/0.045 as required. Numerically, t = 0.693147 ÷ 0.045 = 15.403, which is 15.4 months to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Sets 12000e^(0.045t) = 24000",
+          "marks": 1,
+          "accepted_variants": [
+            "12000e^(0.045t) = 24000",
+            "N = 24000",
+            "doubles to 24000"
+          ],
+          "feedback": "Doubling means the number of users reaches 2 × 12000."
+        },
+        {
+          "text": "Simplifies to e^(0.045t) = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "e^(0.045t) = 2",
+            "e^0.045t = 2"
+          ],
+          "feedback": "Divide both sides by 12000."
+        },
+        {
+          "text": "Takes logarithms: 0.045t = ln 2, so t = (ln 2)/0.045",
+          "marks": 1,
+          "accepted_variants": [
+            "0.045t = ln 2",
+            "t = ln2/0.045"
+          ],
+          "feedback": "Take ln of both sides."
+        },
+        {
+          "text": "t = 15.4 months (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "15.4",
+            "15.4 months",
+            "15.40"
+          ],
+          "feedback": "Evaluate ln 2 ÷ 0.045."
+        }
+      ],
+      "explanation": "Doubling gives 12000e^(0.045t) = 24000, so e^(0.045t) = 2 and 0.045t = ln 2, hence t = (ln 2)/0.045 = 15.403 = 15.4 months (3 s.f.). Note that the doubling time does not depend on the starting number 12000.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Half-life and doubling time",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The curve C has equation y = 2eˣ − 6. (a) Write down the equation of the horizontal asymptote of C. (b) Find the exact coordinates of the point where C crosses the x-axis.",
+      "question_type": "structured",
+      "correct_answer": "(a) y = −6; (b) (ln 3, 0)",
+      "model_answer": "(a) As x tends to negative infinity, 2eˣ tends to 0, so y tends to −6. The horizontal asymptote is y = −6. (b) The curve crosses the x-axis where y = 0, so 2eˣ − 6 = 0, giving eˣ = 3 and x = ln 3. The point is (ln 3, 0).",
+      "marking_points": [
+        {
+          "text": "Asymptote y = −6",
+          "marks": 1,
+          "accepted_variants": [
+            "y = −6",
+            "y = -6",
+            "-6"
+          ],
+          "feedback": "Consider what happens to 2eˣ as x becomes very negative."
+        },
+        {
+          "text": "Sets y = 0 and obtains eˣ = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "e^x = 3",
+            "eˣ = 3",
+            "2e^x = 6"
+          ],
+          "feedback": "Set y = 0 and rearrange."
+        },
+        {
+          "text": "x = ln 3, so the point is (ln 3, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "ln 3",
+            "(ln 3, 0)",
+            "x = ln3"
+          ],
+          "feedback": "Take natural logarithms of both sides."
+        }
+      ],
+      "explanation": "2eˣ is always positive and tends to 0 as x tends to negative infinity, so y = −6 is the horizontal asymptote. Setting 2eˣ − 6 = 0 gives eˣ = 3, so x = ln 3 and the crossing point is (ln 3, 0).",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Graphs of exponentials and logarithms",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve y = ln x is translated so that its equation becomes y = ln(x − 5). (a) State the equation of the vertical asymptote of the translated curve. (b) Find the coordinates of the point where the translated curve crosses the x-axis.",
+      "question_type": "structured",
+      "correct_answer": "(a) x = 5; (b) (6, 0)",
+      "model_answer": "(a) The curve y = ln x has asymptote x = 0, and the translation moves it 5 units in the positive x-direction, so the asymptote becomes x = 5. (b) Setting y = 0 gives ln(x − 5) = 0, so x − 5 = e⁰ = 1 and x = 6. The curve crosses the x-axis at (6, 0).",
+      "marking_points": [
+        {
+          "text": "Vertical asymptote x = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 5",
+            "5"
+          ],
+          "feedback": "The graph of y = ln x has asymptote x = 0, translated 5 to the right."
+        },
+        {
+          "text": "Sets ln(x − 5) = 0, so x − 5 = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "x − 5 = 1",
+            "ln(x-5) = 0",
+            "x-5=1"
+          ],
+          "feedback": "ln A = 0 means A = 1."
+        },
+        {
+          "text": "Crosses the x-axis at (6, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "(6, 0)",
+            "x = 6",
+            "6,0"
+          ],
+          "feedback": "Add 5 to both sides."
+        }
+      ],
+      "explanation": "y = ln(x − 5) is y = ln x translated 5 units to the right, so the asymptote x = 0 becomes x = 5. Setting ln(x − 5) = 0 gives x − 5 = 1, so the curve crosses the x-axis at (6, 0).",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Graphs of exponentials and logarithms",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve y = 4 log₁₀ x + 1 passes through the point (k, 9). Find the value of k.",
+      "question_type": "calculation",
+      "correct_answer": "100",
+      "numeric_answer": 100,
+      "tolerance": 0,
+      "explanation": "Substituting the point gives 4 log₁₀ k + 1 = 9, so 4 log₁₀ k = 8 and log₁₀ k = 2. Therefore k = 10² = 100.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Graphs of exponentials and logarithms",
+      "variation_number": 3
+    }
+  ]
+}

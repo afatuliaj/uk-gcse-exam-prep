@@ -1,0 +1,183 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Energy Changes",
+  "questions": [
+    {
+      "question_text": "Which of the following is an example of an endothermic reaction?",
+      "question_type": "mcq",
+      "options": [
+        "A) Combustion of methane",
+        "B) Neutralising an acid with an alkali",
+        "C) Thermal decomposition of calcium carbonate",
+        "D) Respiration"
+      ],
+      "correct_answer": "C) Thermal decomposition of calcium carbonate",
+      "explanation": "Thermal decomposition takes in energy from the surroundings, so it is endothermic. Combustion, neutralisation and respiration all release energy, so they are exothermic.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Exothermic and Endothermic Reactions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Use the bond energies to calculate the overall energy change for the reaction H₂ + Cl₂ → 2HCl. Bond energies (kJ/mol): H-H = 436, Cl-Cl = 242, H-Cl = 431.",
+      "question_type": "calculation",
+      "correct_answer": "-184 kJ/mol",
+      "numeric_answer": -184,
+      "tolerance": 0,
+      "unit": "kJ/mol",
+      "explanation": "Energy to break bonds = 436 + 242 = 678 kJ/mol. Energy released making bonds = 2 × 431 = 862 kJ/mol. Overall change = energy in − energy out = 678 − 862 = −184 kJ/mol. The value is negative, so the reaction is exothermic.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Bond Energy Calculations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a reaction profile, the energy of the reactants is 300 kJ/mol and the energy of the products is 180 kJ/mol. Calculate the overall energy change for the reaction.",
+      "question_type": "calculation",
+      "correct_answer": "-120 kJ/mol",
+      "numeric_answer": -120,
+      "tolerance": 0,
+      "unit": "kJ/mol",
+      "explanation": "Overall energy change = energy of products − energy of reactants = 180 − 300 = −120 kJ/mol. It is negative, so the reaction is exothermic (energy is given out).",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Reaction Profiles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "For an exothermic reaction, describe the shape of the reaction profile and explain what is meant by the activation energy. State why the reaction is described as exothermic.",
+      "question_type": "structured",
+      "correct_answer": "The products are at a lower energy than the reactants; the activation energy is the minimum energy needed to start the reaction; it is exothermic because energy is transferred to the surroundings.",
+      "model_answer": "On the reaction profile the products are at a lower energy than the reactants. There is a hump between them; the height of this hump above the reactants is the activation energy, which is the minimum energy that the reacting particles must have for a collision to be successful and start the reaction. The reaction is exothermic because the products have less energy than the reactants, so energy is transferred (given out) to the surroundings.",
+      "marking_points": [
+        {
+          "text": "The products are at a lower energy than the reactants",
+          "marks": 1,
+          "accepted_variants": [
+            "products lower than reactants",
+            "products lower energy",
+            "reactants higher"
+          ],
+          "feedback": "In an exothermic profile the products sit below the reactants."
+        },
+        {
+          "text": "Activation energy is the minimum energy needed to start the reaction",
+          "marks": 1,
+          "accepted_variants": [
+            "minimum energy to react",
+            "energy to start reaction",
+            "minimum energy for successful collision"
+          ],
+          "feedback": "Activation energy is the barrier that must be overcome."
+        },
+        {
+          "text": "Exothermic because energy is transferred to the surroundings",
+          "marks": 1,
+          "accepted_variants": [
+            "energy given out",
+            "releases energy",
+            "energy to surroundings"
+          ],
+          "feedback": "Energy is released to the surroundings."
+        }
+      ],
+      "explanation": "Credit products lower than reactants, a correct definition of activation energy, and energy released to the surroundings.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Reaction Profiles",
+      "variation_number": 2,
+      "diagram_kind": "reaction_profile",
+      "diagram_spec": {
+        "type": "reaction_profile",
+        "params": {
+          "type": "exothermic"
+        }
+      }
+    },
+    {
+      "question_text": "Chemical reactions involve breaking bonds and making bonds. Explain, in terms of the energy involved in breaking and making bonds, why some reactions are exothermic and others are endothermic.",
+      "question_type": "structured",
+      "correct_answer": "Breaking bonds takes in energy (endothermic) and making bonds releases energy (exothermic); if more energy is released making bonds than is taken in breaking bonds the reaction is exothermic, and if more is taken in than released it is endothermic.",
+      "model_answer": "Energy must be taken in to break bonds, so bond breaking is endothermic. Energy is released when new bonds are made, so bond making is exothermic. If the energy released when the new bonds form is greater than the energy taken in to break the original bonds, the reaction gives out energy overall and is exothermic. If the energy taken in to break bonds is greater than the energy released making bonds, the reaction takes in energy overall and is endothermic.",
+      "marking_points": [
+        {
+          "text": "Breaking bonds takes in (requires) energy",
+          "marks": 1,
+          "accepted_variants": [
+            "breaking bonds endothermic",
+            "energy to break bonds",
+            "bond breaking takes in energy"
+          ],
+          "feedback": "Bond breaking is endothermic."
+        },
+        {
+          "text": "Making bonds releases (gives out) energy",
+          "marks": 1,
+          "accepted_variants": [
+            "making bonds exothermic",
+            "energy released making bonds",
+            "bond making gives out energy"
+          ],
+          "feedback": "Bond making is exothermic."
+        },
+        {
+          "text": "Exothermic when more energy is released making bonds than taken in breaking them",
+          "marks": 1,
+          "accepted_variants": [
+            "more released than taken in",
+            "making more than breaking",
+            "net energy out"
+          ],
+          "feedback": "Net energy released means exothermic."
+        },
+        {
+          "text": "Endothermic when more energy is taken in breaking bonds than released making them",
+          "marks": 1,
+          "accepted_variants": [
+            "more taken in than released",
+            "breaking more than making",
+            "net energy in"
+          ],
+          "feedback": "Net energy absorbed means endothermic."
+        }
+      ],
+      "explanation": "Two marks for the direction of energy in breaking and making bonds, two for the balance that decides exothermic or endothermic.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Energy Changes in Bonds",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Compare exothermic and endothermic reactions. Define each type, give one example of each, state what happens to the temperature of the surroundings in each, and describe one everyday use of each. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "An exothermic reaction transfers energy to the surroundings, so the temperature of the surroundings increases. Examples include combustion, neutralisation and oxidation reactions. An everyday use is a hand warmer or a self-heating can, which uses an exothermic reaction to give out heat. An endothermic reaction takes in energy from the surroundings, so the temperature of the surroundings decreases. Examples include thermal decomposition and the reaction between citric acid and sodium hydrogencarbonate. An everyday use is a sports injury cold pack, which uses an endothermic reaction to cool an injury.",
+      "marking_points": [
+        {
+          "text": "Exothermic transfers energy to the surroundings, so their temperature increases",
+          "marks": 1
+        },
+        {
+          "text": "Correct exothermic example and everyday use (e.g. combustion; hand warmer or self-heating can)",
+          "marks": 2
+        },
+        {
+          "text": "Endothermic takes in energy from the surroundings, so their temperature decreases",
+          "marks": 1
+        },
+        {
+          "text": "Correct endothermic example and everyday use (e.g. thermal decomposition; sports cold pack)",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit the definitions (energy direction and temperature change) plus a valid example and use for each type.",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Exothermic and Endothermic Reactions",
+      "variation_number": 2
+    }
+  ]
+}

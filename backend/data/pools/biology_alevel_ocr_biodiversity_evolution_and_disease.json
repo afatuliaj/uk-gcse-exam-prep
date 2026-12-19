@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Biodiversity, Evolution and Disease",
+  "questions": [
+    {
+      "question_text": "Which of the following lists taxonomic groups in the correct sequence, from the largest and most inclusive to the smallest?",
+      "question_type": "mcq",
+      "options": ["A) Kingdom, Phylum, Class, Order, Family, Genus, Species", "B) Kingdom, Class, Phylum, Order, Family, Genus, Species", "C) Phylum, Kingdom, Class, Order, Family, Species, Genus", "D) Kingdom, Phylum, Order, Class, Family, Genus, Species"],
+      "correct_answer": "A) Kingdom, Phylum, Class, Order, Family, Genus, Species",
+      "explanation": "The taxonomic hierarchy runs Domain, Kingdom, Phylum, Class, Order, Family, Genus, Species. Starting at Kingdom, the correct order is Kingdom, Phylum, Class, Order, Family, Genus, Species. The other options place Class and Phylum, or Genus and Species, in the wrong order.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Classification",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State what is meant by the term species.",
+      "question_type": "short_answer",
+      "correct_answer": "A group of organisms that can interbreed to produce fertile, viable offspring",
+      "accepted_answers": ["organisms that can interbreed to produce fertile offspring", "can breed to give fertile offspring", "produce fertile viable offspring", "group that interbreeds and produces fertile young"],
+      "explanation": "A species is a group of organisms with similar characteristics that can interbreed to produce fertile, viable offspring. Members of different species usually cannot produce fertile offspring together, which keeps the gene pools separate.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Classification",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Define the term active immunity.",
+      "question_type": "short_answer",
+      "correct_answer": "Immunity that results from the body producing its own antibodies and memory cells after exposure to an antigen",
+      "accepted_answers": ["body makes its own antibodies after meeting an antigen", "own antibodies produced in response to antigen", "immunity from producing your own antibodies and memory cells", "made after exposure to an antigen"],
+      "explanation": "Active immunity develops when the immune system is exposed to an antigen, through infection or vaccination, and produces its own antibodies and memory cells. It gives long-lasting protection. Passive immunity, in contrast, is the introduction of ready-made antibodies from another source and is only short-lived.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "The immune system",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe how a phagocyte destroys a pathogen by phagocytosis.",
+      "question_type": "structured",
+      "correct_answer": "The phagocyte recognises and binds the antigens on the pathogen, engulfs it by endocytosis into a phagosome, lysosomes fuse and release hydrolytic enzymes, and the pathogen is digested.",
+      "model_answer": "The phagocyte is attracted to the pathogen and recognises and binds to the antigens on its surface. It engulfs the pathogen by endocytosis, enclosing it in a vesicle called a phagosome. Lysosomes then fuse with the phagosome and release hydrolytic enzymes, including lysozymes, into it. These enzymes hydrolyse and digest the pathogen. The phagocyte may then display the pathogen's antigens on its surface to activate other immune cells.",
+      "marking_points": [
+        { "text": "The phagocyte recognises and binds to antigens on the pathogen", "marks": 1, "accepted_variants": ["recognises antigens", "binds to the pathogen", "attracted to pathogen"], "feedback": "Recognition of foreign antigens." },
+        { "text": "It engulfs the pathogen by endocytosis into a phagosome (vacuole)", "marks": 1, "accepted_variants": ["engulfs by endocytosis", "forms a phagosome", "encloses in a vacuole"], "feedback": "Engulfing forms the phagosome." },
+        { "text": "Lysosomes fuse with the phagosome and release hydrolytic enzymes (lysozymes)", "marks": 1, "accepted_variants": ["lysosomes fuse", "release hydrolytic enzymes", "lysozymes released"], "feedback": "Lysosomes deliver digestive enzymes." },
+        { "text": "The enzymes hydrolyse and digest the pathogen", "marks": 1, "accepted_variants": ["pathogen is digested", "enzymes hydrolyse the pathogen", "pathogen broken down"], "feedback": "The pathogen is broken down." }
+      ],
+      "explanation": "Credit recognition of antigens, engulfing into a phagosome, fusion of lysosomes releasing enzymes and digestion of the pathogen.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "The immune system",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how a population of bacteria can become resistant to an antibiotic by natural selection.",
+      "question_type": "structured",
+      "correct_answer": "Random mutation produces variation, giving some bacteria a resistance allele; the antibiotic acts as a selection pressure killing non-resistant bacteria; resistant bacteria survive and reproduce; the frequency of the resistance allele increases over generations.",
+      "model_answer": "There is variation within the bacterial population caused by random mutation, and by chance some bacteria carry an allele that makes them resistant to the antibiotic. When the antibiotic is present it acts as a selection pressure. Bacteria without the resistance allele are killed, but the resistant bacteria survive. These survivors reproduce and pass on the resistance allele to their offspring. Over many generations the frequency of the resistance allele increases, so a greater proportion of the population is resistant.",
+      "marking_points": [
+        { "text": "Variation exists due to random mutation; some bacteria have a resistance allele", "marks": 1, "accepted_variants": ["mutation gives resistance", "variation from mutation", "resistance allele arises"], "feedback": "Mutation is the source of variation." },
+        { "text": "The antibiotic acts as a selection pressure; non-resistant bacteria are killed", "marks": 1, "accepted_variants": ["antibiotic is a selection pressure", "non-resistant bacteria die", "selection pressure kills susceptible bacteria"], "feedback": "The antibiotic selects against non-resistant bacteria." },
+        { "text": "Resistant bacteria survive and reproduce, passing on the resistance allele", "marks": 1, "accepted_variants": ["resistant survive and reproduce", "pass on resistance allele", "survivors breed"], "feedback": "Survivors pass on the allele." },
+        { "text": "The frequency of the resistance allele increases in the population over generations", "marks": 1, "accepted_variants": ["allele frequency increases", "more resistant over generations", "population becomes resistant"], "feedback": "Allele frequency rises over time." }
+      ],
+      "explanation": "Credit mutation as the source of variation, the antibiotic as a selection pressure, survival and reproduction of resistant bacteria and the increase in allele frequency.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Evolution and natural selection",
+      "variation_number": 5
+    },
+    {
+      "question_text": "A pathogen carrying a specific antigen infects the body for the first time. Describe the roles of B and T lymphocytes in the specific immune response that follows.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The antigen is displayed on an antigen-presenting cell. A helper T cell with a receptor complementary to that antigen binds to it and is activated. The activated helper T cell divides and releases chemical signals called cytokines. These stimulate the correct B cell, which has a complementary antibody on its surface, in a process called clonal selection. The selected B cell divides rapidly by mitosis to form a clone, which is clonal expansion. Many of these cells become plasma cells that secrete large amounts of a specific antibody that binds the antigen and leads to the destruction of the pathogen. Cytotoxic T cells destroy body cells that are infected. Some B and T cells become memory cells, which remain in the body and give a faster, stronger secondary response if the same antigen is met again.",
+      "marking_points": [
+        { "text": "The antigen is presented and a helper T cell with a complementary receptor binds it and is activated", "marks": 2 },
+        { "text": "Helper T cells release cytokines and activate the specific B cell (clonal selection)", "marks": 1 },
+        { "text": "B cells divide by mitosis (clonal expansion); plasma cells secrete specific antibodies", "marks": 2 },
+        { "text": "Memory B and T cells remain, giving a faster and stronger secondary response", "marks": 2 }
+      ],
+      "explanation": "Credit antigen presentation and helper T cell activation, cytokine release and B cell selection, clonal expansion with antibody secretion, and the role of memory cells.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "The immune system",
+      "variation_number": 6
+    }
+  ]
+}

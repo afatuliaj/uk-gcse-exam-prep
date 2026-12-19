@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Material Choices",
+  "questions": [
+    {
+      "question_text": "Which property makes copper a good choice for electrical wiring?",
+      "question_type": "mcq",
+      "options": ["A) It is a good electrical conductor", "B) It is transparent", "C) It has a low density", "D) It is brittle"],
+      "correct_answer": "A) It is a good electrical conductor",
+      "explanation": "Copper is chosen for wiring because it is a good conductor of electricity and can be drawn into wires, as it is ductile.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Properties and uses of materials",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A block of plastic has a mass of 120 g and a volume of 150 cm³. Calculate its density.",
+      "question_type": "calculation",
+      "correct_answer": "0.8 g/cm³",
+      "numeric_answer": 0.8,
+      "tolerance": 0.01,
+      "unit": "g/cm³",
+      "explanation": "Density = mass ÷ volume = 120 ÷ 150 = 0.8 g/cm³.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Measuring properties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Aluminium has a density of 2.7 g/cm³. Calculate the mass of an aluminium component that has a volume of 50 cm³.",
+      "question_type": "calculation",
+      "correct_answer": "135 g",
+      "numeric_answer": 135,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "Rearrange density = mass ÷ volume to give mass = density × volume = 2.7 × 50 = 135 g.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Measuring properties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A manufacturer needs a material for the handle of a metal saucepan. Suggest a suitable material and explain your choice using two properties.",
+      "question_type": "structured",
+      "correct_answer": "A plastic (polymer) or wood, because it is a thermal insulator so the handle stays cool, and it is strong and heat resistant so it does not break or melt.",
+      "model_answer": "A suitable material is a hard plastic (a thermosetting polymer) or wood. It is a poor conductor of heat (a thermal insulator), so the handle stays cool enough to hold safely. It is also strong and heat resistant, so it does not break or melt when the pan is used.",
+      "marking_points": [
+        {"text": "Suitable material named, for example a plastic/polymer or wood", "marks": 1, "accepted_variants": ["plastic", "polymer", "wood"], "feedback": "The handle must not conduct heat well."},
+        {"text": "It is a thermal insulator / poor conductor of heat, so the handle stays cool", "marks": 1, "accepted_variants": ["thermal insulator", "poor conductor of heat", "stays cool"], "feedback": "This keeps the handle safe to hold."},
+        {"text": "It is strong / rigid / heat resistant so it does not break or melt", "marks": 1, "accepted_variants": ["strong", "heat resistant", "does not melt", "rigid"], "feedback": "The handle must withstand use and heat."}
+      ],
+      "explanation": "Match the properties (thermal insulation, strength, heat resistance) to the requirements of a saucepan handle.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Choosing materials",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Poly(ethene) is made from ethene. Describe how poly(ethene) is formed by polymerisation, and explain the difference between a monomer and a polymer.",
+      "question_type": "structured",
+      "correct_answer": "Many ethene monomers join together in addition polymerisation as the C=C double bonds open, forming a long-chain polymer. A monomer is a small molecule; a polymer is a long chain of many repeating units.",
+      "model_answer": "Ethene molecules are the monomers. In addition polymerisation, many ethene monomers join together to form one long molecule. The carbon to carbon double bonds open up and form single bonds that link the units into a long chain. A monomer is a small molecule that can join to others, while a polymer is a very long molecule made of many repeating units joined together.",
+      "marking_points": [
+        {"text": "Ethene molecules are the monomers", "marks": 1, "accepted_variants": ["ethene is the monomer", "monomer is ethene"], "feedback": "The small starting molecule is the monomer."},
+        {"text": "Many monomers join together (addition polymerisation)", "marks": 1, "accepted_variants": ["many join together", "addition polymerisation", "join up"], "feedback": "Polymerisation joins many monomers."},
+        {"text": "The carbon to carbon double bonds open to form a long chain", "marks": 1, "accepted_variants": ["double bond opens", "C=C opens", "double bonds break"], "feedback": "Addition polymers form when C=C bonds open."},
+        {"text": "A polymer is a long molecule of many repeating units; a monomer is a small molecule", "marks": 1, "accepted_variants": ["polymer is long chain", "many repeating units", "monomer is small"], "feedback": "Define both terms."}
+      ],
+      "explanation": "Addition polymerisation joins many monomers into a long-chain polymer as the double bonds open.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Polymers from crude oil",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A company must choose between glass and a polymer (plastic) to make drinks bottles. Discuss the advantages and disadvantages of each material, including their properties and environmental impact. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A polymer bottle has a low density, so it is light to transport, it is cheap to make and it does not shatter if dropped. However, most polymers are made from crude oil, which is a finite resource, and many are not biodegradable, so they can cause litter and fill up landfill. A glass bottle is transparent, unreactive so it does not affect the drink, and it can be washed and reused or recycled. However, glass is heavy, which raises transport costs, and it is brittle so it can shatter. Recycling glass saves raw materials but needs a lot of energy to melt it. Overall, a polymer is often chosen for being light and cheap, while glass may be chosen where reuse and a premium feel matter.",
+      "marking_points": [
+        {"text": "Polymer advantages: low density/light, cheap, does not shatter", "marks": 2},
+        {"text": "Polymer disadvantages: made from finite crude oil and often not biodegradable", "marks": 1},
+        {"text": "Glass advantages: transparent, unreactive, can be reused or recycled", "marks": 1},
+        {"text": "Glass disadvantages: heavy and brittle (can shatter)", "marks": 1},
+        {"text": "A reasoned conclusion considering environmental impact", "marks": 1}
+      ],
+      "explanation": "Credit balanced properties for both materials plus an environmental point and a reasoned choice.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Comparing materials",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Conservation of Energy",
+  "questions": [
+    {
+      "question_text": "A crane slowly lifts a heavy load high into the air at a steady speed. Which energy store of the load increases the most?",
+      "question_type": "mcq",
+      "options": ["A) Kinetic energy store", "B) Gravitational potential energy store", "C) Elastic potential energy store", "D) Chemical energy store"],
+      "correct_answer": "B) Gravitational potential energy store",
+      "explanation": "Lifting an object increases its height in a gravitational field, so its gravitational potential energy store increases. As the speed is steady, the kinetic energy store does not change.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Energy Stores",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the kinetic energy of a 2 kg ball moving at a speed of 3 m/s.",
+      "question_type": "calculation",
+      "correct_answer": "9 J",
+      "numeric_answer": 9,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "Kinetic energy = ½ × mass × speed², KE = ½ × 2 × 3² = ½ × 2 × 9 = 9 J.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Kinetic Energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A box of mass 5 kg is lifted through a vertical height of 3 m. The gravitational field strength is 10 N/kg. Calculate the gain in the box's gravitational potential energy store.",
+      "question_type": "calculation",
+      "correct_answer": "150 J",
+      "numeric_answer": 150,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "Change in gravitational potential energy = mass × gravitational field strength × height, GPE = mgh = 5 × 10 × 3 = 150 J.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Gravitational Potential Energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student of weight 500 N climbs a flight of stairs of vertical height 4 m in a time of 10 s. Calculate the useful power output of the student.",
+      "question_type": "calculation",
+      "correct_answer": "200 W",
+      "numeric_answer": 200,
+      "tolerance": 0,
+      "unit": "W",
+      "explanation": "Work done = force × distance = 500 × 4 = 2000 J. Power = work done ÷ time = 2000 ÷ 10 = 200 W.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Power",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An electric motor is supplied with 800 J of electrical energy. It transfers 600 J usefully to the kinetic energy store of a load, and the rest is wasted. (a) Calculate the efficiency of the motor. (b) Calculate the energy wasted. (c) State one way to reduce this wasted energy.",
+      "question_type": "structured",
+      "correct_answer": "efficiency = 0.75 (75%), energy wasted = 200 J",
+      "model_answer": "Efficiency = useful energy transferred ÷ total energy supplied = 600 ÷ 800 = 0.75, which is 75%. Energy wasted = 800 - 600 = 200 J. The wasted energy is mostly transferred to the thermal energy store by friction, so lubricating the moving parts would reduce it.",
+      "marking_points": [
+        {"text": "Efficiency = useful energy ÷ total energy", "marks": 1, "accepted_variants": ["600/800", "useful over total"], "feedback": "Efficiency compares useful energy to total energy supplied."},
+        {"text": "Efficiency = 0.75 or 75%", "marks": 1, "accepted_variants": ["0.75", "75%", "75 percent"], "feedback": "600 ÷ 800 = 0.75 = 75%."},
+        {"text": "Energy wasted = 200 J", "marks": 1, "accepted_variants": ["200 J", "200", "800-600"], "feedback": "Wasted energy = total supplied - useful = 800 - 600 = 200 J."},
+        {"text": "A valid way to reduce waste, e.g. lubrication to reduce friction", "marks": 1, "accepted_variants": ["lubrication", "oil the parts", "reduce friction"], "feedback": "Reducing friction with lubrication cuts the energy wasted as heat."}
+      ],
+      "explanation": "Efficiency = 600 ÷ 800 = 0.75 (75%); wasted energy = 800 - 600 = 200 J; lubrication reduces frictional heating.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Efficiency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A homeowner wants to reduce the amount of energy wasted from their house. Using the idea of conservation of energy, explain how thermal energy is transferred out of a house and describe methods that reduce these unwanted energy transfers. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Energy cannot be created or destroyed, only transferred between stores, so the thermal energy used to heat the house is gradually transferred to the cooler surroundings. Thermal energy is conducted through the walls, roof, floor and windows, and warm air is also lost by convection and through draughts. To reduce these transfers the homeowner can fit loft insulation and cavity wall insulation, which contain trapped air or low conductivity materials that reduce conduction. Double glazing traps air between two panes of glass to reduce conduction and convection through windows, and draught proofing around doors and windows reduces the loss of warm air. Using thicker walls and materials with a lower thermal conductivity also slows the rate of energy transfer.",
+      "marking_points": [
+        {"text": "Energy is conserved and is transferred from the warm house to the cooler surroundings", "marks": 1},
+        {"text": "Thermal energy is transferred by conduction through walls, roof and windows", "marks": 2},
+        {"text": "Insulation (loft or cavity wall) uses trapped air or a low conductivity material to reduce conduction", "marks": 2},
+        {"text": "Double glazing or draught proofing reduces losses through windows and gaps", "marks": 1}
+      ],
+      "explanation": "Credit conservation of energy, correct transfer mechanisms (mainly conduction), and valid reduction methods linked to how they work.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Reducing Unwanted Energy Transfers",
+      "variation_number": 1
+    }
+  ]
+}

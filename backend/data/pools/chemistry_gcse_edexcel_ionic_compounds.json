@@ -1,0 +1,94 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Ionic Compounds",
+  "questions": [
+    {
+      "question_text": "A sodium atom (electronic configuration 2,8,1) reacts to form an ion. Which ion does it form?",
+      "question_type": "mcq",
+      "options": ["A) Na⁻", "B) Na⁺", "C) Na²⁺", "D) Na²⁻"],
+      "correct_answer": "B) Na⁺",
+      "explanation": "Sodium has one electron in its outer shell. It loses this electron to gain a full outer shell, forming a positive ion with a single charge, Na⁺. Losing electrons forms positive ions (cations).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Formation of Ions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the relative formula mass (Mr) of magnesium chloride, MgCl₂. (Ar: Mg = 24, Cl = 35.5)",
+      "question_type": "calculation",
+      "correct_answer": "95",
+      "numeric_answer": 95,
+      "tolerance": 0,
+      "explanation": "Mr = 24 + (2 × 35.5) = 24 + 71 = 95. Add the relative atomic masses of all the atoms in the formula; there are two chlorine atoms.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative Formula Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the relative formula mass (Mr) of calcium hydroxide, Ca(OH)₂. (Ar: Ca = 40, O = 16, H = 1)",
+      "question_type": "calculation",
+      "correct_answer": "74",
+      "numeric_answer": 74,
+      "tolerance": 0,
+      "explanation": "The bracket (OH) appears twice, so Mr = 40 + 2 × (16 + 1) = 40 + (2 × 17) = 40 + 34 = 74.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Relative Formula Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how a sodium atom and a chlorine atom form ions and bond together to make sodium chloride.",
+      "question_type": "structured",
+      "correct_answer": "Sodium loses one outer electron to form Na⁺; chlorine gains that electron to form Cl⁻; the oppositely charged ions are held together by strong electrostatic forces of attraction (an ionic bond).",
+      "model_answer": "The sodium atom loses the one electron in its outer shell to become a positive ion, Na⁺. The chlorine atom gains that electron to complete its outer shell, becoming a negative ion, Cl⁻. Both ions now have full outer shells. The oppositely charged ions are attracted to each other by strong electrostatic forces of attraction, which is the ionic bond.",
+      "marking_points": [
+        {"text": "Sodium loses one outer electron to form Na⁺", "marks": 1, "accepted_variants": ["loses electron", "Na+", "loses one electron"], "feedback": "Sodium loses its outer electron."},
+        {"text": "Chlorine gains one electron to form Cl⁻", "marks": 1, "accepted_variants": ["gains electron", "Cl-", "gains one electron"], "feedback": "Chlorine gains an electron."},
+        {"text": "Oppositely charged ions attracted by strong electrostatic forces (ionic bond)", "marks": 1, "accepted_variants": ["electrostatic attraction", "oppositely charged", "ionic bond"], "feedback": "The ionic bond is electrostatic attraction between opposite charges."}
+      ],
+      "explanation": "Credit electron loss by sodium, electron gain by chlorine, and electrostatic attraction between the ions.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Ionic Bonding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why ionic compounds have high melting points, and why they conduct electricity when molten or dissolved in water but not when solid.",
+      "question_type": "structured",
+      "correct_answer": "High melting points: there are strong electrostatic forces between oppositely charged ions that need a lot of energy to overcome. They conduct when molten or dissolved because the ions are then free to move and carry charge, but not when solid because the ions are held in fixed positions in the lattice.",
+      "model_answer": "Ionic compounds have high melting points because there are strong electrostatic forces of attraction between the oppositely charged ions in the giant ionic lattice, and a large amount of energy is needed to overcome these forces. They conduct electricity when molten or dissolved in water because the ions are then free to move and carry the charge. They do not conduct when solid because the ions are held in fixed positions in the lattice and cannot move.",
+      "marking_points": [
+        {"text": "High melting point due to strong electrostatic forces between oppositely charged ions", "marks": 1, "accepted_variants": ["strong electrostatic forces", "strong forces between ions", "strong attraction"], "feedback": "The forces between ions are strong."},
+        {"text": "A lot of energy is needed to overcome these forces", "marks": 1, "accepted_variants": ["lots of energy", "energy to overcome", "high energy"], "feedback": "Overcoming strong forces needs much energy."},
+        {"text": "Conducts when molten or dissolved because ions are free to move and carry charge", "marks": 1, "accepted_variants": ["ions free to move", "carry charge", "ions move"], "feedback": "Moving ions carry the current."},
+        {"text": "Does not conduct when solid because ions are fixed in the lattice", "marks": 1, "accepted_variants": ["ions fixed", "cannot move when solid", "held in place"], "feedback": "In a solid the ions cannot move."}
+      ],
+      "explanation": "Credit strong electrostatic forces, energy to overcome them, mobile ions when molten or dissolved, and fixed ions when solid.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Properties of Ionic Compounds",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Sodium chloride is an ionic compound with a giant ionic lattice structure. Explain, in terms of its structure and bonding, why sodium chloride has a high melting point, why it conducts electricity when molten or in solution but not when solid, and why it is brittle. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Sodium chloride is made of a giant lattice of positive sodium ions and negative chloride ions held together by strong electrostatic forces of attraction acting in all directions. It has a high melting point because a large amount of energy is needed to overcome these many strong forces. When solid, the ions are locked in fixed positions and cannot move, so it does not conduct electricity. When it is melted or dissolved in water the ions become free to move, so they can carry charge and it conducts electricity. It is brittle because if the layers of ions are pushed and shift, ions of the same charge can end up next to each other; they repel, and the lattice splits apart.",
+      "marking_points": [
+        {"text": "Giant lattice of oppositely charged ions held by strong electrostatic forces", "marks": 1},
+        {"text": "High melting point because a lot of energy is needed to overcome the strong forces", "marks": 2},
+        {"text": "Conducts when molten or dissolved (ions free to move) but not when solid (ions fixed)", "marks": 2},
+        {"text": "Brittle because shifting layers bring like charges together, which repel and split the lattice", "marks": 1}
+      ],
+      "explanation": "Credit structure and bonding, melting point, conductivity in different states, and a correct reason for brittleness.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Properties of Ionic Compounds",
+      "variation_number": 1
+    }
+  ]
+}

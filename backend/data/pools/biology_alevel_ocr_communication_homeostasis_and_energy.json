@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Communication, Homeostasis and Energy",
+  "questions": [
+    {
+      "question_text": "In aerobic respiration, where in a cell does the Krebs cycle take place?",
+      "question_type": "mcq",
+      "options": ["A) The cytoplasm", "B) The mitochondrial matrix", "C) The inner mitochondrial membrane", "D) The thylakoid membrane"],
+      "correct_answer": "B) The mitochondrial matrix",
+      "explanation": "The Krebs cycle and the link reaction both take place in the mitochondrial matrix. Glycolysis occurs in the cytoplasm, oxidative phosphorylation occurs on the inner mitochondrial membrane (cristae), and the thylakoid membrane is the site of the light-dependent stage of photosynthesis.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Respiration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State what is meant by the term homeostasis.",
+      "question_type": "short_answer",
+      "correct_answer": "The maintenance of a constant internal environment within narrow limits despite changes in external conditions",
+      "accepted_answers": ["maintaining a stable internal environment", "keeping the internal environment constant", "maintenance of constant internal conditions", "keeping internal conditions constant despite external change"],
+      "explanation": "Homeostasis is the maintenance of a constant internal environment within narrow limits, despite changes in external and internal conditions. It keeps factors such as temperature, blood glucose and water potential close to a set point, usually by negative feedback.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Homeostasis",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Describe the effect of antidiuretic hormone (ADH) on the permeability of the collecting duct.",
+      "question_type": "short_answer",
+      "correct_answer": "ADH increases the permeability of the collecting duct to water, so more water is reabsorbed",
+      "accepted_answers": ["increases permeability to water", "makes the collecting duct more permeable to water", "more water reabsorbed", "increases water reabsorption"],
+      "explanation": "When the water potential of the blood falls, more ADH is released from the posterior pituitary. ADH makes the walls of the collecting duct more permeable to water by causing aquaporins to be inserted into the cell membranes, so more water is reabsorbed into the blood and a smaller volume of more concentrated urine is produced.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Excretion and osmoregulation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe how an action potential is generated in a neurone, starting from the resting potential.",
+      "question_type": "structured",
+      "correct_answer": "At rest the membrane is polarised at about -70 mV; a stimulus opens voltage-gated sodium channels and sodium ions diffuse in, causing depolarisation; at threshold more open and the potential rises to about +40 mV; sodium channels close and potassium channels open, causing repolarisation.",
+      "model_answer": "At the resting potential the inside of the membrane is negative, about -70 mV, maintained by the sodium-potassium pump and the membrane being more permeable to potassium. A stimulus causes voltage-gated sodium ion channels to open, so sodium ions diffuse into the neurone down their electrochemical gradient, making the inside less negative. This is depolarisation. If the threshold is reached, more voltage-gated sodium channels open, so the potential difference rises rapidly to about +40 mV. The sodium ion channels then close and voltage-gated potassium ion channels open, so potassium ions diffuse out of the neurone. This restores the negative potential inside, which is repolarisation.",
+      "marking_points": [
+        { "text": "At rest the membrane is polarised at about -70 mV, maintained by the sodium-potassium pump", "marks": 1, "accepted_variants": ["resting potential about -70 mV", "membrane polarised", "sodium-potassium pump maintains resting potential"], "feedback": "The resting potential is negative inside." },
+        { "text": "A stimulus opens voltage-gated sodium channels; sodium ions diffuse in causing depolarisation", "marks": 1, "accepted_variants": ["sodium channels open", "sodium ions enter", "depolarisation"], "feedback": "Sodium entry depolarises the membrane." },
+        { "text": "At threshold more sodium channels open; the potential rises to about +40 mV", "marks": 1, "accepted_variants": ["threshold reached", "rises to +40 mV", "more sodium channels open"], "feedback": "Reaching threshold triggers the spike." },
+        { "text": "Sodium channels close and potassium channels open; potassium ions diffuse out (repolarisation)", "marks": 1, "accepted_variants": ["potassium channels open", "potassium ions leave", "repolarisation"], "feedback": "Potassium exit repolarises the membrane." }
+      ],
+      "explanation": "Credit the resting potential, sodium entry and depolarisation, reaching threshold and rising to +40 mV, and potassium exit causing repolarisation.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Neuronal communication",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe how insulin reduces the blood glucose concentration when it is too high.",
+      "question_type": "structured",
+      "correct_answer": "Insulin is secreted by beta cells and binds to receptors on liver and muscle cells; more glucose channels are added so glucose uptake increases; glucose is converted to glycogen (glycogenesis); more glucose is used in respiration, so blood glucose falls.",
+      "model_answer": "Insulin is secreted by the beta cells of the islets of Langerhans in the pancreas. It binds to specific receptors on the cell surface membranes of target cells, mainly in the liver and muscle. This causes more glucose transporter (channel) proteins to be added to the membranes, so the cells take up more glucose from the blood. Inside the cells glucose is converted into glycogen for storage, a process called glycogenesis. More glucose is also used in respiration. Together these processes lower the blood glucose concentration back towards the normal level.",
+      "marking_points": [
+        { "text": "Insulin is secreted by beta cells and binds to receptors on liver and muscle cells", "marks": 1, "accepted_variants": ["insulin from beta cells", "binds to receptors on target cells", "liver and muscle cells"], "feedback": "Insulin acts on target cells." },
+        { "text": "More glucose channel proteins are added, increasing glucose uptake into cells", "marks": 1, "accepted_variants": ["more glucose channels", "increased glucose uptake", "cells take up glucose"], "feedback": "Uptake of glucose increases." },
+        { "text": "Glucose is converted to glycogen in the liver and muscle (glycogenesis)", "marks": 1, "accepted_variants": ["glucose to glycogen", "glycogenesis", "glycogen stored"], "feedback": "Glucose is stored as glycogen." },
+        { "text": "More glucose is used in respiration, so blood glucose concentration falls", "marks": 1, "accepted_variants": ["more respiration", "glucose used up", "blood glucose falls"], "feedback": "Using glucose lowers its concentration." }
+      ],
+      "explanation": "Credit insulin binding to target cells, increased glucose uptake, conversion to glycogen and increased respiration lowering blood glucose.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Hormonal communication",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe the light-dependent and light-independent stages of photosynthesis and explain how the two stages are linked.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The light-dependent stage takes place on the thylakoid membranes. Light energy excites electrons in the chlorophyll of the photosystems. Water is split by photolysis, releasing oxygen, protons and electrons. The excited electrons pass along an electron transport chain, and the energy released is used to make ATP by photophosphorylation and to reduce NADP to reduced NADP. The light-independent stage, the Calvin cycle, takes place in the stroma. Carbon dioxide combines with the five-carbon compound ribulose bisphosphate (RuBP), catalysed by the enzyme rubisco, to form two molecules of the three-carbon glycerate 3-phosphate (GP). GP is reduced to triose phosphate (TP) using reduced NADP and ATP from the light-dependent stage. Some TP is used to regenerate RuBP and some is used to make glucose and other organic molecules. The two stages are linked because the ATP and reduced NADP made in the light-dependent stage are used in the Calvin cycle, and the ADP and NADP released are returned to the light-dependent stage.",
+      "marking_points": [
+        { "text": "Light-dependent stage in the thylakoids: light excites electrons and water is split by photolysis, releasing oxygen, protons and electrons", "marks": 2 },
+        { "text": "ATP is made by photophosphorylation and NADP is reduced along the electron transport chain", "marks": 2 },
+        { "text": "Calvin cycle in the stroma: carbon dioxide combines with RuBP, catalysed by rubisco, to form GP", "marks": 2 },
+        { "text": "GP is reduced to TP using reduced NADP and ATP from the light-dependent stage; RuBP is regenerated", "marks": 2 }
+      ],
+      "explanation": "Credit an accurate light-dependent stage, ATP and reduced NADP production, the fixation of carbon dioxide in the Calvin cycle and the link through ATP and reduced NADP.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Photosynthesis",
+      "variation_number": 6
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Astronomy",
+  "questions": [
+    {
+      "question_text": "A star with a similar mass to the Sun is currently a main sequence star. What will it become in the next main stage of its life cycle?",
+      "question_type": "mcq",
+      "options": ["A) Supernova", "B) Red giant", "C) Black hole", "D) Neutron star"],
+      "correct_answer": "B) Red giant",
+      "explanation": "When a star of similar mass to the Sun runs low on hydrogen it swells and cools to become a red giant, later becoming a white dwarf. Only much more massive stars become red supergiants and go on to form neutron stars or black holes.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Life Cycle of Stars",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The gravitational field strength on the surface of the Moon is 1.6 N/kg. Calculate the weight of a rock of mass 12 kg on the Moon.",
+      "question_type": "calculation",
+      "correct_answer": "19.2 N",
+      "numeric_answer": 19.2,
+      "tolerance": 0,
+      "unit": "N",
+      "explanation": "Weight = mass × gravitational field strength, W = mg = 12 × 1.6 = 19.2 N.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Gravity and Weight",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A moon travels in a circular orbit of radius 3.0 × 10⁸ m around a planet. It takes 2.0 × 10⁵ s to complete one full orbit. Calculate the orbital speed of the moon. (Use π = 3.14)",
+      "question_type": "calculation",
+      "correct_answer": "9420 m/s",
+      "numeric_answer": 9420,
+      "tolerance": 20,
+      "unit": "m/s",
+      "explanation": "The distance for one orbit is the circumference, 2πr = 2 × 3.14 × (3.0 × 10⁸) = 1.884 × 10⁹ m. Orbital speed = distance ÷ time = (1.884 × 10⁹) ÷ (2.0 × 10⁵) = 9420 m/s.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Orbital Motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Light from a distant galaxy takes 2.5 × 10¹⁶ s to reach the Earth. Light travels at 3 × 10⁸ m/s. Calculate the distance from the galaxy to the Earth.",
+      "question_type": "calculation",
+      "correct_answer": "7.5 × 10²⁴ m",
+      "numeric_answer": 7.5e24,
+      "tolerance": 1e22,
+      "unit": "m",
+      "explanation": "Distance = speed × time = (3 × 10⁸) × (2.5 × 10¹⁶) = 7.5 × 10²⁴ m.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Distances in Space",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Astronomers observe that light from distant galaxies is red shifted. (a) State what is meant by red shift. (b) Explain what red shift tells us about the movement of distant galaxies. (c) Explain how these observations support the Big Bang theory.",
+      "question_type": "structured",
+      "correct_answer": "red shift = increase in observed wavelength; galaxies are moving away; supports an expanding universe from a single point",
+      "model_answer": "Red shift is an increase in the observed wavelength of light from a galaxy, so the light is shifted towards the red end of the spectrum. It shows that distant galaxies are moving away from us, and the light from more distant galaxies is red shifted more, so they are moving away faster. This suggests that the whole universe is expanding. Tracing this expansion backwards implies that the universe began from a very small, hot, dense point, which supports the Big Bang theory.",
+      "marking_points": [
+        {"text": "Red shift is an increase in the observed wavelength (a shift towards the red end)", "marks": 1, "accepted_variants": ["wavelength increases", "shifted to red", "longer wavelength"], "feedback": "The observed wavelength is longer than the emitted wavelength."},
+        {"text": "Distant galaxies are moving away from us", "marks": 1, "accepted_variants": ["moving away", "receding"], "feedback": "Red shift indicates motion away from the observer."},
+        {"text": "More distant galaxies are moving away faster, so the universe is expanding", "marks": 1, "accepted_variants": ["further ones faster", "universe expanding", "greater red shift further away"], "feedback": "Greater red shift for more distant galaxies shows expansion."},
+        {"text": "Supports the universe starting from a single point (the Big Bang)", "marks": 1, "accepted_variants": ["single point", "hot dense point", "big bang"], "feedback": "Running the expansion backwards points to a single origin."}
+      ],
+      "explanation": "Red shift means a longer observed wavelength; distant galaxies recede faster; the expanding universe traced back supports the Big Bang.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Red Shift and the Big Bang",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the life cycle of a star that is much more massive than the Sun, from its formation to its final stages. (8 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A star forms from a cloud of dust and gas called a nebula. Gravity pulls the particles together to form a protostar, and as it becomes denser its temperature rises until nuclear fusion of hydrogen into helium begins. The star is now a main sequence star, and it is stable because the outward pressure from the energy released by fusion balances the inward pull of gravity. When the hydrogen in the core runs out, a very massive star swells to become a red supergiant as heavier elements are fused. It then explodes in a supernova, throwing its outer layers into space. The core that is left behind is compressed to form a very dense neutron star, or, if the star was massive enough, it collapses further to form a black hole.",
+      "marking_points": [
+        {"text": "Forms from a nebula, with gravity pulling dust and gas together into a protostar", "marks": 2},
+        {"text": "Fusion of hydrogen begins, giving a stable main sequence star where gravity is balanced by outward pressure", "marks": 2},
+        {"text": "When the hydrogen runs out the star becomes a red supergiant", "marks": 2},
+        {"text": "It explodes as a supernova, leaving a neutron star or a black hole", "marks": 2}
+      ],
+      "explanation": "Credit the sequence nebula to protostar, main sequence with balanced forces, red supergiant, supernova, and a neutron star or black hole remnant.",
+      "marks": 8,
+      "difficulty": "higher",
+      "subcategory": "Life Cycle of Stars",
+      "variation_number": 1
+    }
+  ]
+}

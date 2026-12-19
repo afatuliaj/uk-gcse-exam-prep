@@ -1,0 +1,155 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Particles and Medical Physics",
+  "questions": [
+    {
+      "question_text": "A nucleus emits a beta-minus particle. What change occurs in the nucleus?",
+      "question_type": "mcq",
+      "options": [
+        "A) The proton number decreases by 1",
+        "B) The proton number increases by 1",
+        "C) The nucleon number decreases by 4",
+        "D) The nucleon number increases by 1"
+      ],
+      "correct_answer": "B) The proton number increases by 1",
+      "explanation": "In beta-minus decay a neutron inside the nucleus changes into a proton, emitting an electron and an antineutrino. The proton number therefore increases by 1, while the nucleon number stays the same because a neutron is simply replaced by a proton.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Radioactive decay",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The activity of a radioactive source falls from 800 Bq to 100 Bq in a time of 24 hours. Calculate the half-life of the source.",
+      "question_type": "calculation",
+      "correct_answer": "8.0 hours",
+      "numeric_answer": 8.0,
+      "tolerance": 0.1,
+      "unit": "hours",
+      "explanation": "The activity falls by a factor of 800 / 100 = 8, and 8 = 2^3, so three half-lives pass during the 24 hours (800 to 400 to 200 to 100 Bq). Half-life = 24 / 3 = 8.0 hours.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Half-life",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (hours)",
+          "y_label": "Activity (Bq)",
+          "half_life_marks": true
+        }
+      }
+    },
+    {
+      "question_text": "A capacitor of capacitance 2200 μF is charged to a potential difference of 9.0 V. Calculate the energy stored in the capacitor.",
+      "question_type": "calculation",
+      "correct_answer": "0.089 J",
+      "numeric_answer": 0.0891,
+      "tolerance": 0.001,
+      "unit": "J",
+      "explanation": "Energy stored E = 1/2 C V^2 = 0.5 x (2200 x 10^-6) x 9.0^2 = 0.5 x (2.2 x 10^-3) x 81 = 0.5 x 0.1782 = 0.0891 J, which rounds to 0.089 J.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Capacitors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A straight wire of length 0.25 m carries a current of 4.0 A at right angles to a uniform magnetic field of flux density 0.60 T. Calculate the magnetic force on the wire.",
+      "question_type": "calculation",
+      "correct_answer": "0.60 N",
+      "numeric_answer": 0.6,
+      "tolerance": 0.01,
+      "unit": "N",
+      "explanation": "For a current at right angles to the field, force F = B I L = 0.60 x 4.0 x 0.25 = 0.60 N. The force acts at right angles to both the current and the magnetic field.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Magnetic fields",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by the mass defect of a nucleus and how it is related to the binding energy of the nucleus. The mass defect of a helium-4 nucleus is 5.0 x 10^-29 kg. Calculate its binding energy. (Speed of light c = 3.0 x 10^8 m/s)",
+      "question_type": "structured",
+      "correct_answer": "4.5 x 10^-12 J",
+      "model_answer": "The mass defect is the difference between the total mass of the separate protons and neutrons that make up a nucleus and the actual mass of the assembled nucleus, which is slightly smaller. When the nucleons come together this missing mass is released as energy. The binding energy is the energy equivalent of the mass defect, given by E = Δm c^2, and equals the energy needed to separate the nucleus completely into its individual nucleons. For helium-4, binding energy = Δm c^2 = (5.0 x 10^-29) x (3.0 x 10^8)^2 = (5.0 x 10^-29) x (9.0 x 10^16) = 4.5 x 10^-12 J.",
+      "marking_points": [
+        {
+          "text": "Mass defect is the difference between the mass of the separate nucleons and the mass of the nucleus",
+          "marks": 1,
+          "accepted_variants": [
+            "difference in mass",
+            "separate nucleons",
+            "smaller than nucleons"
+          ],
+          "feedback": "The nucleus is slightly lighter than its separate nucleons; that difference is the mass defect."
+        },
+        {
+          "text": "Binding energy is the energy equivalent of the mass defect, E = Δm c^2",
+          "marks": 1,
+          "accepted_variants": [
+            "E = mc^2",
+            "energy equivalent",
+            "delta m c squared"
+          ],
+          "feedback": "Binding energy is the mass defect converted to energy using E = Δm c^2."
+        },
+        {
+          "text": "Substitute values: E = (5.0 x 10^-29) x (3.0 x 10^8)^2",
+          "marks": 1,
+          "accepted_variants": [
+            "5.0e-29 x 9.0e16",
+            "substitute",
+            "x (3.0 x 10^8)^2"
+          ],
+          "feedback": "Insert the mass defect and c^2 = 9.0 x 10^16."
+        },
+        {
+          "text": "Binding energy = 4.5 x 10^-12 J",
+          "marks": 1,
+          "accepted_variants": [
+            "4.5 x 10^-12",
+            "4.5e-12"
+          ],
+          "feedback": "The calculation gives 4.5 x 10^-12 J."
+        }
+      ],
+      "explanation": "One mark for defining the mass defect, one for linking it to binding energy via E = Δm c^2, one for the substitution, and one for the final value of 4.5 x 10^-12 J.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Binding energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how ultrasound is used to obtain a diagnostic image of internal body structures. Your answer should refer to how the ultrasound is produced and detected, why a coupling gel is used, and how the reflected pulses give information about the structures.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Ultrasound is produced by a transducer containing a piezoelectric crystal. When an alternating potential difference is applied across the crystal it vibrates and emits pulses of high-frequency sound above 20 kHz. The same crystal also acts as the detector, producing a small voltage when the returning echoes make it vibrate. A coupling gel is smeared between the transducer and the skin because its acoustic impedance is close to that of skin. Without the gel the thin layer of air would cause almost all of the ultrasound to be reflected at the air-to-skin boundary, so very little would enter the body. At each boundary between tissues of different acoustic impedance, part of the pulse is reflected back to the transducer. The time delay before an echo returns gives the depth of that boundary, using distance = speed x time divided by 2 because the pulse travels there and back, while the strength of the echo indicates the nature of the boundary. Moving the transducer across the body and combining the echoes builds up an image of the internal structures.",
+      "marking_points": [
+        {
+          "text": "Ultrasound is produced and detected by a piezoelectric transducer vibrating under an alternating potential difference",
+          "marks": 2
+        },
+        {
+          "text": "A coupling gel matches the acoustic impedance to reduce reflection at the air-to-skin boundary",
+          "marks": 2
+        },
+        {
+          "text": "Pulses are partly reflected at boundaries between tissues of different acoustic impedance",
+          "marks": 1
+        },
+        {
+          "text": "The time delay of each echo gives the depth (distance = speed x time / 2) so an image can be built up",
+          "marks": 1
+        }
+      ],
+      "explanation": "A full answer covers the piezoelectric production and detection of ultrasound, the impedance-matching role of the coupling gel, reflection at tissue boundaries, and using echo time delays to find depth and form an image.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Ultrasound imaging",
+      "variation_number": 1
+    }
+  ]
+}

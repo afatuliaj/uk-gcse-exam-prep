@@ -1,0 +1,1224 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Forces, Newton's Laws and Moments",
+  "questions": [
+    {
+      "question_text": "A resultant force of 12 N acts on an object of mass 3 kg. Find the acceleration of the object.",
+      "question_type": "calculation",
+      "correct_answer": "4 m/s²",
+      "explanation": "By Newton's second law, F = ma, so a = F/m = 12/3 = 4 m/s².",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Newton's second law",
+      "variation_number": 1,
+      "numeric_answer": 4.0,
+      "tolerance": 0.004
+    },
+    {
+      "question_text": "A box of mass 5 kg is pulled along a rough horizontal floor by a horizontal force of 30 N. The friction force opposing motion is 12 N. Find the acceleration of the box.",
+      "question_type": "calculation",
+      "correct_answer": "3.6 m/s²",
+      "numeric_answer": 3.6,
+      "tolerance": 0.1,
+      "unit": "m/s²",
+      "explanation": "The resultant force is 30 − 12 = 18 N. By Newton's second law, a = F/m = 18/5 = 3.6 m/s².",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Friction on a horizontal plane",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A uniform rod is pivoted at its centre. A weight of 6 N hangs 1.5 m from the pivot on one side. What force, applied 2 m from the pivot on the other side, keeps the rod horizontal?",
+      "question_type": "calculation",
+      "correct_answer": "4.5 N",
+      "numeric_answer": 4.5,
+      "tolerance": 0,
+      "unit": "N",
+      "explanation": "For equilibrium, taking moments about the pivot: clockwise moment = anticlockwise moment. So F × 2 = 6 × 1.5 = 9, giving F = 9/2 = 4.5 N.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Moments on a uniform rod",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A lift of mass 500 kg accelerates upwards at 2 m/s². Taking g = 9.8 m/s², find the tension in the supporting cable.",
+      "question_type": "calculation",
+      "correct_answer": "5900 N",
+      "numeric_answer": 5900,
+      "tolerance": 0,
+      "unit": "N",
+      "explanation": "Applying Newton's second law vertically (upwards positive): T − mg = ma, so T = m(g + a) = 500 × (9.8 + 2) = 500 × 11.8 = 5900 N.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Lift problems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car of mass 1200 kg experiences a driving force of 4000 N and a total resistance to motion of 1000 N. (a) Find the acceleration of the car. (b) Starting from rest, find the distance travelled in the first 10 s.",
+      "question_type": "structured",
+      "correct_answer": "(a) 2.5 m/s²  (b) 125 m",
+      "model_answer": "(a) Resultant force = 4000 − 1000 = 3000 N. By Newton's second law, a = 3000/1200 = 2.5 m/s². (b) Using s = ut + ½at² with u = 0: s = 0 + ½ × 2.5 × 10² = ½ × 2.5 × 100 = 125 m.",
+      "marking_points": [
+        {
+          "text": "Resultant force = 4000 − 1000 = 3000 N",
+          "marks": 1,
+          "accepted_variants": [
+            "3000 N",
+            "4000 - 1000",
+            "3000"
+          ]
+        },
+        {
+          "text": "a = 3000/1200 = 2.5 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "2.5",
+            "2.5 m/s²"
+          ]
+        },
+        {
+          "text": "Uses s = ut + ½at²",
+          "marks": 1,
+          "accepted_variants": [
+            "s = ut + ½at²",
+            "s = ut + 0.5at^2",
+            "suvat"
+          ]
+        },
+        {
+          "text": "s = 125 m",
+          "marks": 1,
+          "accepted_variants": [
+            "125",
+            "125 m"
+          ]
+        }
+      ],
+      "explanation": "The resultant force 3000 N gives a = 2.5 m/s²; then s = ½ × 2.5 × 100 = 125 m.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Newton's second law",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A uniform beam AB of length 6 m and weight 200 N rests horizontally on supports at A and B. A load of 300 N is placed 2 m from A. Find the reaction forces at supports A and B.",
+      "question_type": "structured",
+      "correct_answer": "R_A = 300 N, R_B = 200 N",
+      "model_answer": "The weight of 200 N acts at the centre, 3 m from A. Taking moments about A: R_B × 6 = 200 × 3 + 300 × 2 = 600 + 600 = 1200, so R_B = 200 N. Resolving vertically: R_A + R_B = 200 + 300 = 500, so R_A = 500 − 200 = 300 N.",
+      "marking_points": [
+        {
+          "text": "Takes moments about A: 6 R_B = 200 × 3 + 300 × 2",
+          "marks": 1,
+          "accepted_variants": [
+            "6R_B = 1200",
+            "200×3 + 300×2",
+            "moments about A"
+          ]
+        },
+        {
+          "text": "R_B = 200 N",
+          "marks": 1,
+          "accepted_variants": [
+            "200",
+            "R_B = 200"
+          ]
+        },
+        {
+          "text": "Resolves vertically: R_A + R_B = 500",
+          "marks": 1,
+          "accepted_variants": [
+            "R_A + R_B = 500",
+            "sum of reactions 500",
+            "resolves vertically"
+          ]
+        },
+        {
+          "text": "R_A = 300 N",
+          "marks": 1,
+          "accepted_variants": [
+            "300",
+            "R_A = 300"
+          ]
+        }
+      ],
+      "explanation": "Moments about A give R_B = 200 N, and vertical equilibrium gives R_A = 300 N.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Moments on a uniform rod",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A particle of mass 2.5 kg moves in a straight line on a smooth horizontal surface under the action of a single constant horizontal force. Its speed increases from 4 m/s to 19 m/s while it travels 60 m. Find the magnitude of the force, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "7.19 N",
+      "numeric_answer": 7.19,
+      "tolerance": 0.005,
+      "unit": "N",
+      "explanation": "Using v² = u² + 2as: 19² = 4² + 2a(60), so 361 = 16 + 120a and a = 345 ÷ 120 = 2.875 m/s². By Newton's second law, F = ma = 2.5 × 2.875 = 7.1875 N, which is 7.19 N to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Newton's second law",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A car of mass 1100 kg tows a trailer of mass 400 kg along a straight horizontal road using a light rigid tow-bar. The engine of the car produces a driving force of 3000 N. A resistance of 500 N acts on the car and a resistance of 250 N acts on the trailer. (a) Find the acceleration of the car and trailer. (b) Find the tension in the tow-bar.",
+      "question_type": "structured",
+      "correct_answer": "(a) 1.5 m/s²  (b) 850 N",
+      "model_answer": "(a) Treating the car and trailer as one body of mass 1500 kg: 3000 − 500 − 250 = 1500a, so 2250 = 1500a and a = 1.5 m/s². (b) Applying Newton's second law to the trailer alone: T − 250 = 400 × 1.5 = 600, so T = 850 N.",
+      "marking_points": [
+        {
+          "text": "Applies Newton's second law to the whole system: 3000 − 750 = 1500a",
+          "marks": 1,
+          "accepted_variants": [
+            "3000 - 750 = 1500a",
+            "whole system",
+            "2250 = 1500a"
+          ],
+          "feedback": "Treat the car and trailer as a single body of mass 1500 kg."
+        },
+        {
+          "text": "a = 1.5 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "1.5",
+            "1.5 m/s²"
+          ],
+          "feedback": "2250 ÷ 1500 = 1.5 m/s²."
+        },
+        {
+          "text": "Applies Newton's second law to the trailer alone: T − 250 = 400a",
+          "marks": 1,
+          "accepted_variants": [
+            "T - 250 = 400a",
+            "trailer equation"
+          ],
+          "feedback": "The only horizontal forces on the trailer are the tension and its resistance."
+        },
+        {
+          "text": "Substitutes a = 1.5 to give T − 250 = 600",
+          "marks": 1,
+          "accepted_variants": [
+            "600",
+            "T - 250 = 600"
+          ],
+          "feedback": "400 × 1.5 = 600 N."
+        },
+        {
+          "text": "T = 850 N",
+          "marks": 1,
+          "accepted_variants": [
+            "850",
+            "850 N"
+          ],
+          "feedback": "T = 600 + 250 = 850 N."
+        }
+      ],
+      "explanation": "For the whole system, 2250 = 1500a gives a = 1.5 m/s². For the trailer, T − 250 = 400(1.5) = 600, so T = 850 N.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Connected particles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Two particles A and B, of masses 5 kg and 3 kg, are connected by a light inextensible string and lie at rest on a smooth horizontal table with the string taut. A horizontal force of 24 N is applied to A, acting directly away from B, so that the particles move in a straight line. Find the tension in the string.",
+      "question_type": "calculation",
+      "correct_answer": "9 N",
+      "numeric_answer": 9,
+      "tolerance": 0,
+      "unit": "N",
+      "explanation": "For the whole system of mass 8 kg, 24 = 8a, so a = 3 m/s². The only horizontal force on B is the tension, so applying Newton's second law to B gives T = 3 × 3 = 9 N.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Connected particles",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A car of mass 1100 kg tows a trailer of mass 400 kg by means of a tow-bar, and in the model the tow-bar is assumed to be light. How appropriate is this modelling assumption in this situation? [1]",
+      "question_type": "short_answer",
+      "correct_answer": "It is appropriate, because the mass of a tow-bar is very small compared with the 1500 kg of the car and trailer, so including it would barely change the acceleration or the tension.",
+      "accepted_answers": [
+        "appropriate",
+        "reasonable, the tow-bar mass is tiny compared with 1500 kg",
+        "the mass of the tow-bar is negligible compared with the car and trailer",
+        "yes, its mass is small so the tension is the same at both ends",
+        "a good assumption because the tow-bar is much lighter than the vehicles"
+      ],
+      "explanation": "The assumption is a good one here: a tow-bar has a mass of a few kilograms against a combined 1500 kg, so ignoring it changes the calculated acceleration by well under 1 per cent, and it lets the tension be treated as the same at both ends. A bare 'yes' or a generic comment about accuracy scores nothing.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Connected particles",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Two particles P and Q, of masses 5 kg and 3 kg, are attached to the ends of a light inextensible string which passes over a small smooth fixed pulley. The system is released from rest with the string taut and both particles hanging freely. Take g = 9.8 m/s². (a) Find the acceleration of the particles. (b) Find the tension in the string. Give each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 2.45 m/s²  (b) 36.8 N",
+      "model_answer": "For P, moving downwards: 5g − T = 5a. For Q, moving upwards: T − 3g = 3a. Adding the two equations gives 2g = 8a, so a = 2 × 9.8 ÷ 8 = 2.45 m/s². Substituting into the equation for Q: T = 3(9.8 + 2.45) = 3 × 12.25 = 36.75 N, which is 36.8 N to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Equation of motion for P: 5g − T = 5a",
+          "marks": 1,
+          "accepted_variants": [
+            "5g - T = 5a",
+            "49 - T = 5a"
+          ],
+          "feedback": "The heavier particle accelerates downwards."
+        },
+        {
+          "text": "Equation of motion for Q: T − 3g = 3a",
+          "marks": 1,
+          "accepted_variants": [
+            "T - 3g = 3a",
+            "T - 29.4 = 3a"
+          ],
+          "feedback": "The lighter particle accelerates upwards."
+        },
+        {
+          "text": "Adds the equations to eliminate T: 2g = 8a",
+          "marks": 1,
+          "accepted_variants": [
+            "2g = 8a",
+            "19.6 = 8a",
+            "adds the equations"
+          ],
+          "feedback": "Adding removes the tension."
+        },
+        {
+          "text": "a = 2.45 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "2.45",
+            "2.45 m/s²"
+          ],
+          "feedback": "19.6 ÷ 8 = 2.45 m/s²."
+        },
+        {
+          "text": "Substitutes a into either equation to find T",
+          "marks": 1,
+          "accepted_variants": [
+            "3(9.8 + 2.45)",
+            "T = 3(g + a)",
+            "substitutes a"
+          ],
+          "feedback": "Use either particle's equation."
+        },
+        {
+          "text": "T = 36.8 N",
+          "marks": 1,
+          "accepted_variants": [
+            "36.8",
+            "36.75",
+            "36.8 N"
+          ],
+          "feedback": "3 × 12.25 = 36.75 N, so 36.8 N to 3 s.f."
+        }
+      ],
+      "explanation": "Adding 5g − T = 5a and T − 3g = 3a gives 2g = 8a, so a = 2.45 m/s². Then T = 3(9.8 + 2.45) = 36.75 N, which is 36.8 N to 3 significant figures.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Pulley systems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A particle A of mass 4 kg lies on a smooth horizontal table. A light inextensible string attached to A passes over a small smooth pulley fixed at the edge of the table, and a particle B of mass 6 kg hangs freely at the other end of the string. The system is released from rest with the string taut. Take g = 9.8 m/s². Find the acceleration of the system, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "5.88 m/s²",
+      "numeric_answer": 5.88,
+      "tolerance": 0.005,
+      "unit": "m/s²",
+      "explanation": "The table is smooth, so the only force driving the system is the weight of B. For the whole system, 6g = (4 + 6)a, so a = 6 × 9.8 ÷ 10 = 5.88 m/s².",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Pulley systems",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Particles P and Q, of masses 0.8 kg and 0.5 kg, are attached to the ends of a light inextensible string which passes over a small smooth fixed pulley. The system is released from rest with the string taut and with both particles 1.2 m above horizontal ground. Take g = 9.8 m/s². Find the speed of P at the instant it reaches the ground, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "2.33 m/s",
+      "model_answer": "For the system, (0.8 − 0.5)g = (0.8 + 0.5)a, so 2.94 = 1.3a and a = 2.2615 m/s². P falls 1.2 m from rest with this acceleration, so v² = u² + 2as = 0 + 2 × 2.2615 × 1.2 = 5.4277 and v = 2.3297, which is 2.33 m/s to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Uses (0.8 − 0.5)g = (0.8 + 0.5)a for the system",
+          "marks": 1,
+          "accepted_variants": [
+            "0.3g = 1.3a",
+            "2.94 = 1.3a",
+            "whole system"
+          ],
+          "feedback": "The difference in the weights drives the whole mass."
+        },
+        {
+          "text": "a = 2.26 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "2.26",
+            "2.2615",
+            "2.26 m/s²"
+          ],
+          "feedback": "2.94 ÷ 1.3 = 2.26 m/s²."
+        },
+        {
+          "text": "Uses v² = u² + 2as with u = 0 and s = 1.2",
+          "marks": 1,
+          "accepted_variants": [
+            "v² = 2as",
+            "u = 0",
+            "s = 1.2"
+          ],
+          "feedback": "P starts from rest and falls 1.2 m."
+        },
+        {
+          "text": "v² = 5.43",
+          "marks": 1,
+          "accepted_variants": [
+            "5.43",
+            "5.4277"
+          ],
+          "feedback": "2 × 2.2615 × 1.2 = 5.4277."
+        },
+        {
+          "text": "v = 2.33 m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "2.33",
+            "2.33 m/s"
+          ],
+          "feedback": "√5.4277 = 2.33 m/s to 3 s.f."
+        }
+      ],
+      "explanation": "The acceleration is 0.3 × 9.8 ÷ 1.3 = 2.2615 m/s². Then v² = 2 × 2.2615 × 1.2 = 5.4277, so v = 2.33 m/s to 3 significant figures.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Pulley systems",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A woman of mass 62 kg stands on the floor of a lift. The lift is moving downwards and is decelerating at 1.4 m/s². Take g = 9.8 m/s². Find the magnitude of the normal reaction of the lift floor on the woman, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "694 N",
+      "numeric_answer": 694,
+      "tolerance": 0.5,
+      "unit": "N",
+      "explanation": "The lift is moving downwards but slowing down, so its acceleration is 1.4 m/s² directed upwards. Applying Newton's second law vertically with upwards positive: R − 62g = 62 × 1.4, so R = 62(9.8 + 1.4) = 62 × 11.2 = 694.4 N, which is 694 N to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Lift problems",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A block of mass 12 kg rests on a rough horizontal floor. The coefficient of friction between the block and the floor is 0.35. A horizontal force of 55 N is applied to the block, which then moves. Take g = 9.8 m/s². Find the acceleration of the block, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "1.15 m/s²",
+      "numeric_answer": 1.15,
+      "tolerance": 0.005,
+      "unit": "m/s²",
+      "explanation": "Resolving vertically, R = 12 × 9.8 = 117.6 N. The friction force is F = μR = 0.35 × 117.6 = 41.16 N. Applying Newton's second law horizontally: 55 − 41.16 = 12a, so a = 13.84 ÷ 12 = 1.1533, which is 1.15 m/s² to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Friction on a horizontal plane",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A crate is dragged across a rough concrete floor. In the model the crate is treated as a particle and the friction force is taken to be constant and equal to μR throughout the motion. Suggest one improvement that might be made to this model. [1]",
+      "question_type": "short_answer",
+      "correct_answer": "Allow the coefficient of friction to vary along the floor, since a concrete floor is not uniformly rough and the friction force will change as the crate is dragged over different parts of it.",
+      "accepted_answers": [
+        "allow the coefficient of friction to vary along the floor",
+        "use a smaller coefficient once the crate is sliding",
+        "distinguish between static and sliding friction",
+        "model the crate as a rigid body of finite size rather than a particle",
+        "allow for the crate tipping or rocking as it is dragged",
+        "include air resistance",
+        "allow for the floor not being uniformly rough"
+      ],
+      "explanation": "A real concrete floor is not uniformly rough, so a single fixed value of μ is a simplification: allowing μ to vary along the floor, or using a smaller sliding value than the limiting static value, would improve the model. Treating the crate as a rigid body of finite size rather than a particle also allows for tipping. A generic 'be more accurate' scores nothing.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Friction on a horizontal plane",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A box of mass 20 kg is pulled along a rough horizontal floor by a light rope inclined at 25° above the horizontal. The tension in the rope is 90 N and the coefficient of friction between the box and the floor is 0.3. Take g = 9.8 m/s². (a) Find the normal reaction of the floor on the box. (b) Find the acceleration of the box. Give each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 158 N  (b) 1.71 m/s²",
+      "model_answer": "(a) Resolving vertically, R + 90 sin 25° = 20 × 9.8, so R = 196 − 38.036 = 157.96 N, which is 158 N to 3 significant figures. (b) The friction force is F = 0.3 × 157.96 = 47.39 N. Resolving horizontally, 90 cos 25° − 47.39 = 20a, so 81.568 − 47.389 = 34.179 = 20a and a = 1.7089, which is 1.71 m/s² to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Resolves vertically: R + 90 sin 25° = 20g",
+          "marks": 1,
+          "accepted_variants": [
+            "R + 90 sin 25 = 196",
+            "resolves vertically"
+          ],
+          "feedback": "The vertical component of the tension reduces the normal reaction."
+        },
+        {
+          "text": "R = 158 N",
+          "marks": 1,
+          "accepted_variants": [
+            "158",
+            "157.96",
+            "158 N"
+          ],
+          "feedback": "196 − 38.04 = 157.96 N."
+        },
+        {
+          "text": "Friction = 0.3R = 47.4 N",
+          "marks": 1,
+          "accepted_variants": [
+            "47.4",
+            "47.39",
+            "0.3R"
+          ],
+          "feedback": "Use F = μR with the value of R just found."
+        },
+        {
+          "text": "Resolves horizontally: 90 cos 25° − F = 20a",
+          "marks": 1,
+          "accepted_variants": [
+            "90 cos 25 - F = 20a",
+            "resolves horizontally"
+          ],
+          "feedback": "Only the horizontal component of the tension drives the box."
+        },
+        {
+          "text": "20a = 34.2",
+          "marks": 1,
+          "accepted_variants": [
+            "34.2",
+            "34.18",
+            "81.57 - 47.39"
+          ],
+          "feedback": "81.57 − 47.39 = 34.18 N."
+        },
+        {
+          "text": "a = 1.71 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "1.71",
+            "1.709",
+            "1.71 m/s²"
+          ],
+          "feedback": "34.18 ÷ 20 = 1.71 m/s²."
+        }
+      ],
+      "explanation": "Vertically R = 196 − 90 sin 25° = 157.96 N, so friction is 47.39 N. Horizontally 90 cos 25° − 47.39 = 34.18 = 20a, giving a = 1.71 m/s² to 3 significant figures.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Force applied at an angle",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sledge of mass 15 kg is pushed across rough horizontal ground by a force of magnitude P newtons acting at 30° below the horizontal. The coefficient of friction between the sledge and the ground is 0.25 and the sledge moves at a constant speed. Take g = 9.8 m/s². Find P, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "49.6 N",
+      "numeric_answer": 49.6,
+      "tolerance": 0.05,
+      "unit": "N",
+      "explanation": "Resolving vertically, R = 15 × 9.8 + P sin 30° = 147 + 0.5P. The sledge moves at constant speed, so the resultant force is zero and P cos 30° = 0.25R. That gives 0.86603P = 0.25(147 + 0.5P) = 36.75 + 0.125P, so 0.74103P = 36.75 and P = 49.593, which is 49.6 N to 3 significant figures.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Force applied at an angle",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A particle of mass 8 kg is placed on a rough plane inclined at 20° to the horizontal, and the coefficient of friction between the particle and the plane is 0.15. The particle is released from rest. Take g = 9.8 m/s². (a) Show that the particle slides down the plane. (b) Find the acceleration of the particle down the plane, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 26.8 N > 11.1 N, so it slides  (b) 1.97 m/s²",
+      "model_answer": "(a) Resolving perpendicular to the plane, R = 8g cos 20° = 78.4 × 0.93969 = 73.672 N, so the greatest possible friction force is 0.15 × 73.672 = 11.051 N. The component of the weight down the plane is 8g sin 20° = 78.4 × 0.34202 = 26.814 N. Since 26.814 N is greater than 11.051 N, friction cannot hold the particle and it slides down the plane. (b) Applying Newton's second law down the plane: 8a = 26.814 − 11.051 = 15.764, so a = 1.9704, which is 1.97 m/s² to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Resolves perpendicular to the plane: R = 8g cos 20° = 73.7 N",
+          "marks": 1,
+          "accepted_variants": [
+            "8g cos 20",
+            "73.7",
+            "73.67"
+          ],
+          "feedback": "The normal reaction balances the perpendicular component of the weight."
+        },
+        {
+          "text": "Greatest possible friction = 0.15R = 11.1 N",
+          "marks": 1,
+          "accepted_variants": [
+            "11.1",
+            "11.05",
+            "0.15R"
+          ],
+          "feedback": "Limiting friction is μR."
+        },
+        {
+          "text": "Component of the weight down the plane = 8g sin 20° = 26.8 N",
+          "marks": 1,
+          "accepted_variants": [
+            "8g sin 20",
+            "26.8",
+            "26.81"
+          ],
+          "feedback": "Resolve the weight along the plane."
+        },
+        {
+          "text": "26.8 N > 11.1 N, so the particle slides",
+          "marks": 1,
+          "accepted_variants": [
+            "26.8 > 11.1",
+            "greater than the maximum friction",
+            "so it slides"
+          ],
+          "feedback": "Compare the driving component with the greatest available friction."
+        },
+        {
+          "text": "Equation of motion down the plane: 8a = 26.81 − 11.05",
+          "marks": 1,
+          "accepted_variants": [
+            "8a = 15.76",
+            "26.81 - 11.05"
+          ],
+          "feedback": "The resultant force is the weight component minus friction."
+        },
+        {
+          "text": "a = 1.97 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "1.97",
+            "1.970",
+            "1.97 m/s²"
+          ],
+          "feedback": "15.76 ÷ 8 = 1.97 m/s²."
+        }
+      ],
+      "explanation": "R = 8g cos 20° = 73.67 N gives a maximum friction of 11.05 N, which is less than the down-slope weight component 8g sin 20° = 26.81 N, so the particle slides. Then 8a = 15.76 and a = 1.97 m/s².",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Inclined planes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A skier of mass 70 kg starts from rest and travels 120 m down a straight slope inclined at 12° to the horizontal. The total resistance to motion is modelled as a constant force of 95 N acting up the slope. Take g = 9.8 m/s². Find the speed of the skier at the bottom of the slope, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "12.8 m/s",
+      "numeric_answer": 12.8,
+      "tolerance": 0.05,
+      "unit": "m/s",
+      "explanation": "The component of the weight down the slope is 70 × 9.8 × sin 12° = 686 × 0.20791 = 142.63 N. Applying Newton's second law down the slope: 70a = 142.63 − 95 = 47.63, so a = 0.68039 m/s². Then v² = u² + 2as = 0 + 2 × 0.68039 × 120 = 163.29, so v = 12.779, which is 12.8 m/s to 3 significant figures.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Inclined planes",
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "hyp": 120,
+          "angle": 12,
+          "unit": "m"
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "Two particles A and B, of masses 6 kg and 4 kg, are connected by a light inextensible string which passes over a small smooth pulley fixed at the top of a wedge. Particle A rests on a face of the wedge inclined at 40° to the horizontal and particle B rests on the other face, which is inclined at 25° to the horizontal. Both particles lie on the line of greatest slope of their own face and both faces are smooth. The system is released from rest. Take g = 9.8 m/s². (a) Find the acceleration of the particles. (b) Find the tension in the string. Give each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 2.12 m/s²  (b) 25.1 N",
+      "model_answer": "The down-slope weight component for A is 6g sin 40° = 58.8 × 0.64279 = 37.796 N, and for B it is 4g sin 25° = 39.2 × 0.42262 = 16.567 N. Since 37.796 > 16.567, A slides down its face and B is dragged up its face. For A: 6g sin 40° − T = 6a. For B: T − 4g sin 25° = 4a. Adding gives 37.796 − 16.567 = 10a, so 21.229 = 10a and a = 2.1229, which is 2.12 m/s² to 3 significant figures. Substituting into the equation for B: T = 16.567 + 4 × 2.1229 = 25.058, which is 25.1 N to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Equation for A along its face: 6g sin 40° − T = 6a",
+          "marks": 1,
+          "accepted_variants": [
+            "6g sin 40 - T = 6a",
+            "37.8 - T = 6a"
+          ],
+          "feedback": "Resolve along the line of greatest slope of A's face."
+        },
+        {
+          "text": "Equation for B along its face: T − 4g sin 25° = 4a",
+          "marks": 1,
+          "accepted_variants": [
+            "T - 4g sin 25 = 4a",
+            "T - 16.57 = 4a"
+          ],
+          "feedback": "B is pulled up its own slope against its weight component."
+        },
+        {
+          "text": "Adds the equations: 6g sin 40° − 4g sin 25° = 10a",
+          "marks": 1,
+          "accepted_variants": [
+            "10a = 21.2",
+            "adds the equations",
+            "37.8 - 16.57 = 10a"
+          ],
+          "feedback": "Adding eliminates the tension."
+        },
+        {
+          "text": "a = 2.12 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "2.12",
+            "2.123",
+            "2.12 m/s²"
+          ],
+          "feedback": "21.23 ÷ 10 = 2.12 m/s²."
+        },
+        {
+          "text": "Substitutes a into either equation to find T",
+          "marks": 1,
+          "accepted_variants": [
+            "T = 16.57 + 4a",
+            "substitutes a"
+          ],
+          "feedback": "Use either particle's equation."
+        },
+        {
+          "text": "T = 25.1 N",
+          "marks": 1,
+          "accepted_variants": [
+            "25.1",
+            "25.06",
+            "25.1 N"
+          ],
+          "feedback": "16.57 + 8.49 = 25.06 N, so 25.1 N to 3 s.f."
+        }
+      ],
+      "explanation": "The two down-slope weight components are 37.80 N and 16.57 N. Adding the equations of motion gives 10a = 21.23, so a = 2.12 m/s², and then T = 16.57 + 4(2.1229) = 25.1 N to 3 significant figures.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Inclined planes",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A parcel of mass 9 kg rests in limiting equilibrium on a rough plane inclined at angle θ to the horizontal. The coefficient of friction between the parcel and the plane is 0.42. Find the value of θ, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "22.8°",
+      "numeric_answer": 22.8,
+      "tolerance": 0.05,
+      "unit": "°",
+      "explanation": "Resolving perpendicular to the plane, R = 9g cos θ. Resolving along the plane in limiting equilibrium, 9g sin θ = μR = 0.42 × 9g cos θ. Dividing by 9g cos θ gives tan θ = 0.42, so θ = 22.782°, which is 22.8° to 3 significant figures. Note that the answer does not depend on the mass.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Limiting equilibrium",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. A particle of mass m kg rests on a rough plane which is inclined at an angle α to the horizontal, and the coefficient of friction between the particle and the plane is μ. The particle is on the point of sliding down the plane. Show that μ = tan α.",
+      "question_type": "structured",
+      "correct_answer": "μ = tan α",
+      "model_answer": "Resolving perpendicular to the plane, the normal reaction balances the perpendicular component of the weight, so R = mg cos α. The particle is on the point of sliding down, so the friction force acts up the plane and is at its limiting value F = μR. Resolving along the plane, F = mg sin α. Substituting F = μR = μmg cos α gives μmg cos α = mg sin α. Dividing both sides by mg cos α, which is non-zero for 0 < α < 90°, gives μ = sin α ÷ cos α = tan α, as required.",
+      "marking_points": [
+        {
+          "text": "Resolves perpendicular to the plane: R = mg cos α",
+          "marks": 1,
+          "accepted_variants": [
+            "R = mg cos α",
+            "mg cos alpha"
+          ],
+          "feedback": "The normal reaction balances the perpendicular component of the weight."
+        },
+        {
+          "text": "Resolves along the plane: F = mg sin α",
+          "marks": 1,
+          "accepted_variants": [
+            "F = mg sin α",
+            "mg sin alpha"
+          ],
+          "feedback": "Friction balances the component of the weight down the plane."
+        },
+        {
+          "text": "States that F = μR because the particle is on the point of sliding",
+          "marks": 1,
+          "accepted_variants": [
+            "F = μR",
+            "limiting friction",
+            "on the point of moving"
+          ],
+          "feedback": "Friction is at its limiting value only when motion is about to occur."
+        },
+        {
+          "text": "Divides to give μ = mg sin α ÷ (mg cos α) = tan α",
+          "marks": 1,
+          "accepted_variants": [
+            "tan α",
+            "sin α / cos α",
+            "μ = tan α"
+          ],
+          "feedback": "The mass and g cancel, leaving tan α."
+        }
+      ],
+      "explanation": "Perpendicular to the plane R = mg cos α, and along the plane the limiting friction μR balances mg sin α. So μmg cos α = mg sin α and μ = tan α. The result is independent of the mass.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Limiting equilibrium",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Three horizontal forces act on a particle which is in equilibrium. Two of the forces are 12 N acting due east and 9 N acting due north. Find the magnitude of the third force and the bearing on which it acts. Give the magnitude to 3 significant figures and the bearing to the nearest degree.",
+      "question_type": "structured",
+      "correct_answer": "15.0 N on a bearing of 233°",
+      "model_answer": "The resultant of the two given forces has an easterly component of 12 N and a northerly component of 9 N, so its magnitude is √(12² + 9²) = √225 = 15 N. For equilibrium the third force must be equal in magnitude and opposite in direction, so its magnitude is 15.0 N. The resultant of the first two acts on a bearing given by tan θ = 12 ÷ 9, so θ = 53.13°, which is 053°. The third force acts in the opposite direction, on a bearing of 53.13 + 180 = 233.13°, which is 233° to the nearest degree.",
+      "marking_points": [
+        {
+          "text": "The resultant of the two given forces has components 12 N east and 9 N north",
+          "marks": 1,
+          "accepted_variants": [
+            "12 east and 9 north",
+            "components 12 and 9"
+          ],
+          "feedback": "The two given forces are perpendicular."
+        },
+        {
+          "text": "Magnitude of that resultant = √(12² + 9²) = 15",
+          "marks": 1,
+          "accepted_variants": [
+            "15",
+            "√225",
+            "√(144+81)"
+          ],
+          "feedback": "Use Pythagoras on the perpendicular components."
+        },
+        {
+          "text": "The third force has magnitude 15.0 N",
+          "marks": 1,
+          "accepted_variants": [
+            "15 N",
+            "15.0 N"
+          ],
+          "feedback": "In equilibrium the third force balances the other two."
+        },
+        {
+          "text": "Direction of the resultant of the first two is 053° (tan θ = 12 ÷ 9)",
+          "marks": 1,
+          "accepted_variants": [
+            "053",
+            "53.13",
+            "tan θ = 12/9"
+          ],
+          "feedback": "Bearings are measured clockwise from north."
+        },
+        {
+          "text": "The third force acts on a bearing of 233°",
+          "marks": 1,
+          "accepted_variants": [
+            "233",
+            "233°",
+            "053 + 180"
+          ],
+          "feedback": "The balancing force points in the opposite direction, 180° away."
+        }
+      ],
+      "explanation": "The resultant of the 12 N and 9 N forces has magnitude 15 N on a bearing of 053°. For equilibrium the third force is 15.0 N acting on the reverse bearing, 233°.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Equilibrium of coplanar forces",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ball of mass 6 kg hangs in equilibrium at the end of a light inextensible string attached to a fixed point. A horizontal force of magnitude P newtons holds the ball so that the string makes an angle of 20° with the vertical. Take g = 9.8 m/s². Find P, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "21.4 N",
+      "numeric_answer": 21.4,
+      "tolerance": 0.05,
+      "unit": "N",
+      "explanation": "Let T be the tension. Resolving vertically, T cos 20° = 6 × 9.8 = 58.8. Resolving horizontally, T sin 20° = P. Dividing the second equation by the first gives P = 58.8 tan 20° = 58.8 × 0.36397 = 21.401, which is 21.4 N to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Equilibrium of coplanar forces",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Two forces (5i + 3j) N and (−2i + 6j) N act on a particle of mass 0.75 kg, where i and j are perpendicular horizontal unit vectors. Find the magnitude of the acceleration of the particle, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "12.6 m/s²",
+      "numeric_answer": 12.6,
+      "tolerance": 0.05,
+      "unit": "m/s²",
+      "explanation": "The resultant force is (5 − 2)i + (3 + 6)j = (3i + 9j) N, with magnitude √(3² + 9²) = √90 = 9.4868 N. By Newton's second law, a = F ÷ m = 9.4868 ÷ 0.75 = 12.649, which is 12.6 m/s² to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Forces as vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A particle of mass 2 kg is in equilibrium under the action of three forces: (8i − 5j) N, (−3i + 11j) N and F newtons, where i and j are unit vectors directed due east and due north respectively. (a) Find F in the form ai + bj. (b) Find the bearing on which F acts, to the nearest degree.",
+      "question_type": "structured",
+      "correct_answer": "(a) F = (−5i − 6j) N  (b) 220°",
+      "model_answer": "(a) The sum of the two given forces is (8 − 3)i + (−5 + 11)j = (5i + 6j) N. For equilibrium the three forces sum to zero, so F = −(5i + 6j) = (−5i − 6j) N. (b) F has components 5 N due west and 6 N due south, so it points into the south-west quadrant. The angle between F and due south satisfies tan θ = 5 ÷ 6, giving θ = 39.81°. Measuring clockwise from north, the bearing is 180 + 39.81 = 219.81°, which is 220° to the nearest degree.",
+      "marking_points": [
+        {
+          "text": "Sum of the two given forces = (5i + 6j) N",
+          "marks": 1,
+          "accepted_variants": [
+            "5i + 6j",
+            "(5, 6)"
+          ],
+          "feedback": "Add the i components and the j components separately."
+        },
+        {
+          "text": "For equilibrium the total is zero, so F = (−5i − 6j) N",
+          "marks": 1,
+          "accepted_variants": [
+            "-5i - 6j",
+            "−5i − 6j",
+            "minus the sum"
+          ],
+          "feedback": "The three forces must add to the zero vector."
+        },
+        {
+          "text": "Identifies that F points west and south, so the bearing is between 180° and 270°",
+          "marks": 1,
+          "accepted_variants": [
+            "south west",
+            "third quadrant",
+            "between 180 and 270"
+          ],
+          "feedback": "Both components are negative, so F points into the south-west quadrant."
+        },
+        {
+          "text": "Angle from due south satisfies tan θ = 5 ÷ 6, so θ = 39.8°",
+          "marks": 1,
+          "accepted_variants": [
+            "tan θ = 5/6",
+            "39.8",
+            "39.81"
+          ],
+          "feedback": "Compare the 5 N westerly part with the 6 N southerly part."
+        },
+        {
+          "text": "Bearing = 220°",
+          "marks": 1,
+          "accepted_variants": [
+            "220",
+            "220°",
+            "219.8"
+          ],
+          "feedback": "180 + 39.81 = 219.81°, so 220° to the nearest degree."
+        }
+      ],
+      "explanation": "The two given forces sum to 5i + 6j, so F = −5i − 6j N. This points 5 N west and 6 N south, giving a bearing of 180 + arctan(5 ÷ 6) = 219.8°, that is 220° to the nearest degree.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Forces as vectors",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A uniform plank AB of mass 30 kg and length 5 m rests horizontally on two supports, one at A and the other at C, where C is 4 m from A. A child of mass 45 kg stands on the plank at a point 3.5 m from A. Take g = 9.8 m/s². Find the magnitude of the force exerted by each support on the plank, giving each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "R at A = 165 N, R at C = 570 N",
+      "model_answer": "The weight of the plank is 30 × 9.8 = 294 N acting at the midpoint, 2.5 m from A, and the weight of the child is 45 × 9.8 = 441 N acting 3.5 m from A. Taking moments about A: 4R_C = 294 × 2.5 + 441 × 3.5 = 735 + 1543.5 = 2278.5, so R_C = 569.625 N, which is 570 N to 3 significant figures. Resolving vertically: R_A + R_C = 294 + 441 = 735, so R_A = 735 − 569.625 = 165.375 N, which is 165 N to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Weight of the plank is 294 N acting at the midpoint, 2.5 m from A",
+          "marks": 1,
+          "accepted_variants": [
+            "294 N at 2.5 m",
+            "midpoint",
+            "30g at the centre"
+          ],
+          "feedback": "The plank is uniform, so its weight acts at its centre."
+        },
+        {
+          "text": "Takes moments about A",
+          "marks": 1,
+          "accepted_variants": [
+            "moments about A",
+            "taking moments"
+          ],
+          "feedback": "Taking moments about A eliminates the unknown reaction there."
+        },
+        {
+          "text": "4R_C = 294 × 2.5 + 441 × 3.5 = 2278.5",
+          "marks": 1,
+          "accepted_variants": [
+            "2278.5",
+            "735 + 1543.5",
+            "4R_C = 2278.5"
+          ],
+          "feedback": "Moment = force × perpendicular distance."
+        },
+        {
+          "text": "R_C = 570 N",
+          "marks": 1,
+          "accepted_variants": [
+            "570",
+            "569.6",
+            "569.625"
+          ],
+          "feedback": "2278.5 ÷ 4 = 569.625 N."
+        },
+        {
+          "text": "Resolves vertically: R_A + R_C = 735",
+          "marks": 1,
+          "accepted_variants": [
+            "R_A + R_C = 735",
+            "resolves vertically"
+          ],
+          "feedback": "The two reactions balance the two weights."
+        },
+        {
+          "text": "R_A = 165 N",
+          "marks": 1,
+          "accepted_variants": [
+            "165",
+            "165.4",
+            "165.375"
+          ],
+          "feedback": "735 − 569.625 = 165.375 N."
+        }
+      ],
+      "explanation": "Moments about A give 4R_C = 2278.5, so R_C = 569.6 N. Vertical equilibrium then gives R_A = 735 − 569.625 = 165.4 N. To 3 significant figures the reactions are 165 N at A and 570 N at C.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Moments on a uniform rod",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A non-uniform rod AB of length 4 m and weight 120 N rests horizontally on supports at A and at B. The magnitude of the force exerted by the support at A on the rod is 45 N. Find the distance of the centre of mass of the rod from A.",
+      "question_type": "calculation",
+      "correct_answer": "2.5 m",
+      "numeric_answer": 2.5,
+      "tolerance": 0,
+      "unit": "m",
+      "explanation": "Resolving vertically, R_A + R_B = 120, so R_B = 120 − 45 = 75 N. Let the centre of mass be d metres from A. Taking moments about A: 120d = 4R_B = 4 × 75 = 300, so d = 300 ÷ 120 = 2.5 m.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Non-uniform rod",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A non-uniform plank AB of length 6 m and mass 50 kg rests horizontally on two smooth supports at C and D, where AC = 1 m and DB = 1 m. A block of mass 20 kg is placed on the plank at A, and the plank is then on the point of tilting about C. Take g = 9.8 m/s². Find the distance of the centre of mass of the plank from A.",
+      "question_type": "structured",
+      "correct_answer": "1.4 m from A",
+      "model_answer": "When the plank is on the point of tilting about C, the plank is about to lift off the support at D, so the reaction at D is zero. Let the centre of mass of the plank be x metres from A, so it is (x − 1) metres from C. Taking moments about C: the block at A is 1 m from C on one side, and the weight of the plank acts (x − 1) m from C on the other side. So 20g × 1 = 50g × (x − 1). Dividing by g gives 20 = 50(x − 1), so x − 1 = 0.4 and x = 1.4. The centre of mass is 1.4 m from A.",
+      "marking_points": [
+        {
+          "text": "States that the reaction at D is zero when the plank is on the point of tilting about C",
+          "marks": 1,
+          "accepted_variants": [
+            "reaction at D is zero",
+            "R_D = 0",
+            "about to lift off at D"
+          ],
+          "feedback": "On the point of tilting about one support, the other reaction vanishes."
+        },
+        {
+          "text": "Takes moments about C",
+          "marks": 1,
+          "accepted_variants": [
+            "moments about C",
+            "taking moments about C"
+          ],
+          "feedback": "Taking moments about C removes the unknown reaction at C."
+        },
+        {
+          "text": "Forms 20g × 1 = 50g × (x − 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "20g = 50g(x-1)",
+            "20 = 50(x - 1)"
+          ],
+          "feedback": "The block is 1 m from C and the centre of mass is (x − 1) m the other side."
+        },
+        {
+          "text": "x − 1 = 0.4",
+          "marks": 1,
+          "accepted_variants": [
+            "0.4",
+            "x - 1 = 0.4"
+          ],
+          "feedback": "20 ÷ 50 = 0.4 m."
+        },
+        {
+          "text": "Centre of mass is 1.4 m from A",
+          "marks": 1,
+          "accepted_variants": [
+            "1.4",
+            "1.4 m"
+          ],
+          "feedback": "Add the 1 m from A to C."
+        }
+      ],
+      "explanation": "On the point of tilting about C the reaction at D is zero, so moments about C give 20g × 1 = 50g(x − 1). Hence x − 1 = 0.4 and the centre of mass is 1.4 m from A.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Non-uniform rod",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A uniform ladder of mass 22 kg and length 5 m rests in equilibrium with its foot on rough horizontal ground and its top against a rough vertical wall, in a vertical plane perpendicular to the wall. The coefficient of friction between the ladder and the ground is 0.4 and the coefficient of friction between the ladder and the wall is 0.25. The ladder is on the point of slipping. Take g = 9.8 m/s². Find the magnitude of the frictional force acting on the ladder at the wall, and find the angle that the ladder makes with the ground. Give each answer to 3 significant figures. [9]",
+      "question_type": "structured",
+      "correct_answer": "Friction at the wall = 19.6 N; angle = 48.4°",
+      "model_answer": "Let N be the normal reaction at the ground and S the normal reaction at the wall. The weight of the ladder is 22 × 9.8 = 215.6 N acting at its midpoint. The ladder is about to slip with its foot moving away from the wall, so friction at the ground acts towards the wall with magnitude 0.4N, and the top is about to slide down the wall, so friction at the wall acts vertically upwards with magnitude 0.25S. Resolving horizontally: 0.4N = S. Resolving vertically: N + 0.25S = 215.6. Substituting S = 0.4N gives N + 0.1N = 215.6, so 1.1N = 215.6 and N = 196 N. Then S = 0.4 × 196 = 78.4 N and the friction at the wall is 0.25 × 78.4 = 19.6 N. Taking moments about the foot of the ladder, with θ the angle to the ground: S × 5 sin θ + 0.25S × 5 cos θ = 215.6 × 2.5 cos θ, so 392 sin θ + 98 cos θ = 539 cos θ. Hence 392 sin θ = 441 cos θ and tan θ = 441 ÷ 392 = 1.125, giving θ = 48.366°, which is 48.4° to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Weight of the ladder = 22 × 9.8 = 215.6 N acting at the midpoint",
+          "marks": 1,
+          "accepted_variants": [
+            "215.6",
+            "22g",
+            "at the midpoint"
+          ],
+          "feedback": "The ladder is uniform, so its weight acts at its centre."
+        },
+        {
+          "text": "Resolves horizontally: friction at the ground = normal reaction at the wall, 0.4N = S",
+          "marks": 1,
+          "accepted_variants": [
+            "0.4N = S",
+            "resolves horizontally"
+          ],
+          "feedback": "The only horizontal forces are the wall's normal reaction and the ground friction."
+        },
+        {
+          "text": "Resolves vertically: N + 0.25S = 215.6",
+          "marks": 1,
+          "accepted_variants": [
+            "N + 0.25S = 215.6",
+            "resolves vertically"
+          ],
+          "feedback": "Friction at the rough wall acts vertically upwards."
+        },
+        {
+          "text": "Solves the two equations to give N = 196 N",
+          "marks": 1,
+          "accepted_variants": [
+            "196",
+            "1.1N = 215.6",
+            "N = 196 N"
+          ],
+          "feedback": "Substituting S = 0.4N gives 1.1N = 215.6."
+        },
+        {
+          "text": "S = 78.4 N",
+          "marks": 1,
+          "accepted_variants": [
+            "78.4",
+            "S = 78.4"
+          ],
+          "feedback": "S = 0.4 × 196 = 78.4 N."
+        },
+        {
+          "text": "Friction at the wall = 0.25 × 78.4 = 19.6 N",
+          "marks": 1,
+          "accepted_variants": [
+            "19.6",
+            "19.6 N"
+          ],
+          "feedback": "Use F = μS at the wall contact."
+        },
+        {
+          "text": "Takes moments about the foot of the ladder",
+          "marks": 1,
+          "accepted_variants": [
+            "moments about the foot",
+            "moments about A",
+            "taking moments"
+          ],
+          "feedback": "Taking moments about the foot removes N and the ground friction."
+        },
+        {
+          "text": "Forms 78.4 × 5 sin θ + 19.6 × 5 cos θ = 215.6 × 2.5 cos θ",
+          "marks": 1,
+          "accepted_variants": [
+            "392 sin θ + 98 cos θ = 539 cos θ",
+            "moment equation"
+          ],
+          "feedback": "Include the moment of the friction at the wall as well as the normal reaction."
+        },
+        {
+          "text": "tan θ = 1.125, so θ = 48.4°",
+          "marks": 1,
+          "accepted_variants": [
+            "48.4",
+            "tan θ = 1.125",
+            "48.37"
+          ],
+          "feedback": "392 sin θ = 441 cos θ gives tan θ = 1.125."
+        }
+      ],
+      "explanation": "Horizontally S = 0.4N and vertically N + 0.25S = 215.6, so 1.1N = 215.6, N = 196 N and S = 78.4 N. The friction at the wall is 0.25 × 78.4 = 19.6 N. Moments about the foot give 392 sin θ + 98 cos θ = 539 cos θ, so tan θ = 441 ÷ 392 = 1.125 and θ = 48.4° to 3 significant figures.",
+      "marks": 9,
+      "difficulty": "A2",
+      "subcategory": "Ladder problems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A uniform ladder of mass 18 kg and length 4 m rests in equilibrium with its top against a smooth vertical wall and its foot on rough horizontal ground. The ladder lies in a vertical plane perpendicular to the wall and makes an angle of 65° with the ground. Take g = 9.8 m/s². (a) Find the magnitude of the normal reaction of the wall on the ladder. (b) Find the least possible value of the coefficient of friction between the ladder and the ground. Give each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 41.1 N  (b) 0.233",
+      "model_answer": "The weight of the ladder is 18 × 9.8 = 176.4 N acting at its midpoint, 2 m along the ladder. (a) Let S be the normal reaction at the smooth wall. Taking moments about the foot of the ladder: S × 4 sin 65° = 176.4 × 2 cos 65°, so S × 3.6252 = 149.10 and S = 41.128, which is 41.1 N to 3 significant figures. (b) The wall is smooth, so resolving vertically gives N = 176.4 N, and resolving horizontally gives the friction at the ground as F = S = 41.128 N. For equilibrium F ≤ μN, so μ ≥ 41.128 ÷ 176.4 = 0.23315. The least possible value of the coefficient of friction is 0.233 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Takes moments about the foot: 4S sin 65° = 176.4 × 2 cos 65°",
+          "marks": 1,
+          "accepted_variants": [
+            "moments about the foot",
+            "4S sin 65 = 352.8 cos 65"
+          ],
+          "feedback": "Moments about the foot remove the unknown reaction and friction there."
+        },
+        {
+          "text": "S = 41.1 N",
+          "marks": 1,
+          "accepted_variants": [
+            "41.1",
+            "41.13",
+            "41.1 N"
+          ],
+          "feedback": "149.10 ÷ 3.6252 = 41.13 N."
+        },
+        {
+          "text": "Resolves vertically: N = 176.4 N",
+          "marks": 1,
+          "accepted_variants": [
+            "176.4",
+            "N = 18g"
+          ],
+          "feedback": "The wall is smooth, so it exerts no vertical force."
+        },
+        {
+          "text": "Resolves horizontally: friction at the ground = S = 41.1 N",
+          "marks": 1,
+          "accepted_variants": [
+            "F = S",
+            "friction = 41.1"
+          ],
+          "feedback": "The wall's normal reaction is balanced by the ground friction."
+        },
+        {
+          "text": "Uses F ≤ μN for equilibrium",
+          "marks": 1,
+          "accepted_variants": [
+            "F ≤ μN",
+            "friction is at most μR"
+          ],
+          "feedback": "Friction cannot exceed its limiting value."
+        },
+        {
+          "text": "μ ≥ 0.233",
+          "marks": 1,
+          "accepted_variants": [
+            "0.233",
+            "0.2332",
+            "μ ≥ 0.233"
+          ],
+          "feedback": "41.13 ÷ 176.4 = 0.2332."
+        }
+      ],
+      "explanation": "Moments about the foot give S = 176.4 ÷ (2 tan 65°) = 41.13 N. Vertically N = 176.4 N and horizontally the friction equals S, so μ ≥ 41.13 ÷ 176.4 = 0.233 to 3 significant figures.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Ladder problems",
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "hyp": 4,
+          "angle": 65,
+          "unit": "m"
+        }
+      },
+      "variation_number": 2
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Global Challenges",
+  "questions": [
+    {
+      "question_text": "A scientist wants to estimate the number of dandelions growing in a field. Which sampling method is most appropriate?",
+      "question_type": "mcq",
+      "options": ["A) Capture-mark-recapture", "B) Random quadrat sampling", "C) Pitfall traps", "D) Sweep netting"],
+      "correct_answer": "B) Random quadrat sampling",
+      "explanation": "Quadrats are used to sample plants and other non-moving organisms. Capture-mark-recapture, pitfall traps and sweep nets are used to sample moving animals.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Monitoring ecosystems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "What general name is given to a microorganism that causes an infectious disease?",
+      "question_type": "short_answer",
+      "correct_answer": "Pathogen",
+      "accepted_answers": ["pathogen", "pathogens"],
+      "explanation": "A pathogen is a disease-causing microorganism, such as a bacterium, virus, fungus or protist.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Health and disease",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the type of white blood cell that produces antibodies to fight infection.",
+      "question_type": "short_answer",
+      "correct_answer": "Lymphocyte",
+      "accepted_answers": ["lymphocyte", "lymphocytes", "b-lymphocyte", "b lymphocyte"],
+      "explanation": "Lymphocytes are white blood cells that produce antibodies specific to the antigens on a pathogen.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Defending against disease",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The human population is increasing, which threatens food security. (a) Give two factors that are increasing the demand for food. (b) State one way that farmers can increase the efficiency of food production.",
+      "question_type": "structured",
+      "correct_answer": "Growing population and changing diets increase demand; efficiency can be raised by restricting animal movement or using fertilisers.",
+      "model_answer": "Two factors increasing the demand for food are the growing human population and changing diets, such as people eating more meat as living standards rise. Farmers can increase the efficiency of food production by restricting the movement of animals and keeping them warm so they lose less energy, or by using fertilisers and pesticides to increase crop yields.",
+      "marking_points": [
+        { "text": "the growing human population", "marks": 1, "accepted_variants": ["population growth", "more people", "rising population", "growing population"], "feedback": "More people need more food." },
+        { "text": "changing diets, such as eating more meat as standards of living rise", "marks": 1, "accepted_variants": ["more meat", "changing diet", "wealth", "higher standard of living"], "feedback": "Richer diets increase demand per person." },
+        { "text": "restrict animal movement, keep animals warm, or use fertilisers or pesticides", "marks": 1, "accepted_variants": ["restrict movement", "keep warm", "fertiliser", "pesticide", "greenhouse", "battery farming"], "feedback": "These methods reduce energy loss or increase yield." }
+      ],
+      "explanation": "Credit two valid demand factors and one valid method of increasing efficiency.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Feeding the human race",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how a vaccine protects a person from catching a disease such as measles.",
+      "question_type": "structured",
+      "correct_answer": "The vaccine contains a weakened or inactive pathogen; lymphocytes make antibodies and memory cells, so a later infection is destroyed quickly.",
+      "model_answer": "A vaccine contains a dead, inactive or weakened form of the pathogen, or its antigens. When it is injected, it stimulates the white blood cells (lymphocytes) to produce antibodies against the pathogen. Memory cells are also made and remain in the body. If the person is later infected by the live pathogen, the memory cells recognise it and produce the correct antibodies quickly and in large amounts, destroying the pathogen before the person becomes ill, so they are immune.",
+      "marking_points": [
+        { "text": "the vaccine contains a dead, inactive or weakened pathogen or its antigens", "marks": 1, "accepted_variants": ["dead", "inactive", "weakened", "antigen", "harmless form"], "feedback": "The pathogen in a vaccine cannot cause the disease." },
+        { "text": "it stimulates lymphocytes to produce antibodies", "marks": 1, "accepted_variants": ["antibodies", "lymphocytes", "white blood cells"], "feedback": "The immune system responds to the antigens." },
+        { "text": "memory cells are produced and remain in the body", "marks": 1, "accepted_variants": ["memory cells"], "feedback": "Memory cells give long-term immunity." },
+        { "text": "on later infection antibodies are made quickly and in large amounts, so the person stays well", "marks": 1, "accepted_variants": ["quickly", "faster", "larger amount", "immune", "does not get ill"], "feedback": "A fast secondary response prevents illness." }
+      ],
+      "explanation": "Award marks for the contents of the vaccine, antibody production, memory cells and the rapid secondary response.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Defending against disease",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Human activities are reducing biodiversity. Describe how activities such as deforestation, pollution and global warming reduce biodiversity, and explain why maintaining biodiversity is important.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Deforestation destroys habitats, removing the food and shelter that many species depend on, so the number of species falls. Pollution of water, air and land can poison and kill organisms, reducing the variety of life in an ecosystem. Global warming changes habitats and climates, so some species cannot survive and may migrate or become extinct, while others cannot adapt quickly enough. Maintaining biodiversity is important because ecosystems with high biodiversity are more stable, and because humans depend on the many resources and services that a wide variety of organisms provide, such as food, medicines and clean air.",
+      "marking_points": [
+        { "text": "deforestation destroys habitats, removing food and shelter and reducing the number of species", "marks": 2 },
+        { "text": "pollution poisons and kills organisms, reducing biodiversity", "marks": 1 },
+        { "text": "global warming changes habitats so species migrate or become extinct", "marks": 2 },
+        { "text": "high biodiversity makes ecosystems more stable and provides resources humans rely on", "marks": 1 }
+      ],
+      "explanation": "Credit the effect of each named activity on biodiversity plus a valid reason for protecting it.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Human impact on biodiversity",
+      "variation_number": 6
+    }
+  ]
+}

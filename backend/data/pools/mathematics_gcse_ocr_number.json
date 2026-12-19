@@ -1,0 +1,1176 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Number",
+  "questions": [
+    {
+      "question_text": "Which of the following is a prime number?",
+      "question_type": "mcq",
+      "options": [
+        "A) 51",
+        "B) 57",
+        "C) 59",
+        "D) 63"
+      ],
+      "correct_answer": "C) 59",
+      "explanation": "51 = 3 × 17, 57 = 3 × 19 and 63 = 7 × 9, so each has factors other than 1 and itself. 59 has no factors other than 1 and 59, so it is the only prime.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Properties of number",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A jacket costs £45. In a sale it is reduced by 20%. Work out the sale price.",
+      "question_type": "calculation",
+      "correct_answer": "£36",
+      "numeric_answer": 36,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "20% of £45 = 0.2 × 45 = £9, so the sale price = 45 − 9 = £36.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Money problems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "After a 30% increase in price, a television costs £312. Work out the original price.",
+      "question_type": "calculation",
+      "correct_answer": "£240",
+      "numeric_answer": 240,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "£312 represents 130% of the original price, so the original = 312 ÷ 1.3 = £240.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Money problems",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out the lowest common multiple (LCM) of 12 and 18.",
+      "question_type": "calculation",
+      "correct_answer": "36",
+      "numeric_answer": 36,
+      "tolerance": 0,
+      "explanation": "12 = 2² × 3 and 18 = 2 × 3², so the LCM = 2² × 3² = 36.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out an estimate for (48.2 × 5.9) ÷ 2.1 by rounding each number to 1 significant figure. Show your working.",
+      "question_type": "structured",
+      "correct_answer": "150",
+      "model_answer": "48.2 ≈ 50, 5.9 ≈ 6 and 2.1 ≈ 2, so (50 × 6) ÷ 2 = 300 ÷ 2 = 150.",
+      "marking_points": [
+        {
+          "text": "Rounds each number to 1 s.f. (50, 6 and 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "50",
+            "6",
+            "2"
+          ],
+          "feedback": "Round each value to one significant figure first."
+        },
+        {
+          "text": "50 × 6 = 300",
+          "marks": 1,
+          "accepted_variants": [
+            "300"
+          ],
+          "feedback": "Multiply the rounded numerator."
+        },
+        {
+          "text": "300 ÷ 2 = 150",
+          "marks": 1,
+          "accepted_variants": [
+            "150"
+          ],
+          "feedback": "Divide by the rounded denominator."
+        }
+      ],
+      "explanation": "Rounding to 1 s.f. gives 50, 6 and 2. Then (50 × 6) ÷ 2 = 300 ÷ 2 = 150.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out (3 × 10⁵) × (4 × 10⁻²). Give your answer in standard form.",
+      "question_type": "structured",
+      "correct_answer": "1.2 × 10⁴",
+      "model_answer": "Multiply the numbers: 3 × 4 = 12. Add the powers: 10⁵ × 10⁻² = 10³. This gives 12 × 10³, which in standard form is 1.2 × 10⁴.",
+      "marking_points": [
+        {
+          "text": "3 × 4 = 12 and 10⁵ × 10⁻² = 10³",
+          "marks": 1,
+          "accepted_variants": [
+            "12",
+            "10^3",
+            "10³"
+          ],
+          "feedback": "Multiply the front numbers and add the indices."
+        },
+        {
+          "text": "Obtains 12 × 10³",
+          "marks": 1,
+          "accepted_variants": [
+            "12 × 10^3",
+            "12 x 10^3",
+            "12000"
+          ],
+          "feedback": "Combine to 12 × 10³."
+        },
+        {
+          "text": "Writes in standard form 1.2 × 10⁴",
+          "marks": 1,
+          "accepted_variants": [
+            "1.2 × 10^4",
+            "1.2 x 10^4",
+            "1.2e4"
+          ],
+          "feedback": "Adjust so the first number is between 1 and 10."
+        }
+      ],
+      "explanation": "3 × 4 = 12 and 10⁵ × 10⁻² = 10³, giving 12 × 10³ = 1.2 × 10⁴ in standard form.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write 0.04873 correct to 2 significant figures.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.04",
+        "B) 0.048",
+        "C) 0.049",
+        "D) 0.0487"
+      ],
+      "correct_answer": "C) 0.049",
+      "explanation": "The first significant figure is the 4 and the second is the 8. The next digit is 7, which is 5 or more, so the 8 rounds up to 9. This gives 0.049.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Place value and rounding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Ffion is asked to write 3.0972 correct to 2 decimal places.\nShe writes 3.09.\nDescribe the error Ffion has made and write down the correct value.",
+      "question_type": "short_answer",
+      "correct_answer": "She has cut the number short instead of rounding, so the correct value is 3.10",
+      "accepted_answers": [
+        "3.10",
+        "3.1",
+        "She truncated instead of rounding, 3.10",
+        "cut off the digits instead of rounding, 3.10",
+        "did not round up, 3.10"
+      ],
+      "explanation": "The digit in the third decimal place is 7, which is 5 or more, so the 9 in the second decimal place rounds up. This carries over to give 3.10. Ffion has simply removed the extra digits rather than rounding.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Place value and rounding",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 837 ÷ 27.",
+      "question_type": "calculation",
+      "correct_answer": "31",
+      "numeric_answer": 31,
+      "tolerance": 0,
+      "explanation": "27 × 30 = 810, and 837 − 810 = 27, which is one more lot of 27. So 837 ÷ 27 = 30 + 1 = 31.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Four operations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A school orders 24 boxes of pencils. Each box holds 36 pencils. Calculate the total number of pencils ordered.",
+      "question_type": "calculation",
+      "correct_answer": "864",
+      "numeric_answer": 864,
+      "tolerance": 0,
+      "explanation": "24 × 36 = (24 × 30) + (24 × 6) = 720 + 144 = 864 pencils.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Four operations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "At midnight the temperature in a garden was −6 °C. By midday the temperature had risen by 11 °C. Find the temperature at midday.",
+      "question_type": "calculation",
+      "correct_answer": "5 °C",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "unit": "°C",
+      "explanation": "A rise of 11 °C from −6 °C gives −6 + 11 = 5, so the temperature at midday was 5 °C.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Negative numbers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out (−6) × 4 ÷ (−3).",
+      "question_type": "mcq",
+      "options": [
+        "A) 8",
+        "B) −8",
+        "C) 72",
+        "D) −72"
+      ],
+      "correct_answer": "A) 8",
+      "explanation": "(−6) × 4 = −24. Dividing a negative number by a negative number gives a positive result, so −24 ÷ (−3) = 8.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Negative numbers",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 5 + 3 × 4².",
+      "question_type": "calculation",
+      "correct_answer": "53",
+      "numeric_answer": 53,
+      "tolerance": 0,
+      "explanation": "Powers come first: 4² = 16. Then multiplication: 3 × 16 = 48. Then addition: 5 + 48 = 53.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Order of operations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Jonah is asked to work out 20 − 6 × 2.\nHere is his working.\n20 − 6 = 14\n14 × 2 = 28\nDescribe the error Jonah has made and write down the correct answer.",
+      "question_type": "short_answer",
+      "correct_answer": "He worked from left to right instead of multiplying first, so the correct answer is 8",
+      "accepted_answers": [
+        "8",
+        "He did the subtraction first, the answer is 8",
+        "multiplication comes before subtraction, 8",
+        "worked left to right, 8"
+      ],
+      "explanation": "Multiplication is carried out before subtraction, so 6 × 2 = 12 must be found first, giving 20 − 12 = 8. Jonah worked from left to right instead.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Order of operations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "(a) Write 126 as a product of its prime factors.\n(b) You are given that 84 = 2² × 3 × 7. Find the highest common factor (HCF) of 126 and 84.\n(c) Find the lowest common multiple (LCM) of 126 and 84.",
+      "question_type": "structured",
+      "correct_answer": "126 = 2 × 3² × 7, the HCF is 42 and the LCM is 252",
+      "model_answer": "126 = 2 × 63 = 2 × 9 × 7 = 2 × 3² × 7. Comparing with 84 = 2² × 3 × 7, the primes shared by both numbers are one 2, one 3 and one 7, so the HCF = 2 × 3 × 7 = 42. For the LCM, take the highest power of each prime that appears: 2² × 3² × 7 = 4 × 9 × 7 = 252.",
+      "marking_points": [
+        {
+          "text": "Begins to break 126 into factors, e.g. 126 = 2 × 63",
+          "marks": 1,
+          "accepted_variants": [
+            "2 × 63",
+            "63",
+            "2 x 63",
+            "factor tree"
+          ],
+          "feedback": "Start by dividing by the smallest prime that goes in exactly."
+        },
+        {
+          "text": "126 = 2 × 3² × 7",
+          "marks": 1,
+          "accepted_variants": [
+            "2 × 3² × 7",
+            "2 x 3^2 x 7",
+            "2 × 3 × 3 × 7"
+          ],
+          "feedback": "Keep dividing until every factor is prime."
+        },
+        {
+          "text": "Selects the primes common to both numbers: 2, 3 and 7",
+          "marks": 1,
+          "accepted_variants": [
+            "2 × 3 × 7",
+            "2, 3, 7",
+            "common factors"
+          ],
+          "feedback": "The HCF uses the lowest power of each shared prime."
+        },
+        {
+          "text": "HCF = 42",
+          "marks": 1,
+          "accepted_variants": [
+            "42"
+          ],
+          "feedback": "2 × 3 × 7 = 42."
+        },
+        {
+          "text": "LCM = 252",
+          "marks": 1,
+          "accepted_variants": [
+            "252",
+            "2² × 3² × 7"
+          ],
+          "feedback": "The LCM uses the highest power of each prime that appears in either number."
+        }
+      ],
+      "explanation": "126 = 2 × 3² × 7 and 84 = 2² × 3 × 7. Taking the lowest power of each shared prime gives the HCF = 2 × 3 × 7 = 42, and taking the highest power of each prime gives the LCM = 2² × 3² × 7 = 252. Checking, 126 ÷ 42 = 3, 84 ÷ 42 = 2, 252 ÷ 126 = 2 and 252 ÷ 84 = 3.",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Two lighthouses flash at regular intervals. One flashes every 24 seconds and the other flashes every 36 seconds. They flash at the same time at 9 pm. Calculate how many seconds later they next flash at the same time.",
+      "question_type": "calculation",
+      "correct_answer": "72 seconds",
+      "numeric_answer": 72,
+      "tolerance": 0,
+      "unit": "seconds",
+      "explanation": "The answer is the lowest common multiple of 24 and 36. Since 24 = 2³ × 3 and 36 = 2² × 3², the LCM = 2³ × 3² = 8 × 9 = 72, so they next flash together 72 seconds later.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Work out 3/4 − 2/5. Give your answer as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "7/20",
+      "accepted_answers": [
+        "7/20",
+        "7 / 20",
+        "0.35"
+      ],
+      "explanation": "Use a common denominator of 20: 3/4 = 15/20 and 2/5 = 8/20. Then 15/20 − 8/20 = 7/20. As 7 and 20 share no common factor, this is already in its simplest form.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Fractions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out 3 1/2 ÷ 1 1/6. Give your answer in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "3",
+      "accepted_answers": [
+        "3",
+        "3/1"
+      ],
+      "explanation": "Change both to improper fractions: 3 1/2 = 7/2 and 1 1/6 = 7/6. Dividing means multiplying by the reciprocal: 7/2 × 6/7 = 42/14 = 3.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Fractions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here is the first line of a student's working for 2/3 + 1/4.\n2/3 + 1/4 = 3/7\nDescribe the error the student has made and work out the correct answer.",
+      "question_type": "structured",
+      "correct_answer": "The student added the numerators and the denominators separately, so the correct answer is 11/12",
+      "model_answer": "You cannot add numerators and denominators separately. The fractions must first be written with a common denominator of 12: 2/3 = 8/12 and 1/4 = 3/12. Adding the numerators only gives 8/12 + 3/12 = 11/12.",
+      "marking_points": [
+        {
+          "text": "States that the numerators and denominators have been added separately instead of using a common denominator",
+          "marks": 1,
+          "accepted_variants": [
+            "added the denominators",
+            "no common denominator",
+            "added top and bottom",
+            "denominators cannot be added"
+          ],
+          "feedback": "Fractions can only be added once their denominators match."
+        },
+        {
+          "text": "Writes 8/12 + 3/12",
+          "marks": 1,
+          "accepted_variants": [
+            "8/12",
+            "3/12",
+            "8/12 + 3/12"
+          ],
+          "feedback": "Use 12 as the common denominator."
+        },
+        {
+          "text": "11/12",
+          "marks": 1,
+          "accepted_variants": [
+            "11/12"
+          ],
+          "feedback": "Add the numerators only and keep the denominator."
+        }
+      ],
+      "explanation": "2/3 = 8/12 and 1/4 = 3/12, so the correct sum is 11/12. Note that 3/7 is smaller than 2/3 on its own, which shows the method must be wrong.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Fractions",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find 3/8 of 320.",
+      "question_type": "calculation",
+      "correct_answer": "120",
+      "numeric_answer": 120,
+      "tolerance": 0,
+      "explanation": "320 ÷ 8 = 40, so one eighth is 40. Three eighths = 3 × 40 = 120.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A theatre has 540 seats. For one performance 5/9 of the seats are occupied. Calculate how many seats are empty.",
+      "question_type": "calculation",
+      "correct_answer": "240",
+      "numeric_answer": 240,
+      "tolerance": 0,
+      "explanation": "540 ÷ 9 = 60, so 5/9 of 540 = 5 × 60 = 300 seats are occupied. The number of empty seats is 540 − 300 = 240. Working with the 4/9 that are empty gives the same result: 4 × 60 = 240.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Which of these four values is the largest?",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.6",
+        "B) 5/8",
+        "C) 62%",
+        "D) 3/5"
+      ],
+      "correct_answer": "B) 5/8",
+      "explanation": "Write each value as a decimal: 0.6, 5/8 = 0.625, 62% = 0.62 and 3/5 = 0.6. The largest decimal is 0.625, so 5/8 is the largest value.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write these four values in order of size, starting with the smallest.\n0.37 7/20 36% 3/8",
+      "question_type": "structured",
+      "correct_answer": "7/20, 36%, 0.37, 3/8",
+      "model_answer": "Convert each value to a decimal: 7/20 = 0.35, 36% = 0.36, 0.37 stays as 0.37 and 3/8 = 0.375. In order these are 0.35, 0.36, 0.37 and 0.375, so the order is 7/20, 36%, 0.37, 3/8.",
+      "marking_points": [
+        {
+          "text": "Converts all four values to a common form such as decimals",
+          "marks": 1,
+          "accepted_variants": [
+            "decimals",
+            "0.35",
+            "0.375",
+            "converts"
+          ],
+          "feedback": "Turn every value into a decimal so they can be compared."
+        },
+        {
+          "text": "Correct decimal values 0.35, 0.36, 0.37 and 0.375",
+          "marks": 1,
+          "accepted_variants": [
+            "0.35, 0.36, 0.37, 0.375",
+            "0.35 0.36 0.37 0.375"
+          ],
+          "feedback": "7/20 = 0.35 and 3/8 = 0.375."
+        },
+        {
+          "text": "Correct order: 7/20, 36%, 0.37, 3/8",
+          "marks": 1,
+          "accepted_variants": [
+            "7/20, 36%, 0.37, 3/8",
+            "7/20 36% 0.37 3/8"
+          ],
+          "feedback": "List the original values, smallest first."
+        }
+      ],
+      "explanation": "7/20 = 0.35, 36% = 0.36, 0.37 and 3/8 = 0.375, so smallest first the order is 7/20, 36%, 0.37, 3/8.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out the value of 2⁴ × 2³ ÷ 2⁵.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "Add the indices when multiplying and subtract when dividing: 4 + 3 − 5 = 2. So the answer is 2² = 4.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Powers and roots",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the value of each of the following.\n(a) 5⁻²\n(b) 49 to the power ½\n(c) 8 to the power ⅔",
+      "question_type": "structured",
+      "correct_answer": "(a) 1/25   (b) 7   (c) 4",
+      "model_answer": "(a) A negative index means the reciprocal, so 5⁻² = 1 ÷ 5² = 1/25. (b) The power ½ means the square root, so √49 = 7. (c) The power ⅔ means cube root then square: ∛8 = 2 and 2² = 4.",
+      "marking_points": [
+        {
+          "text": "5⁻² = 1/25",
+          "marks": 1,
+          "accepted_variants": [
+            "1/25",
+            "0.04"
+          ],
+          "feedback": "A negative index gives the reciprocal of the positive power."
+        },
+        {
+          "text": "49 to the power ½ = 7",
+          "marks": 1,
+          "accepted_variants": [
+            "7"
+          ],
+          "feedback": "The power one half means the square root."
+        },
+        {
+          "text": "8 to the power ⅔ = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "4"
+          ],
+          "feedback": "Take the cube root first, then square the result."
+        }
+      ],
+      "explanation": "5⁻² = 1/25, 49 to the power ½ is √49 = 7, and 8 to the power ⅔ is (∛8)² = 2² = 4.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Powers and roots",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Write 0.00046 in standard form.",
+      "question_type": "mcq",
+      "options": [
+        "A) 4.6 × 10⁻³",
+        "B) 4.6 × 10⁻⁴",
+        "C) 46 × 10⁻⁵",
+        "D) 4.6 × 10⁴"
+      ],
+      "correct_answer": "B) 4.6 × 10⁻⁴",
+      "explanation": "Standard form needs a number that is at least 1 but less than 10. Moving the decimal point four places to the right turns 0.00046 into 4.6, so the power of 10 is −4, giving 4.6 × 10⁻⁴.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Standard form",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The mass of one grain of sand is 6.5 × 10⁻⁵ kg. Calculate the total mass of 4 × 10⁶ grains of sand. Give your answer in kilograms.",
+      "question_type": "calculation",
+      "correct_answer": "260 kg",
+      "numeric_answer": 260,
+      "tolerance": 0,
+      "unit": "kg",
+      "explanation": "Multiply the front numbers: 6.5 × 4 = 26. Add the indices: 10⁻⁵ × 10⁶ = 10¹. This gives 26 × 10¹ = 260 kg.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Standard form",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A tank holds 4870 litres of water. Water leaks out of the tank at a rate of 19.6 litres per hour. Sam thinks the tank will be empty after about 250 hours. Use estimation to decide whether Sam's answer is reasonable. Show how you decide.",
+      "question_type": "structured",
+      "correct_answer": "Yes, 5000 ÷ 20 = 250 hours, so Sam's answer is reasonable",
+      "model_answer": "Round each value to 1 significant figure: 4870 ≈ 5000 and 19.6 ≈ 20. The estimated time is 5000 ÷ 20 = 250 hours. This matches Sam's figure, so his answer is reasonable.",
+      "marking_points": [
+        {
+          "text": "Rounds to 5000 litres and 20 litres per hour",
+          "marks": 1,
+          "accepted_variants": [
+            "5000",
+            "20",
+            "1 significant figure"
+          ],
+          "feedback": "Round each number to one significant figure first."
+        },
+        {
+          "text": "5000 ÷ 20 = 250",
+          "marks": 1,
+          "accepted_variants": [
+            "250",
+            "5000 ÷ 20",
+            "5000/20"
+          ],
+          "feedback": "Divide the estimated volume by the estimated leak rate."
+        },
+        {
+          "text": "Concludes that Sam's answer is reasonable by comparing with 250 hours",
+          "marks": 1,
+          "accepted_variants": [
+            "reasonable",
+            "yes",
+            "close to 250",
+            "sensible"
+          ],
+          "feedback": "Compare your estimate with Sam's value and state a conclusion."
+        }
+      ],
+      "explanation": "4870 ≈ 5000 and 19.6 ≈ 20, so the time ≈ 5000 ÷ 20 = 250 hours. The exact value is 4870 ÷ 19.6 = 248.5 hours, so Sam's estimate is reasonable.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The length of a table is 180 cm, correct to the nearest centimetre. Write down the error interval for the length, L cm.",
+      "question_type": "short_answer",
+      "correct_answer": "179.5 ≤ L < 180.5",
+      "accepted_answers": [
+        "179.5 ≤ L < 180.5",
+        "179.5 <= L < 180.5",
+        "179.5 ≤ L < 180.5 cm",
+        "179.5 to 180.5"
+      ],
+      "explanation": "Rounding to the nearest centimetre means the true length lies within half a centimetre of 180 cm. The lower bound is 180 − 0.5 = 179.5 cm and the upper bound is 180 + 0.5 = 180.5 cm, so 179.5 ≤ L < 180.5.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A rectangle has length 12 cm and width 7 cm. Each measurement is correct to the nearest centimetre. Calculate the upper bound for the area of the rectangle.",
+      "question_type": "calculation",
+      "correct_answer": "93.75 cm²",
+      "numeric_answer": 93.75,
+      "tolerance": 0.001,
+      "unit": "cm²",
+      "explanation": "The upper bound of the length is 12.5 cm and the upper bound of the width is 7.5 cm. The area is greatest when both measurements are greatest, so the upper bound of the area is 12.5 × 7.5 = 93.75 cm².",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Bounds and error intervals",
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 12,
+          "height": 7,
+          "unit": "cm"
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "Priya says, 'The mass of a parcel is 4 kg correct to the nearest kilogram, so the largest possible mass is 4.4 kg.' Explain why Priya is wrong and write down the correct upper bound for the mass.",
+      "question_type": "structured",
+      "correct_answer": "Masses such as 4.45 kg also round to 4 kg, so the upper bound is 4.5 kg",
+      "model_answer": "Rounding to the nearest kilogram means the true mass lies within half a kilogram of 4 kg. A mass of 4.45 kg still rounds to 4 kg, so 4.4 kg is not the largest possible value. The upper bound is 4 + 0.5 = 4.5 kg.",
+      "marking_points": [
+        {
+          "text": "States that rounding to the nearest kilogram allows values up to half a kilogram above 4",
+          "marks": 1,
+          "accepted_variants": [
+            "half a kilogram",
+            "0.5",
+            "nearest kg means 0.5 either side"
+          ],
+          "feedback": "The interval stretches 0.5 kg either side of 4 kg."
+        },
+        {
+          "text": "Gives a counter-example larger than 4.4 kg, such as 4.45 kg, that still rounds to 4 kg",
+          "marks": 1,
+          "accepted_variants": [
+            "4.45",
+            "4.49",
+            "counter-example",
+            "4.499"
+          ],
+          "feedback": "Find a mass bigger than 4.4 kg that still rounds to 4 kg."
+        },
+        {
+          "text": "Upper bound = 4.5 kg",
+          "marks": 1,
+          "accepted_variants": [
+            "4.5",
+            "4.5 kg"
+          ],
+          "feedback": "The upper bound is 4 + 0.5."
+        }
+      ],
+      "explanation": "Priya has rounded to 1 decimal place instead of using the half unit rule. Any mass in the interval 3.5 ≤ m < 4.5 rounds to 4 kg, so the upper bound is 4.5 kg.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Simplify √50 + √18. Give your answer in the form a√2, where a is an integer.",
+      "question_type": "short_answer",
+      "correct_answer": "8√2",
+      "accepted_answers": [
+        "8√2",
+        "8 root 2",
+        "8sqrt2",
+        "8 sqrt 2",
+        "8 √2"
+      ],
+      "explanation": "√50 = √25 × √2 = 5√2 and √18 = √9 × √2 = 3√2. Adding the like surds gives 5√2 + 3√2 = 8√2.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Surds (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Rationalise the denominator of 12/√3 and simplify your answer fully. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "4√3",
+      "model_answer": "Multiply the numerator and the denominator by √3: (12 × √3) ÷ (√3 × √3) = 12√3 ÷ 3. Dividing 12 by 3 gives 4√3.",
+      "marking_points": [
+        {
+          "text": "Multiplies the numerator and denominator by √3",
+          "marks": 1,
+          "accepted_variants": [
+            "multiply by √3",
+            "×√3/√3",
+            "root 3 over root 3"
+          ],
+          "feedback": "Multiplying top and bottom by √3 clears the surd from the denominator."
+        },
+        {
+          "text": "Obtains 12√3 ÷ 3",
+          "marks": 1,
+          "accepted_variants": [
+            "12√3/3",
+            "12 root 3 over 3"
+          ],
+          "feedback": "√3 × √3 = 3."
+        },
+        {
+          "text": "4√3",
+          "marks": 1,
+          "accepted_variants": [
+            "4√3",
+            "4 root 3",
+            "4sqrt3"
+          ],
+          "feedback": "Divide 12 by 3."
+        }
+      ],
+      "explanation": "12/√3 × √3/√3 = 12√3/3 = 4√3. Checking numerically, 12 ÷ 1.732 = 6.93 and 4 × 1.732 = 6.93.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Surds (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Prove that the recurring decimal 0.454545... , in which the digits 45 repeat forever, is equal to the fraction 5/11.",
+      "question_type": "structured",
+      "correct_answer": "99x = 45, so x = 45/99 = 5/11",
+      "model_answer": "Let x = 0.454545... Since two digits repeat, multiply by 100: 100x = 45.454545... Subtracting the first line from the second removes the recurring part: 99x = 45. So x = 45/99, and dividing the numerator and denominator by 9 gives x = 5/11.",
+      "marking_points": [
+        {
+          "text": "Sets x = 0.454545... and forms 100x = 45.454545...",
+          "marks": 1,
+          "accepted_variants": [
+            "100x",
+            "multiply by 100",
+            "x = 0.4545"
+          ],
+          "feedback": "Two digits repeat, so multiply by 100."
+        },
+        {
+          "text": "Subtracts to obtain 99x = 45",
+          "marks": 1,
+          "accepted_variants": [
+            "99x = 45",
+            "99x=45",
+            "100x - x"
+          ],
+          "feedback": "Subtract x from 100x so the recurring part cancels."
+        },
+        {
+          "text": "x = 45/99 = 5/11",
+          "marks": 1,
+          "accepted_variants": [
+            "45/99",
+            "5/11"
+          ],
+          "feedback": "Divide the numerator and denominator by 9."
+        }
+      ],
+      "explanation": "100x − x = 45.4545... − 0.4545... = 45, so 99x = 45 and x = 45/99 = 5/11.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Recurring decimals (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write the recurring decimal 0.2777... , in which only the digit 7 repeats forever, as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "5/18",
+      "accepted_answers": [
+        "5/18",
+        "25/90"
+      ],
+      "explanation": "Let x = 0.2777... Then 10x = 2.777... and 100x = 27.777... Subtracting gives 100x − 10x = 27.777... − 2.777... = 25, so 90x = 25 and x = 25/90 = 5/18.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Recurring decimals (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here is a list of numbers.\n4 8    9 15 17 23 25 27\n(a) Write down the numbers in the list that are prime.\n(b) Write down the numbers in the list that are cube numbers.\n(c) Write down the number in the list that is both a multiple of 5 and a square number.",
+      "question_type": "structured",
+      "correct_answer": "(a) 17 and 23   (b) 8 and 27   (c) 25",
+      "model_answer": "(a) 17 and 23 have exactly two factors each, so they are prime. (b) 8 = 2 × 2 × 2 and 27 = 3 × 3 × 3, so both are cube numbers. (c) 25 = 5 × 5, so it is a square number and also a multiple of 5.",
+      "marking_points": [
+        {
+          "text": "Primes: 17 and 23",
+          "marks": 1,
+          "accepted_variants": [
+            "17 and 23",
+            "17, 23"
+          ],
+          "feedback": "A prime number has exactly two factors, 1 and itself."
+        },
+        {
+          "text": "Cube numbers: 8 and 27",
+          "marks": 1,
+          "accepted_variants": [
+            "8 and 27",
+            "8, 27"
+          ],
+          "feedback": "8 = 2 × 2 × 2 and 27 = 3 × 3 × 3."
+        },
+        {
+          "text": "25 is both a multiple of 5 and a square number",
+          "marks": 1,
+          "accepted_variants": [
+            "25"
+          ],
+          "feedback": "Look for a square number in the 5 times table."
+        }
+      ],
+      "explanation": "In the list, 4 = 2², 8 = 2³, 9 = 3², 15 = 3 × 5, 17 is prime, 23 is prime, 25 = 5² and 27 = 3³. So the primes are 17 and 23, the cube numbers are 8 and 27, and 25 is the square number that is also a multiple of 5.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Properties of number",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A school is booking a trip. 187 students each pay £29.40 towards the cost.",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 90,
+      "correct_answer": "(a) 200; (b) £6000; (c) both values were rounded up, so the estimate is larger than the actual total",
+      "explanation": "(a) 187 to 1 significant figure is 200. (b) £29.40 to 1 significant figure is £30, so the estimated total is 200 × 30 = £6000. (c) The actual total is 187 × 29.40 = £5497.80. Rounding 187 up to 200 and £29.40 up to £30 makes both factors larger, so the product is larger than the true value.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write 187 correct to 1 significant figure.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "200",
+          "accepted_answers": [
+            "200",
+            "200 students"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Use estimation to find the approximate total amount paid by the students.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£6000",
+          "numeric_answer": 6000,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "The actual total paid is £5497.80. Explain why your estimate in part (b) is larger than the actual total.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "both 187 and £29.40 were rounded up; multiplying two larger values gives a larger total, so this is an overestimate",
+          "marking_points": [
+            {
+              "text": "both 187 and £29.40 were rounded up",
+              "marks": 1,
+              "accepted_variants": [
+                "rounded up",
+                "increased",
+                "both bigger",
+                "larger values"
+              ],
+              "feedback": "187 became 200 and £29.40 became £30, so both factors grew."
+            },
+            {
+              "text": "multiplying two larger values gives a larger total, so this is an overestimate",
+              "marks": 1,
+              "accepted_variants": [
+                "overestimate",
+                "larger product",
+                "too big",
+                "over estimate"
+              ],
+              "feedback": "Rounding both factors up always overestimates the product."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The mass of one grain of sand is 1.5 × 10⁻⁵ kg. A bucket holds 4 × 10⁶ grains of sand.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 91,
+      "correct_answer": "(a) 0.000015; (b) 6 × 10¹ kg (60 kg); (c) the indices were multiplied instead of added",
+      "explanation": "(a) 1.5 × 10⁻⁵ means 1.5 ÷ 100000 = 0.000015. (b) Multiply the numbers and add the indices: 1.5 × 4 = 6 and (−5) + 6 = 1, so the mass is 6 × 10¹ kg = 60 kg. (c) The student worked out (−5) × 6 = −30, giving 6 × 10⁻³⁰ kg. When multiplying numbers in standard form the indices are added, not multiplied.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write 1.5 × 10⁻⁵ as an ordinary number.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "0.000015",
+          "accepted_answers": [
+            "0.000015",
+            "0.0000150",
+            "1.5/100000"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate the total mass of the sand in the bucket. Give your answer in kilograms.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "6 × 10¹ kg (60 kg)",
+          "numeric_answer": 60,
+          "tolerance": 0,
+          "unit": "kg"
+        },
+        {
+          "label": "(c)",
+          "text": "A student says the total mass is 6 × 10⁻³⁰ kg. Describe the error the student has made.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the student multiplied the indices, working out −5 × 6 = −30; the indices should be added, giving −5 + 6 = 1",
+          "marking_points": [
+            {
+              "text": "the student multiplied the indices, working out −5 × 6 = −30",
+              "marks": 1,
+              "accepted_variants": [
+                "multiplied the indices",
+                "multiplied the powers",
+                "times the powers",
+                "-5 x 6"
+              ],
+              "feedback": "The powers of 10 were multiplied rather than added."
+            },
+            {
+              "text": "the indices should be added, giving −5 + 6 = 1",
+              "marks": 1,
+              "accepted_variants": [
+                "add the indices",
+                "added the powers",
+                "-5 + 6",
+                "index 1"
+              ],
+              "feedback": "When multiplying in standard form, add the indices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A rectangular tile has length 12.4 cm and width 8.6 cm. Each measurement is correct to 1 decimal place.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 92,
+      "correct_answer": "(a) 12.35 ≤ length < 12.45; (b) 107.6925 cm²; (c) the measurements are rounded, so the true area lies between bounds",
+      "explanation": "(a) Correct to 1 decimal place means the length is within 0.05 cm of 12.4, so 12.35 ≤ length < 12.45. (b) The upper bound of the area uses the upper bound of each side: 12.45 × 8.65 = 107.6925 cm². (c) 12.4 × 8.6 = 106.64 cm² uses the rounded measurements. The true lengths lie anywhere inside their error intervals, so the true area lies between the lower bound 12.35 × 8.55 = 105.5925 cm² and the upper bound 107.6925 cm², and cannot be stated exactly.",
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 12.4,
+          "height": 8.6,
+          "unit": "cm"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the error interval for the length of the tile.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "12.35 ≤ length < 12.45",
+          "accepted_answers": [
+            "12.35 ≤ length < 12.45",
+            "12.35 <= l < 12.45",
+            "12.35 to 12.45",
+            "12.35 ≤ l < 12.45"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate the upper bound of the area of the tile.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "107.6925 cm²",
+          "numeric_answer": 107.6925,
+          "tolerance": 0.01,
+          "unit": "cm²"
+        },
+        {
+          "label": "(c)",
+          "text": "The area of the tile is given as 106.64 cm². Explain why this value cannot be exact.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the side lengths are rounded, so the area can only be given between its bounds",
+          "marking_points": [
+            {
+              "text": "the measurements are rounded, so the true lengths are not known exactly",
+              "marks": 1,
+              "accepted_variants": [
+                "rounded",
+                "not exact",
+                "measurement",
+                "1 decimal place"
+              ],
+              "feedback": "Each side lies inside an error interval."
+            },
+            {
+              "text": "the true area therefore lies between the lower and upper bounds",
+              "marks": 1,
+              "accepted_variants": [
+                "bounds",
+                "between",
+                "interval",
+                "range of values"
+              ],
+              "feedback": "The area lies between 105.5925 cm² and 107.6925 cm²."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "Marcus has £960 in his savings account. He spends 1/4 of his savings on a laptop. He then spends 3/8 of the money that is left on a bicycle.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 93,
+      "correct_answer": "(a) £240; (b) £450; (c) the 3/8 was taken from the money left, not from the original £960",
+      "explanation": "(a) 1/4 of £960 = 960 ÷ 4 = £240. (b) The money left after the laptop is 960 − 240 = £720. The bicycle costs 3/8 of £720 = (720 ÷ 8) × 3 = 90 × 3 = £270, so Marcus has 720 − 270 = £450 left. (c) Marcus spent 240 + 270 = £510 in total, which is 510/960 = 17/32 of his savings, not 5/8. The student added 1/4 + 3/8 = 5/8, but the 3/8 was a fraction of the £720 remaining, not of the £960.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out how much Marcus spends on the laptop.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£240",
+          "numeric_answer": 240,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate how much money Marcus has left after buying both items.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£450",
+          "numeric_answer": 450,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "A student says that Marcus has spent 5/8 of his savings in total. Describe the error the student has made.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the student added 1/4 and 3/8 as if both were fractions of £960; the 3/8 was taken from the £720 remaining, so the total spent is 17/32 of the savings",
+          "marking_points": [
+            {
+              "text": "the student added 1/4 and 3/8 as if both were fractions of £960",
+              "marks": 1,
+              "accepted_variants": [
+                "added the fractions",
+                "1/4 + 3/8",
+                "both of 960",
+                "same amount"
+              ],
+              "feedback": "The two fractions are of different amounts, so they cannot be added."
+            },
+            {
+              "text": "the 3/8 was taken from the £720 remaining, so the total spent is 17/32 of the savings",
+              "marks": 1,
+              "accepted_variants": [
+                "remainder",
+                "money left",
+                "720",
+                "17/32"
+              ],
+              "feedback": "£510 out of £960 is 17/32."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "Two lighthouses flash at regular intervals. Lighthouse A flashes every 24 seconds and lighthouse B flashes every 36 seconds. The two lighthouses flash together at 9:00 pm.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 94,
+      "correct_answer": "(a) C) 2² × 3²; (b) 72 seconds; (c) 864 is a common multiple but not the lowest one",
+      "explanation": "(a) 36 = 2 × 2 × 3 × 3 = 2² × 3². (b) 24 = 2³ × 3 and 36 = 2² × 3², so the lowest common multiple takes the highest power of each prime: 2³ × 3² = 8 × 9 = 72. The lighthouses next flash together after 72 seconds. (c) 24 × 36 = 864 is a common multiple, but the lowest common multiple is found by dividing the product by the highest common factor: 864 ÷ 12 = 72.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Which of these is 36 written as a product of its prime factors?",
+          "marks": 1,
+          "question_type": "mcq",
+          "correct_answer": "C) 2² × 3²",
+          "options": [
+            "A) 4 × 9",
+            "B) 2 × 18",
+            "C) 2² × 3²",
+            "D) 2³ × 3"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Find the least number of seconds until the two lighthouses next flash together.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "72 seconds",
+          "numeric_answer": 72,
+          "tolerance": 0,
+          "unit": "seconds"
+        },
+        {
+          "label": "(c)",
+          "text": "Sam says the lighthouses flash together every 864 seconds because 24 × 36 = 864. Describe the error Sam has made.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "multiplying the two numbers gives a common multiple, but not the lowest one; the product must be divided by the highest common factor 12, giving 72",
+          "marking_points": [
+            {
+              "text": "multiplying the two numbers gives a common multiple, but not the lowest one",
+              "marks": 1,
+              "accepted_variants": [
+                "common multiple",
+                "not the lowest",
+                "not smallest",
+                "multiple"
+              ],
+              "feedback": "864 is a multiple of both, but it is not the smallest."
+            },
+            {
+              "text": "the product must be divided by the highest common factor 12, giving 72",
+              "marks": 1,
+              "accepted_variants": [
+                "highest common factor",
+                "hcf",
+                "divide by 12",
+                "72"
+              ],
+              "feedback": "864 ÷ 12 = 72."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

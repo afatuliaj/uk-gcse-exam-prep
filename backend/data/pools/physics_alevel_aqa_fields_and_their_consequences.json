@@ -1,0 +1,91 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Fields and Their Consequences",
+  "questions": [
+    {
+      "question_text": "How is the gravitational field strength at a point defined?",
+      "question_type": "mcq",
+      "options": ["A) force per unit mass", "B) force per unit charge", "C) work done per unit mass", "D) mass per unit force"],
+      "correct_answer": "A) force per unit mass",
+      "explanation": "Gravitational field strength g is the gravitational force exerted per unit mass placed at that point, g = F ÷ m, measured in N/kg. Force per unit charge defines electric field strength.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Gravitational fields",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Two point masses of 5.0 kg each are placed with their centres 0.20 m apart. Calculate the gravitational force of attraction between them. (Gravitational constant G = 6.67 × 10⁻¹¹ N m² kg⁻².)",
+      "question_type": "calculation",
+      "correct_answer": "4.2 × 10⁻⁸ N",
+      "numeric_answer": 4.17e-8,
+      "tolerance": 5e-10,
+      "unit": "N",
+      "explanation": "F = G m₁ m₂ ÷ r² = (6.67 × 10⁻¹¹ × 5.0 × 5.0) ÷ 0.20² = (6.67 × 10⁻¹¹ × 25) ÷ 0.04 = 6.67 × 10⁻¹¹ × 625 = 4.17 × 10⁻⁸ N.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Newton's law of gravitation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A 100 µF capacitor is charged to a potential difference of 12 V. Calculate the energy stored in the capacitor.",
+      "question_type": "calculation",
+      "correct_answer": "7.2 × 10⁻³ J",
+      "numeric_answer": 0.0072,
+      "tolerance": 5e-5,
+      "unit": "J",
+      "explanation": "E = ½CV² = ½ × 100 × 10⁻⁶ × 12² = ½ × 1.0 × 10⁻⁴ × 144 = 7.2 × 10⁻³ J (7.2 mJ).",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Capacitance",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A coil of 200 turns has a cross-sectional area of 0.010 m². A uniform magnetic field of flux density 0.050 T passes perpendicularly through it. The field is reduced to zero in 0.20 s. Calculate the average emf induced in the coil.",
+      "question_type": "calculation",
+      "correct_answer": "0.50 V",
+      "numeric_answer": 0.50,
+      "tolerance": 0.01,
+      "unit": "V",
+      "explanation": "Induced emf = N × ΔΦ ÷ Δt = N × A × ΔB ÷ Δt = (200 × 0.010 × 0.050) ÷ 0.20 = 0.10 ÷ 0.20 = 0.50 V.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Electromagnetic induction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Compare gravitational fields and electric fields by stating one similarity and two differences between them.",
+      "question_type": "structured",
+      "correct_answer": "Similarity: both obey an inverse square law with field strength defined as force per unit mass or charge. Differences: gravity is always attractive whereas electric forces can attract or repel; gravitational fields act on mass whereas electric fields act on charge.",
+      "model_answer": "Both fields obey an inverse square law for point sources, and in each the field strength is defined as force per unit mass (gravitational) or force per unit charge (electric). One difference is that the gravitational force between masses is always attractive, whereas the electric force between charges can be either attractive or repulsive depending on the signs of the charges. A second difference is that a gravitational field acts on mass, while an electric field acts on charge.",
+      "marking_points": [
+        {"text": "Similarity: both follow an inverse square law / field strength is force per unit mass or charge", "marks": 1, "accepted_variants": ["inverse square", "force per unit", "similar law"], "feedback": "Both share the same mathematical form."},
+        {"text": "Difference: gravity is only attractive, electric can attract or repel", "marks": 1, "accepted_variants": ["gravity attractive", "electric attract or repel", "repulsive"], "feedback": "Gravity never repels."},
+        {"text": "Difference: gravitational field acts on mass, electric field acts on charge", "marks": 1, "accepted_variants": ["acts on mass", "acts on charge"], "feedback": "Different property is affected."}
+      ],
+      "explanation": "Rewards a valid similarity and two valid differences between the two fields.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Comparing fields",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by electromagnetic induction, and use Faraday's law and Lenz's law to describe what happens when a bar magnet is pushed into a coil connected to a sensitive meter.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Electromagnetic induction is the production of an emf across a conductor when the magnetic flux linkage through it changes. As the magnet is pushed into the coil, the flux through the coil increases, so by Faraday's law an emf is induced whose size is equal to the rate of change of flux linkage. This drives a current through the meter, and moving the magnet faster gives a greater rate of change of flux and so a larger emf and deflection. By Lenz's law the induced current flows in the direction that opposes the change producing it, so the coil end facing the approaching magnet becomes the same pole as the magnet and repels it. This opposition is a consequence of conservation of energy, since work must be done to push the magnet in.",
+      "marking_points": [
+        {"text": "Induction: a changing magnetic flux linkage induces an emf", "marks": 2},
+        {"text": "Faraday: emf equals the rate of change of flux linkage; faster movement gives a larger emf", "marks": 2},
+        {"text": "Lenz: induced current opposes the change, consistent with conservation of energy", "marks": 2}
+      ],
+      "explanation": "Rewards the definition of induction, Faraday's law with the effect of speed, and Lenz's law linked to energy conservation.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Faraday's and Lenz's laws",
+      "variation_number": 1
+    }
+  ]
+}

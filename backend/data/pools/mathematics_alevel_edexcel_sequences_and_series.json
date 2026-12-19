@@ -1,0 +1,1558 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Sequences and Series",
+  "questions": [
+    {
+      "question_text": "A geometric series has first term 12 and common ratio 1/3. What is the sum to infinity?",
+      "question_type": "calculation",
+      "correct_answer": "18",
+      "explanation": "Sum to infinity = a/(1 - r) = 12/(1 - 1/3) = 12/(2/3) = 18. The ratio has modulus less than 1, so the series converges.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 1,
+      "numeric_answer": 18.0,
+      "tolerance": 0.018000000000000002
+    },
+    {
+      "question_text": "An arithmetic sequence has first term 5 and common difference 3. Find the 20th term.",
+      "question_type": "calculation",
+      "correct_answer": "62",
+      "numeric_answer": 62,
+      "tolerance": 0,
+      "explanation": "The nth term is a + (n - 1)d = 5 + (20 - 1)(3) = 5 + 57 = 62.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An arithmetic series has first term 4 and common difference 6. Find the sum of the first 15 terms.",
+      "question_type": "calculation",
+      "correct_answer": "690",
+      "numeric_answer": 690,
+      "tolerance": 0,
+      "explanation": "S_n = n/2(2a + (n - 1)d) = 15/2(2(4) + 14(6)) = 7.5(8 + 84) = 7.5 x 92 = 690.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the coefficient of x^2 in the binomial expansion of (1 + 2x)^5.",
+      "question_type": "calculation",
+      "correct_answer": "40",
+      "numeric_answer": 40,
+      "tolerance": 0,
+      "explanation": "The x^2 term is C(5, 2)(2x)^2 = 10 x 4x^2 = 40x^2, so the coefficient is 40.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An arithmetic series has first term 5 and common difference 3. The sum of the first n terms is 670. Find the value of n.",
+      "question_type": "structured",
+      "correct_answer": "n = 20",
+      "model_answer": "S_n = n/2(2(5) + (n - 1)(3)) = n/2(10 + 3n - 3) = n/2(3n + 7). Setting this to 670 gives n(3n + 7) = 1340, so 3n^2 + 7n - 1340 = 0. The discriminant is 49 + 4(3)(1340) = 16129 = 127^2, so n = (-7 + 127)/6 = 20 (rejecting the negative root).",
+      "marking_points": [
+        {
+          "text": "Forms the equation n/2(3n + 7) = 670",
+          "marks": 1,
+          "accepted_variants": [
+            "n/2(3n + 7) = 670",
+            "n(3n + 7) = 1340"
+          ],
+          "feedback": "Substitute a = 5 and d = 3 into the sum formula."
+        },
+        {
+          "text": "Forms the quadratic 3n^2 + 7n - 1340 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "3n^2 + 7n - 1340 = 0",
+            "3n^2+7n-1340=0"
+          ],
+          "feedback": "Expand and set equal to zero."
+        },
+        {
+          "text": "Solves to give n = 20",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 20",
+            "20"
+          ],
+          "feedback": "Reject the negative root as n must be a positive integer."
+        }
+      ],
+      "explanation": "n/2(3n + 7) = 670 leads to 3n^2 + 7n - 1340 = 0, giving n = 20.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A geometric series has first term 24 and common ratio 0.5. Find (a) the fifth term, and (b) the sum to infinity.",
+      "question_type": "structured",
+      "correct_answer": "Fifth term = 1.5; sum to infinity = 48",
+      "model_answer": "(a) The nth term is ar^(n-1), so the fifth term is 24 x 0.5^4 = 24 x 0.0625 = 1.5. (b) Sum to infinity = a/(1 - r) = 24/(1 - 0.5) = 24/0.5 = 48.",
+      "marking_points": [
+        {
+          "text": "Uses ar^(n-1) for the fifth term",
+          "marks": 1,
+          "accepted_variants": [
+            "24 x 0.5^4",
+            "24(0.5)^4"
+          ],
+          "feedback": "The fifth term uses power n - 1 = 4."
+        },
+        {
+          "text": "Fifth term = 1.5",
+          "marks": 1,
+          "accepted_variants": [
+            "1.5",
+            "3/2"
+          ],
+          "feedback": "Evaluate 24 x 0.0625."
+        },
+        {
+          "text": "Sum to infinity = 48",
+          "marks": 1,
+          "accepted_variants": [
+            "48",
+            "a/(1 - r) = 48"
+          ],
+          "feedback": "Use a/(1 - r) with r = 0.5."
+        }
+      ],
+      "explanation": "Fifth term = 24 x 0.5^4 = 1.5, and sum to infinity = 24/0.5 = 48.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "(a) Find the first four terms, in ascending powers of x, of the binomial expansion of (2 + 3x)⁵, giving each term in its simplest form.\n(b) Hence find the coefficient of x³ in the expansion of (1 + 2x)(2 + 3x)⁵.",
+      "question_type": "structured",
+      "correct_answer": "(a) 32 + 240x + 720x² + 1080x³  (b) 2520",
+      "model_answer": "(a) Using the binomial expansion, (2 + 3x)⁵ = 2⁵ + 5(2⁴)(3x) + 10(2³)(3x)² + 10(2²)(3x)³ + ... = 32 + 5(16)(3x) + 10(8)(9x²) + 10(4)(27x³) + ... = 32 + 240x + 720x² + 1080x³ + ... (b) Multiplying by (1 + 2x), the terms in x³ come from 1 × 1080x³ and 2x × 720x², giving 1080 + 1440 = 2520. So the coefficient of x³ is 2520.",
+      "marking_points": [
+        {
+          "text": "Uses the correct binomial coefficients 1, 5, 10, 10 with descending powers of 2",
+          "marks": 1,
+          "accepted_variants": [
+            "1, 5, 10, 10",
+            "C(5,1)",
+            "5C2"
+          ],
+          "feedback": "Each term is C(5, r) × 2^(5-r) × (3x)^r."
+        },
+        {
+          "text": "First two terms 32 + 240x",
+          "marks": 1,
+          "accepted_variants": [
+            "32 + 240x",
+            "240x"
+          ],
+          "feedback": "Remember to raise 3x to the power as well as 2."
+        },
+        {
+          "text": "Third term 720x²",
+          "marks": 1,
+          "accepted_variants": [
+            "720x^2",
+            "720x²"
+          ],
+          "feedback": "10 × 8 × 9 = 720."
+        },
+        {
+          "text": "Fourth term 1080x³",
+          "marks": 1,
+          "accepted_variants": [
+            "1080x^3",
+            "1080x³"
+          ],
+          "feedback": "10 × 4 × 27 = 1080."
+        },
+        {
+          "text": "Identifies both products that give x³",
+          "marks": 1,
+          "accepted_variants": [
+            "1 × 1080x^3",
+            "2x × 720x^2"
+          ],
+          "feedback": "Two pairings from the bracket give a term in x³."
+        },
+        {
+          "text": "Computes 1080 + 1440",
+          "marks": 1,
+          "accepted_variants": [
+            "1080 + 1440",
+            "1440"
+          ],
+          "feedback": "Multiply 720 by 2 for the second contribution."
+        },
+        {
+          "text": "States the coefficient 2520",
+          "marks": 1,
+          "accepted_variants": [
+            "2520",
+            "coefficient 2520"
+          ],
+          "feedback": "Add the two contributions."
+        }
+      ],
+      "explanation": "(2 + 3x)⁵ = 32 + 240x + 720x² + 1080x³ + ... . Multiplying by (1 + 2x), the x³ terms are 1(1080x³) + 2x(720x²) = 1080x³ + 1440x³ = 2520x³, so the coefficient is 2520.",
+      "marks": 7,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show all stages of your working. Solutions relying entirely on calculator technology are not acceptable.\n(a) Expand (1 - 2x)⁴ completely, simplifying each term.\n(b) Hence, by substituting a suitable value of x, find the exact value of 0.98⁴.",
+      "question_type": "structured",
+      "correct_answer": "(a) 1 - 8x + 24x² - 32x³ + 16x⁴  (b) 0.92236816",
+      "model_answer": "(a) Using the binomial coefficients 1, 4, 6, 4, 1: (1 - 2x)⁴ = 1 + 4(-2x) + 6(-2x)² + 4(-2x)³ + (-2x)⁴ = 1 - 8x + 24x² - 32x³ + 16x⁴. (b) Putting x = 0.01 gives 1 - 2(0.01) = 0.98, so 0.98⁴ = 1 - 0.08 + 0.0024 - 0.000032 + 0.00000016 = 0.92236816.",
+      "marking_points": [
+        {
+          "text": "Uses the binomial coefficients 1, 4, 6, 4, 1",
+          "marks": 1,
+          "accepted_variants": [
+            "1, 4, 6, 4, 1",
+            "C(4, r)"
+          ],
+          "feedback": "Row 4 of Pascal's triangle gives these coefficients."
+        },
+        {
+          "text": "Terms -8x and 24x² correct",
+          "marks": 1,
+          "accepted_variants": [
+            "-8x",
+            "24x^2",
+            "24x²"
+          ],
+          "feedback": "Raise -2x to each power, keeping the signs."
+        },
+        {
+          "text": "Terms -32x³ and 16x⁴ correct",
+          "marks": 1,
+          "accepted_variants": [
+            "-32x^3",
+            "16x^4"
+          ],
+          "feedback": "(-2x)³ = -8x³ and (-2x)⁴ = 16x⁴."
+        },
+        {
+          "text": "Full expansion stated",
+          "marks": 1,
+          "accepted_variants": [
+            "1 - 8x + 24x^2 - 32x^3 + 16x^4"
+          ],
+          "feedback": "Write the five terms in ascending powers of x."
+        },
+        {
+          "text": "Chooses x = 0.01",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 0.01",
+            "0.01"
+          ],
+          "feedback": "Solve 1 - 2x = 0.98 to find the value to substitute."
+        },
+        {
+          "text": "Obtains 0.92236816",
+          "marks": 1,
+          "accepted_variants": [
+            "0.92236816",
+            "0.922368"
+          ],
+          "feedback": "Add the five terms exactly, keeping every decimal place."
+        }
+      ],
+      "explanation": "(1 - 2x)⁴ = 1 - 8x + 24x² - 32x³ + 16x⁴. Setting x = 0.01 makes 1 - 2x = 0.98, so 0.98⁴ = 1 - 0.08 + 0.0024 - 0.000032 + 0.00000016 = 0.92236816, which is exact because the expansion terminates.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Binomial expansion (positive integer n)",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find the coefficient of x⁴ in the binomial expansion of (3 - x)⁶.",
+      "question_type": "calculation",
+      "correct_answer": "135",
+      "numeric_answer": 135,
+      "tolerance": 0,
+      "explanation": "The term in x⁴ is C(6, 4) × 3² × (-x)⁴ = 15 × 9 × x⁴ = 135x⁴, since (-x)⁴ is positive. The coefficient is 135.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In the binomial expansion of (1 + ax)⁸, where a is a positive constant, the coefficient of x² is 112.\n(a) Find the value of a.\n(b) Hence find the coefficient of x³ in the expansion.",
+      "question_type": "structured",
+      "correct_answer": "(a) a = 2  (b) 448",
+      "model_answer": "(a) The term in x² is C(8, 2)(ax)² = 28a²x², so 28a² = 112, giving a² = 4 and a = 2 since a is positive. (b) The term in x³ is C(8, 3)(ax)³ = 56a³x³ = 56 × 8 × x³ = 448x³, so the coefficient is 448.",
+      "marking_points": [
+        {
+          "text": "Writes the x² term as C(8, 2)a²x² = 28a²x²",
+          "marks": 1,
+          "accepted_variants": [
+            "28a^2",
+            "C(8,2)a^2"
+          ],
+          "feedback": "C(8, 2) = 28, and the a is squared as well as the x."
+        },
+        {
+          "text": "Forms and solves 28a² = 112",
+          "marks": 1,
+          "accepted_variants": [
+            "28a^2 = 112",
+            "a^2 = 4"
+          ],
+          "feedback": "Set the coefficient equal to 112."
+        },
+        {
+          "text": "States a = 2, rejecting -2",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 2",
+            "2"
+          ],
+          "feedback": "The question says a is positive."
+        },
+        {
+          "text": "Writes the x³ term as C(8, 3)a³ = 56a³",
+          "marks": 1,
+          "accepted_variants": [
+            "56a^3",
+            "C(8,3)"
+          ],
+          "feedback": "C(8, 3) = 56."
+        },
+        {
+          "text": "States the coefficient 448",
+          "marks": 1,
+          "accepted_variants": [
+            "448",
+            "56 × 8"
+          ],
+          "feedback": "Substitute a = 2 so that a³ = 8."
+        }
+      ],
+      "explanation": "Coefficient of x²: C(8, 2)a² = 28a² = 112, so a² = 4 and a = 2. Coefficient of x³: C(8, 3)a³ = 56 × 2³ = 56 × 8 = 448.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the coefficient of x² in the expansion of (3 + 2x)⁵(1 - x).",
+      "question_type": "calculation",
+      "correct_answer": "270",
+      "numeric_answer": 270,
+      "tolerance": 0,
+      "explanation": "First expand as far as x²: (3 + 2x)⁵ = 3⁵ + C(5, 1)3⁴(2x) + C(5, 2)3³(2x)² + ... = 243 + 810x + 1080x² + ... . Multiplying by (1 - x), the x² terms come from 1 × 1080x² and (-x) × 810x, giving 1080 - 810 = 270.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Binomial specific term",
+      "variation_number": 3
+    },
+    {
+      "question_text": "(a) Find the binomial expansion of (1 + 4x)^(1/2) in ascending powers of x, up to and including the term in x³, simplifying each coefficient.\n(b) State the range of values of x for which the expansion is valid.",
+      "question_type": "structured",
+      "correct_answer": "(a) 1 + 2x - 2x² + 4x³  (b) |x| < 1/4",
+      "model_answer": "(a) Using (1 + y)^n with n = 1/2 and y = 4x: (1 + y)^(1/2) = 1 + (1/2)y + [(1/2)(-1/2)/2]y² + [(1/2)(-1/2)(-3/2)/6]y³ + ... = 1 + y/2 - y²/8 + y³/16 + ... . With y = 4x this gives 1 + 2x - (16x²)/8 + (64x³)/16 = 1 + 2x - 2x² + 4x³. (b) The expansion is valid when |4x| < 1, that is |x| < 1/4.",
+      "marking_points": [
+        {
+          "text": "Uses the correct binomial coefficients for n = 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "1/2",
+            "(1/2)(-1/2)/2",
+            "-1/8"
+          ],
+          "feedback": "Use n(n - 1)/2! and n(n - 1)(n - 2)/3! with n = 1/2."
+        },
+        {
+          "text": "Term 2x correct",
+          "marks": 1,
+          "accepted_variants": [
+            "2x",
+            "+ 2x"
+          ],
+          "feedback": "Half of 4x is 2x."
+        },
+        {
+          "text": "Term -2x² correct",
+          "marks": 1,
+          "accepted_variants": [
+            "-2x^2",
+            "-2x²"
+          ],
+          "feedback": "-1/8 × (4x)² = -16x²/8."
+        },
+        {
+          "text": "Term 4x³ correct",
+          "marks": 1,
+          "accepted_variants": [
+            "4x^3",
+            "4x³"
+          ],
+          "feedback": "1/16 × (4x)³ = 64x³/16."
+        },
+        {
+          "text": "States validity |x| < 1/4",
+          "marks": 1,
+          "accepted_variants": [
+            "|x| < 1/4",
+            "-0.25 < x < 0.25",
+            "|4x| < 1"
+          ],
+          "feedback": "The condition is that the modulus of the whole bracket term is less than 1."
+        }
+      ],
+      "explanation": "(1 + y)^(1/2) = 1 + y/2 - y²/8 + y³/16 + ... . Substituting y = 4x gives 1 + 2x - 2x² + 4x³ + ... . The expansion converges when |4x| < 1, so |x| < 1/4.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 1
+    },
+    {
+      "question_text": "f(x) = (1 - 3x)^(-2).\n(a) Find the first three terms, in ascending powers of x, of the series expansion of f(x).\n(b) State the range of values of x for which the expansion is valid.\n(c) By using a suitable value of x, find an approximation for 1/0.97², giving your answer to 4 decimal places.",
+      "question_type": "structured",
+      "correct_answer": "(a) 1 + 6x + 27x²  (b) |x| < 1/3  (c) 1.0627",
+      "model_answer": "(a) Using (1 + y)^(-2) = 1 - 2y + 3y² - ... with y = -3x gives 1 - 2(-3x) + 3(-3x)² = 1 + 6x + 27x². (b) The expansion is valid when |-3x| < 1, that is |x| < 1/3. (c) Taking x = 0.01 gives 1 - 3x = 0.97, so 1/0.97² ≈ 1 + 0.06 + 0.0027 = 1.0627 to 4 decimal places.",
+      "marking_points": [
+        {
+          "text": "Uses the expansion of (1 + y)^(-2) with the correct coefficients",
+          "marks": 1,
+          "accepted_variants": [
+            "1 - 2y + 3y^2",
+            "n = -2"
+          ],
+          "feedback": "Use n(n - 1)/2! with n = -2 to get the coefficient 3."
+        },
+        {
+          "text": "Term 6x correct",
+          "marks": 1,
+          "accepted_variants": [
+            "6x",
+            "+ 6x"
+          ],
+          "feedback": "-2 × (-3x) = 6x."
+        },
+        {
+          "text": "Term 27x² correct",
+          "marks": 1,
+          "accepted_variants": [
+            "27x^2",
+            "27x²"
+          ],
+          "feedback": "3 × (-3x)² = 3 × 9x²."
+        },
+        {
+          "text": "States validity |x| < 1/3",
+          "marks": 1,
+          "accepted_variants": [
+            "|x| < 1/3",
+            "|3x| < 1"
+          ],
+          "feedback": "The modulus of the term added to 1 must be less than 1."
+        },
+        {
+          "text": "Chooses x = 0.01",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 0.01",
+            "0.01"
+          ],
+          "feedback": "Solve 1 - 3x = 0.97."
+        },
+        {
+          "text": "States 1.0627",
+          "marks": 1,
+          "accepted_variants": [
+            "1.0627",
+            "1.0627 (4 d.p.)"
+          ],
+          "feedback": "Add the three terms and round to 4 decimal places."
+        }
+      ],
+      "explanation": "(1 + y)^(-2) = 1 - 2y + 3y² - ... , so with y = -3x, f(x) = 1 + 6x + 27x² + ... , valid for |x| < 1/3. At x = 0.01 the bracket is 0.97, so 1/0.97² ≈ 1 + 0.06 + 0.0027 = 1.0627. The true value is 1.06281, so the approximation is good.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 2
+    },
+    {
+      "question_text": "(a) Find the binomial expansion of (4 + x)^(1/2) in ascending powers of x, up to and including the term in x².\n(b) State the range of values of x for which the expansion is valid.",
+      "question_type": "structured",
+      "correct_answer": "(a) 2 + x/4 - x²/64  (b) |x| < 4",
+      "model_answer": "(a) Take out the factor 4: (4 + x)^(1/2) = [4(1 + x/4)]^(1/2) = 2(1 + x/4)^(1/2). Expanding, (1 + y)^(1/2) = 1 + y/2 - y²/8 + ... with y = x/4 gives 1 + x/8 - x²/128 + ... . Multiplying by 2 gives 2 + x/4 - x²/64. (b) The expansion is valid when |x/4| < 1, that is |x| < 4.",
+      "marking_points": [
+        {
+          "text": "Takes out the factor 4 to give 2(1 + x/4)^(1/2)",
+          "marks": 1,
+          "accepted_variants": [
+            "2(1 + x/4)^(1/2)",
+            "4^(1/2) = 2"
+          ],
+          "feedback": "The standard expansion needs the bracket to start with 1."
+        },
+        {
+          "text": "Uses the expansion 1 + y/2 - y²/8 with y = x/4",
+          "marks": 1,
+          "accepted_variants": [
+            "1 + y/2 - y^2/8",
+            "x/8",
+            "-x^2/128"
+          ],
+          "feedback": "Apply the fractional index expansion to the new bracket."
+        },
+        {
+          "text": "Term x/4 correct",
+          "marks": 1,
+          "accepted_variants": [
+            "x/4",
+            "0.25x"
+          ],
+          "feedback": "Multiply x/8 by the factor 2 outside."
+        },
+        {
+          "text": "Term -x²/64 correct",
+          "marks": 1,
+          "accepted_variants": [
+            "-x^2/64",
+            "-x²/64"
+          ],
+          "feedback": "Multiply -x²/128 by the factor 2 outside."
+        },
+        {
+          "text": "States validity |x| < 4",
+          "marks": 1,
+          "accepted_variants": [
+            "|x| < 4",
+            "-4 < x < 4"
+          ],
+          "feedback": "The condition applies to the bracket after the factor is taken out."
+        }
+      ],
+      "explanation": "(4 + x)^(1/2) = 2(1 + x/4)^(1/2) = 2[1 + (1/2)(x/4) - (1/8)(x/4)² + ...] = 2 + x/4 - x²/64 + ... , valid for |x/4| < 1, that is |x| < 4.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Binomial with fractional or negative index",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The 4th term of an arithmetic sequence is 17 and the 9th term is 42.\n(a) Find the common difference.\n(b) Find the first term.\n(c) Find the 30th term.",
+      "question_type": "structured",
+      "correct_answer": "(a) d = 5  (b) a = 2  (c) 147",
+      "model_answer": "(a) The nth term is a + (n - 1)d, so a + 3d = 17 and a + 8d = 42. Subtracting gives 5d = 25, so d = 5. (b) Then a = 17 - 3(5) = 2. (c) The 30th term is a + 29d = 2 + 29(5) = 2 + 145 = 147.",
+      "marking_points": [
+        {
+          "text": "Writes both equations a + 3d = 17 and a + 8d = 42",
+          "marks": 1,
+          "accepted_variants": [
+            "a + 3d = 17",
+            "a + 8d = 42"
+          ],
+          "feedback": "The nth term of an arithmetic sequence is a + (n - 1)d."
+        },
+        {
+          "text": "Solves to give d = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "d = 5",
+            "5"
+          ],
+          "feedback": "Subtract the equations to eliminate a."
+        },
+        {
+          "text": "Finds a = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 2",
+            "2"
+          ],
+          "feedback": "Substitute d back into either equation."
+        },
+        {
+          "text": "Uses a + 29d for the 30th term",
+          "marks": 1,
+          "accepted_variants": [
+            "a + 29d",
+            "2 + 29(5)"
+          ],
+          "feedback": "The 30th term uses n - 1 = 29."
+        },
+        {
+          "text": "States 147",
+          "marks": 1,
+          "accepted_variants": [
+            "147",
+            "u30 = 147"
+          ],
+          "feedback": "Evaluate 2 + 145."
+        }
+      ],
+      "explanation": "a + 3d = 17 and a + 8d = 42 give 5d = 25, so d = 5 and a = 2. The 30th term is 2 + 29(5) = 147.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "For an arithmetic series, the sum of the first 10 terms is 165 and the sum of the first 20 terms is 630.\n(a) Show that the common difference is 3.\n(b) Find the first term.\n(c) Find the sum of the first 40 terms.",
+      "question_type": "structured",
+      "correct_answer": "(a) shown  (b) a = 3  (c) 2460",
+      "model_answer": "(a) Using S_n = n/2(2a + (n - 1)d): S₁₀ = 5(2a + 9d) = 165, so 2a + 9d = 33. S₂₀ = 10(2a + 19d) = 630, so 2a + 19d = 63. Subtracting gives 10d = 30, so d = 3. (b) Then 2a = 33 - 27 = 6, so a = 3. (c) S₄₀ = 20(2(3) + 39(3)) = 20(6 + 117) = 20 × 123 = 2460.",
+      "marking_points": [
+        {
+          "text": "Forms 2a + 9d = 33 from the first sum",
+          "marks": 1,
+          "accepted_variants": [
+            "2a + 9d = 33",
+            "5(2a + 9d) = 165"
+          ],
+          "feedback": "Substitute n = 10 into the sum formula."
+        },
+        {
+          "text": "Forms 2a + 19d = 63 from the second sum",
+          "marks": 1,
+          "accepted_variants": [
+            "2a + 19d = 63",
+            "10(2a + 19d) = 630"
+          ],
+          "feedback": "Substitute n = 20 into the sum formula."
+        },
+        {
+          "text": "Solves to show d = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "10d = 30",
+            "d = 3"
+          ],
+          "feedback": "Subtract the equations to eliminate a."
+        },
+        {
+          "text": "Finds a = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 3",
+            "3"
+          ],
+          "feedback": "Substitute d back into either equation."
+        },
+        {
+          "text": "Substitutes n = 40 into the sum formula",
+          "marks": 1,
+          "accepted_variants": [
+            "20(6 + 117)",
+            "40/2(2(3) + 39(3))"
+          ],
+          "feedback": "Use S_n = n/2(2a + (n - 1)d) with n = 40."
+        },
+        {
+          "text": "States 2460",
+          "marks": 1,
+          "accepted_variants": [
+            "2460",
+            "S40 = 2460"
+          ],
+          "feedback": "Evaluate 20 × 123."
+        }
+      ],
+      "explanation": "S₁₀ = 165 gives 2a + 9d = 33 and S₂₀ = 630 gives 2a + 19d = 63. Subtracting, 10d = 30 so d = 3 and a = 3. Then S₄₀ = 20(6 + 117) = 2460.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Arithmetic series",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The third term of a geometric sequence is 20 and the sixth term is 160.\n(a) Show that the common ratio is 2.\n(b) Find the first term.\n(c) Find the 10th term.",
+      "question_type": "structured",
+      "correct_answer": "(a) shown  (b) a = 5  (c) 2560",
+      "model_answer": "(a) The nth term is ar^(n-1), so ar² = 20 and ar⁵ = 160. Dividing, ar⁵/ar² = r³ = 160/20 = 8, so r = 2. (b) Then a(2²) = 20, so 4a = 20 and a = 5. (c) The 10th term is ar⁹ = 5 × 2⁹ = 5 × 512 = 2560.",
+      "marking_points": [
+        {
+          "text": "Writes ar² = 20 and ar⁵ = 160",
+          "marks": 1,
+          "accepted_variants": [
+            "ar^2 = 20",
+            "ar^5 = 160"
+          ],
+          "feedback": "The nth term of a geometric sequence is ar^(n-1)."
+        },
+        {
+          "text": "Divides to obtain r³ = 8 and r = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "r^3 = 8",
+            "r = 2"
+          ],
+          "feedback": "Dividing the two terms eliminates a."
+        },
+        {
+          "text": "Finds a = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 5",
+            "5"
+          ],
+          "feedback": "Substitute r = 2 into ar² = 20."
+        },
+        {
+          "text": "Uses ar⁹ for the 10th term",
+          "marks": 1,
+          "accepted_variants": [
+            "ar^9",
+            "5 × 2^9"
+          ],
+          "feedback": "The 10th term uses the power n - 1 = 9."
+        },
+        {
+          "text": "States 2560",
+          "marks": 1,
+          "accepted_variants": [
+            "2560",
+            "u10 = 2560"
+          ],
+          "feedback": "2⁹ = 512, so the term is 5 × 512."
+        }
+      ],
+      "explanation": "ar² = 20 and ar⁵ = 160 give r³ = 8, so r = 2 and a = 5. The 10th term is 5 × 2⁹ = 2560.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A geometric sequence has first term 4 and common ratio 1.2. Find the smallest value of n for which the nth term of the sequence is greater than 100.",
+      "question_type": "structured",
+      "correct_answer": "n = 19",
+      "model_answer": "The nth term is 4(1.2)^(n-1), so we need 4(1.2)^(n-1) > 100, that is (1.2)^(n-1) > 25. Taking logarithms, (n - 1)log 1.2 > log 25, so n - 1 > log 25 / log 1.2 = 1.39794/0.0791812 = 17.655. Hence n > 18.655, and since n is an integer the smallest value is n = 19. Checking, the 19th term is 4(1.2)¹⁸ = 106.5 and the 18th term is 4(1.2)¹⁷ = 88.7.",
+      "marking_points": [
+        {
+          "text": "Forms the inequality 4(1.2)^(n-1) > 100",
+          "marks": 1,
+          "accepted_variants": [
+            "4(1.2)^(n-1) > 100",
+            "(1.2)^(n-1) > 25"
+          ],
+          "feedback": "Use the nth term formula ar^(n-1)."
+        },
+        {
+          "text": "Takes logarithms of both sides",
+          "marks": 1,
+          "accepted_variants": [
+            "log",
+            "(n - 1)log 1.2 > log 25"
+          ],
+          "feedback": "Logarithms bring the power down to the front."
+        },
+        {
+          "text": "Obtains n - 1 > 17.65 (or equivalent)",
+          "marks": 1,
+          "accepted_variants": [
+            "17.65",
+            "17.655",
+            "log25/log1.2"
+          ],
+          "feedback": "Divide by log 1.2, which is positive so the inequality does not reverse."
+        },
+        {
+          "text": "Concludes n = 19",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 19",
+            "19"
+          ],
+          "feedback": "n must be a whole number greater than 18.655."
+        },
+        {
+          "text": "Justifies with a check of the 18th and 19th terms",
+          "marks": 1,
+          "accepted_variants": [
+            "106.5",
+            "88.7",
+            "check"
+          ],
+          "feedback": "Show that n = 19 works but n = 18 does not."
+        }
+      ],
+      "explanation": "4(1.2)^(n-1) > 100 gives (1.2)^(n-1) > 25, so n - 1 > log 25/log 1.2 = 17.655 and n > 18.655. The smallest integer is n = 19, since the 18th term is 88.7 and the 19th term is 106.5.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The first three terms of a geometric sequence are 8, x and 18. Given that all the terms of the sequence are positive, find the value of x.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "In a geometric sequence the ratio of consecutive terms is constant, so x/8 = 18/x. Cross multiplying gives x² = 144, so x = 12 or x = -12. Since all the terms are positive, x = 12. The common ratio is 1.5.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Geometric sequences",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A geometric series has first term 3 and common ratio 2.\n(a) Find the 8th term of the series.\n(b) Find the sum of the first 8 terms.\n(c) Find the smallest value of n for which the sum of the first n terms is greater than 10 000.",
+      "question_type": "structured",
+      "correct_answer": "(a) 384  (b) 765  (c) n = 12",
+      "model_answer": "(a) The 8th term is ar⁷ = 3 × 2⁷ = 3 × 128 = 384. (b) S₈ = a(rⁿ - 1)/(r - 1) = 3(2⁸ - 1)/(2 - 1) = 3(256 - 1) = 3 × 255 = 765. (c) We need 3(2ⁿ - 1) > 10 000, so 2ⁿ - 1 > 3333.33 and 2ⁿ > 3334.33. Taking logs, n > log 3334.33/log 2 = 11.70, so n = 12. Checking, S₁₂ = 3(4096 - 1) = 12 285 and S₁₁ = 3(2048 - 1) = 6141.",
+      "marking_points": [
+        {
+          "text": "Uses ar⁷ for the 8th term",
+          "marks": 1,
+          "accepted_variants": [
+            "ar^7",
+            "3 × 2^7"
+          ],
+          "feedback": "The 8th term uses the power n - 1 = 7."
+        },
+        {
+          "text": "States 384",
+          "marks": 1,
+          "accepted_variants": [
+            "384",
+            "u8 = 384"
+          ],
+          "feedback": "2⁷ = 128."
+        },
+        {
+          "text": "Uses the sum formula with n = 8",
+          "marks": 1,
+          "accepted_variants": [
+            "3(2^8 - 1)/(2 - 1)",
+            "a(r^n - 1)/(r - 1)"
+          ],
+          "feedback": "With r > 1 use a(rⁿ - 1)/(r - 1)."
+        },
+        {
+          "text": "States 765",
+          "marks": 1,
+          "accepted_variants": [
+            "765",
+            "S8 = 765"
+          ],
+          "feedback": "3 × 255 = 765."
+        },
+        {
+          "text": "Forms 3(2ⁿ - 1) > 10 000",
+          "marks": 1,
+          "accepted_variants": [
+            "3(2^n - 1) > 10000",
+            "2^n > 3334.3"
+          ],
+          "feedback": "Set the sum formula greater than 10 000."
+        },
+        {
+          "text": "Takes logarithms to solve for n",
+          "marks": 1,
+          "accepted_variants": [
+            "log 3334.33/log 2",
+            "n > 11.7"
+          ],
+          "feedback": "Logarithms bring n down from the power."
+        },
+        {
+          "text": "States n = 12 with justification",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 12",
+            "12"
+          ],
+          "feedback": "S₁₁ = 6141 is too small and S₁₂ = 12 285 is large enough."
+        }
+      ],
+      "explanation": "The 8th term is 3 × 2⁷ = 384 and S₈ = 3(2⁸ - 1) = 765. For S_n > 10 000 we need 2ⁿ > 3334.33, so n > 11.70 and n = 12, since S₁₁ = 6141 and S₁₂ = 12 285.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The first three terms of a geometric series are 8, 12 and 18.\n(a) Show that the common ratio is 1.5.\n(b) Find the sum of the first 12 terms, giving your answer to 1 decimal place.\n(c) Explain why this series does not have a sum to infinity.",
+      "question_type": "structured",
+      "correct_answer": "(a) shown  (b) 2059.9  (c) |r| = 1.5 is not less than 1, so the series diverges",
+      "model_answer": "(a) The ratio of consecutive terms is 12/8 = 1.5 and 18/12 = 1.5, so the common ratio is 1.5. (b) S₁₂ = 8(1.5¹² - 1)/(1.5 - 1) = 16(129.7463 - 1) = 16 × 128.7463 = 2059.94, which is 2059.9 to 1 decimal place. (c) A geometric series has a sum to infinity only when |r| < 1. Here r = 1.5, so the terms keep growing and the sum increases without limit.",
+      "marking_points": [
+        {
+          "text": "Divides consecutive terms to find the ratio",
+          "marks": 1,
+          "accepted_variants": [
+            "12/8",
+            "18/12"
+          ],
+          "feedback": "Check the ratio using both pairs of terms."
+        },
+        {
+          "text": "Shows the ratio is 1.5 for both pairs",
+          "marks": 1,
+          "accepted_variants": [
+            "1.5",
+            "3/2"
+          ],
+          "feedback": "Both divisions must give the same value for the series to be geometric."
+        },
+        {
+          "text": "Uses the sum formula with a = 8, r = 1.5, n = 12",
+          "marks": 1,
+          "accepted_variants": [
+            "8(1.5^12 - 1)/0.5",
+            "a(r^n - 1)/(r - 1)"
+          ],
+          "feedback": "Substitute carefully into a(rⁿ - 1)/(r - 1)."
+        },
+        {
+          "text": "Evaluates 1.5¹² correctly",
+          "marks": 1,
+          "accepted_variants": [
+            "129.746",
+            "129.7463"
+          ],
+          "feedback": "Keep full accuracy before rounding."
+        },
+        {
+          "text": "States 2059.9",
+          "marks": 1,
+          "accepted_variants": [
+            "2059.9",
+            "2059.94"
+          ],
+          "feedback": "Round only at the end, to 1 decimal place."
+        },
+        {
+          "text": "Explains that |r| is not less than 1",
+          "marks": 1,
+          "accepted_variants": [
+            "|r| > 1",
+            "r = 1.5 so it diverges",
+            "not convergent"
+          ],
+          "feedback": "State the convergence condition for a sum to infinity."
+        }
+      ],
+      "explanation": "12/8 = 18/12 = 1.5, so r = 1.5. S₁₂ = 8(1.5¹² - 1)/0.5 = 16(129.7463 - 1) = 2059.94, that is 2059.9 to 1 d.p. Since |r| = 1.5 is not less than 1, the series diverges and has no sum to infinity.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Geometric series",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In this question you must show all stages of your working. Solutions relying entirely on calculator technology are not acceptable.\nA convergent geometric series has second term 6 and sum to infinity 25.\n(a) Show that the common ratio r satisfies 25r² - 25r + 6 = 0.\n(b) Hence find the two possible values of r and the corresponding first terms.",
+      "question_type": "structured",
+      "correct_answer": "(a) shown  (b) r = 0.4 with a = 15, or r = 0.6 with a = 10",
+      "model_answer": "(a) The second term gives ar = 6 and the sum to infinity gives a/(1 - r) = 25, so a = 25(1 - r). Substituting into ar = 6 gives 25(1 - r)r = 6, that is 25r - 25r² = 6, so 25r² - 25r + 6 = 0. (b) Factorising, (5r - 2)(5r - 3) = 0, so r = 2/5 = 0.4 or r = 3/5 = 0.6. When r = 0.4, a = 25(0.6) = 15. When r = 0.6, a = 25(0.4) = 10. Both values satisfy |r| < 1, so both are valid.",
+      "marking_points": [
+        {
+          "text": "Writes ar = 6 and a/(1 - r) = 25",
+          "marks": 1,
+          "accepted_variants": [
+            "ar = 6",
+            "a/(1 - r) = 25"
+          ],
+          "feedback": "Use the second term formula and the sum to infinity formula."
+        },
+        {
+          "text": "Eliminates a to form an equation in r",
+          "marks": 1,
+          "accepted_variants": [
+            "25(1 - r)r = 6",
+            "a = 25(1 - r)"
+          ],
+          "feedback": "Make a the subject of one equation and substitute."
+        },
+        {
+          "text": "Reaches 25r² - 25r + 6 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "25r^2 - 25r + 6 = 0"
+          ],
+          "feedback": "Expand and collect terms on one side."
+        },
+        {
+          "text": "Solves to give r = 0.4 and r = 0.6",
+          "marks": 1,
+          "accepted_variants": [
+            "(5r - 2)(5r - 3)",
+            "0.4 and 0.6",
+            "2/5 and 3/5"
+          ],
+          "feedback": "Factorise the quadratic in r."
+        },
+        {
+          "text": "Finds a = 15 when r = 0.4",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 15",
+            "15"
+          ],
+          "feedback": "Use a = 25(1 - r)."
+        },
+        {
+          "text": "Finds a = 10 when r = 0.6",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 10",
+            "10"
+          ],
+          "feedback": "Use a = 25(1 - r)."
+        }
+      ],
+      "explanation": "From ar = 6 and a = 25(1 - r), 25r(1 - r) = 6 gives 25r² - 25r + 6 = 0, so (5r - 2)(5r - 3) = 0 and r = 0.4 or 0.6. The matching first terms are a = 15 and a = 10, and both series converge since |r| < 1.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The geometric series 1 + 3x + 9x² + 27x³ + ... is convergent.\n(a) Find the set of possible values of x.\n(b) Find the sum to infinity of the series when x = 0.2.",
+      "question_type": "structured",
+      "correct_answer": "(a) -1/3 < x < 1/3  (b) 2.5",
+      "model_answer": "(a) The common ratio is r = 3x. A geometric series converges when |r| < 1, so |3x| < 1, that is |x| < 1/3. Hence -1/3 < x < 1/3. (b) When x = 0.2, r = 0.6 and a = 1, so the sum to infinity is a/(1 - r) = 1/(1 - 0.6) = 1/0.4 = 2.5.",
+      "marking_points": [
+        {
+          "text": "Identifies the common ratio as 3x",
+          "marks": 1,
+          "accepted_variants": [
+            "r = 3x",
+            "3x"
+          ],
+          "feedback": "Divide the second term by the first."
+        },
+        {
+          "text": "States the convergence condition |3x| < 1",
+          "marks": 1,
+          "accepted_variants": [
+            "|3x| < 1",
+            "|r| < 1"
+          ],
+          "feedback": "A geometric series converges only when the modulus of the ratio is less than 1."
+        },
+        {
+          "text": "Gives -1/3 < x < 1/3",
+          "marks": 1,
+          "accepted_variants": [
+            "-1/3 < x < 1/3",
+            "|x| < 1/3"
+          ],
+          "feedback": "Divide the inequality by 3, keeping both signs."
+        },
+        {
+          "text": "Substitutes r = 0.6 into a/(1 - r)",
+          "marks": 1,
+          "accepted_variants": [
+            "1/(1 - 0.6)",
+            "1/0.4"
+          ],
+          "feedback": "The first term is 1 and the ratio is 3 × 0.2."
+        },
+        {
+          "text": "States the sum 2.5",
+          "marks": 1,
+          "accepted_variants": [
+            "2.5",
+            "5/2"
+          ],
+          "feedback": "Evaluate 1 divided by 0.4."
+        }
+      ],
+      "explanation": "The ratio is 3x, so convergence requires |3x| < 1, that is -1/3 < x < 1/3. At x = 0.2 the ratio is 0.6 and the sum to infinity is 1/(1 - 0.6) = 2.5.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Sum to infinity",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Evaluate Σ (3r + 2), where the sum is taken from r = 1 to r = 20.",
+      "question_type": "calculation",
+      "correct_answer": "670",
+      "numeric_answer": 670,
+      "tolerance": 0,
+      "explanation": "The terms form an arithmetic series with first term 3(1) + 2 = 5, last term 3(20) + 2 = 62 and 20 terms. The sum is 20/2(5 + 62) = 10 × 67 = 670. Alternatively, 3Σr + 2(20) = 3(20 × 21/2) + 40 = 630 + 40 = 670.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Evaluate Σ 5(2^r), where the sum is taken from r = 1 to r = 10.",
+      "question_type": "structured",
+      "correct_answer": "10230",
+      "model_answer": "Writing out the first terms, r = 1 gives 10, r = 2 gives 20, r = 3 gives 40, so this is a geometric series with first term a = 10, common ratio r = 2 and 10 terms. The sum is a(rⁿ - 1)/(r - 1) = 10(2¹⁰ - 1)/(2 - 1) = 10(1024 - 1) = 10 × 1023 = 10 230.",
+      "marking_points": [
+        {
+          "text": "Recognises a geometric series with a = 10 and ratio 2",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 10",
+            "ratio 2",
+            "geometric"
+          ],
+          "feedback": "Write out the first two or three terms to identify the series."
+        },
+        {
+          "text": "Uses the correct sum formula with n = 10",
+          "marks": 1,
+          "accepted_variants": [
+            "10(2^10 - 1)/(2 - 1)",
+            "a(r^n - 1)/(r - 1)"
+          ],
+          "feedback": "There are 10 terms, from r = 1 to r = 10."
+        },
+        {
+          "text": "Evaluates 2¹⁰ = 1024",
+          "marks": 1,
+          "accepted_variants": [
+            "1024",
+            "2^10"
+          ],
+          "feedback": "2¹⁰ is 1024."
+        },
+        {
+          "text": "States 10 230",
+          "marks": 1,
+          "accepted_variants": [
+            "10230",
+            "10 230"
+          ],
+          "feedback": "Multiply 10 by 1023."
+        }
+      ],
+      "explanation": "The terms are 10, 20, 40, ... , a geometric series with a = 10, r = 2 and n = 10. The sum is 10(2¹⁰ - 1)/1 = 10 × 1023 = 10 230.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The sum Σ (4r - 1), taken from r = 1 to r = n, is equal to 300.\n(a) Show that 2n² + n - 300 = 0.\n(b) Hence find the value of n.",
+      "question_type": "structured",
+      "correct_answer": "(a) shown  (b) n = 12",
+      "model_answer": "(a) The terms form an arithmetic series with first term 3 and common difference 4, so the sum of n terms is n/2(2(3) + (n - 1)4) = n/2(4n + 2) = n(2n + 1) = 2n² + n. Setting this equal to 300 gives 2n² + n - 300 = 0. (b) The discriminant is 1 + 2400 = 2401 = 49², so n = (-1 ± 49)/4. The positive root is n = 48/4 = 12, and n must be a positive integer, so n = 12.",
+      "marking_points": [
+        {
+          "text": "Identifies the arithmetic series with a = 3 and d = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 3",
+            "d = 4",
+            "3, 7, 11"
+          ],
+          "feedback": "Substitute r = 1 and r = 2 to find the first term and the difference."
+        },
+        {
+          "text": "Uses the sum formula to obtain 2n² + n",
+          "marks": 1,
+          "accepted_variants": [
+            "n(2n + 1)",
+            "2n^2 + n"
+          ],
+          "feedback": "Use S_n = n/2(2a + (n - 1)d) and simplify."
+        },
+        {
+          "text": "Forms 2n² + n - 300 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "2n^2 + n - 300 = 0"
+          ],
+          "feedback": "Set the sum equal to 300 and collect terms."
+        },
+        {
+          "text": "Solves the quadratic",
+          "marks": 1,
+          "accepted_variants": [
+            "(-1 ± 49)/4",
+            "discriminant 2401",
+            "(2n + 25)(n - 12)"
+          ],
+          "feedback": "Use the quadratic formula or factorise."
+        },
+        {
+          "text": "States n = 12, rejecting the negative root",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 12",
+            "12"
+          ],
+          "feedback": "n counts terms, so it must be a positive integer."
+        }
+      ],
+      "explanation": "The terms 3, 7, 11, ... form an arithmetic series with a = 3 and d = 4, so the sum of n terms is n(2n + 1) = 2n² + n. Setting 2n² + n = 300 gives 2n² + n - 300 = 0, and since the discriminant is 2401 = 49², n = (-1 + 49)/4 = 12.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Sigma notation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 3 and u_(n+1) = 2u_n - 1 for n ≥ 1.\n(a) Find the values of u₂, u₃ and u₄.\n(b) Find the sum of the first five terms of the sequence.",
+      "question_type": "structured",
+      "correct_answer": "(a) u₂ = 5, u₃ = 9, u₄ = 17  (b) 67",
+      "model_answer": "(a) u₂ = 2(3) - 1 = 5, u₃ = 2(5) - 1 = 9 and u₄ = 2(9) - 1 = 17. (b) u₅ = 2(17) - 1 = 33, so the sum of the first five terms is 3 + 5 + 9 + 17 + 33 = 67.",
+      "marking_points": [
+        {
+          "text": "u₂ = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "u2 = 5"
+          ],
+          "feedback": "Substitute u₁ into the recurrence relation."
+        },
+        {
+          "text": "u₃ = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "9",
+            "u3 = 9"
+          ],
+          "feedback": "Use your value of u₂."
+        },
+        {
+          "text": "u₄ = 17",
+          "marks": 1,
+          "accepted_variants": [
+            "17",
+            "u4 = 17"
+          ],
+          "feedback": "Use your value of u₃."
+        },
+        {
+          "text": "Finds u₅ = 33",
+          "marks": 1,
+          "accepted_variants": [
+            "33",
+            "u5 = 33"
+          ],
+          "feedback": "You need the fifth term before you can add."
+        },
+        {
+          "text": "States the sum 67",
+          "marks": 1,
+          "accepted_variants": [
+            "67",
+            "sum = 67"
+          ],
+          "feedback": "Add all five terms."
+        }
+      ],
+      "explanation": "u₂ = 5, u₃ = 9, u₄ = 17 and u₅ = 33. The sum of the first five terms is 3 + 5 + 9 + 17 + 33 = 67.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = k and u_(n+1) = 3u_n - 4 for n ≥ 1, where k is a constant.\n(a) Show that u₃ = 9k - 16.\n(b) Given that the sum of the first three terms is 6, find the value of k.\n(c) Hence write down the value of u₅₀, giving a reason for your answer.",
+      "question_type": "structured",
+      "correct_answer": "(a) shown  (b) k = 2  (c) u₅₀ = 2, because every term equals 2",
+      "model_answer": "(a) u₂ = 3k - 4 and u₃ = 3(3k - 4) - 4 = 9k - 12 - 4 = 9k - 16. (b) The sum of the first three terms is k + (3k - 4) + (9k - 16) = 13k - 20. Setting 13k - 20 = 6 gives 13k = 26, so k = 2. (c) With k = 2, u₁ = 2 and u₂ = 3(2) - 4 = 2, so every term is 2. The sequence is constant, so u₅₀ = 2.",
+      "marking_points": [
+        {
+          "text": "Finds u₂ = 3k - 4",
+          "marks": 1,
+          "accepted_variants": [
+            "3k - 4",
+            "u2 = 3k - 4"
+          ],
+          "feedback": "Substitute u₁ = k into the recurrence relation."
+        },
+        {
+          "text": "Shows u₃ = 9k - 16",
+          "marks": 1,
+          "accepted_variants": [
+            "9k - 16",
+            "3(3k - 4) - 4"
+          ],
+          "feedback": "Apply the rule again to u₂ and expand."
+        },
+        {
+          "text": "Forms the sum 13k - 20",
+          "marks": 1,
+          "accepted_variants": [
+            "13k - 20",
+            "k + 3k - 4 + 9k - 16"
+          ],
+          "feedback": "Add the three expressions and collect like terms."
+        },
+        {
+          "text": "Forms and solves 13k - 20 = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "13k = 26",
+            "13k - 20 = 6"
+          ],
+          "feedback": "Set the total equal to 6."
+        },
+        {
+          "text": "States k = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "k = 2",
+            "2"
+          ],
+          "feedback": "Divide by 13."
+        },
+        {
+          "text": "States u₅₀ = 2 with the reason that the sequence is constant",
+          "marks": 1,
+          "accepted_variants": [
+            "2",
+            "constant sequence",
+            "every term is 2"
+          ],
+          "feedback": "Work out u₂ with k = 2 and notice what happens."
+        }
+      ],
+      "explanation": "u₂ = 3k - 4 and u₃ = 9k - 16. The sum k + 3k - 4 + 9k - 16 = 13k - 20 = 6 gives k = 2. With k = 2 the rule gives 3(2) - 4 = 2, so the sequence is constant and u₅₀ = 2.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 1 and u_(n+1) = u_n + 2n for n ≥ 1. Find the value of u₅.",
+      "question_type": "calculation",
+      "correct_answer": "21",
+      "numeric_answer": 21,
+      "tolerance": 0,
+      "explanation": "u₂ = 1 + 2(1) = 3, u₃ = 3 + 2(2) = 7, u₄ = 7 + 2(3) = 13 and u₅ = 13 + 2(4) = 21. Note that n takes the value of the term you are coming from, not the one you are finding.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Recurrence relations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 2 and u_(n+1) = 1/(1 - u_n) for n ≥ 1.\n(a) Find the values of u₂, u₃ and u₄.\n(b) State the order of this periodic sequence.\n(c) Find the sum of the first 60 terms.",
+      "question_type": "structured",
+      "correct_answer": "(a) u₂ = -1, u₃ = 0.5, u₄ = 2  (b) order 3  (c) 30",
+      "model_answer": "(a) u₂ = 1/(1 - 2) = -1, u₃ = 1/(1 - (-1)) = 1/2 and u₄ = 1/(1 - 0.5) = 2. (b) Since u₄ = u₁, the sequence repeats every 3 terms, so it is periodic of order 3. (c) One complete cycle sums to 2 + (-1) + 0.5 = 1.5. There are 60 ÷ 3 = 20 complete cycles, so the sum of the first 60 terms is 20 × 1.5 = 30.",
+      "marking_points": [
+        {
+          "text": "u₂ = -1",
+          "marks": 1,
+          "accepted_variants": [
+            "-1",
+            "u2 = -1"
+          ],
+          "feedback": "Substitute u₁ = 2 into the rule."
+        },
+        {
+          "text": "u₃ = 0.5",
+          "marks": 1,
+          "accepted_variants": [
+            "0.5",
+            "1/2"
+          ],
+          "feedback": "Take care with the double negative."
+        },
+        {
+          "text": "u₄ = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "2",
+            "u4 = 2"
+          ],
+          "feedback": "This should return you to the first term."
+        },
+        {
+          "text": "States the order is 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3",
+            "order 3",
+            "period 3"
+          ],
+          "feedback": "The order is how many terms before the sequence repeats."
+        },
+        {
+          "text": "Finds the cycle sum 1.5 and multiplies by 20",
+          "marks": 1,
+          "accepted_variants": [
+            "1.5",
+            "20 cycles",
+            "20 × 1.5"
+          ],
+          "feedback": "60 terms is a whole number of cycles."
+        },
+        {
+          "text": "States the sum 30",
+          "marks": 1,
+          "accepted_variants": [
+            "30",
+            "sum = 30"
+          ],
+          "feedback": "Multiply the cycle total by the number of cycles."
+        }
+      ],
+      "explanation": "u₂ = -1, u₃ = 0.5 and u₄ = 2 = u₁, so the sequence is periodic of order 3. Each cycle sums to 2 - 1 + 0.5 = 1.5, and 60 terms make 20 cycles, so the total is 20 × 1.5 = 30.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Periodic sequences",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sequence is defined by u₁ = 1 and u_(n+1) = 6 - u_n for n ≥ 1. Find the sum of the first 100 terms of the sequence.",
+      "question_type": "calculation",
+      "correct_answer": "300",
+      "numeric_answer": 300,
+      "tolerance": 0,
+      "explanation": "u₂ = 6 - 1 = 5, u₃ = 6 - 5 = 1 and u₄ = 5, so the sequence is 1, 5, 1, 5, ... and is periodic of order 2. Each pair of terms sums to 6, and 100 terms make 50 pairs, so the sum is 50 × 6 = 300.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Periodic sequences",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Rachel joins a savings scheme. She pays in £150 in the first month, £160 in the second month, £170 in the third month, and so on, increasing her payment by £10 each month.\n(a) Find the amount she pays in the 24th month.\n(b) Find the total amount she pays in during the first 24 months.\n(c) Find the number of months it takes for the total amount paid in to first exceed £10 000.",
+      "question_type": "structured",
+      "correct_answer": "(a) £380  (b) £6360  (c) 33 months",
+      "model_answer": "(a) The payments form an arithmetic sequence with a = 150 and d = 10, so the 24th payment is 150 + 23(10) = £380. (b) The total is S₂₄ = 24/2(2(150) + 23(10)) = 12(300 + 230) = 12 × 530 = £6360. (c) S_n = n/2(300 + 10(n - 1)) = n/2(10n + 290) = 5n² + 145n. We need 5n² + 145n > 10 000. When n = 32, S = 5120 + 4640 = 9760, which is too small, and when n = 33, S = 5445 + 4785 = 10 230, which exceeds 10 000. So it takes 33 months.",
+      "marking_points": [
+        {
+          "text": "Uses a = 150 and d = 10 with the nth term formula",
+          "marks": 1,
+          "accepted_variants": [
+            "150 + 23(10)",
+            "a + 23d"
+          ],
+          "feedback": "The 24th term uses n - 1 = 23."
+        },
+        {
+          "text": "States £380",
+          "marks": 1,
+          "accepted_variants": [
+            "380",
+            "£380"
+          ],
+          "feedback": "Add 23 lots of £10 to £150."
+        },
+        {
+          "text": "Uses the sum formula with n = 24",
+          "marks": 1,
+          "accepted_variants": [
+            "12(300 + 230)",
+            "24/2(2(150) + 23(10))"
+          ],
+          "feedback": "Use S_n = n/2(2a + (n - 1)d)."
+        },
+        {
+          "text": "States £6360",
+          "marks": 1,
+          "accepted_variants": [
+            "6360",
+            "£6360"
+          ],
+          "feedback": "Evaluate 12 × 530."
+        },
+        {
+          "text": "Forms an expression for S_n such as 5n² + 145n",
+          "marks": 1,
+          "accepted_variants": [
+            "5n^2 + 145n",
+            "n/2(10n + 290)"
+          ],
+          "feedback": "Simplify the sum formula in terms of n."
+        },
+        {
+          "text": "Tests values of n either side of the target",
+          "marks": 1,
+          "accepted_variants": [
+            "9760",
+            "10230",
+            "n = 32 and n = 33"
+          ],
+          "feedback": "Show that 32 months is not enough but 33 is."
+        },
+        {
+          "text": "States 33 months",
+          "marks": 1,
+          "accepted_variants": [
+            "33",
+            "33 months"
+          ],
+          "feedback": "The total must exceed £10 000, so round up to the next whole month."
+        }
+      ],
+      "explanation": "Payments are arithmetic with a = 150, d = 10. The 24th payment is 150 + 230 = £380 and the total after 24 months is 12(530) = £6360. Since S_n = 5n² + 145n, S₃₂ = £9760 and S₃₃ = £10 230, so the total first exceeds £10 000 after 33 months.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Sequences in modelling",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The value of a car is modelled by a geometric sequence. The car is worth £18 000 when new and its value falls by 15% each year.\n(a) Show that the value of the car after 3 years is £11 054 to the nearest pound.\n(b) Find the number of complete years after which the value first falls below £5000.\n(c) State one limitation of this model.",
+      "question_type": "structured",
+      "correct_answer": "(a) shown  (b) 8 years  (c) a constant 15% fall means the value never reaches zero, and depreciation is usually steeper in the first year",
+      "model_answer": "(a) Each year the value is multiplied by 0.85, so after 3 years the value is 18 000 × 0.85³ = 18 000 × 0.614125 = £11 054.25, which is £11 054 to the nearest pound. (b) We need 18 000(0.85)^n < 5000, so 0.85^n < 0.2778. Taking logarithms, n log 0.85 < log 0.2778, and since log 0.85 is negative the inequality reverses, giving n > 7.88. So n = 8 years. Checking, 18 000(0.85)⁸ = £4905 and 18 000(0.85)⁷ = £5770. (c) The model assumes the value falls by exactly 15% every year for ever, so it predicts a value that is always positive and never zero, whereas in practice the fall is usually steepest in the first year and the car eventually becomes worthless.",
+      "marking_points": [
+        {
+          "text": "Uses a multiplier of 0.85 raised to the power 3",
+          "marks": 1,
+          "accepted_variants": [
+            "0.85^3",
+            "18000 × 0.85^3"
+          ],
+          "feedback": "A 15% fall means multiplying by 0.85 each year."
+        },
+        {
+          "text": "Obtains £11 054 (from 11 054.25)",
+          "marks": 1,
+          "accepted_variants": [
+            "11054",
+            "11054.25",
+            "£11 054"
+          ],
+          "feedback": "Work out 18 000 × 0.614125 before rounding."
+        },
+        {
+          "text": "Forms the inequality 18 000(0.85)^n < 5000",
+          "marks": 1,
+          "accepted_variants": [
+            "18000(0.85)^n < 5000",
+            "0.85^n < 5/18"
+          ],
+          "feedback": "Set the modelled value below £5000."
+        },
+        {
+          "text": "Takes logarithms and reverses the inequality",
+          "marks": 1,
+          "accepted_variants": [
+            "n > 7.88",
+            "log 0.85 is negative"
+          ],
+          "feedback": "Dividing by a negative logarithm reverses the inequality."
+        },
+        {
+          "text": "States 8 years",
+          "marks": 1,
+          "accepted_variants": [
+            "8",
+            "8 years"
+          ],
+          "feedback": "n must be a whole number of years."
+        },
+        {
+          "text": "Gives a valid limitation of this model",
+          "marks": 1,
+          "accepted_variants": [
+            "value never reaches zero",
+            "depreciation is not a constant percentage",
+            "steeper fall in the first year"
+          ],
+          "feedback": "Criticise this depreciation model in this context."
+        }
+      ],
+      "explanation": "(a) 18 000 × 0.85³ = 18 000 × 0.614125 = 11 054.25, so £11 054. (b) 0.85^n < 0.2778 gives n > log(0.2778)/log(0.85) = 7.88, so 8 years, since the value after 7 years is £5770 and after 8 years is £4905. (c) A constant percentage fall means the modelled value is never zero.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Sequences in modelling",
+      "variation_number": 2
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Infection and Response",
+  "questions": [
+    {
+      "question_text": "Which type of pathogen causes measles?",
+      "question_type": "mcq",
+      "options": ["A) Bacterium", "B) Virus", "C) Fungus", "D) Protist"],
+      "correct_answer": "B) Virus",
+      "explanation": "Measles is caused by a virus. It is spread by inhaling droplets from sneezes and coughs, and can be prevented by vaccination.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Communicable diseases",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of white blood cell that engulfs and digests pathogens.",
+      "question_type": "short_answer",
+      "correct_answer": "phagocyte",
+      "accepted_answers": ["phagocyte", "phagocytes"],
+      "explanation": "Phagocytes carry out phagocytosis: they surround, engulf and digest pathogens. Lymphocytes are the white blood cells that produce antibodies.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Defence against pathogens",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of medicine that kills bacteria inside the body but has no effect on viruses.",
+      "question_type": "short_answer",
+      "correct_answer": "antibiotics",
+      "accepted_answers": ["antibiotic", "antibiotics"],
+      "explanation": "Antibiotics kill infective bacteria inside the body. They cannot kill viruses because viruses reproduce inside the body's own cells, which makes them difficult to target without harming the cells.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Antibiotics and medicines",
+      "variation_number": 1
+    },
+    {
+      "question_text": "White blood cells defend the body against pathogens. Describe three ways in which white blood cells protect the body from disease.",
+      "question_type": "structured",
+      "correct_answer": "phagocytosis (engulf pathogens), producing antibodies, producing antitoxins",
+      "model_answer": "Some white blood cells carry out phagocytosis, engulfing and digesting pathogens. Others (lymphocytes) produce antibodies that lock on to and destroy specific pathogens. Lymphocytes can also produce antitoxins that neutralise the toxins made by pathogens.",
+      "marking_points": [
+        {"text": "Phagocytosis: engulf and digest pathogens", "marks": 1, "accepted_variants": ["phagocytosis", "engulf pathogens", "ingest pathogens"], "feedback": "Phagocytes surround and digest pathogens."},
+        {"text": "Produce antibodies to destroy specific pathogens", "marks": 1, "accepted_variants": ["antibodies", "produce antibodies"], "feedback": "Antibodies are specific to a particular pathogen."},
+        {"text": "Produce antitoxins to neutralise toxins", "marks": 1, "accepted_variants": ["antitoxins", "neutralise toxins"], "feedback": "Antitoxins counteract toxins released by pathogens."}
+      ],
+      "explanation": "Credit phagocytosis, antibody production and antitoxin production.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "The immune system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how vaccination makes a person immune to a disease.",
+      "question_type": "structured",
+      "correct_answer": "a dead or inactive pathogen is introduced, white blood cells produce antibodies, memory cells remain, on reinfection antibodies are made quickly and in large amounts",
+      "model_answer": "A vaccine introduces small quantities of a dead or inactive form of a pathogen (carrying antigens) into the body. This stimulates the white blood cells (lymphocytes) to produce antibodies. Memory cells are also produced and remain in the blood. If the same pathogen enters the body again, the antibodies are produced much faster and in greater quantity, destroying the pathogen before the person becomes ill.",
+      "marking_points": [
+        {"text": "A dead or inactive (weakened) form of the pathogen is introduced", "marks": 1, "accepted_variants": ["dead pathogen", "inactive pathogen", "weakened pathogen", "antigens"], "feedback": "The pathogen in a vaccine cannot cause the disease."},
+        {"text": "White blood cells (lymphocytes) are stimulated to produce antibodies", "marks": 1, "accepted_variants": ["produce antibodies", "lymphocytes", "white blood cells respond"], "feedback": "The immune response produces specific antibodies."},
+        {"text": "Memory cells are produced and remain in the body", "marks": 1, "accepted_variants": ["memory cells"], "feedback": "Memory cells give long term immunity."},
+        {"text": "On reinfection antibodies are produced faster and in greater amount, so the person does not become ill", "marks": 1, "accepted_variants": ["faster", "quickly", "larger amount", "greater quantity"], "feedback": "The secondary response is quicker and larger."}
+      ],
+      "explanation": "Credit introduction of a dead or inactive pathogen, antibody production, memory cells, and a faster larger secondary response.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Vaccination",
+      "variation_number": 1
+    },
+    {
+      "question_text": "New medicines must be tested before they can be used. Describe how a new drug is developed and tested for safety and effectiveness.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "New drugs are tested for toxicity (safety), efficacy (whether they work) and the correct dose. First, preclinical testing is carried out in the laboratory using cells, tissues and then live animals. Promising drugs move to clinical trials, where they are tested on healthy volunteers using very low doses to check for safety, then on patients to find the optimum dose and to check they work. Double-blind trials are used, where some patients are given a placebo and neither the doctor nor the patient knows who has the real drug, to reduce bias. The results are peer reviewed before the drug is approved. A good answer describes preclinical and clinical stages and what each one tests.",
+      "marking_points": [
+        {"text": "Drugs are tested for toxicity (safety), efficacy (effectiveness) and dose", "marks": 2},
+        {"text": "Preclinical testing on cells, tissues and live animals", "marks": 2},
+        {"text": "Clinical trials on healthy volunteers then patients, using low doses first, with placebo and double-blind trials and peer review", "marks": 2}
+      ],
+      "explanation": "Credit what is tested (toxicity, efficacy, dose), preclinical testing, and clinical trials including placebo and double-blind methods.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Drug development",
+      "variation_number": 1
+    }
+  ]
+}

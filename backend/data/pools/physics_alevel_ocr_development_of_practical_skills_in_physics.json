@@ -1,0 +1,168 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Development of Practical Skills in Physics",
+  "questions": [
+    {
+      "question_text": "A student measures the diameter of a wire several times with a micrometer. The readings are all very close to one another, but each is about 0.05 mm larger than the true diameter. Which statement best describes the readings?",
+      "question_type": "mcq",
+      "options": [
+        "A) Accurate but not precise",
+        "B) Precise but not accurate",
+        "C) Both accurate and precise",
+        "D) Neither accurate nor precise"
+      ],
+      "correct_answer": "B) Precise but not accurate",
+      "explanation": "The readings are close together, so they are precise. Each is offset from the true value by the same amount, which is a systematic error, so they are not accurate. Precision describes how close repeated readings are to each other; accuracy describes how close they are to the true value.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Precision and accuracy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A length is measured as 45.0 mm using a rule with an uncertainty of plus or minus 0.5 mm. Calculate the percentage uncertainty in this measurement.",
+      "question_type": "calculation",
+      "correct_answer": "1.1%",
+      "numeric_answer": 1.1,
+      "tolerance": 0.1,
+      "explanation": "Percentage uncertainty = (uncertainty / measured value) x 100 = (0.5 / 45.0) x 100 = 1.11%, which rounds to 1.1%. A percentage uncertainty is a ratio, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Uncertainties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In an experiment the potential difference across a resistor is measured as V = 6.00 plus or minus 0.10 V and the current through it as I = 2.50 plus or minus 0.05 A. Calculate the resistance of the resistor.",
+      "question_type": "calculation",
+      "correct_answer": "2.40 Ω (plus or minus 0.09 Ω)",
+      "numeric_answer": 2.4,
+      "tolerance": 0.01,
+      "unit": "Ω",
+      "explanation": "R = V / I = 6.00 / 2.50 = 2.40 Ω. The percentage uncertainties add for a division: (0.10 / 6.00 + 0.05 / 2.50) x 100 = (1.67 + 2.00) = 3.67%. Absolute uncertainty = 0.0367 x 2.40 = 0.09 Ω, so R = 2.40 plus or minus 0.09 Ω.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Combining uncertainties",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "components": [
+            {
+              "type": "ammeter",
+              "label": "2.50 A"
+            },
+            {
+              "type": "resistor",
+              "label": "R"
+            },
+            {
+              "type": "voltmeter",
+              "label": "6.00 V"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A student measures the time for 20 complete oscillations of a pendulum to be 36.4 s. Calculate the period of the pendulum.",
+      "question_type": "calculation",
+      "correct_answer": "1.82 s",
+      "numeric_answer": 1.82,
+      "tolerance": 0.01,
+      "unit": "s",
+      "explanation": "Period T = total time / number of oscillations = 36.4 / 20 = 1.82 s. Timing many oscillations and dividing reduces the percentage uncertainty in the period compared with timing a single oscillation.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Measurement technique",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the difference between a systematic error and a random error. State one way of reducing the effect of each type of error.",
+      "question_type": "structured",
+      "correct_answer": "A systematic error shifts all readings in the same direction (reduced by correcting a zero error or recalibrating); a random error scatters readings either side of the true value (reduced by repeating and averaging).",
+      "model_answer": "A systematic error is a consistent error that shifts every reading in the same direction, for example a zero error on an instrument or a badly calibrated scale. Its effect is reduced by checking for and correcting the zero error, or by recalibrating the instrument against a known standard. A random error causes readings to scatter unpredictably on either side of the true value, for example from judging the exact moment to start a stopwatch. Its effect is reduced by repeating the measurement several times and taking a mean.",
+      "marking_points": [
+        {
+          "text": "Systematic error is a consistent error in the same direction, e.g. a zero error or poor calibration",
+          "marks": 1,
+          "accepted_variants": [
+            "same direction",
+            "zero error",
+            "consistent",
+            "calibration"
+          ],
+          "feedback": "A systematic error shifts every reading the same way."
+        },
+        {
+          "text": "Reduced by correcting the zero error or recalibrating the instrument",
+          "marks": 1,
+          "accepted_variants": [
+            "correct zero error",
+            "calibrate",
+            "recalibrate"
+          ],
+          "feedback": "Correcting a zero error or recalibrating removes a systematic error."
+        },
+        {
+          "text": "Random error causes readings to scatter on either side of the true value",
+          "marks": 1,
+          "accepted_variants": [
+            "scatter",
+            "unpredictable",
+            "either side",
+            "vary"
+          ],
+          "feedback": "Random errors scatter readings both above and below the true value."
+        },
+        {
+          "text": "Reduced by repeating the readings and taking a mean",
+          "marks": 1,
+          "accepted_variants": [
+            "repeat",
+            "mean",
+            "average"
+          ],
+          "feedback": "Repeating and averaging reduces the effect of random error."
+        }
+      ],
+      "explanation": "One mark for describing each type of error and one mark for a valid way of reducing each.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Errors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student wants to determine a value for the acceleration of free fall, g, in the laboratory. Describe an experiment they could carry out. Your answer should include the measurements taken, how the results are analysed to find g, and one way to improve the accuracy of the result.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A steel ball is released from rest and allowed to fall through a measured height h. The height is measured with a metre rule and the time of fall t is measured with an electronic timer, for example started by an electromagnet releasing the ball and stopped by a trapdoor, or by using two light gates. Because the ball starts from rest, h = 1/2 g t^2. The experiment is repeated for several different heights and a graph of h against t^2 is plotted. This gives a straight line through the origin whose gradient equals g/2, so g = 2 x gradient. Accuracy is improved by using electronic timing rather than a hand-operated stopwatch to remove reaction-time error, and by repeating the timing at each height and taking a mean.",
+      "marking_points": [
+        {
+          "text": "Measure the height of fall with a rule and the time of fall with an electronic timer or light gates",
+          "marks": 2
+        },
+        {
+          "text": "Relate the measurements using h = 1/2 g t^2",
+          "marks": 1
+        },
+        {
+          "text": "Vary the height, plot h against t^2 and use gradient = g/2 so g = 2 x gradient",
+          "marks": 2
+        },
+        {
+          "text": "Improve accuracy with electronic timing or by repeating and averaging",
+          "marks": 1
+        }
+      ],
+      "explanation": "A full answer states the measurements and apparatus, links them with h = 1/2 g t^2, describes a graphical analysis giving g from the gradient, and gives a valid improvement to accuracy.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Planning and analysis",
+      "variation_number": 1
+    }
+  ]
+}

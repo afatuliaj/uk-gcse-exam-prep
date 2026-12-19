@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Exchange and Transport in Animals",
+  "questions": [
+    {
+      "question_text": "Which adaptation of the alveoli in the lungs increases the rate of gas exchange?",
+      "question_type": "mcq",
+      "options": ["A) A large surface area", "B) A thick, muscular wall", "C) A poor blood supply", "D) A waterproof, waxy lining"],
+      "correct_answer": "A) A large surface area",
+      "explanation": "Alveoli provide a large surface area, thin walls (one cell thick) and a good blood supply, which all increase the rate of diffusion of oxygen and carbon dioxide. A thick wall or poor blood supply would slow exchange.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Gas exchange",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the red pigment found in red blood cells that binds to oxygen so it can be transported around the body.",
+      "question_type": "short_answer",
+      "correct_answer": "haemoglobin",
+      "accepted_answers": ["haemoglobin", "hemoglobin"],
+      "explanation": "Haemoglobin is the red pigment in red blood cells. In the lungs it binds with oxygen to form oxyhaemoglobin, and it releases the oxygen in respiring tissues.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Blood",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of blood vessel that carries blood away from the heart at high pressure.",
+      "question_type": "short_answer",
+      "correct_answer": "artery",
+      "accepted_answers": ["artery", "arteries"],
+      "explanation": "Arteries carry blood away from the heart. They have thick, muscular and elastic walls to withstand the high pressure of the blood pumped from the heart.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Blood vessels",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The heart is part of a double circulatory system. Describe the path of blood through the heart, starting when deoxygenated blood returns from the body.",
+      "question_type": "structured",
+      "correct_answer": "deoxygenated blood enters the right atrium, goes to the right ventricle and is pumped to the lungs; oxygenated blood returns to the left atrium, goes to the left ventricle and is pumped to the body",
+      "model_answer": "Deoxygenated blood returns from the body and enters the right atrium through the vena cava. It passes into the right ventricle, which pumps it to the lungs through the pulmonary artery to pick up oxygen. Oxygenated blood returns from the lungs to the left atrium through the pulmonary vein. It passes into the left ventricle, which pumps it out to the rest of the body through the aorta. The left ventricle has a thicker muscular wall because it pumps blood a greater distance.",
+      "marking_points": [
+        {"text": "Deoxygenated blood enters the right atrium (from the vena cava)", "marks": 1, "accepted_variants": ["right atrium", "vena cava", "enters right side"], "feedback": "Blood from the body returns to the right side."},
+        {"text": "It passes to the right ventricle, which pumps it to the lungs (pulmonary artery)", "marks": 1, "accepted_variants": ["right ventricle", "to the lungs", "pulmonary artery"], "feedback": "The right ventricle serves the lungs."},
+        {"text": "Oxygenated blood returns to the left atrium (from the pulmonary vein)", "marks": 1, "accepted_variants": ["left atrium", "pulmonary vein", "from the lungs"], "feedback": "Blood from the lungs returns to the left side."},
+        {"text": "It passes to the left ventricle, which pumps it to the body (aorta)", "marks": 1, "accepted_variants": ["left ventricle", "to the body", "aorta"], "feedback": "The left ventricle serves the whole body."}
+      ],
+      "explanation": "One mark for each correct chamber and vessel in the correct order around the double circulatory system.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "The heart and circulation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why large multicellular organisms need a transport system, but single-celled organisms do not, using ideas about surface area to volume ratio.",
+      "question_type": "structured",
+      "correct_answer": "single-celled organisms have a large surface area to volume ratio so diffusion is fast enough; large organisms have a small surface area to volume ratio and longer diffusion distances, so they need a transport system",
+      "model_answer": "A single-celled organism has a large surface area compared with its volume, so it has a large surface area to volume ratio. Substances only have to diffuse a short distance, so diffusion across its surface is fast enough to supply all its needs. A large multicellular organism has a small surface area to volume ratio and much greater distances for substances to travel. Diffusion alone would be too slow, so it needs a transport system, along with specialised exchange surfaces, to move substances quickly to and from all its cells.",
+      "marking_points": [
+        {"text": "Single-celled organisms have a large surface area to volume ratio", "marks": 1, "accepted_variants": ["large surface area to volume ratio", "high SA:V"], "feedback": "Small size means a high ratio."},
+        {"text": "So diffusion over short distances is fast enough to meet their needs", "marks": 1, "accepted_variants": ["short diffusion distance", "diffusion is fast enough"], "feedback": "Substances reach the whole cell quickly."},
+        {"text": "Large organisms have a small surface area to volume ratio or long diffusion distances, so they need a transport system", "marks": 1, "accepted_variants": ["small surface area to volume ratio", "long diffusion distance", "need transport system"], "feedback": "Diffusion alone would be too slow."}
+      ],
+      "explanation": "One mark for the high ratio in small organisms, one for diffusion being sufficient, one for the low ratio in large organisms requiring transport.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Surface area to volume ratio",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Compare aerobic and anaerobic respiration in humans. In your answer, describe the reactants and products of each and explain when anaerobic respiration is used.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Aerobic respiration uses oxygen. Glucose reacts with oxygen to produce carbon dioxide and water, and it releases a relatively large amount of energy for each glucose molecule. Anaerobic respiration does not use oxygen. In human muscle cells, glucose is broken down incompletely to form lactic acid, and this releases much less energy per glucose molecule. Anaerobic respiration is used during vigorous exercise, when the muscles are working so hard that the blood cannot deliver oxygen quickly enough for aerobic respiration alone. A strong answer clearly contrasts the reactants, the products and the amount of energy released.",
+      "marking_points": [
+        {"text": "Aerobic respiration uses oxygen: glucose + oxygen produces carbon dioxide + water", "marks": 2},
+        {"text": "Aerobic respiration releases much more energy per glucose molecule", "marks": 1},
+        {"text": "Anaerobic respiration in muscle does not use oxygen: glucose produces lactic acid", "marks": 2},
+        {"text": "Anaerobic respiration is used during vigorous exercise when oxygen cannot be supplied fast enough, and releases less energy", "marks": 1}
+      ],
+      "explanation": "Credit correct reactants and products for both, the difference in energy released, and when anaerobic respiration is used.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Respiration",
+      "variation_number": 1
+    }
+  ]
+}

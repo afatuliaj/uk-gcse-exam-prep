@@ -1,0 +1,94 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Covalent Compounds",
+  "questions": [
+    {
+      "question_text": "Which of these substances contains covalent bonds?",
+      "question_type": "mcq",
+      "options": ["A) Sodium chloride", "B) Magnesium oxide", "C) Water", "D) Copper"],
+      "correct_answer": "C) Water",
+      "explanation": "Water (H₂O) is a simple molecule in which atoms share pairs of electrons, which is covalent bonding. Sodium chloride and magnesium oxide are ionic compounds, and copper is a metal with metallic bonding.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Covalent Bonding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the relative formula mass (Mr) of carbon dioxide, CO₂. (Ar: C = 12, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "44",
+      "numeric_answer": 44,
+      "tolerance": 0,
+      "explanation": "Mr = 12 + (2 × 16) = 12 + 32 = 44. There are two oxygen atoms in the molecule.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative Formula Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the relative formula mass (Mr) of ethanol, C₂H₅OH. (Ar: C = 12, H = 1, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "46",
+      "numeric_answer": 46,
+      "tolerance": 0,
+      "explanation": "Ethanol contains 2 carbon, 6 hydrogen and 1 oxygen atom. Mr = (2 × 12) + (6 × 1) + 16 = 24 + 6 + 16 = 46.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Relative Formula Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why simple molecular substances, such as carbon dioxide, have low melting and boiling points.",
+      "question_type": "structured",
+      "correct_answer": "Simple molecular substances have weak intermolecular forces between the molecules, and only a small amount of energy is needed to overcome them. The strong covalent bonds within the molecules are not broken.",
+      "model_answer": "Simple molecular substances are made of small molecules. Between the molecules there are only weak intermolecular forces of attraction. Only a small amount of energy is needed to overcome these weak forces when the substance melts or boils, so the melting and boiling points are low. The strong covalent bonds within each molecule are not broken during melting or boiling.",
+      "marking_points": [
+        {"text": "There are weak intermolecular forces between the molecules", "marks": 1, "accepted_variants": ["weak intermolecular forces", "weak forces between molecules", "weak forces"], "feedback": "The forces between molecules are weak."},
+        {"text": "Only a small amount of energy is needed to overcome these forces", "marks": 1, "accepted_variants": ["little energy", "small amount of energy", "low energy"], "feedback": "Little energy is needed to separate the molecules."},
+        {"text": "The strong covalent bonds within the molecules are not broken", "marks": 1, "accepted_variants": ["covalent bonds not broken", "bonds within molecule stay", "intramolecular bonds not broken"], "feedback": "It is the forces between molecules, not the covalent bonds, that are overcome."}
+      ],
+      "explanation": "Credit weak intermolecular forces, low energy to overcome them, and the point that covalent bonds are not broken.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Simple Molecular Substances",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Diamond and graphite are both giant covalent forms of carbon. Explain why graphite conducts electricity but diamond does not, and why graphite is soft but diamond is hard.",
+      "question_type": "structured",
+      "correct_answer": "Graphite: each carbon bonds to 3 others, leaving one delocalised electron per atom that is free to move and carry charge, and it has layers with weak forces between them that can slide, making it soft. Diamond: each carbon bonds to 4 others in a rigid 3D network with no free electrons, so it does not conduct and is very hard.",
+      "model_answer": "In graphite each carbon atom is bonded to three others, so one electron per atom is delocalised and free to move; these electrons let graphite conduct electricity. Graphite is made of layers with only weak forces between the layers, so the layers can slide over each other, which makes graphite soft and slippery. In diamond each carbon atom is bonded to four others by strong covalent bonds in a rigid three-dimensional network, so there are no free electrons to carry charge (it does not conduct) and the rigid structure makes diamond very hard.",
+      "marking_points": [
+        {"text": "Graphite: each carbon bonded to 3 others, so one delocalised electron per atom is free to move and carry charge", "marks": 1, "accepted_variants": ["delocalised electrons", "free electrons", "bonded to 3"], "feedback": "Graphite has delocalised electrons that carry charge."},
+        {"text": "Graphite: layers with weak forces between them can slide, so it is soft", "marks": 1, "accepted_variants": ["layers slide", "weak forces between layers", "soft"], "feedback": "Sliding layers make graphite soft."},
+        {"text": "Diamond: each carbon bonded to 4 others with no free electrons, so it does not conduct", "marks": 1, "accepted_variants": ["bonded to 4", "no free electrons", "does not conduct"], "feedback": "Diamond has no free electrons."},
+        {"text": "Diamond: rigid 3D network of strong covalent bonds makes it hard", "marks": 1, "accepted_variants": ["rigid network", "3D structure", "hard"], "feedback": "The rigid network makes diamond hard."}
+      ],
+      "explanation": "Credit delocalised electrons and sliding layers for graphite, and the full four-bond rigid network with no free electrons for diamond.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Giant Covalent Structures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Carbon exists as several giant covalent structures, including diamond, graphite and graphene. Describe the structure and bonding in diamond, graphite and graphene, and explain how their structures give them different properties and uses. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In diamond each carbon atom is joined to four others by strong covalent bonds in a rigid three-dimensional network. This makes diamond very hard with a very high melting point, so it is used in cutting tools. It has no free electrons, so it does not conduct electricity. In graphite each carbon atom is bonded to three others, forming layers of hexagonal rings. There are weak forces between the layers, so they can slide, making graphite soft and useful as a lubricant and in pencils. One electron per atom is delocalised, so graphite conducts electricity and is used for electrodes. Graphene is a single layer of graphite, one atom thick. It is very strong, is a good conductor of electricity because of its delocalised electrons, and is used in electronics and to strengthen composite materials.",
+      "marking_points": [
+        {"text": "Diamond: each carbon bonded to 4 others in a rigid 3D network; hard, high melting point, does not conduct", "marks": 2},
+        {"text": "Graphite: each carbon bonded to 3 others in layers with weak forces between the layers", "marks": 1},
+        {"text": "Graphite conducts (delocalised electrons) and is soft (layers slide); used as a lubricant or electrodes", "marks": 2},
+        {"text": "Graphene: single layer of graphite, very strong and conducts; used in electronics or composites", "marks": 1}
+      ],
+      "explanation": "Credit structure and bonding for each form linked correctly to its properties and uses.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Giant Covalent Structures",
+      "variation_number": 1
+    }
+  ]
+}

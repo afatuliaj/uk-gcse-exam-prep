@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Amount of Substance",
+  "questions": [
+    {
+      "question_text": "How many molecules are present in 0.25 mol of carbon dioxide? (The Avogadro constant = 6.02 x 10²³ mol⁻¹)",
+      "question_type": "mcq",
+      "options": [
+        "A) 1.51 x 10²³",
+        "B) 6.02 x 10²³",
+        "C) 2.41 x 10²⁴",
+        "D) 1.51 x 10²²"
+      ],
+      "correct_answer": "A) 1.51 x 10²³",
+      "explanation": "Number of molecules = amount in mol x Avogadro constant = 0.25 x 6.02 x 10²³ = 1.505 x 10²³, which rounds to 1.51 x 10²³.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "The Avogadro constant",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the amount, in mol, in 8.0 g of sodium hydroxide, NaOH. (Mr of NaOH = 40.0)",
+      "question_type": "calculation",
+      "correct_answer": "0.20 mol",
+      "numeric_answer": 0.2,
+      "tolerance": 0.001,
+      "unit": "mol",
+      "explanation": "Amount = mass / Mr = 8.0 / 40.0 = 0.20 mol.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Moles and mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A gas occupies a volume of 2.50 x 10⁻³ m³ at a pressure of 100 kPa and a temperature of 300 K. Calculate the amount, in mol, of the gas. (R = 8.31 J K⁻¹ mol⁻¹)",
+      "question_type": "calculation",
+      "correct_answer": "0.100 mol",
+      "numeric_answer": 0.100,
+      "tolerance": 0.005,
+      "unit": "mol",
+      "explanation": "Rearrange pV = nRT to n = pV / RT. Convert pressure to pascals: 100 kPa = 1.00 x 10⁵ Pa. n = (1.00 x 10⁵ x 2.50 x 10⁻³) / (8.31 x 300) = 250 / 2493 = 0.100 mol.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Ideal gas equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Determine its empirical formula. (Ar: C = 12.0, H = 1.0, O = 16.0)",
+      "question_type": "structured",
+      "correct_answer": "CH2O",
+      "model_answer": "Divide each percentage by the relevant Ar: C = 40.0 / 12.0 = 3.33, H = 6.7 / 1.0 = 6.7, O = 53.3 / 16.0 = 3.33. Divide by the smallest value (3.33) to get the ratio C : H : O = 1 : 2 : 1. The empirical formula is CH2O.",
+      "marking_points": [
+        { "text": "Divide each percentage by its Ar (C = 3.33, H = 6.7, O = 3.33)", "marks": 1, "accepted_variants": ["divide by Ar", "3.33", "6.7", "moles of each"], "feedback": "Divide each mass percentage by the relative atomic mass." },
+        { "text": "Divide by the smallest to get the ratio 1 : 2 : 1", "marks": 1, "accepted_variants": ["divide by smallest", "ratio 1:2:1", "1 to 2 to 1"], "feedback": "Divide all values by the smallest to find the simplest ratio." },
+        { "text": "Empirical formula CH2O", "marks": 1, "accepted_variants": ["CH2O", "ch2o", "CH2O1"], "feedback": "The simplest whole number ratio gives CH2O." }
+      ],
+      "explanation": "The empirical formula is the simplest whole number ratio of atoms. Converting mass percentages to moles and simplifying gives CH2O.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Empirical formula",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Hydrogen can be manufactured by the reaction CH4 + H2O gives 3H2 + CO. Calculate the percentage atom economy for the formation of hydrogen. (Mr: CH4 = 16.0, H2O = 18.0, H2 = 2.0, CO = 28.0)",
+      "question_type": "structured",
+      "correct_answer": "17.6%",
+      "model_answer": "Percentage atom economy = (mass of desired product / total mass of all products) x 100. Mass of desired product = 3 x 2.0 = 6.0. Total mass of products = 6.0 (from 3H2) + 28.0 (from CO) = 34.0. Atom economy = (6.0 / 34.0) x 100 = 17.6%.",
+      "marking_points": [
+        { "text": "Total mass of products = 34.0 (6.0 from 3H2 plus 28.0 from CO)", "marks": 1, "accepted_variants": ["34", "34.0", "6 + 28"], "feedback": "Add the masses of all products: 6.0 + 28.0 = 34.0." },
+        { "text": "Mass of desired product (hydrogen) = 6.0", "marks": 1, "accepted_variants": ["6.0", "6", "3 x 2"], "feedback": "The desired product is 3H2, mass 6.0." },
+        { "text": "Atom economy = (6.0 / 34.0) x 100 = 17.6%", "marks": 1, "accepted_variants": ["17.6", "17.6%", "17.65"], "feedback": "Divide desired mass by total mass and multiply by 100." }
+      ],
+      "explanation": "Atom economy measures how much of the reactant mass ends up as the useful product. Here only 6.0 of the 34.0 total product mass is hydrogen, giving 17.6%.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Atom economy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how you would carry out a titration to determine the concentration of a solution of sodium hydroxide, using a standard 0.100 mol/dm³ solution of hydrochloric acid and a suitable indicator. Include the key practical steps and how you would process the results.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Use a pipette and pipette filler to measure a known volume, for example 25.0 cm³, of the sodium hydroxide solution into a clean conical flask. Add a few drops of a suitable indicator such as methyl orange or phenolphthalein. Fill a burette with the 0.100 mol/dm³ hydrochloric acid and record the initial reading. Add the acid slowly, swirling the flask, until the indicator just changes colour at the end point, then record the final reading. Carry out a rough titration first, then repeat until you obtain concordant results within 0.10 cm³ and take a mean titre. Use the mean titre to find moles of acid (concentration x volume), use the 1:1 ratio in NaOH + HCl gives NaCl + H2O to find moles of NaOH, then divide by the volume of NaOH used to find its concentration.",
+      "marking_points": [
+        { "text": "Use a pipette to measure a fixed volume of NaOH into a conical flask and add indicator", "marks": 2 },
+        { "text": "Add acid from a burette, swirling, until the indicator changes colour at the end point", "marks": 2 },
+        { "text": "Repeat for concordant results and take a mean titre", "marks": 1 },
+        { "text": "Use moles = concentration x volume and the 1:1 ratio to calculate the NaOH concentration", "marks": 1 }
+      ],
+      "explanation": "A full response covers accurate measurement with pipette and burette, the use of an indicator and end point, repeating for concordant titres, and the mole calculation using the reacting ratio.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Titrations",
+      "variation_number": 1
+    }
+  ]
+}

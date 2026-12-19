@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Metallic Compounds",
+  "questions": [
+    {
+      "question_text": "In metallic bonding, what is meant by the 'sea of electrons'?",
+      "question_type": "mcq",
+      "options": ["A) Electrons fixed in the outer shells of the atoms", "B) Delocalised outer electrons that are free to move", "C) Electrons transferred completely to non-metal atoms", "D) Shared pairs of electrons between two atoms"],
+      "correct_answer": "B) Delocalised outer electrons that are free to move",
+      "explanation": "In a metal the atoms lose their outer electrons, which become delocalised and free to move throughout the structure. This sea of delocalised electrons holds the positive metal ions together and lets metals conduct electricity.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Metallic Bonding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "18 carat gold contains 18 parts of gold in every 24 parts of the alloy. Calculate the percentage of gold in 18 carat gold.",
+      "question_type": "calculation",
+      "correct_answer": "75%",
+      "numeric_answer": 75,
+      "tolerance": 0,
+      "unit": "%",
+      "explanation": "Percentage of gold = (18 ÷ 24) × 100 = 0.75 × 100 = 75%.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Alloys",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Brass is an alloy that contains 70% copper by mass. Calculate the mass of copper in a 250 g piece of brass.",
+      "question_type": "calculation",
+      "correct_answer": "175 g",
+      "numeric_answer": 175,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "Mass of copper = 70% of 250 g = 0.70 × 250 = 175 g.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Alloys",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the structure and bonding in a metal.",
+      "question_type": "structured",
+      "correct_answer": "A metal is a giant structure of positive metal ions arranged in a regular lattice, surrounded by a sea of delocalised outer electrons. There are strong electrostatic forces of attraction between the positive ions and the delocalised electrons (the metallic bond).",
+      "model_answer": "A metal has a giant structure in which positive metal ions are arranged in a regular pattern (a lattice). The outer electrons of the atoms are delocalised and free to move throughout the structure, forming a sea of electrons. The metallic bond is the strong electrostatic force of attraction between the positive metal ions and the delocalised electrons, which holds the structure together.",
+      "marking_points": [
+        {"text": "Giant structure or lattice of positive metal ions", "marks": 1, "accepted_variants": ["positive ions", "lattice of ions", "giant structure"], "feedback": "Metals contain positive ions in a lattice."},
+        {"text": "Surrounded by a sea of delocalised outer electrons", "marks": 1, "accepted_variants": ["delocalised electrons", "sea of electrons", "free electrons"], "feedback": "The outer electrons are delocalised."},
+        {"text": "Strong electrostatic attraction between positive ions and delocalised electrons (metallic bond)", "marks": 1, "accepted_variants": ["electrostatic attraction", "metallic bond", "attraction between ions and electrons"], "feedback": "The metallic bond is electrostatic attraction between ions and electrons."}
+      ],
+      "explanation": "Credit positive ions in a lattice, delocalised electrons, and the electrostatic attraction between them.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Metallic Bonding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why metals are good conductors of electricity and why they are malleable (can be bent and shaped).",
+      "question_type": "structured",
+      "correct_answer": "Metals conduct electricity because the delocalised electrons are free to move and carry charge through the metal. They are malleable because the layers of positive ions can slide over each other when a force is applied, while the metallic bonding still holds the structure together.",
+      "model_answer": "Metals are good conductors of electricity because they contain delocalised electrons that are free to move throughout the structure. When a voltage is applied these electrons move and carry the electrical charge through the metal. Metals are malleable because the positive metal ions are arranged in layers, and when a force is applied the layers can slide over each other. The delocalised electrons still hold the structure together, so the metal changes shape without breaking.",
+      "marking_points": [
+        {"text": "Delocalised electrons are free to move", "marks": 1, "accepted_variants": ["free electrons", "delocalised electrons move", "electrons free to move"], "feedback": "Free electrons are needed to conduct."},
+        {"text": "The moving electrons carry charge or current through the metal", "marks": 1, "accepted_variants": ["carry charge", "carry current", "carry electricity"], "feedback": "Moving electrons carry the current."},
+        {"text": "Layers of positive ions can slide over each other", "marks": 1, "accepted_variants": ["layers slide", "ions slide", "layers move"], "feedback": "The layers of ions slide when a force is applied."},
+        {"text": "Metallic bonding is not broken and still holds the structure together", "marks": 1, "accepted_variants": ["bonding not broken", "still held together", "does not break"], "feedback": "The metallic bonding stays intact as it bends."}
+      ],
+      "explanation": "Credit free electrons carrying charge for conduction, and sliding layers that stay bonded for malleability.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Properties of Metals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Metals such as copper are widely used because of their properties. Explain, in terms of structure and bonding, why metals are good conductors of electricity and heat, are malleable and have high melting points. Explain also why alloys are usually harder than pure metals. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A metal is a giant structure of positive ions surrounded by a sea of delocalised electrons, held together by strong electrostatic attraction. Metals conduct electricity and heat because the delocalised electrons are free to move and carry charge and energy through the structure. Metals are malleable because the layers of positive ions can slide over each other when a force is applied while the metallic bonding still holds them together, so the metal changes shape without breaking. Metals have high melting points because the strong electrostatic attraction between the positive ions and the delocalised electrons needs a lot of energy to overcome. Alloys are usually harder than pure metals because they contain atoms of different sizes; the different sized atoms distort the regular layers so that they cannot slide over each other as easily.",
+      "marking_points": [
+        {"text": "Giant lattice of positive ions in a sea of delocalised electrons, with strong metallic bonds", "marks": 1},
+        {"text": "Conduct electricity and heat because delocalised electrons are free to move and carry charge or energy", "marks": 2},
+        {"text": "Malleable because layers of ions slide over each other when a force is applied", "marks": 1},
+        {"text": "High melting point because the strong electrostatic attraction needs a lot of energy to overcome", "marks": 1},
+        {"text": "Alloys are harder because different sized atoms distort the layers so they cannot slide easily", "marks": 1}
+      ],
+      "explanation": "Credit correct structure and bonding linked to conduction, malleability, melting point, and the reason alloys are harder.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Properties of Metals",
+      "variation_number": 1
+    }
+  ]
+}

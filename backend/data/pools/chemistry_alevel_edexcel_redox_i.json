@@ -1,0 +1,98 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Redox I",
+  "questions": [
+    {
+      "question_text": "What is the oxidation number of chromium in the dichromate(VI) ion, Cr2O7²⁻?",
+      "question_type": "mcq",
+      "options": [
+        "A) +3",
+        "B) +6",
+        "C) +7",
+        "D) +12"
+      ],
+      "correct_answer": "B) +6",
+      "explanation": "Oxygen is normally minus 2, so 7 oxygens contribute 7 x (minus 2) = minus 14. The overall charge is minus 2, so 2Cr + (minus 14) = minus 2, giving 2Cr = +12 and each Cr = +6.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Oxidation numbers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the oxidation number of manganese in the manganate(VII) ion, MnO4⁻.",
+      "question_type": "calculation",
+      "correct_answer": "+7",
+      "numeric_answer": 7,
+      "tolerance": 0,
+      "explanation": "Oxygen is minus 2, so 4 oxygens give 4 x (minus 2) = minus 8. The overall charge is minus 1, so Mn + (minus 8) = minus 1, giving Mn = +7. Oxidation number is a signed number, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Oxidation numbers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the oxidation number of nitrogen in the ammonium ion, NH4⁺.",
+      "question_type": "calculation",
+      "correct_answer": "-3",
+      "numeric_answer": -3,
+      "tolerance": 0,
+      "explanation": "Hydrogen is +1, so 4 hydrogens give 4 x (+1) = +4. The overall charge is +1, so N + (+4) = +1, giving N = minus 3. Oxidation number is a signed number, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Oxidation numbers",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Magnesium reacts with dilute hydrochloric acid: Mg + 2HCl gives MgCl2 + H2. Write half-equations for the oxidation and the reduction, and state which species is oxidised.",
+      "question_type": "structured",
+      "correct_answer": "Oxidation: Mg gives Mg²⁺ + 2e⁻. Reduction: 2H⁺ + 2e⁻ gives H2. Magnesium is oxidised.",
+      "model_answer": "The oxidation half-equation is Mg gives Mg²⁺ + 2e⁻, because magnesium loses electrons and its oxidation number rises from 0 to +2. The reduction half-equation is 2H⁺ + 2e⁻ gives H2, because the hydrogen ions gain electrons and their oxidation number falls from +1 to 0. Magnesium is the species that is oxidised.",
+      "marking_points": [
+        { "text": "Oxidation half-equation Mg gives Mg²⁺ + 2e⁻", "marks": 1, "accepted_variants": ["Mg -> Mg2+ + 2e-", "Mg gives Mg 2+ + 2e", "loses 2 electrons"], "feedback": "Magnesium loses two electrons to form Mg²⁺." },
+        { "text": "Reduction half-equation 2H⁺ + 2e⁻ gives H2", "marks": 1, "accepted_variants": ["2H+ + 2e- -> H2", "2H+ + 2e gives H2", "hydrogen ions gain electrons"], "feedback": "Two hydrogen ions gain two electrons to form H2." },
+        { "text": "Magnesium is oxidised", "marks": 1, "accepted_variants": ["Mg is oxidised", "magnesium oxidised", "Mg loses electrons"], "feedback": "Magnesium loses electrons, so it is oxidised." }
+      ],
+      "explanation": "Oxidation is loss of electrons and reduction is gain of electrons. Magnesium loses electrons (0 to +2) so it is oxidised, and the hydrogen ions gain electrons (+1 to 0) so they are reduced.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Half-equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Chlorine reacts with cold dilute sodium hydroxide: Cl2 + 2NaOH gives NaCl + NaClO + H2O. Use oxidation numbers to explain why this reaction is described as disproportionation.",
+      "question_type": "structured",
+      "correct_answer": "Chlorine starts at 0 and is both reduced to minus 1 in NaCl and oxidised to +1 in NaClO, so the same element is simultaneously oxidised and reduced.",
+      "model_answer": "In Cl2 the oxidation number of chlorine is 0. In NaCl the chlorine is present as Cl⁻ with oxidation number minus 1, so some chlorine has been reduced from 0 to minus 1. In NaClO the chlorine is present as ClO⁻ with oxidation number +1, so some chlorine has been oxidised from 0 to +1. Because the same element, chlorine, is both oxidised and reduced in the same reaction, this is disproportionation.",
+      "marking_points": [
+        { "text": "Chlorine in Cl2 is 0 and is reduced to minus 1 in NaCl", "marks": 1, "accepted_variants": ["0 to -1", "reduced to -1", "Cl- is -1"], "feedback": "Chlorine is reduced from 0 to minus 1 in the chloride." },
+        { "text": "Chlorine is oxidised to +1 in NaClO", "marks": 1, "accepted_variants": ["0 to +1", "oxidised to +1", "ClO- is +1"], "feedback": "Chlorine is oxidised from 0 to +1 in the chlorate(I)." },
+        { "text": "The same element is both oxidised and reduced, so it is disproportionation", "marks": 1, "accepted_variants": ["same element oxidised and reduced", "disproportionation", "both oxidised and reduced"], "feedback": "Disproportionation is one element being simultaneously oxidised and reduced." }
+      ],
+      "explanation": "Assigning oxidation numbers shows chlorine going from 0 to both minus 1 and +1, the definition of disproportionation.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Disproportionation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Zinc displaces copper from copper(II) sulfate solution: Zn + CuSO4 gives ZnSO4 + Cu. Using this reaction, explain the terms oxidation, reduction, oxidising agent and reducing agent in terms of electrons and oxidation numbers.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Oxidation is the loss of electrons, which corresponds to an increase in oxidation number, and reduction is the gain of electrons, which corresponds to a decrease in oxidation number. In this reaction zinc atoms lose two electrons, Zn gives Zn²⁺ + 2e⁻, so zinc is oxidised as its oxidation number rises from 0 to +2. Copper(II) ions gain these electrons, Cu²⁺ + 2e⁻ gives Cu, so copper is reduced as its oxidation number falls from +2 to 0. A reducing agent donates electrons and is itself oxidised, so zinc is the reducing agent. An oxidising agent accepts electrons and is itself reduced, so the Cu²⁺ ion is the oxidising agent.",
+      "marking_points": [
+        { "text": "Oxidation is loss of electrons / increase in oxidation number; reduction is gain of electrons / decrease in oxidation number", "marks": 2 },
+        { "text": "Zn gives Zn²⁺ + 2e⁻: zinc is oxidised, oxidation number 0 to +2", "marks": 2 },
+        { "text": "Cu²⁺ + 2e⁻ gives Cu: copper is reduced, oxidation number +2 to 0", "marks": 1 },
+        { "text": "Zinc is the reducing agent (electron donor) and Cu²⁺ is the oxidising agent (electron acceptor)", "marks": 1 }
+      ],
+      "explanation": "Full marks need the electron and oxidation number definitions, the two half-processes for zinc and copper, and correct identification of the reducing agent (Zn) and oxidising agent (Cu²⁺).",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Oxidising and reducing agents",
+      "variation_number": 1
+    }
+  ]
+}

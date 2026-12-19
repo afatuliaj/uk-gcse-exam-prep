@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Chains, Energy and Resources",
+  "questions": [
+    {
+      "question_text": "Ethene reacts with bromine at room temperature. What type of reaction and mechanism is this?",
+      "question_type": "mcq",
+      "options": [
+        "A) Electrophilic addition",
+        "B) Nucleophilic substitution",
+        "C) Free-radical substitution",
+        "D) Electrophilic substitution"
+      ],
+      "correct_answer": "A) Electrophilic addition",
+      "explanation": "The C=C double bond in ethene is an area of high electron density that attracts electrophiles. The bromine molecule is polarised as it approaches, and the two carbon atoms each gain a bromine, so the molecule adds across the double bond. This is electrophilic addition.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Reactions of alkenes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In an experiment, burning 0.0200 mol of ethanol raised the temperature of 250 g of water by 25.0 °C. Calculate the enthalpy change of combustion of ethanol. (Specific heat capacity of water = 4.18 J g⁻¹ K⁻¹)",
+      "question_type": "calculation",
+      "correct_answer": "-1306 kJ/mol",
+      "numeric_answer": -1306.25,
+      "tolerance": 5,
+      "unit": "kJ/mol",
+      "explanation": "Heat released q = m x c x change in T = 250 x 4.18 x 25.0 = 26125 J = 26.125 kJ. Enthalpy of combustion = -q / n = -26.125 / 0.0200 = -1306 kJ/mol. It is negative because combustion is exothermic. The experimental value is less exothermic than the data book value because of heat loss to the surroundings.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Enthalpy of combustion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Ethanol can be produced by the fermentation of glucose: C6H12O6 gives 2C2H5OH + 2CO2. Calculate the percentage atom economy for the production of ethanol. (Mr: glucose = 180.0, ethanol = 46.0)",
+      "question_type": "calculation",
+      "correct_answer": "51.1 %",
+      "numeric_answer": 51.1,
+      "tolerance": 0.5,
+      "unit": "%",
+      "explanation": "Percentage atom economy = (mass of desired product / total mass of reactants) x 100. Mass of ethanol formed = 2 x 46.0 = 92.0. Total mass of reactant = 180.0. Atom economy = (92.0 / 180.0) x 100 = 51.1 %.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Atom economy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Methane reacts with chlorine in the presence of ultraviolet light. Name the three stages of the free-radical substitution mechanism and give an equation for each stage.",
+      "question_type": "structured",
+      "correct_answer": "Initiation: Cl2 gives 2Cl•; Propagation: Cl• + CH4 gives •CH3 + HCl then •CH3 + Cl2 gives CH3Cl + Cl•; Termination: •CH3 + Cl• gives CH3Cl.",
+      "model_answer": "In initiation, ultraviolet light breaks the Cl-Cl bond by homolytic fission to form two chlorine radicals: Cl2 gives 2Cl•. In propagation, a chlorine radical removes a hydrogen from methane, Cl• + CH4 gives •CH3 + HCl, and the methyl radical then reacts with a chlorine molecule, •CH3 + Cl2 gives CH3Cl + Cl•, regenerating a chlorine radical so the chain continues. In termination, two radicals combine, for example •CH3 + Cl• gives CH3Cl, removing radicals and ending the chain.",
+      "marking_points": [
+        { "text": "Initiation: Cl2 gives 2Cl• (UV light, homolytic fission)", "marks": 1, "accepted_variants": ["Cl2 gives 2Cl", "homolytic fission", "UV breaks Cl-Cl"], "feedback": "UV light splits Cl2 into two radicals." },
+        { "text": "Propagation step 1: Cl• + CH4 gives •CH3 + HCl", "marks": 1, "accepted_variants": ["Cl + CH4 gives CH3 + HCl", "radical removes hydrogen"], "feedback": "A chlorine radical abstracts a hydrogen atom." },
+        { "text": "Propagation step 2: •CH3 + Cl2 gives CH3Cl + Cl•", "marks": 1, "accepted_variants": ["CH3 + Cl2 gives CH3Cl + Cl", "methyl radical reacts with Cl2"], "feedback": "The methyl radical regenerates a chlorine radical." },
+        { "text": "Termination: two radicals combine, e.g. •CH3 + Cl• gives CH3Cl", "marks": 1, "accepted_variants": ["CH3 + Cl gives CH3Cl", "2Cl gives Cl2", "radicals combine"], "feedback": "Any step joining two radicals is termination." }
+      ],
+      "explanation": "Initiation forms radicals by UV, propagation continues the chain and regenerates radicals, and termination removes radicals by combining them.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Free-radical substitution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "But-2-ene shows E/Z (cis-trans) isomerism. Explain why, referring to the feature of the double bond and the groups attached to it.",
+      "question_type": "structured",
+      "correct_answer": "There is restricted rotation about the C=C bond and each carbon carries two different groups, so the methyl groups can be on the same or opposite sides.",
+      "model_answer": "In but-2-ene there is restricted rotation about the carbon to carbon double bond, because the pi bond prevents the two carbons from twisting relative to one another. Each carbon of the double bond has two different groups attached, a hydrogen atom and a methyl group. Because rotation is not possible, the two methyl groups can either be on the same side of the double bond, giving the Z isomer, or on opposite sides, giving the E isomer. This gives two different stereoisomers.",
+      "marking_points": [
+        { "text": "There is restricted rotation about the C=C double bond", "marks": 1, "accepted_variants": ["no rotation about double bond", "restricted rotation", "pi bond stops rotation"], "feedback": "The double bond prevents free rotation." },
+        { "text": "Each carbon of the double bond has two different groups (H and CH3)", "marks": 1, "accepted_variants": ["two different groups", "H and methyl on each carbon"], "feedback": "Each double-bond carbon needs two different groups." },
+        { "text": "So the groups can be on the same side (Z) or opposite sides (E), giving two isomers", "marks": 1, "accepted_variants": ["same side or opposite side", "E and Z isomers", "cis and trans"], "feedback": "The fixed positions give E and Z isomers." }
+      ],
+      "explanation": "Restricted rotation plus two different groups on each double-bond carbon allows E and Z isomers to exist.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "E/Z isomerism",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The chemical industry is developing more sustainable processes. Discuss how using reactions with a high atom economy, using renewable feedstocks, and using catalysts help to reduce the environmental impact of chemical manufacture.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Using reactions with a high atom economy, together with a high percentage yield, means that a large proportion of the reactant atoms end up in the useful product. This uses raw materials efficiently and produces less waste, so fewer resources are consumed and less material has to be disposed of. Using renewable feedstocks, such as biomass or other plant-derived materials, reduces reliance on finite crude oil and can be closer to carbon neutral, because the carbon dioxide released was recently taken in by the plants. Using catalysts lowers the activation energy, so reactions can run at lower temperatures and pressures, saving energy and reducing the carbon dioxide released from burning fuels. Choosing catalysts and processes that avoid toxic reagents, solvents or products also reduces harm to people and the environment.",
+      "marking_points": [
+        { "text": "High atom economy and yield use raw materials efficiently and reduce waste", "marks": 2 },
+        { "text": "Renewable feedstocks reduce reliance on finite crude oil and can lower net carbon dioxide", "marks": 2 },
+        { "text": "Catalysts lower activation energy so less energy is used, and avoiding toxic substances reduces pollution", "marks": 2 }
+      ],
+      "explanation": "A full answer links atom economy to waste, renewable feedstocks to resource use and carbon, and catalysis to energy saving and reduced pollution.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Sustainability and green chemistry",
+      "variation_number": 2
+    }
+  ]
+}

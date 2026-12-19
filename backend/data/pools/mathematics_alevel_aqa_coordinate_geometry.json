@@ -1,0 +1,1230 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Coordinate Geometry",
+  "questions": [
+    {
+      "question_text": "A straight line has equation 3x + 2y = 12. What is the gradient of a line perpendicular to it?",
+      "question_type": "mcq",
+      "options": [
+        "A) 2/3",
+        "B) -2/3",
+        "C) 3/2",
+        "D) -3/2"
+      ],
+      "correct_answer": "A) 2/3",
+      "explanation": "Rearranging 3x + 2y = 12 gives y = -3/2 x + 6, so the gradient of the line is -3/2. Perpendicular gradients multiply to -1, so the perpendicular gradient is the negative reciprocal, 2/3.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Straight line equations",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "lines": [
+            {
+              "from": [
+                0,
+                6
+              ],
+              "to": [
+                4,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Find the distance between the points A(-2, 1) and B(3, 13).",
+      "question_type": "calculation",
+      "correct_answer": "13",
+      "numeric_answer": 13,
+      "tolerance": 0,
+      "explanation": "Distance = square root of ((x2 - x1)^2 + (y2 - y1)^2) = square root of ((3 - (-2))^2 + (13 - 1)^2) = square root of (5^2 + 12^2) = square root of (25 + 144) = square root of 169 = 13.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Distance between two points",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": -2,
+              "y": 1,
+              "label": "A"
+            },
+            {
+              "x": 3,
+              "y": 13,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -2,
+                1
+              ],
+              "to": [
+                3,
+                13
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A circle has equation x^2 + y^2 - 6x + 4y - 3 = 0. Find the radius of the circle.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "Complete the square: (x - 3)^2 - 9 + (y + 2)^2 - 4 - 3 = 0, so (x - 3)^2 + (y + 2)^2 = 16. The radius is the square root of 16 = 4 (centre (3, -2)).",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Equation of a circle",
+      "variation_number": 1,
+      "diagram_kind": "circle",
+      "diagram_spec": {
+        "type": "circle",
+        "params": {
+          "radius": 4,
+          "unit": ""
+        }
+      }
+    },
+    {
+      "question_text": "Find the perpendicular distance from the origin to the line 4x - 3y + 7 = 0.",
+      "question_type": "calculation",
+      "correct_answer": "1.4",
+      "numeric_answer": 1.4,
+      "tolerance": 0.01,
+      "explanation": "The perpendicular distance from the origin to ax + by + c = 0 is |c| / square root of (a^2 + b^2). Here that is |7| / square root of (4^2 + (-3)^2) = 7 / square root of 25 = 7 / 5 = 1.4.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Straight line equations",
+      "variation_number": 2,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "size": 6,
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "P"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0.5,
+                3
+              ],
+              "to": [
+                2,
+                5
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A circle has centre C(2, -1) and passes through the point P(5, 3). (a) Find the radius of the circle. (b) Write down the equation of the circle.",
+      "question_type": "structured",
+      "correct_answer": "radius 5; (x - 2)^2 + (y + 1)^2 = 25",
+      "model_answer": "The radius is the distance CP = square root of ((5 - 2)^2 + (3 - (-1))^2) = square root of (3^2 + 4^2) = square root of 25 = 5. The equation of a circle with centre (a, b) and radius r is (x - a)^2 + (y - b)^2 = r^2, so (x - 2)^2 + (y + 1)^2 = 25.",
+      "marking_points": [
+        {
+          "text": "Radius = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "r = 5",
+            "square root of 25"
+          ],
+          "feedback": "The radius is the distance from the centre to the point on the circle."
+        },
+        {
+          "text": "Uses centre (2, -1) in the circle equation form",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 2)^2 + (y + 1)^2",
+            "centre (2, -1)"
+          ],
+          "feedback": "Substitute a = 2 and b = -1 into (x - a)^2 + (y - b)^2."
+        },
+        {
+          "text": "Equation (x - 2)^2 + (y + 1)^2 = 25",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 2)^2 + (y + 1)^2 = 25",
+            "= 25"
+          ],
+          "feedback": "Use r^2 = 25 on the right-hand side."
+        }
+      ],
+      "explanation": "The radius equals the distance from the centre to P, which is 5. Substituting the centre and r^2 = 25 gives the equation (x - 2)^2 + (y + 1)^2 = 25.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Equation of a circle",
+      "variation_number": 2,
+      "diagram_kind": "circle",
+      "diagram_spec": {
+        "type": "circle",
+        "params": {
+          "radius": 5,
+          "unit": ""
+        }
+      }
+    },
+    {
+      "question_text": "The points A(1, 2) and B(7, 6) are given. Find the equation of the perpendicular bisector of AB, giving your answer in the form y = mx + c.",
+      "question_type": "structured",
+      "correct_answer": "y = -3/2 x + 10",
+      "model_answer": "The midpoint of AB is ((1 + 7)/2, (2 + 6)/2) = (4, 4). The gradient of AB is (6 - 2)/(7 - 1) = 4/6 = 2/3, so the perpendicular gradient is -3/2. The perpendicular bisector passes through (4, 4): y - 4 = -3/2 (x - 4), which gives y = -3/2 x + 6 + 4 = -3/2 x + 10.",
+      "marking_points": [
+        {
+          "text": "Midpoint of AB is (4, 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "(4, 4)",
+            "midpoint 4, 4"
+          ],
+          "feedback": "Average the x-coordinates and the y-coordinates."
+        },
+        {
+          "text": "Perpendicular gradient is -3/2",
+          "marks": 1,
+          "accepted_variants": [
+            "-3/2",
+            "-1.5",
+            "negative reciprocal"
+          ],
+          "feedback": "Gradient of AB is 2/3, so the perpendicular gradient is -3/2."
+        },
+        {
+          "text": "Equation y = -3/2 x + 10",
+          "marks": 2,
+          "accepted_variants": [
+            "y = -3/2 x + 10",
+            "y = -1.5x + 10"
+          ],
+          "feedback": "Use the point (4, 4) with the perpendicular gradient."
+        }
+      ],
+      "explanation": "The perpendicular bisector passes through the midpoint (4, 4) with gradient -3/2 (the negative reciprocal of 2/3). This gives y = -3/2 x + 10.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Perpendicular bisector",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "size": 8,
+          "points": [
+            {
+              "x": 1,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 7,
+              "y": 6,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                1,
+                2
+              ],
+              "to": [
+                7,
+                6
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The points A(1, 4) and B(7, -4) are the end points of a diameter of a circle. Find the equation of the circle.",
+      "question_type": "structured",
+      "correct_answer": "(x - 4)² + y² = 25",
+      "model_answer": "The centre is the midpoint of AB: ((1 + 7)/2, (4 + (-4))/2) = (4, 0). The diameter AB has length √((7 - 1)² + (-4 - 4)²) = √(36 + 64) = √100 = 10, so the radius is 5. Using (x - a)² + (y - b)² = r², the equation is (x - 4)² + y² = 25.",
+      "marking_points": [
+        {
+          "text": "Centre is the midpoint (4, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "(4, 0)",
+            "centre (4, 0)",
+            "midpoint"
+          ],
+          "feedback": "The centre of a circle is the midpoint of any diameter."
+        },
+        {
+          "text": "Diameter 10, so radius 5",
+          "marks": 2,
+          "accepted_variants": [
+            "10",
+            "r = 5",
+            "radius 5"
+          ],
+          "feedback": "Find the length AB, then halve it."
+        },
+        {
+          "text": "Equation (x - 4)² + y² = 25",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 4)² + y² = 25",
+            "(x - 4)^2 + y^2 = 25"
+          ],
+          "feedback": "Substitute the centre and r² into the standard form."
+        }
+      ],
+      "explanation": "Midpoint of AB is (4, 0), AB = √(6² + 8²) = 10 so r = 5, giving (x - 4)² + y² = 25.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Equation of a circle",
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 1,
+              "y": 4,
+              "label": "A"
+            },
+            {
+              "x": 7,
+              "y": -4,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                1,
+                4
+              ],
+              "to": [
+                7,
+                -4
+              ]
+            }
+          ]
+        }
+      },
+      "variation_number": 3
+    },
+    {
+      "question_text": "The circle C has equation (x - 3)² + (y + 1)² = 25. The point P(7, 2) lies on C. Find the equation of the tangent to C at P, giving your answer in the form y = mx + c.",
+      "question_type": "structured",
+      "correct_answer": "y = -4/3 x + 34/3",
+      "model_answer": "The centre of C is (3, -1). The gradient of the radius CP is (2 - (-1))/(7 - 3) = 3/4. The tangent is perpendicular to the radius at the point of contact, so its gradient is -4/3. Using y - 2 = -4/3 (x - 7) gives y = -4/3 x + 28/3 + 2, so y = -4/3 x + 34/3.",
+      "marking_points": [
+        {
+          "text": "Gradient of the radius CP is 3/4",
+          "marks": 1,
+          "accepted_variants": [
+            "3/4",
+            "0.75",
+            "gradient of radius"
+          ],
+          "feedback": "Use the centre (3, -1) and the point P(7, 2)."
+        },
+        {
+          "text": "Tangent gradient is -4/3 (perpendicular to the radius)",
+          "marks": 1,
+          "accepted_variants": [
+            "-4/3",
+            "negative reciprocal",
+            "perpendicular"
+          ],
+          "feedback": "The tangent is perpendicular to the radius at the point of contact."
+        },
+        {
+          "text": "Equation y = -4/3 x + 34/3",
+          "marks": 2,
+          "accepted_variants": [
+            "y = -4/3 x + 34/3",
+            "3y = -4x + 34",
+            "4x + 3y = 34"
+          ],
+          "feedback": "Use the point P(7, 2) with the tangent gradient."
+        }
+      ],
+      "explanation": "Centre (3, -1), so the radius to P(7, 2) has gradient 3/4 and the tangent has gradient -4/3. Through P: y - 2 = -4/3 (x - 7), which rearranges to y = -4/3 x + 34/3.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Tangents to a circle",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A circle has centre (2, 5). The point A(6, 8) lies on the circle. Circle the gradient of the tangent to the circle at A.",
+      "question_type": "mcq",
+      "options": [
+        "A) 3/4",
+        "B) 4/3",
+        "C) -4/3",
+        "D) -3/4"
+      ],
+      "correct_answer": "C) -4/3",
+      "explanation": "The radius from (2, 5) to A(6, 8) has gradient (8 - 5)/(6 - 2) = 3/4. The tangent is perpendicular to the radius, so its gradient is the negative reciprocal, -4/3.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Tangents to a circle",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The line y = 2x + k is a tangent to the circle x² + y² = 20. Find the two possible values of k. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "k = 10 and k = -10",
+      "model_answer": "Substituting y = 2x + k into x² + y² = 20 gives x² + (2x + k)² = 20, that is x² + 4x² + 4kx + k² = 20, so 5x² + 4kx + (k² - 20) = 0. A tangent meets the circle exactly once, so this quadratic has a repeated root and its discriminant is zero: (4k)² - 4(5)(k² - 20) = 0, so 16k² - 20k² + 400 = 0, giving 4k² = 400 and k² = 100. Therefore k = 10 or k = -10.",
+      "marking_points": [
+        {
+          "text": "Substitutes to obtain 5x² + 4kx + (k² - 20) = 0",
+          "marks": 2,
+          "accepted_variants": [
+            "5x² + 4kx + k² - 20",
+            "5x^2 + 4kx + k^2 - 20"
+          ],
+          "feedback": "Substitute y = 2x + k into the circle equation and collect terms."
+        },
+        {
+          "text": "Sets the discriminant equal to zero for a tangent",
+          "marks": 1,
+          "accepted_variants": [
+            "discriminant = 0",
+            "b² - 4ac = 0",
+            "repeated root"
+          ],
+          "feedback": "A tangent touches the circle at exactly one point."
+        },
+        {
+          "text": "k = 10 and k = -10",
+          "marks": 1,
+          "accepted_variants": [
+            "k = ±10",
+            "10 and -10",
+            "k = 10"
+          ],
+          "feedback": "Solve 4k² = 400."
+        }
+      ],
+      "explanation": "Substitution gives 5x² + 4kx + k² - 20 = 0. Tangency means the discriminant is zero: 16k² - 20(k² - 20) = 0, so -4k² + 400 = 0 and k = ±10.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Tangents to a circle",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The line L passes through the points A(-1, 5) and B(3, -3). Find an equation for L, giving your answer in the form ax + by + c = 0 where a, b and c are integers.",
+      "question_type": "structured",
+      "correct_answer": "2x + y - 3 = 0",
+      "model_answer": "The gradient of L is (-3 - 5)/(3 - (-1)) = -8/4 = -2. Using y - y₁ = m(x - x₁) with A(-1, 5): y - 5 = -2(x + 1), so y - 5 = -2x - 2 and y = -2x + 3. Rearranging into the required form gives 2x + y - 3 = 0.",
+      "marking_points": [
+        {
+          "text": "Gradient of L is -2",
+          "marks": 1,
+          "accepted_variants": [
+            "-2",
+            "m = -2",
+            "-8/4"
+          ],
+          "feedback": "Use (y₂ - y₁)/(x₂ - x₁)."
+        },
+        {
+          "text": "Uses a point with the gradient, e.g. y - 5 = -2(x + 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "y - 5 = -2(x + 1)",
+            "y + 3 = -2(x - 3)",
+            "y = -2x + 3"
+          ],
+          "feedback": "Substitute either point into y - y₁ = m(x - x₁)."
+        },
+        {
+          "text": "2x + y - 3 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "2x + y - 3 = 0",
+            "2x + y = 3"
+          ],
+          "feedback": "Collect all terms on one side with integer coefficients."
+        }
+      ],
+      "explanation": "The gradient is -2, so y - 5 = -2(x + 1) gives y = -2x + 3, which rearranges to 2x + y - 3 = 0.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Straight line equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The points A(-3, 4) and B(5, 8) are given. Show that the perpendicular bisector of AB has equation y = -2x + 8.",
+      "question_type": "structured",
+      "correct_answer": "Midpoint (1, 6), perpendicular gradient -2, so y = -2x + 8",
+      "model_answer": "The midpoint of AB is ((-3 + 5)/2, (4 + 8)/2) = (1, 6). The gradient of AB is (8 - 4)/(5 - (-3)) = 4/8 = 1/2, so the gradient of the perpendicular bisector is the negative reciprocal, -2. Using the midpoint, y - 6 = -2(x - 1), so y - 6 = -2x + 2 and y = -2x + 8 as required.",
+      "marking_points": [
+        {
+          "text": "Midpoint of AB is (1, 6)",
+          "marks": 1,
+          "accepted_variants": [
+            "(1, 6)",
+            "midpoint 1, 6"
+          ],
+          "feedback": "Average the coordinates of A and B."
+        },
+        {
+          "text": "Gradient of AB is 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "1/2",
+            "0.5",
+            "4/8"
+          ],
+          "feedback": "Use the gradient formula for A and B."
+        },
+        {
+          "text": "Perpendicular gradient is -2",
+          "marks": 1,
+          "accepted_variants": [
+            "-2",
+            "negative reciprocal"
+          ],
+          "feedback": "Perpendicular gradients multiply to -1."
+        },
+        {
+          "text": "Reaches y = -2x + 8",
+          "marks": 1,
+          "accepted_variants": [
+            "y = -2x + 8",
+            "y - 6 = -2(x - 1)"
+          ],
+          "feedback": "Use the midpoint with the perpendicular gradient."
+        }
+      ],
+      "explanation": "Midpoint (1, 6), gradient of AB 1/2, perpendicular gradient -2. Then y - 6 = -2(x - 1) gives y = -2x + 8.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Perpendicular bisector",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The line with equation y = x + 2 meets the circle x² + y² = 10 at two points. Find the coordinates of both points.",
+      "question_type": "structured",
+      "correct_answer": "(-3, -1) and (1, 3)",
+      "model_answer": "Substituting y = x + 2 into x² + y² = 10 gives x² + (x + 2)² = 10, so x² + x² + 4x + 4 = 10 and 2x² + 4x - 6 = 0. Dividing by 2 gives x² + 2x - 3 = 0, which factorises as (x + 3)(x - 1) = 0, so x = -3 or x = 1. When x = -3, y = -1, and when x = 1, y = 3. The points are (-3, -1) and (1, 3).",
+      "marking_points": [
+        {
+          "text": "Substitutes to obtain 2x² + 4x - 6 = 0 (or x² + 2x - 3 = 0)",
+          "marks": 2,
+          "accepted_variants": [
+            "x² + 2x - 3 = 0",
+            "2x² + 4x - 6 = 0",
+            "x^2 + 2x - 3"
+          ],
+          "feedback": "Replace y by x + 2 in the circle equation."
+        },
+        {
+          "text": "x = -3 and x = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "x = -3",
+            "x = 1",
+            "(x + 3)(x - 1)"
+          ],
+          "feedback": "Factorise the quadratic."
+        },
+        {
+          "text": "Points (-3, -1) and (1, 3)",
+          "marks": 1,
+          "accepted_variants": [
+            "(-3, -1)",
+            "(1, 3)"
+          ],
+          "feedback": "Substitute each x value back into y = x + 2."
+        }
+      ],
+      "explanation": "Substitution gives x² + 2x - 3 = 0, so x = -3 or 1, and the corresponding y values are -1 and 3. Check: 9 + 1 = 10 and 1 + 9 = 10.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Line meets circle",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Show that the line with equation y = 3x - 10 does not intersect the circle x² + y² = 5. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "The resulting quadratic 2x² - 12x + 19 = 0 has discriminant -8, which is negative, so there are no real solutions",
+      "model_answer": "Substituting y = 3x - 10 into x² + y² = 5 gives x² + (3x - 10)² = 5, so x² + 9x² - 60x + 100 = 5 and 10x² - 60x + 95 = 0. Dividing by 5 gives 2x² - 12x + 19 = 0. The discriminant is (-12)² - 4(2)(19) = 144 - 152 = -8. Since the discriminant is negative there are no real solutions, so the line and the circle do not meet.",
+      "marking_points": [
+        {
+          "text": "Substitutes to obtain 10x² - 60x + 95 = 0 or 2x² - 12x + 19 = 0",
+          "marks": 2,
+          "accepted_variants": [
+            "2x² - 12x + 19 = 0",
+            "10x² - 60x + 95 = 0",
+            "2x^2 - 12x + 19"
+          ],
+          "feedback": "Replace y by 3x - 10 in the circle equation."
+        },
+        {
+          "text": "Calculates the discriminant as -8",
+          "marks": 1,
+          "accepted_variants": [
+            "-8",
+            "144 - 152",
+            "b² - 4ac"
+          ],
+          "feedback": "Use b² - 4ac on the simplified quadratic."
+        },
+        {
+          "text": "States that a negative discriminant means no real solutions, so no intersection",
+          "marks": 1,
+          "accepted_variants": [
+            "negative",
+            "no real roots",
+            "no real solutions",
+            "does not intersect"
+          ],
+          "feedback": "No real roots means the line misses the circle."
+        }
+      ],
+      "explanation": "Substitution leads to 2x² - 12x + 19 = 0 with discriminant 144 - 152 = -8. A negative discriminant means no real intersection points.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Line meets circle",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The vertical line x = k is a tangent to the circle (x - 4)² + (y - 1)² = 9. Circle the possible values of k.",
+      "question_type": "mcq",
+      "options": [
+        "A) k = 1 or k = 7",
+        "B) k = 4 only",
+        "C) k = -3 or k = 3",
+        "D) k = 3 or k = 5"
+      ],
+      "correct_answer": "A) k = 1 or k = 7",
+      "explanation": "The circle has centre (4, 1) and radius 3. A vertical tangent touches the circle at its leftmost or rightmost point, which is 3 units either side of the centre, so x = 4 - 3 = 1 or x = 4 + 3 = 7.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Line meets circle",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The points A(2, -3), B(8, 5) and C(-4, 5) are the vertices of a triangle. Show that triangle ABC is isosceles.",
+      "question_type": "structured",
+      "correct_answer": "AB = AC = 10 and BC = 12, so the triangle is isosceles",
+      "model_answer": "AB = √((8 - 2)² + (5 - (-3))²) = √(36 + 64) = √100 = 10. AC = √((-4 - 2)² + (5 - (-3))²) = √(36 + 64) = √100 = 10. BC = √((-4 - 8)² + (5 - 5)²) = √144 = 12. Since AB = AC = 10, two sides are equal, so triangle ABC is isosceles.",
+      "marking_points": [
+        {
+          "text": "AB = 10",
+          "marks": 1,
+          "accepted_variants": [
+            "AB = 10",
+            "10",
+            "√100"
+          ],
+          "feedback": "Use the distance formula with A and B."
+        },
+        {
+          "text": "AC = 10",
+          "marks": 1,
+          "accepted_variants": [
+            "AC = 10",
+            "10"
+          ],
+          "feedback": "Use the distance formula with A and C."
+        },
+        {
+          "text": "BC = 12",
+          "marks": 1,
+          "accepted_variants": [
+            "BC = 12",
+            "12",
+            "√144"
+          ],
+          "feedback": "B and C have the same y-coordinate, so BC is horizontal."
+        },
+        {
+          "text": "States AB = AC so the triangle is isosceles",
+          "marks": 1,
+          "accepted_variants": [
+            "AB = AC",
+            "two equal sides",
+            "isosceles"
+          ],
+          "feedback": "An isosceles triangle has exactly two equal sides."
+        }
+      ],
+      "explanation": "AB = √(6² + 8²) = 10, AC = √(6² + 8²) = 10 and BC = 12. Two equal sides means the triangle is isosceles.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Distance between two points",
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 2,
+              "y": -3,
+              "label": "A"
+            },
+            {
+              "x": 8,
+              "y": 5,
+              "label": "B"
+            },
+            {
+              "x": -4,
+              "y": 5,
+              "label": "C"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                2,
+                -3
+              ],
+              "to": [
+                8,
+                5
+              ]
+            },
+            {
+              "from": [
+                8,
+                5
+              ],
+              "to": [
+                -4,
+                5
+              ]
+            },
+            {
+              "from": [
+                -4,
+                5
+              ],
+              "to": [
+                2,
+                -3
+              ]
+            }
+          ]
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "Circle the exact distance between the points P(-3, 4) and Q(2, -1).",
+      "question_type": "mcq",
+      "options": [
+        "A) 5√2",
+        "B) 5",
+        "C) √10",
+        "D) 10"
+      ],
+      "correct_answer": "A) 5√2",
+      "explanation": "The horizontal step is 2 - (-3) = 5 and the vertical step is -1 - 4 = -5. So PQ = √(5² + (-5)²) = √50 = √(25 × 2) = 5√2.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Distance between two points",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The curve C has equation y = x² - 4x + 7. Find the equation of the tangent to C at the point where x = 3, giving your answer in the form y = mx + c.",
+      "question_type": "structured",
+      "correct_answer": "y = 2x - 2",
+      "model_answer": "When x = 3, y = 9 - 12 + 7 = 4, so the point of contact is (3, 4). Differentiating, dy/dx = 2x - 4, so at x = 3 the gradient is 2(3) - 4 = 2. Using y - 4 = 2(x - 3) gives y = 2x - 6 + 4, so y = 2x - 2.",
+      "marking_points": [
+        {
+          "text": "Point of contact (3, 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "(3, 4)",
+            "y = 4"
+          ],
+          "feedback": "Substitute x = 3 into the equation of the curve."
+        },
+        {
+          "text": "dy/dx = 2x - 4, giving gradient 2 at x = 3",
+          "marks": 2,
+          "accepted_variants": [
+            "2x - 4",
+            "gradient 2",
+            "m = 2"
+          ],
+          "feedback": "Differentiate then substitute x = 3."
+        },
+        {
+          "text": "Tangent y = 2x - 2",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 2x - 2",
+            "y - 4 = 2(x - 3)"
+          ],
+          "feedback": "Use the point and the gradient in y - y₁ = m(x - x₁)."
+        }
+      ],
+      "explanation": "At x = 3 the curve passes through (3, 4) and dy/dx = 2x - 4 = 2. The tangent is y - 4 = 2(x - 3), that is y = 2x - 2.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Tangents and normals using calculus",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve C has equation y = x³ - 5x + 2. Find the equation of the normal to C at the point P(2, 0), giving your answer in the form ax + by + c = 0 where a, b and c are integers.",
+      "question_type": "structured",
+      "correct_answer": "x + 7y - 2 = 0",
+      "model_answer": "First check P lies on C: 2³ - 5(2) + 2 = 8 - 10 + 2 = 0, so P(2, 0) is on the curve. Differentiating, dy/dx = 3x² - 5, so at x = 2 the gradient of the tangent is 3(4) - 5 = 7. The normal is perpendicular to the tangent, so its gradient is -1/7. Using y - 0 = -1/7 (x - 2) gives 7y = -(x - 2), so x + 7y - 2 = 0.",
+      "marking_points": [
+        {
+          "text": "dy/dx = 3x² - 5",
+          "marks": 1,
+          "accepted_variants": [
+            "3x² - 5",
+            "3x^2 - 5"
+          ],
+          "feedback": "Differentiate each term."
+        },
+        {
+          "text": "Tangent gradient 7 at x = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "7",
+            "gradient 7"
+          ],
+          "feedback": "Substitute x = 2 into dy/dx."
+        },
+        {
+          "text": "Normal gradient -1/7",
+          "marks": 1,
+          "accepted_variants": [
+            "-1/7",
+            "negative reciprocal"
+          ],
+          "feedback": "The normal is perpendicular to the tangent."
+        },
+        {
+          "text": "x + 7y - 2 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "x + 7y - 2 = 0",
+            "x + 7y = 2"
+          ],
+          "feedback": "Clear the fraction and collect integer terms."
+        }
+      ],
+      "explanation": "dy/dx = 3x² - 5 gives a tangent gradient of 7 at P, so the normal gradient is -1/7. Through (2, 0): 7y = -(x - 2), that is x + 7y - 2 = 0.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Tangents and normals using calculus",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve C has equation y = 8/x for x > 0. The tangent to C at the point where x = 2 crosses the x-axis at the point A. Find the x-coordinate of A.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "When x = 2, y = 8/2 = 4, so the point of contact is (2, 4). Writing y = 8x^(-1), dy/dx = -8x^(-2) = -8/x², so at x = 2 the gradient is -8/4 = -2. The tangent is y - 4 = -2(x - 2), that is y = -2x + 8. Setting y = 0 gives 2x = 8, so x = 4.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Tangents and normals using calculus",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Two variables x and y are believed to satisfy y = ax^n, where a and n are constants. When log₁₀ y is plotted against log₁₀ x the points lie on a straight line with gradient 1.5 which crosses the vertical axis at 0.6. Find the value of n and the value of a, giving a to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "n = 1.5 and a = 3.98 (3 s.f.)",
+      "model_answer": "Taking logs of y = ax^n gives log₁₀ y = log₁₀ a + n log₁₀ x. Comparing with the straight line Y = mX + c, the gradient is n and the vertical intercept is log₁₀ a. So n = 1.5 and log₁₀ a = 0.6, giving a = 10^0.6 = 3.9810..., which is 3.98 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Takes logs to get log y = log a + n log x",
+          "marks": 1,
+          "accepted_variants": [
+            "log y = log a + n log x",
+            "take logs"
+          ],
+          "feedback": "Apply log rules to the power law."
+        },
+        {
+          "text": "n = 1.5 from the gradient",
+          "marks": 1,
+          "accepted_variants": [
+            "n = 1.5",
+            "1.5"
+          ],
+          "feedback": "The gradient of the log-log line is the power n."
+        },
+        {
+          "text": "log a = 0.6",
+          "marks": 1,
+          "accepted_variants": [
+            "log a = 0.6",
+            "0.6"
+          ],
+          "feedback": "The vertical intercept is log a."
+        },
+        {
+          "text": "a = 3.98 (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "3.98",
+            "10^0.6",
+            "3.981"
+          ],
+          "feedback": "Undo the logarithm with a = 10^0.6."
+        }
+      ],
+      "explanation": "log₁₀ y = log₁₀ a + n log₁₀ x, so n is the gradient (1.5) and log₁₀ a is the intercept (0.6). Then a = 10^0.6 = 3.98 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Log-linear models",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The number of bacteria N in a culture after t hours is modelled by N = Ab^t, where A and b are constants. A graph of log₁₀ N against t is a straight line with gradient 0.15 which passes through (0, 2.4). Find the value of A and the value of b, each to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "A = 251 and b = 1.41 (3 s.f.)",
+      "model_answer": "Taking logs of N = Ab^t gives log₁₀ N = log₁₀ A + t log₁₀ b. Comparing with a straight line in t, the intercept is log₁₀ A = 2.4, so A = 10^2.4 = 251.18..., which is 251 to 3 significant figures. The gradient is log₁₀ b = 0.15, so b = 10^0.15 = 1.4125..., which is 1.41 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Takes logs to get log N = log A + t log b",
+          "marks": 1,
+          "accepted_variants": [
+            "log N = log A + t log b",
+            "take logs"
+          ],
+          "feedback": "Apply log rules to the exponential model."
+        },
+        {
+          "text": "log A = 2.4 from the intercept",
+          "marks": 1,
+          "accepted_variants": [
+            "log A = 2.4",
+            "2.4"
+          ],
+          "feedback": "The vertical intercept is log A."
+        },
+        {
+          "text": "A = 251 (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "251",
+            "10^2.4",
+            "251.2"
+          ],
+          "feedback": "A = 10^2.4."
+        },
+        {
+          "text": "b = 1.41 (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "1.41",
+            "10^0.15",
+            "1.413"
+          ],
+          "feedback": "The gradient is log b, so b = 10^0.15."
+        }
+      ],
+      "explanation": "log₁₀ N = log₁₀ A + t log₁₀ b, so log₁₀ A = 2.4 giving A = 251, and log₁₀ b = 0.15 giving b = 1.41 (both to 3 significant figures).",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Log-linear models",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A curve has parametric equations x = 2t + 1 and y = t² - 3. Find a Cartesian equation of the curve in the form y = f(x).",
+      "question_type": "structured",
+      "correct_answer": "y = (x - 1)²/4 - 3",
+      "model_answer": "From x = 2t + 1, rearranging gives 2t = x - 1 and so t = (x - 1)/2. Substituting into y = t² - 3 gives y = ((x - 1)/2)² - 3 = (x - 1)²/4 - 3.",
+      "marking_points": [
+        {
+          "text": "Makes t the subject: t = (x - 1)/2",
+          "marks": 1,
+          "accepted_variants": [
+            "t = (x - 1)/2",
+            "(x - 1)/2"
+          ],
+          "feedback": "Rearrange the equation for x."
+        },
+        {
+          "text": "Substitutes into y = t² - 3",
+          "marks": 1,
+          "accepted_variants": [
+            "((x - 1)/2)² - 3",
+            "substitute"
+          ],
+          "feedback": "Replace t in the equation for y."
+        },
+        {
+          "text": "y = (x - 1)²/4 - 3",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 1)²/4 - 3",
+            "(x - 1)^2/4 - 3",
+            "y = (x² - 2x - 11)/4"
+          ],
+          "feedback": "Simplify the square of the fraction."
+        }
+      ],
+      "explanation": "t = (x - 1)/2, so y = ((x - 1)/2)² - 3 = (x - 1)²/4 - 3.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Parametric to Cartesian",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A curve has parametric equations x = 3 cos θ and y = 3 sin θ, for 0 ≤ θ < 2π. Show that a Cartesian equation of the curve is x² + y² = 9.",
+      "question_type": "structured",
+      "correct_answer": "x² + y² = 9cos²θ + 9sin²θ = 9",
+      "model_answer": "From the parametric equations, cos θ = x/3 and sin θ = y/3. Using the identity cos²θ + sin²θ = 1 gives (x/3)² + (y/3)² = 1, that is x²/9 + y²/9 = 1. Multiplying through by 9 gives x² + y² = 9 as required. (Equivalently, x² + y² = 9cos²θ + 9sin²θ = 9(cos²θ + sin²θ) = 9.)",
+      "marking_points": [
+        {
+          "text": "Writes cos θ = x/3 and sin θ = y/3",
+          "marks": 1,
+          "accepted_variants": [
+            "cos θ = x/3",
+            "sin θ = y/3"
+          ],
+          "feedback": "Make the trigonometric functions the subject."
+        },
+        {
+          "text": "Uses the identity cos²θ + sin²θ = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "cos²θ + sin²θ = 1",
+            "Pythagorean identity"
+          ],
+          "feedback": "This identity eliminates the parameter."
+        },
+        {
+          "text": "Reaches x² + y² = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "x² + y² = 9",
+            "x^2 + y^2 = 9"
+          ],
+          "feedback": "Multiply through by 9."
+        }
+      ],
+      "explanation": "Substituting cos θ = x/3 and sin θ = y/3 into cos²θ + sin²θ = 1 gives x²/9 + y²/9 = 1, so x² + y² = 9. The curve is a circle of radius 3 centred at the origin.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Parametric to Cartesian",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A curve has parametric equations x = t² and y = 2t. Circle the Cartesian equation of the curve.",
+      "question_type": "mcq",
+      "options": [
+        "A) y² = 4x",
+        "B) y = 4x²",
+        "C) y² = 2x",
+        "D) x² = 4y"
+      ],
+      "correct_answer": "A) y² = 4x",
+      "explanation": "From y = 2t, t = y/2. Substituting into x = t² gives x = (y/2)² = y²/4, so y² = 4x.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Parametric to Cartesian",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A curve has parametric equations x = t³ and y = 3t², where t ≠ 0. Find dy/dx in terms of t, simplifying your answer.",
+      "question_type": "structured",
+      "correct_answer": "dy/dx = 2/t",
+      "model_answer": "Differentiating each parametric equation with respect to t gives dx/dt = 3t² and dy/dt = 6t. Then dy/dx = (dy/dt) ÷ (dx/dt) = 6t / (3t²) = 2/t.",
+      "marking_points": [
+        {
+          "text": "dx/dt = 3t²",
+          "marks": 1,
+          "accepted_variants": [
+            "3t²",
+            "3t^2"
+          ],
+          "feedback": "Differentiate x = t³ with respect to t."
+        },
+        {
+          "text": "dy/dt = 6t",
+          "marks": 1,
+          "accepted_variants": [
+            "6t"
+          ],
+          "feedback": "Differentiate y = 3t² with respect to t."
+        },
+        {
+          "text": "dy/dx = 2/t",
+          "marks": 1,
+          "accepted_variants": [
+            "2/t",
+            "6t/3t²"
+          ],
+          "feedback": "Divide dy/dt by dx/dt and cancel."
+        }
+      ],
+      "explanation": "dx/dt = 3t² and dy/dt = 6t, so dy/dx = 6t / 3t² = 2/t.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Parametric differentiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A curve has parametric equations x = 2t + 1 and y = t² - 4t. Find the coordinates of the point on the curve at which the tangent is parallel to the x-axis.",
+      "question_type": "structured",
+      "correct_answer": "(5, -4)",
+      "model_answer": "Differentiating gives dx/dt = 2 and dy/dt = 2t - 4, so dy/dx = (2t - 4)/2 = t - 2. A tangent parallel to the x-axis has dy/dx = 0, so t - 2 = 0 and t = 2. Then x = 2(2) + 1 = 5 and y = 2² - 4(2) = 4 - 8 = -4, so the point is (5, -4).",
+      "marking_points": [
+        {
+          "text": "dy/dx = (2t - 4)/2 = t - 2",
+          "marks": 2,
+          "accepted_variants": [
+            "t - 2",
+            "(2t - 4)/2"
+          ],
+          "feedback": "Divide dy/dt by dx/dt."
+        },
+        {
+          "text": "Sets dy/dx = 0 to obtain t = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "t = 2",
+            "dy/dx = 0"
+          ],
+          "feedback": "A horizontal tangent has zero gradient."
+        },
+        {
+          "text": "Point (5, -4)",
+          "marks": 1,
+          "accepted_variants": [
+            "(5, -4)",
+            "x = 5",
+            "y = -4"
+          ],
+          "feedback": "Substitute t = 2 into both parametric equations."
+        }
+      ],
+      "explanation": "dy/dx = t - 2, which is zero when t = 2. At t = 2, x = 5 and y = -4, so the point is (5, -4).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Parametric differentiation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the coordinates of the points of intersection of the line y = x + 3 and the curve y = x² + x - 6.",
+      "question_type": "structured",
+      "correct_answer": "(3, 6) and (-3, 0)",
+      "model_answer": "Setting the two expressions for y equal gives x² + x - 6 = x + 3. Subtracting x from both sides gives x² - 6 = 3, so x² = 9 and x = 3 or x = -3. When x = 3, y = 3 + 3 = 6, and when x = -3, y = -3 + 3 = 0. The points of intersection are (3, 6) and (-3, 0).",
+      "marking_points": [
+        {
+          "text": "Equates the two expressions and simplifies to x² = 9",
+          "marks": 2,
+          "accepted_variants": [
+            "x² = 9",
+            "x^2 = 9",
+            "x² - 9 = 0"
+          ],
+          "feedback": "Set the two expressions for y equal and collect terms."
+        },
+        {
+          "text": "x = 3 and x = -3",
+          "marks": 1,
+          "accepted_variants": [
+            "x = ±3",
+            "x = 3",
+            "x = -3"
+          ],
+          "feedback": "Take both square roots."
+        },
+        {
+          "text": "Points (3, 6) and (-3, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "(3, 6)",
+            "(-3, 0)"
+          ],
+          "feedback": "Substitute each x value into the line equation."
+        }
+      ],
+      "explanation": "x² + x - 6 = x + 3 gives x² = 9, so x = ±3. The corresponding y values from y = x + 3 are 6 and 0, giving (3, 6) and (-3, 0).",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Points of intersection",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The line with equation y = 3x + k meets the curve with equation y = x² + 5x + 7 at exactly one point. Find the value of k. Fully justify your answer.",
+      "question_type": "calculation",
+      "correct_answer": "6",
+      "numeric_answer": 6,
+      "tolerance": 0,
+      "explanation": "Setting the expressions equal gives x² + 5x + 7 = 3x + k, so x² + 2x + (7 - k) = 0. Exactly one point of intersection means this quadratic has a repeated root, so its discriminant is zero: 2² - 4(1)(7 - k) = 0, that is 4 - 28 + 4k = 0. Therefore 4k = 24 and k = 6.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Points of intersection",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the coordinates of the points where the line 2x + y = 5 meets the curve xy = 3.",
+      "question_type": "structured",
+      "correct_answer": "(1, 3) and (1.5, 2)",
+      "model_answer": "From the line, y = 5 - 2x. Substituting into xy = 3 gives x(5 - 2x) = 3, so 5x - 2x² = 3 and 2x² - 5x + 3 = 0. Factorising gives (2x - 3)(x - 1) = 0, so x = 1.5 or x = 1. When x = 1, y = 5 - 2 = 3, and when x = 1.5, y = 5 - 3 = 2. The points are (1, 3) and (1.5, 2).",
+      "marking_points": [
+        {
+          "text": "Substitutes y = 5 - 2x to obtain 2x² - 5x + 3 = 0",
+          "marks": 2,
+          "accepted_variants": [
+            "2x² - 5x + 3 = 0",
+            "2x^2 - 5x + 3"
+          ],
+          "feedback": "Rearrange the line equation and substitute into xy = 3."
+        },
+        {
+          "text": "x = 1 and x = 1.5",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 1",
+            "x = 1.5",
+            "x = 3/2",
+            "(2x - 3)(x - 1)"
+          ],
+          "feedback": "Factorise the quadratic."
+        },
+        {
+          "text": "Points (1, 3) and (1.5, 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "(1, 3)",
+            "(1.5, 2)",
+            "(3/2, 2)"
+          ],
+          "feedback": "Substitute each x value back to find y."
+        }
+      ],
+      "explanation": "Substituting y = 5 - 2x into xy = 3 gives 2x² - 5x + 3 = 0, so x = 1 or 1.5 and the points are (1, 3) and (1.5, 2). Check: 1 × 3 = 3 and 1.5 × 2 = 3.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Points of intersection",
+      "variation_number": 3
+    }
+  ]
+}

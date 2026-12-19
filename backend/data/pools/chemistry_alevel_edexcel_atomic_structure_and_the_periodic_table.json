@@ -1,0 +1,98 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Atomic Structure and the Periodic Table",
+  "questions": [
+    {
+      "question_text": "Which is the full electron configuration of an Fe³⁺ ion? (Z = 26)",
+      "question_type": "mcq",
+      "options": [
+        "A) 1s2 2s2 2p6 3s2 3p6 3d3 4s2",
+        "B) 1s2 2s2 2p6 3s2 3p6 3d6",
+        "C) 1s2 2s2 2p6 3s2 3p6 3d5",
+        "D) 1s2 2s2 2p6 3s2 3p6 3d4 4s1"
+      ],
+      "correct_answer": "C) 1s2 2s2 2p6 3s2 3p6 3d5",
+      "explanation": "A neutral Fe atom is 1s2 2s2 2p6 3s2 3p6 3d6 4s2. When Fe³⁺ forms, the 4s electrons are lost first (before 3d), removing the two 4s electrons, then one 3d electron is removed, giving [Ar]3d5, that is 1s2 2s2 2p6 3s2 3p6 3d5. This leaves 23 electrons in total.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Electron configuration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sample of magnesium contains 78.99% of ²⁴Mg, 10.00% of ²⁵Mg and 11.01% of ²⁶Mg. Calculate the relative atomic mass of magnesium. Give your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "24.3",
+      "numeric_answer": 24.3,
+      "tolerance": 0.1,
+      "explanation": "Relative atomic mass = sum of (isotope mass x % abundance) divided by 100 = ((24 x 78.99) + (25 x 10.00) + (26 x 11.01)) / 100 = (1895.76 + 250.0 + 286.26) / 100 = 2432.02 / 100 = 24.3. It is a ratio of masses, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Mass spectrometry",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a time of flight mass spectrometer, ions are accelerated so that each gains the same kinetic energy of 2.09 x 10⁻¹⁶ J. Calculate the velocity of an ion of mass 1.99 x 10⁻²⁶ kg. Use KE = ½mv².",
+      "question_type": "calculation",
+      "correct_answer": "1.45 x 10⁵ m/s",
+      "numeric_answer": 145000,
+      "tolerance": 2000,
+      "unit": "m/s",
+      "explanation": "Rearrange KE = ½mv² to v = √(2KE/m). v = √((2 x 2.09 x 10⁻¹⁶) / (1.99 x 10⁻²⁶)) = √(4.18 x 10⁻¹⁶ / 1.99 x 10⁻²⁶) = √(2.10 x 10¹⁰) = 1.45 x 10⁵ m/s.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Time of flight mass spectrometry",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why the first ionisation energy of aluminium is lower than that of magnesium.",
+      "question_type": "structured",
+      "correct_answer": "Aluminium's outer electron is in a 3p orbital that is higher in energy and shielded by the 3s electrons, so it is removed more easily than magnesium's 3s electron.",
+      "model_answer": "In magnesium the outer electron is removed from a 3s orbital, whereas in aluminium it is removed from a 3p orbital. The 3p subshell is at a higher energy and on average further from the nucleus than the 3s subshell, and the 3p electron is shielded a little by the 3s electrons. These effects outweigh the increase of one proton in nuclear charge, so aluminium's outer electron is held less strongly and less energy is needed to remove it.",
+      "marking_points": [
+        { "text": "Magnesium loses a 3s electron, aluminium loses a 3p electron", "marks": 1, "accepted_variants": ["3p electron", "3s electron", "removed from 3p", "outer electron in 3p"], "feedback": "State that Al's outer electron is in a 3p orbital while Mg's is in 3s." },
+        { "text": "The 3p subshell is higher in energy and further from the nucleus than 3s", "marks": 1, "accepted_variants": ["3p higher energy", "further from nucleus", "3p higher than 3s"], "feedback": "The 3p orbital is at a higher energy level than 3s." },
+        { "text": "The 3p electron is shielded by the 3s electrons, so it is held less strongly", "marks": 1, "accepted_variants": ["shielded by 3s", "extra shielding", "held less strongly", "easier to remove"], "feedback": "Shielding by the 3s electrons reduces the effective nuclear attraction." }
+      ],
+      "explanation": "The comparison relies on the sub-shell the electron is removed from. The higher energy, shielded 3p electron in aluminium is easier to remove than the 3s electron in magnesium, so aluminium has the lower first ionisation energy.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Ionisation energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The first five successive ionisation energies of an element, in kJ/mol, are 578, 1817, 2745, 11578 and 14842. Deduce the group of the periodic table to which this element belongs and explain your answer.",
+      "question_type": "structured",
+      "correct_answer": "Group 3, because of the large jump between the third and fourth ionisation energies.",
+      "model_answer": "There is a large increase between the third ionisation energy (2745) and the fourth (11578). This shows that the fourth electron is removed from a shell that is closer to the nucleus, with less shielding, so it is held much more strongly. The first three electrons are therefore in the outer shell, so the element is in Group 3.",
+      "marking_points": [
+        { "text": "Group 3", "marks": 1, "accepted_variants": ["group 3", "group three", "3"], "feedback": "The element is in Group 3." },
+        { "text": "Large jump between the third and fourth ionisation energies", "marks": 1, "accepted_variants": ["big jump 3 to 4", "large increase between 3rd and 4th", "jump after third electron"], "feedback": "Identify the large increase between the 3rd and 4th ionisation energies." },
+        { "text": "The fourth electron comes from a shell nearer the nucleus, so three electrons are in the outer shell", "marks": 1, "accepted_variants": ["inner shell", "closer to nucleus", "less shielding", "three outer electrons"], "feedback": "The jump shows the next electron is from an inner shell, so three electrons are outermost." }
+      ],
+      "explanation": "A large jump between successive ionisation energies marks the point where an electron is removed from a shell nearer the nucleus. The jump after the third electron means three electrons occupy the outer shell, so Group 3.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Successive ionisation energies",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain the general trend in the first ionisation energies of the Period 3 elements from sodium to argon, and account for the two points at which the value falls below the general trend.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Across Period 3 the first ionisation energy shows a general increase from sodium to argon. This is because the nuclear charge increases by one proton at each element while the electrons are added to the same third shell, so the shielding stays roughly constant and the atomic radius decreases. The outer electrons are therefore attracted more strongly to the nucleus and more energy is needed to remove them. There is a fall from magnesium to aluminium because aluminium's outer electron is in a 3p orbital, which is higher in energy and shielded by the 3s electrons, so it is easier to remove than magnesium's 3s electron. There is a second fall from phosphorus to sulfur because in sulfur two of the 3p electrons are paired in the same orbital. The repulsion between this pair of electrons makes one of them easier to remove, whereas phosphorus has three singly occupied 3p orbitals.",
+      "marking_points": [
+        { "text": "General increase across the period, caused by increasing nuclear charge with similar shielding and decreasing atomic radius", "marks": 2 },
+        { "text": "Fall from Mg to Al: aluminium's outer electron is in a higher energy 3p orbital shielded by 3s, so it is easier to remove", "marks": 2 },
+        { "text": "Fall from P to S: in sulfur a 3p orbital holds a pair of electrons whose repulsion makes one easier to remove", "marks": 2 }
+      ],
+      "explanation": "Full marks need the general trend with its cause (nuclear charge, shielding, radius), plus correct explanations of the dips at aluminium (3p versus 3s) and sulfur (paired 3p electrons).",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Periodicity",
+      "variation_number": 1
+    }
+  ]
+}

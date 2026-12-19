@@ -1,0 +1,153 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Forces",
+  "questions": [
+    {
+      "question_text": "What is the correct unit of momentum?",
+      "question_type": "mcq",
+      "options": [
+        "A) kg m/s",
+        "B) N",
+        "C) J",
+        "D) m/s²"
+      ],
+      "correct_answer": "A) kg m/s",
+      "explanation": "Momentum = mass × velocity, so its unit is kilogram metre per second (kg m/s). The newton (N) is the unit of force, the joule (J) is the unit of energy, and m/s² is the unit of acceleration.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Momentum",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the weight of an object of mass 12 kg. The gravitational field strength g = 9.8 N/kg.",
+      "question_type": "calculation",
+      "correct_answer": "117.6 N",
+      "numeric_answer": 117.6,
+      "tolerance": 0.1,
+      "unit": "N",
+      "explanation": "weight = mass × gravitational field strength = 12 × 9.8 = 117.6 N.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Weight",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car increases its velocity from 5 m/s to 25 m/s in a time of 8 s. Calculate its acceleration.",
+      "question_type": "calculation",
+      "correct_answer": "2.5 m/s²",
+      "numeric_answer": 2.5,
+      "tolerance": 0,
+      "unit": "m/s²",
+      "explanation": "acceleration = change in velocity ÷ time taken = (25 - 5) ÷ 8 = 20 ÷ 8 = 2.5 m/s².",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Acceleration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A trolley of mass 2 kg has a momentum of 9 kg m/s. Calculate its velocity.",
+      "question_type": "calculation",
+      "correct_answer": "4.5 m/s",
+      "numeric_answer": 4.5,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "momentum = mass × velocity, so velocity = momentum ÷ mass = 9 ÷ 2 = 4.5 m/s.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Momentum",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student stretches a spring by hanging masses from it. (a) State Hooke's law. (b) State what is meant by the limit of proportionality. (c) The student plots a force-extension graph. Describe how they could use the graph to find the spring constant of the spring.",
+      "question_type": "structured",
+      "correct_answer": "(a) The extension of a spring is directly proportional to the force applied, provided the limit of proportionality is not exceeded. (b) The limit of proportionality is the point beyond which extension is no longer proportional to force. (c) Find the gradient of the straight-line part of the force-extension graph, which equals force divided by extension.",
+      "model_answer": "Hooke's law states that the extension of a spring is directly proportional to the force applied to it, as long as the limit of proportionality is not exceeded. The limit of proportionality is the point beyond which the extension is no longer proportional to the force, so the line on the graph starts to curve. To find the spring constant the student calculates the gradient of the straight-line part of the force-extension graph, which is the force divided by the extension.",
+      "marking_points": [
+        {
+          "text": "Extension is directly proportional to the force applied",
+          "marks": 1,
+          "accepted_variants": [
+            "proportional",
+            "directly proportional",
+            "force proportional to extension"
+          ],
+          "feedback": "Hooke's law links force and extension by direct proportion."
+        },
+        {
+          "text": "Provided the limit of proportionality is not exceeded",
+          "marks": 1,
+          "accepted_variants": [
+            "limit of proportionality",
+            "no longer proportional",
+            "line curves",
+            "elastic limit"
+          ],
+          "feedback": "Beyond this point the proportional relationship breaks down."
+        },
+        {
+          "text": "The spring constant is the gradient of the straight-line part of the graph",
+          "marks": 1,
+          "accepted_variants": [
+            "gradient",
+            "slope",
+            "straight line",
+            "linear part"
+          ],
+          "feedback": "Use only the straight section of the graph."
+        },
+        {
+          "text": "Gradient equals force divided by extension",
+          "marks": 1,
+          "accepted_variants": [
+            "force divided by extension",
+            "force / extension",
+            "force over extension"
+          ],
+          "feedback": "Spring constant = force ÷ extension."
+        }
+      ],
+      "explanation": "One mark each for Hooke's law, the limit of proportionality, using the gradient, and force divided by extension.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Hooke's law",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "linear",
+          "x_label": "Extension (cm)",
+          "y_label": "Force (N)"
+        }
+      }
+    },
+    {
+      "question_text": "A car of mass 900 kg accelerates from rest along a straight, level road until it reaches a constant top speed. Explain how the forces acting on the car change from the moment it sets off until it travels at its constant top speed. Refer to the driving force and the resistive forces in your answer.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "When the car sets off the driving force from the engine is much greater than the resistive forces of air resistance and friction, so there is a resultant force forwards. By Newton's second law this resultant force makes the car accelerate. As the car speeds up the air resistance increases, so the resultant force gets smaller and the acceleration decreases. Eventually the resistive forces grow until they are equal to the driving force, so the resultant force is zero. By Newton's first law the car then travels at a constant top speed in a straight line.",
+      "marking_points": [
+        {
+          "text": "At the start the driving force is greater than the resistive forces, giving a resultant force forwards that makes the car accelerate",
+          "marks": 2
+        },
+        {
+          "text": "As speed increases the air resistance increases, so the resultant force and the acceleration decrease",
+          "marks": 2
+        },
+        {
+          "text": "When the resistive forces equal the driving force the resultant force is zero, so the car moves at a constant top speed",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit correct use of driving force, resistive forces, resultant force and Newton's laws to explain acceleration and constant top speed.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Newton's laws of motion",
+      "variation_number": 1
+    }
+  ]
+}

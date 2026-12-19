@@ -1,0 +1,195 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Genes, Inheritance and Selection",
+  "questions": [
+    {
+      "question_text": "Which term describes an allele that is only expressed in the phenotype when two copies of it are present?",
+      "question_type": "mcq",
+      "options": [
+        "A) Dominant",
+        "B) Recessive",
+        "C) Heterozygous",
+        "D) Homozygous"
+      ],
+      "correct_answer": "B) Recessive",
+      "explanation": "A recessive allele is only shown in the phenotype when both alleles are recessive (for example bb). A dominant allele is expressed even when only one copy is present.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Principles of inheritance",
+      "variation_number": 1
+    },
+    {
+      "question_text": "What word describes an organism that has two identical alleles for a particular gene, for example BB or bb?",
+      "question_type": "short_answer",
+      "correct_answer": "Homozygous",
+      "accepted_answers": [
+        "homozygous"
+      ],
+      "explanation": "Homozygous means both alleles for a gene are the same. If the two alleles are different (Bb) the organism is heterozygous.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Principles of inheritance",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Two plants that are heterozygous for flower colour (Rr) are crossed. Red (R) is dominant to white (r). What is the probability that any one offspring has white flowers? Give your answer as a fraction.",
+      "question_type": "short_answer",
+      "correct_answer": "1/4",
+      "accepted_answers": [
+        "1/4",
+        "0.25",
+        "25%",
+        "one quarter",
+        "a quarter",
+        "1 in 4"
+      ],
+      "explanation": "The cross Rr x Rr gives offspring RR, Rr, Rr and rr. Only rr has white flowers, so the probability is 1 in 4, which is 1/4 or 25%.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Genetic crosses",
+      "variation_number": 3,
+      "diagram_kind": "punnett",
+      "diagram_spec": {
+        "type": "punnett",
+        "params": {
+          "parent1": "Rr",
+          "parent2": "Rr",
+          "blank": true
+        }
+      }
+    },
+    {
+      "question_text": "Living organisms show variation. (a) State whether human eye colour is caused mainly by genetic variation, environmental variation, or both. (b) Give one example of a characteristic caused only by environmental variation. (c) Define the term mutation.",
+      "question_type": "structured",
+      "correct_answer": "Genetic; for example a scar; a random change in the DNA base sequence.",
+      "model_answer": "Human eye colour is caused mainly by genetic variation, as it is determined by inherited alleles. A characteristic caused only by the environment is, for example, a scar, a tattoo or the language a person speaks. A mutation is a random change in the DNA base sequence of a gene.",
+      "marking_points": [
+        {
+          "text": "genetic variation",
+          "marks": 1,
+          "accepted_variants": [
+            "genetic",
+            "genes",
+            "inherited"
+          ],
+          "feedback": "Eye colour is controlled by inherited alleles."
+        },
+        {
+          "text": "an environmental characteristic such as a scar, tattoo or spoken language",
+          "marks": 1,
+          "accepted_variants": [
+            "scar",
+            "tattoo",
+            "language",
+            "accent",
+            "sunburn"
+          ],
+          "feedback": "These features are not inherited from parents."
+        },
+        {
+          "text": "a random change in the DNA base sequence or gene",
+          "marks": 1,
+          "accepted_variants": [
+            "change in DNA",
+            "change in the gene",
+            "change in base sequence",
+            "change in the DNA"
+          ],
+          "feedback": "A mutation alters the genetic code."
+        }
+      ],
+      "explanation": "Credit genetic for eye colour, a purely environmental example, and a correct definition of mutation.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Variation",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how a population of bacteria can become resistant to an antibiotic by natural selection.",
+      "question_type": "structured",
+      "correct_answer": "A random mutation makes some bacteria resistant; the antibiotic kills the rest; the resistant bacteria survive, reproduce and pass on the resistance gene.",
+      "model_answer": "Within the population there is variation because a random mutation makes some bacteria resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed, but the resistant bacteria survive. The surviving resistant bacteria reproduce and pass on the allele for resistance to their offspring. Over many generations the proportion of resistant bacteria in the population increases.",
+      "marking_points": [
+        {
+          "text": "a random mutation causes variation, making some bacteria resistant",
+          "marks": 1,
+          "accepted_variants": [
+            "mutation",
+            "variation",
+            "resistant by chance"
+          ],
+          "feedback": "Resistance first arises by a chance mutation."
+        },
+        {
+          "text": "the antibiotic kills the non-resistant bacteria",
+          "marks": 1,
+          "accepted_variants": [
+            "killed",
+            "die",
+            "non-resistant die"
+          ],
+          "feedback": "Only the resistant bacteria are unaffected."
+        },
+        {
+          "text": "the resistant bacteria survive and reproduce",
+          "marks": 1,
+          "accepted_variants": [
+            "survive",
+            "reproduce",
+            "survive and reproduce"
+          ],
+          "feedback": "Survivors pass on their genes."
+        },
+        {
+          "text": "the resistance allele is passed on, so the proportion of resistant bacteria increases",
+          "marks": 1,
+          "accepted_variants": [
+            "passed on",
+            "gene passed on",
+            "allele",
+            "proportion increases",
+            "more resistant"
+          ],
+          "feedback": "Resistance spreads through the population over generations."
+        }
+      ],
+      "explanation": "Award marks for mutation and variation, selection by the antibiotic, survival and reproduction, and inheritance of resistance.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Natural selection",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe Charles Darwin's theory of evolution by natural selection, and explain why it was not widely accepted when it was first published.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Darwin's theory states that individuals in a species show variation, and that more offspring are produced than can survive, so there is competition. The individuals with characteristics best suited to their environment are more likely to survive and reproduce (survival of the fittest). These advantageous characteristics, controlled by alleles, are passed on to their offspring. Over many generations these beneficial characteristics become more common and the species gradually evolves. The theory was not widely accepted at first because it challenged religious beliefs about how life was created, there was not enough evidence at the time to convince people, and the mechanism of inheritance through genes had not yet been discovered.",
+      "marking_points": [
+        {
+          "text": "there is variation, and more offspring are produced than can survive, causing competition",
+          "marks": 2
+        },
+        {
+          "text": "individuals best suited to the environment are more likely to survive and reproduce",
+          "marks": 2
+        },
+        {
+          "text": "advantageous characteristics or alleles are passed to offspring, so the species evolves over generations",
+          "marks": 1
+        },
+        {
+          "text": "not accepted because it challenged religious beliefs, lacked evidence, or genes were not yet understood",
+          "marks": 1
+        }
+      ],
+      "explanation": "Credit the steps of natural selection and at least one valid reason it was resisted.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Evolution",
+      "variation_number": 6
+    }
+  ]
+}

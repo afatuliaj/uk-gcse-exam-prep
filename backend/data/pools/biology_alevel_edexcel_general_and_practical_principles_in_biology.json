@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "General and Practical Principles in Biology",
+  "questions": [
+    {
+      "question_text": "A student wants to find out whether there is a significant difference between the mean heights of plants grown in two different conditions. The data are normally distributed. Which statistical test should be used?",
+      "question_type": "mcq",
+      "options": ["A) Chi-squared test", "B) Student's t-test", "C) Spearman's rank correlation coefficient", "D) Standard deviation"],
+      "correct_answer": "B) Student's t-test",
+      "explanation": "A t-test is used to compare the means of two sets of normally distributed (parametric) data to see whether the difference between them is significant. The chi-squared test compares observed and expected frequencies of categorical data, Spearman's rank assesses the correlation between two variables, and standard deviation is a measure of spread rather than a significance test.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Statistical tests",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State what is meant by a null hypothesis in a statistical test.",
+      "question_type": "short_answer",
+      "correct_answer": "A statement that there is no significant difference (or no significant correlation) between the variables, any difference being due to chance",
+      "accepted_answers": ["there is no significant difference", "no significant difference or correlation", "no difference between the variables due to chance", "there is no significant association", "any difference is due to chance"],
+      "explanation": "A null hypothesis predicts that there is no significant difference or no significant correlation between the variables being investigated, and that any difference observed is due to chance. A statistical test calculates the probability of obtaining the results if the null hypothesis is true; if this probability is 0.05 or less, the null hypothesis is rejected.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Hypotheses",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In a controlled experiment, explain why control variables must be kept constant.",
+      "question_type": "short_answer",
+      "correct_answer": "So they do not affect the dependent variable, meaning any change in the dependent variable is caused only by the independent variable, making the results valid",
+      "accepted_answers": ["so only the independent variable affects the results", "to make the experiment valid", "so they do not affect the dependent variable", "to ensure a fair test", "so the results are valid"],
+      "explanation": "Control variables are factors that could otherwise affect the dependent variable. Keeping them constant ensures that any change in the dependent variable is caused only by the independent variable, so the experiment is a fair test and the conclusion is valid. One mark for keeping other variables constant and one for linking this to obtaining valid results.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Experimental design",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A study found a positive correlation between the number of hours people spent exercising each week and their lung capacity. Explain why this correlation does not prove that exercise causes an increase in lung capacity, and describe how the reliability of the data could be improved.",
+      "question_type": "structured",
+      "correct_answer": "A correlation does not prove causation because a third factor may be responsible; reliability is improved by using a large sample and repeating measurements to calculate a mean.",
+      "model_answer": "A correlation shows that two variables change together, but it does not prove that one causes the other. There may be a third factor involved, for example people who exercise more may also be younger or less likely to smoke, and this factor could be responsible for the difference in lung capacity. To establish that exercise causes the change, a controlled experiment would be needed. The reliability of the data could be improved by using a large sample size and by repeating the measurements and calculating a mean, so that the effect of anomalous results and random error is reduced.",
+      "marking_points": [
+        { "text": "Correlation does not mean causation: the two variables change together but one may not cause the other", "marks": 1, "accepted_variants": ["correlation is not causation", "does not prove cause", "only shows a relationship"], "feedback": "A relationship between variables is not proof of cause and effect." },
+        { "text": "A third variable or confounding factor could be responsible for the pattern", "marks": 1, "accepted_variants": ["third factor", "another variable", "confounding variable"], "feedback": "Another factor may explain both variables." },
+        { "text": "Use a large sample size", "marks": 1, "accepted_variants": ["large sample", "more people", "bigger sample size"], "feedback": "A larger sample gives more representative data." },
+        { "text": "Repeat measurements and calculate a mean to reduce the effect of anomalies and random error", "marks": 1, "accepted_variants": ["repeat and take a mean", "repeats reduce error", "calculate a mean"], "feedback": "Repeats and a mean reduce the impact of random error." }
+      ],
+      "explanation": "Two marks for explaining that correlation is not causation because of a possible third factor, and two marks for improving reliability by using a large sample and repeating measurements.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Correlation and causation",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe how aseptic technique should be used when transferring bacteria onto an agar plate, and explain why each step reduces contamination.",
+      "question_type": "structured",
+      "correct_answer": "Sterilise the inoculating loop by flaming it, open the Petri dish lid at an angle for the shortest time possible, seal the dish with tape without sealing it completely, and work near a Bunsen flame to reduce contamination.",
+      "model_answer": "The inoculating loop should be sterilised by heating it in a Bunsen flame until it is red hot and then allowed to cool, so that any microorganisms on it are killed and do not contaminate the culture. The lid of the Petri dish should be lifted at an angle and held over the plate for as short a time as possible, to prevent airborne microorganisms from settling on the agar. The Petri dish should then be sealed with tape, but not all the way round, so that contaminants cannot enter while air can still reach the culture to prevent the growth of anaerobic pathogens. Working near a Bunsen flame creates an updraught of air that carries microorganisms away from the plate.",
+      "marking_points": [
+        { "text": "Sterilise the inoculating loop by heating it until red hot and allowing it to cool before use", "marks": 1, "accepted_variants": ["flame the loop", "sterilise the loop", "heat the loop red hot"], "feedback": "Flaming kills microorganisms on the loop." },
+        { "text": "Lift the Petri dish lid at an angle for the shortest time to prevent airborne contamination", "marks": 1, "accepted_variants": ["open lid minimally", "hold lid at an angle", "reduce airborne contamination"], "feedback": "Minimal opening keeps airborne microbes out." },
+        { "text": "Seal the dish with tape but do not seal it completely, to prevent the growth of anaerobes", "marks": 1, "accepted_variants": ["tape the lid", "do not seal fully", "prevent anaerobic growth"], "feedback": "Partial sealing stops contaminants but allows air in." },
+        { "text": "Work near a Bunsen flame so the updraught carries microorganisms away", "marks": 1, "accepted_variants": ["work near a flame", "updraught of air", "reduces contaminants near the flame"], "feedback": "The rising air current reduces contamination." }
+      ],
+      "explanation": "One mark each for flaming the loop, minimal lid opening, partial sealing of the dish, and working near a flame, each linked to reducing contamination.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Aseptic technique",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe how you would plan a valid and reliable experiment to investigate the effect of temperature on the rate of an enzyme-controlled reaction.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The independent variable is temperature, which would be controlled using a series of water baths, for example at 10, 20, 30, 40 and 50 degrees Celsius. The dependent variable is the rate of reaction, which could be measured by timing how long it takes for a product to be formed or a substrate to disappear. Control variables such as the concentration and volume of the enzyme and substrate, and the pH, which can be kept constant using a buffer, must be controlled so that only temperature affects the rate. The enzyme and substrate solutions should be left in each water bath to reach the set temperature before they are mixed. To make the results reliable, each temperature should be repeated several times and a mean calculated, and any anomalous results should be identified and discarded. A control without the enzyme could be used to show that the reaction is enzyme-controlled. The rate is then calculated and plotted against temperature so that a valid conclusion can be drawn.",
+      "marking_points": [
+        { "text": "Independent variable is temperature, controlled with water baths; dependent variable is rate of reaction, with a stated method of measuring it", "marks": 2 },
+        { "text": "Control variables such as enzyme and substrate concentration and volume and pH (buffer) are kept constant for validity", "marks": 2 },
+        { "text": "Each temperature is repeated and a mean calculated to improve reliability", "marks": 1 },
+        { "text": "Rate is calculated and results plotted, or a control is used, to draw a valid conclusion", "marks": 1 }
+      ],
+      "explanation": "Credit clear identification of the independent and dependent variables, controlled variables for validity, repeats and a mean for reliability, and calculating and plotting the rate to reach a conclusion.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Planning experiments",
+      "variation_number": 6
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Materials",
+  "questions": [
+    {
+      "question_text": "The pascal (Pa), the unit of stress and pressure, is equivalent to which combination of units?",
+      "question_type": "mcq",
+      "options": [
+        "A) N m",
+        "B) N/m",
+        "C) N/m^2",
+        "D) N m^2"
+      ],
+      "correct_answer": "C) N/m^2",
+      "explanation": "Stress and pressure are force divided by area, so 1 Pa = 1 N/m^2.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Stress and pressure",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A spring extends by 4.0 cm when a force of 8.0 N is applied to it, and obeys Hooke's law. Calculate the spring constant in N/m.",
+      "question_type": "calculation",
+      "correct_answer": "200 N/m",
+      "numeric_answer": 200.0,
+      "tolerance": 0.0,
+      "unit": "N/m",
+      "explanation": "Hooke's law is F = kx, so k = F / x. Converting the extension, x = 4.0 cm = 0.040 m, so k = 8.0 / 0.040 = 200 N/m.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Hooke's law",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A steel wire of original length 2.5 m and diameter 0.60 mm supports a load of 45 N, which produces an extension of 1.8 mm. Calculate the Young modulus of the steel.",
+      "question_type": "calculation",
+      "correct_answer": "2.2 x 10^11 Pa",
+      "numeric_answer": 221000000000.0,
+      "tolerance": 5000000000.0,
+      "unit": "Pa",
+      "explanation": "Cross-sectional area A = pi x (d/2)^2 = pi x (0.30 x 10^-3)^2 = 2.83 x 10^-7 m^2. Stress = F/A = 45 / (2.83 x 10^-7) = 1.59 x 10^8 Pa. Strain = extension/length = (1.8 x 10^-3) / 2.5 = 7.2 x 10^-4. Young modulus = stress/strain = (1.59 x 10^8) / (7.2 x 10^-4) = 2.2 x 10^11 Pa.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Young modulus",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A spring with a spring constant of 250 N/m is stretched by 8.0 cm, remaining within its elastic limit. Calculate the elastic strain energy stored in the spring.",
+      "question_type": "calculation",
+      "correct_answer": "0.80 J",
+      "numeric_answer": 0.8,
+      "tolerance": 0.0,
+      "unit": "J",
+      "explanation": "Elastic strain energy = (1/2)kx^2. With x = 8.0 cm = 0.080 m: E = 0.5 x 250 x (0.080)^2 = 0.5 x 250 x 0.0064 = 0.80 J.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Elastic strain energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A small dense metal sphere is dropped into a tall column of oil and, after a short distance, falls at a constant terminal velocity. In terms of the forces acting on the sphere, explain why it reaches a terminal velocity.",
+      "question_type": "structured",
+      "correct_answer": "Three forces act on the sphere: its weight acting downwards, the upthrust acting upwards, and the viscous drag from the oil acting upwards. At first the weight is greater than the upthrust plus drag, so the sphere accelerates. As the speed increases the viscous drag increases, until the upthrust plus drag equals the weight. The resultant force is then zero, the acceleration is zero, and the sphere moves at a constant terminal velocity.",
+      "model_answer": "The sphere experiences its weight downwards, a constant upthrust upwards from the oil it displaces, and a viscous drag upwards. Initially the weight exceeds the total upward force, so there is a resultant downward force and the sphere accelerates. As it speeds up the viscous drag increases (for slow flow the drag is proportional to speed, as in Stokes' law). Eventually the drag has grown enough that the upthrust plus drag equals the weight, the resultant force becomes zero, the acceleration is zero, and the sphere continues at its constant terminal velocity.",
+      "marking_points": [
+        {
+          "text": "Identifies the three forces: weight down, upthrust up, viscous drag up",
+          "marks": 1,
+          "accepted_variants": [
+            "weight",
+            "upthrust",
+            "drag",
+            "viscous",
+            "three forces"
+          ],
+          "feedback": "Weight acts down; upthrust and drag act up."
+        },
+        {
+          "text": "As speed increases the viscous drag increases",
+          "marks": 1,
+          "accepted_variants": [
+            "drag increases",
+            "viscous force increases",
+            "Stokes"
+          ],
+          "feedback": "Drag grows with speed."
+        },
+        {
+          "text": "Weight balanced by upthrust + drag, resultant force zero, constant velocity",
+          "marks": 1,
+          "accepted_variants": [
+            "balanced",
+            "resultant zero",
+            "terminal velocity",
+            "no acceleration"
+          ],
+          "feedback": "Balanced forces give constant velocity."
+        }
+      ],
+      "explanation": "One mark for naming the three forces, one for drag increasing with speed, one for balanced forces giving terminal velocity.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Viscous drag and terminal velocity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ductile metal wire is loaded steadily until it breaks. Without drawing a graph, describe the main features of the stress against strain graph for the wire, explaining the terms limit of proportionality, elastic limit and yield point, and distinguish clearly between elastic and plastic behaviour.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "From the origin the graph is a straight line up to the limit of proportionality, where stress is directly proportional to strain and Hooke's law is obeyed; the gradient of this region is the Young modulus. Just beyond it is the elastic limit: up to this point the wire behaves elastically and returns to its original length when the load is removed, but beyond it the wire is permanently deformed. At the yield point the wire suddenly extends by a large amount for little or no extra stress, marking the start of plastic behaviour, in which the deformation is permanent. Beyond the yield region the stress rises to a maximum (the ultimate tensile stress) and the wire then narrows and breaks at the breaking stress. Elastic behaviour means the wire returns to its original shape when unloaded, whereas plastic behaviour means it keeps a permanent extension.",
+      "marking_points": [
+        {
+          "text": "Limit of proportionality: straight line, stress proportional to strain (Hooke's law), gradient is Young modulus",
+          "marks": 2
+        },
+        {
+          "text": "Elastic limit: up to here the wire returns to original length; beyond it deformation is permanent",
+          "marks": 2
+        },
+        {
+          "text": "Yield point: large extension for little extra stress, start of plastic deformation",
+          "marks": 2
+        },
+        {
+          "text": "Distinguishes elastic (returns to shape) from plastic (permanent), and notes breaking/ultimate tensile stress",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards correct explanation of the three points on the loading curve, the elastic/plastic distinction, and reaching the breaking stress.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Stress-strain behaviour",
+      "variation_number": 1
+    }
+  ]
+}

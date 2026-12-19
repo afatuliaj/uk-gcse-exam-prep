@@ -1,0 +1,91 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Further Mechanics and Thermal Physics",
+  "questions": [
+    {
+      "question_text": "For an object moving in a circle at constant speed, in which direction does the resultant force act?",
+      "question_type": "mcq",
+      "options": ["A) along the direction of motion", "B) towards the centre of the circle", "C) away from the centre of the circle", "D) tangential to the circle"],
+      "correct_answer": "B) towards the centre of the circle",
+      "explanation": "Uniform circular motion requires a centripetal force directed towards the centre of the circle. This force continually changes the direction of the velocity, providing the centripetal acceleration.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Circular motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ball of mass 0.20 kg is attached to a string and moves in a horizontal circle of radius 0.50 m at a constant speed of 4.0 m/s. Calculate the centripetal force acting on the ball.",
+      "question_type": "calculation",
+      "correct_answer": "6.4 N",
+      "numeric_answer": 6.4,
+      "tolerance": 0.1,
+      "unit": "N",
+      "explanation": "F = mv² ÷ r = (0.20 × 4.0²) ÷ 0.50 = (0.20 × 16) ÷ 0.50 = 3.2 ÷ 0.50 = 6.4 N.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Centripetal force",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the energy needed to raise the temperature of 2.0 kg of water from 20 °C to 100 °C. (Specific heat capacity of water = 4200 J/kg/K.)",
+      "question_type": "calculation",
+      "correct_answer": "6.72 × 10⁵ J",
+      "numeric_answer": 672000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "Temperature change Δθ = 100 - 20 = 80 K. Q = mcΔθ = 2.0 × 4200 × 80 = 672 000 J = 6.72 × 10⁵ J.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Specific heat capacity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A fixed mass of ideal gas occupies a volume of 0.020 m³ at a pressure of 1.0 × 10⁵ Pa and a temperature of 300 K. Calculate the number of moles of gas present. (Molar gas constant R = 8.31 J/K/mol.)",
+      "question_type": "calculation",
+      "correct_answer": "0.80 mol",
+      "numeric_answer": 0.80,
+      "tolerance": 0.02,
+      "unit": "mol",
+      "explanation": "Rearranging pV = nRT gives n = pV ÷ (RT) = (1.0 × 10⁵ × 0.020) ÷ (8.31 × 300) = 2000 ÷ 2493 = 0.80 mol.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Ideal gases",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Define simple harmonic motion and state the relationship between the acceleration and the displacement of an object oscillating with simple harmonic motion.",
+      "question_type": "structured",
+      "correct_answer": "SHM is motion where the acceleration is proportional to the displacement from equilibrium and is always directed towards equilibrium, so a = -ω²x.",
+      "model_answer": "Simple harmonic motion is oscillating motion in which the acceleration of the object is directly proportional to its displacement from a fixed equilibrium position, and the acceleration is always directed towards that equilibrium position. This is written as a = -ω²x, where ω is the angular frequency and the minus sign shows that the acceleration is in the opposite direction to the displacement.",
+      "marking_points": [
+        {"text": "Acceleration is proportional to displacement from equilibrium", "marks": 1, "accepted_variants": ["proportional to displacement", "a proportional to x"], "feedback": "a is proportional to x."},
+        {"text": "Acceleration is always directed towards the equilibrium position", "marks": 1, "accepted_variants": ["towards equilibrium", "opposite to displacement", "restoring"], "feedback": "The acceleration points back to equilibrium."},
+        {"text": "Relationship a = -ω²x", "marks": 1, "accepted_variants": ["a = -w^2 x", "a = -omega^2 x", "-ω²x"], "feedback": "The defining SHM equation."}
+      ],
+      "explanation": "Rewards the proportionality, the direction towards equilibrium, and the equation a = -ω²x.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Simple harmonic motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Using the kinetic theory of gases, explain how the molecules of a gas exert a pressure on the walls of their container, and why increasing the temperature of the gas at constant volume increases the pressure.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The molecules of a gas move rapidly and randomly. When a molecule collides with a wall of the container it rebounds, so its momentum changes. By Newton's second law this change of momentum means the wall exerts a force on the molecule and, by Newton's third law, the molecule exerts an equal and opposite force on the wall. The pressure is the total force from the huge number of such collisions per second divided by the area of the wall. If the temperature is increased at constant volume, the mean kinetic energy of the molecules increases, so they move faster. They then hit the walls more frequently and each collision produces a greater change of momentum, so the average force on the walls, and therefore the pressure, increases.",
+      "marking_points": [
+        {"text": "Molecules move randomly and collide with the walls, changing momentum and exerting a force", "marks": 2},
+        {"text": "Pressure is the total force from many collisions per unit area", "marks": 2},
+        {"text": "Higher temperature means higher mean kinetic energy and speed, so more frequent and harder collisions, raising pressure", "marks": 2}
+      ],
+      "explanation": "Rewards the collision-and-momentum origin of force, the pressure definition, and the temperature-speed-pressure link.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Kinetic theory",
+      "variation_number": 1
+    }
+  ]
+}

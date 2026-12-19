@@ -1,0 +1,95 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Organic Chemistry",
+  "questions": [
+    {
+      "question_text": "What is the general formula of the alkanes?",
+      "question_type": "mcq",
+      "options": ["A) CₙH₂ₙ", "B) CₙH₂ₙ₊₂", "C) CₙH₂ₙ₋₂", "D) CₙHₙ"],
+      "correct_answer": "B) CₙH₂ₙ₊₂",
+      "explanation": "Alkanes are saturated hydrocarbons with the general formula CₙH₂ₙ₊₂. For example, when n = 1 this gives CH₄ (methane). CₙH₂ₙ is the general formula for the alkenes.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Alkanes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An alkane molecule contains 4 carbon atoms. Use the general formula CₙH₂ₙ₊₂ to work out the number of hydrogen atoms in one molecule.",
+      "question_type": "calculation",
+      "correct_answer": "10",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "explanation": "Using CₙH₂ₙ₊₂ with n = 4: number of hydrogen atoms = (2 × 4) + 2 = 8 + 2 = 10. The molecule is C₄H₁₀ (butane). It is a count of atoms, so it has no unit.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Alkanes",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Calculate the relative formula mass (Mr) of ethanol, C₂H₅OH. (Ar: C = 12, H = 1, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "46",
+      "numeric_answer": 46,
+      "tolerance": 0,
+      "explanation": "Ethanol contains 2 carbon, 6 hydrogen and 1 oxygen atom. Mr = (2 × 12) + (6 × 1) + 16 = 24 + 6 + 16 = 46. Relative formula mass has no unit.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Alcohols",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how fractional distillation is used to separate crude oil into useful fractions. Refer to the temperature of the column and to boiling points.",
+      "question_type": "structured",
+      "correct_answer": "The crude oil is heated so it evaporates; the vapours rise up a column that is hot at the bottom and cool at the top; hydrocarbons condense at different heights depending on their boiling points, with long chains (high boiling point) condensing near the bottom and short chains (low boiling point) near the top.",
+      "model_answer": "The crude oil is heated until it evaporates and the vapours enter a fractionating column. The column is hot at the bottom and gets cooler towards the top. As the vapours rise they cool down. Each hydrocarbon condenses when it reaches the part of the column that is at its boiling point. Hydrocarbons with high boiling points (long chains) condense low down near the bottom, and hydrocarbons with low boiling points (short chains) condense higher up near the top. The fractions are collected at different levels.",
+      "marking_points": [
+        {"text": "Crude oil is heated so that it evaporates (forms vapour)", "marks": 1, "accepted_variants": ["heated and evaporates", "vaporised", "turns to gas"], "feedback": "The oil must be turned into vapour first."},
+        {"text": "The column is hot at the bottom and cooler at the top", "marks": 1, "accepted_variants": ["temperature gradient", "hotter at bottom", "cooler at top"], "feedback": "There is a temperature gradient up the column."},
+        {"text": "Hydrocarbons condense at different heights according to their boiling points", "marks": 1, "accepted_variants": ["condense at different levels", "condense at boiling point", "separate by boiling point"], "feedback": "Each fraction condenses where the temperature matches its boiling point."},
+        {"text": "Long chains (high boiling point) condense near the bottom; short chains (low boiling point) near the top", "marks": 1, "accepted_variants": ["long chains at bottom", "short chains at top", "high boiling point at bottom"], "feedback": "Boiling point increases with chain length."}
+      ],
+      "explanation": "Credit evaporation, the temperature gradient, condensing by boiling point, and the correct positions of long and short chains.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Crude Oil and Fractional Distillation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what cracking is, why the oil industry carries it out, and name the two types of product formed.",
+      "question_type": "structured",
+      "correct_answer": "Cracking breaks large hydrocarbon molecules into smaller ones using heat and a catalyst or steam; it is done because there is greater demand for short-chain hydrocarbons than long-chain ones; the products are smaller alkanes and alkenes.",
+      "model_answer": "Cracking is the breaking down of large, long-chain hydrocarbon molecules into smaller, more useful ones. It is carried out by heating and passing the hydrocarbon over a hot catalyst, or by mixing it with steam at a high temperature. It is done because there is much greater demand for short-chain hydrocarbons, such as those used for petrol, than there is supply, while there is a surplus of long-chain hydrocarbons. The products are smaller alkanes and alkenes; the alkenes are useful for making polymers.",
+      "marking_points": [
+        {"text": "Cracking breaks large or long-chain hydrocarbons into smaller molecules", "marks": 1, "accepted_variants": ["breaks big molecules into small", "splits long chains", "breaks down long-chain hydrocarbons"], "feedback": "Large molecules are split into smaller ones."},
+        {"text": "It uses heat and a catalyst, or heat and steam", "marks": 1, "accepted_variants": ["catalyst", "steam", "high temperature and catalyst"], "feedback": "Catalytic or steam cracking, both need heat."},
+        {"text": "It is done because demand for short-chain hydrocarbons is greater than supply", "marks": 1, "accepted_variants": ["more demand for short chains", "to meet demand for petrol", "supply and demand"], "feedback": "Short-chain products are in higher demand."},
+        {"text": "Products are smaller alkanes and alkenes", "marks": 1, "accepted_variants": ["alkanes and alkenes", "smaller alkanes and alkenes"], "feedback": "Cracking produces alkanes and alkenes."}
+      ],
+      "explanation": "Credit the definition, the conditions, the economic reason, and both product types.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Cracking",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how addition polymers such as poly(ethene) are formed from alkene monomers. Use the idea of the carbon to carbon double bond to explain why alkenes can polymerise but alkanes cannot. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Alkenes such as ethene contain a carbon to carbon double bond (C=C), which makes them unsaturated. In addition polymerisation many small alkene molecules, called monomers, join together. One of the two bonds in each C=C double bond opens up, and this allows the monomers to bond to one another, forming long chains. Thousands of monomers join in this way to make a single very large molecule called a polymer, and no other product is formed. Alkanes are saturated and contain only single carbon to carbon bonds, so they have no double bond to open up and cannot join together in this way.",
+      "marking_points": [
+        {"text": "Alkenes contain a C=C double bond and are unsaturated", "marks": 1},
+        {"text": "Many small alkene molecules (monomers) join together", "marks": 1},
+        {"text": "The double bond opens up, allowing the monomers to bond to each other in long chains", "marks": 2},
+        {"text": "A very large polymer molecule forms with no other product, whereas alkanes have only single bonds so cannot polymerise this way", "marks": 2}
+      ],
+      "explanation": "Credit the C=C double bond, monomers joining, the double bond opening, and the contrast with saturated alkanes.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Polymers",
+      "variation_number": 1
+    }
+  ]
+}

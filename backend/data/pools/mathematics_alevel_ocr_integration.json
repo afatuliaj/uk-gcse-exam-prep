@@ -1,0 +1,1254 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Integration",
+  "questions": [
+    {
+      "question_text": "Find ∫ 6x² dx.",
+      "question_type": "short_answer",
+      "correct_answer": "2x³ + c",
+      "explanation": "Increase the power by 1 and divide by the new power: ∫ 6x² dx = 6x³/3 + c = 2x³ + c.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 1,
+      "accepted_answers": [
+        "2x³ + c"
+      ]
+    },
+    {
+      "question_text": "Evaluate the definite integral ∫ from 1 to 3 of (2x + 1) dx.",
+      "question_type": "calculation",
+      "correct_answer": "10",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "explanation": "∫(2x + 1) dx = x² + x. Evaluate between the limits: (3² + 3) − (1² + 1) = (9 + 3) − (1 + 1) = 12 − 2 = 10.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Evaluate the definite integral ∫ from 0 to 2 of (3x² − 4x + 1) dx.",
+      "question_type": "calculation",
+      "correct_answer": "2",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "explanation": "∫(3x² − 4x + 1) dx = x³ − 2x² + x. At x = 2: 8 − 8 + 2 = 2. At x = 0: 0. So the integral is 2 − 0 = 2.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the area of the region bounded by the curve y = 4x³, the x-axis, and the lines x = 1 and x = 2.",
+      "question_type": "calculation",
+      "correct_answer": "15",
+      "numeric_answer": 15,
+      "tolerance": 0,
+      "explanation": "Area = ∫ from 1 to 2 of 4x³ dx = [x⁴] from 1 to 2 = 2⁴ − 1⁴ = 16 − 1 = 15.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Area under a curve",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The gradient of a curve is given by dy/dx = 6x − 4, and the curve passes through the point (2, 5). Find the equation of the curve.",
+      "question_type": "structured",
+      "correct_answer": "y = 3x² − 4x + 1",
+      "model_answer": "Integrate the gradient: y = ∫(6x − 4) dx = 3x² − 4x + c. Substitute (2, 5): 5 = 3(2²) − 4(2) + c = 12 − 8 + c = 4 + c, so c = 1. The equation is y = 3x² − 4x + 1.",
+      "marking_points": [
+        {
+          "text": "Integrates to 3x² − 4x + c",
+          "marks": 2,
+          "accepted_variants": [
+            "3x² − 4x + c",
+            "3x^2-4x+c"
+          ]
+        },
+        {
+          "text": "Substitutes (2, 5) to find c = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "c = 1",
+            "1"
+          ]
+        },
+        {
+          "text": "y = 3x² − 4x + 1",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 3x² − 4x + 1",
+            "y=3x^2-4x+1"
+          ]
+        }
+      ],
+      "explanation": "Integrating gives y = 3x² − 4x + c, and the point (2, 5) gives c = 1.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find the area of the finite region enclosed between the curve y = x² and the line y = x + 2.",
+      "question_type": "structured",
+      "correct_answer": "4.5 (that is, 9/2)",
+      "model_answer": "The curve and line meet where x² = x + 2, so x² − x − 2 = 0, giving (x − 2)(x + 1) = 0 and x = −1 or x = 2. The line is above the curve between these points, so Area = ∫ from −1 to 2 of (x + 2 − x²) dx = [x²/2 + 2x − x³/3]. At x = 2: 2 + 4 − 8/3 = 10/3. At x = −1: 1/2 − 2 + 1/3 = −7/6. Area = 10/3 − (−7/6) = 27/6 = 4.5.",
+      "marking_points": [
+        {
+          "text": "Finds intersections x = −1 and x = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "x = −1 and x = 2",
+            "-1 and 2",
+            "x=-1, x=2"
+          ]
+        },
+        {
+          "text": "Sets up ∫ from −1 to 2 of (x + 2 − x²) dx",
+          "marks": 1,
+          "accepted_variants": [
+            "(x + 2 − x²)",
+            "line minus curve",
+            "x+2-x^2"
+          ]
+        },
+        {
+          "text": "Integrates to x²/2 + 2x − x³/3",
+          "marks": 1,
+          "accepted_variants": [
+            "x²/2 + 2x − x³/3",
+            "x^2/2+2x-x^3/3"
+          ]
+        },
+        {
+          "text": "Evaluates to 4.5 (9/2)",
+          "marks": 1,
+          "accepted_variants": [
+            "4.5",
+            "9/2",
+            "4.50"
+          ]
+        }
+      ],
+      "explanation": "The region runs from x = −1 to x = 2, and integrating (line minus curve) gives an area of 9/2 = 4.5.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Area between curves",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find ∫ (6x² − 4x + 3/x²) dx.",
+      "question_type": "structured",
+      "correct_answer": "2x³ − 2x² − 3/x + c",
+      "model_answer": "Write 3/x² as 3x^(−2). Then ∫ 6x² dx = 2x³, ∫ −4x dx = −2x², and ∫ 3x^(−2) dx = 3x^(−1)/(−1) = −3/x. So the integral is 2x³ − 2x² − 3/x + c.",
+      "marking_points": [
+        {
+          "text": "∫ 6x² dx = 2x³",
+          "marks": 1,
+          "accepted_variants": [
+            "2x³",
+            "2x^3"
+          ],
+          "feedback": "Raise the power by 1 and divide by the new power."
+        },
+        {
+          "text": "∫ −4x dx = −2x²",
+          "marks": 1,
+          "accepted_variants": [
+            "-2x²",
+            "−2x²",
+            "-2x^2"
+          ],
+          "feedback": "Raise the power by 1 and divide by the new power."
+        },
+        {
+          "text": "Writes 3/x² as 3x^(−2) and integrates to −3/x",
+          "marks": 1,
+          "accepted_variants": [
+            "-3/x",
+            "−3/x",
+            "-3x^(-1)"
+          ],
+          "feedback": "The new power is −1, so divide by −1."
+        },
+        {
+          "text": "Includes the constant of integration + c",
+          "marks": 1,
+          "accepted_variants": [
+            "+ c",
+            "+c",
+            "constant of integration"
+          ],
+          "feedback": "An indefinite integral always needs + c."
+        }
+      ],
+      "explanation": "∫ (6x² − 4x + 3x^(−2)) dx = 2x³ − 2x² − 3x^(−1) + c = 2x³ − 2x² − 3/x + c.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find ∫ (4√x + 1/√x) dx for x > 0.",
+      "question_type": "structured",
+      "correct_answer": "(8/3)x^(3/2) + 2√x + c",
+      "model_answer": "Write the integrand as 4x^(1/2) + x^(−1/2). Then ∫ 4x^(1/2) dx = 4 × x^(3/2)/(3/2) = (8/3)x^(3/2), and ∫ x^(−1/2) dx = x^(1/2)/(1/2) = 2x^(1/2). So the integral is (8/3)x^(3/2) + 2√x + c.",
+      "marking_points": [
+        {
+          "text": "Writes 4√x as 4x^(1/2) and 1/√x as x^(−1/2)",
+          "marks": 1,
+          "accepted_variants": [
+            "4x^(1/2)",
+            "x^(-1/2)",
+            "index form"
+          ],
+          "feedback": "Convert roots to fractional powers before integrating."
+        },
+        {
+          "text": "∫ 4x^(1/2) dx = (8/3)x^(3/2)",
+          "marks": 1,
+          "accepted_variants": [
+            "(8/3)x^(3/2)",
+            "8/3 x^1.5",
+            "(8/3)x√x"
+          ],
+          "feedback": "The new power is 3/2, so divide by 3/2."
+        },
+        {
+          "text": "∫ x^(−1/2) dx = 2x^(1/2)",
+          "marks": 1,
+          "accepted_variants": [
+            "2x^(1/2)",
+            "2√x",
+            "2 root x"
+          ],
+          "feedback": "The new power is 1/2, so divide by 1/2."
+        },
+        {
+          "text": "Includes the constant of integration + c",
+          "marks": 1,
+          "accepted_variants": [
+            "+ c",
+            "+c",
+            "constant of integration"
+          ],
+          "feedback": "An indefinite integral always needs + c."
+        }
+      ],
+      "explanation": "∫ (4x^(1/2) + x^(−1/2)) dx = (8/3)x^(3/2) + 2x^(1/2) + c = (8/3)x^(3/2) + 2√x + c.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Indefinite integration",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Evaluate ∫ from 1 to 4 of 6√x dx.",
+      "question_type": "calculation",
+      "correct_answer": "28",
+      "numeric_answer": 28,
+      "tolerance": 0,
+      "explanation": "∫ 6x^(1/2) dx = 6 × x^(3/2)/(3/2) = 4x^(3/2). At x = 4, 4 × 4^(3/2) = 4 × 8 = 32. At x = 1, 4 × 1 = 4. The definite integral is 32 − 4 = 28.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Show that ∫ from 1 to 2 of 12/x³ dx = 4.5.",
+      "question_type": "structured",
+      "correct_answer": "the integral equals 4.5",
+      "model_answer": "Write 12/x³ as 12x^(−3). Then ∫ 12x^(−3) dx = 12x^(−2)/(−2) = −6x^(−2) = −6/x². At x = 2 this is −6/4 = −1.5, and at x = 1 it is −6/1 = −6. The definite integral is −1.5 − (−6) = 4.5, as required.",
+      "marking_points": [
+        {
+          "text": "Writes 12/x³ as 12x^(−3)",
+          "marks": 1,
+          "accepted_variants": [
+            "12x^(-3)",
+            "12x^-3",
+            "index form"
+          ],
+          "feedback": "Convert the fraction to a negative power."
+        },
+        {
+          "text": "Integrates to −6x^(−2), that is −6/x²",
+          "marks": 1,
+          "accepted_variants": [
+            "-6/x²",
+            "−6x^(−2)",
+            "-6x^-2"
+          ],
+          "feedback": "The new power is −2, so divide by −2."
+        },
+        {
+          "text": "Substitutes the limits: (−6/4) − (−6/1)",
+          "marks": 1,
+          "accepted_variants": [
+            "-1.5 - (-6)",
+            "(−6/4) − (−6)",
+            "substitutes limits"
+          ],
+          "feedback": "Evaluate at the upper limit and subtract the value at the lower limit."
+        },
+        {
+          "text": "Obtains 4.5",
+          "marks": 1,
+          "accepted_variants": [
+            "4.5",
+            "9/2",
+            "4.50"
+          ],
+          "feedback": "Take care with the double negative."
+        }
+      ],
+      "explanation": "∫ 12x^(−3) dx = −6x^(−2). Evaluating between 1 and 2 gives (−6/4) − (−6) = −1.5 + 6 = 4.5.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Definite integrals",
+      "variation_number": 4
+    },
+    {
+      "question_text": "The curve C has equation y = 9 − x². The region R is bounded by C and the x-axis, and lies entirely above the x-axis. Find the area of R.",
+      "question_type": "calculation",
+      "correct_answer": "36",
+      "numeric_answer": 36,
+      "tolerance": 0,
+      "explanation": "C meets the x-axis where 9 − x² = 0, that is x = −3 and x = 3, and y > 0 between these values. Area = ∫ from −3 to 3 of (9 − x²) dx = [9x − x³/3]. At x = 3 this is 27 − 9 = 18, and at x = −3 it is −27 + 9 = −18. The area is 18 − (−18) = 36.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Area under a curve",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve y = x² − 2x lies below the x-axis for 0 < x < 2. Find the area of the region enclosed between the curve and the x-axis from x = 0 to x = 2.",
+      "question_type": "structured",
+      "correct_answer": "4/3",
+      "model_answer": "∫ (x² − 2x) dx = x³/3 − x². Evaluating from 0 to 2 gives (8/3 − 4) − 0 = −4/3. The integral is negative because the region lies below the x-axis, so the area is the modulus of this value, namely 4/3.",
+      "marking_points": [
+        {
+          "text": "Integrates to x³/3 − x²",
+          "marks": 1,
+          "accepted_variants": [
+            "x³/3 − x²",
+            "x^3/3-x^2"
+          ],
+          "feedback": "Integrate term by term."
+        },
+        {
+          "text": "Substitutes the limits to obtain 8/3 − 4",
+          "marks": 1,
+          "accepted_variants": [
+            "8/3 - 4",
+            "-4/3",
+            "−4/3"
+          ],
+          "feedback": "Evaluate at x = 2 and subtract the value at x = 0."
+        },
+        {
+          "text": "Recognises the negative value means the region lies below the x-axis",
+          "marks": 1,
+          "accepted_variants": [
+            "below the axis",
+            "negative because below x-axis",
+            "takes the modulus"
+          ],
+          "feedback": "An area cannot be negative; explain the sign."
+        },
+        {
+          "text": "Area = 4/3",
+          "marks": 1,
+          "accepted_variants": [
+            "4/3",
+            "1.33",
+            "1 1/3"
+          ],
+          "feedback": "Take the positive value."
+        }
+      ],
+      "explanation": "∫ from 0 to 2 of (x² − 2x) dx = [x³/3 − x²] from 0 to 2 = 8/3 − 4 = −4/3. Since the region lies below the x-axis the integral is negative, so the area is 4/3.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Area under a curve",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find the area of the finite region enclosed between the curves y = x² and y = 8 − x², giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "21.3",
+      "numeric_answer": 21.3,
+      "tolerance": 0.05,
+      "explanation": "The curves meet where x² = 8 − x², so 2x² = 8 and x = −2 or x = 2. Between these values 8 − x² lies above x², so Area = ∫ from −2 to 2 of (8 − x² − x²) dx = ∫ from −2 to 2 of (8 − 2x²) dx = [8x − (2/3)x³]. At x = 2 this is 16 − 16/3 = 32/3, and at x = −2 it is −32/3. The area is 64/3 = 21.333, which is 21.3 to 3 significant figures.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Area between curves",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The line y = 2x meets the curve y = x(4 − x) at the origin and at one other point. Find the area of the finite region enclosed between the line and the curve.",
+      "question_type": "structured",
+      "correct_answer": "4/3",
+      "model_answer": "The line meets the curve where x(4 − x) = 2x, that is 4x − x² = 2x, so 2x − x² = 0 and x(2 − x) = 0, giving x = 0 and x = 2. Between these values the curve lies above the line, since at x = 1 the curve gives 3 and the line gives 2. So Area = ∫ from 0 to 2 of (4x − x² − 2x) dx = ∫ from 0 to 2 of (2x − x²) dx = [x² − x³/3] from 0 to 2 = 4 − 8/3 = 4/3.",
+      "marking_points": [
+        {
+          "text": "Sets x(4 − x) = 2x",
+          "marks": 1,
+          "accepted_variants": [
+            "x(4 - x) = 2x",
+            "4x - x² = 2x",
+            "equates the two"
+          ],
+          "feedback": "The intersections are where the two expressions for y are equal."
+        },
+        {
+          "text": "Solves to give x = 0 and x = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 0 and x = 2",
+            "0 and 2",
+            "x(2-x)=0"
+          ],
+          "feedback": "Collect terms and factorise."
+        },
+        {
+          "text": "Forms ∫ from 0 to 2 of (2x − x²) dx",
+          "marks": 1,
+          "accepted_variants": [
+            "(2x - x²)",
+            "curve minus line",
+            "2x-x^2"
+          ],
+          "feedback": "Integrate the upper curve minus the lower one."
+        },
+        {
+          "text": "Integrates to x² − x³/3",
+          "marks": 1,
+          "accepted_variants": [
+            "x² − x³/3",
+            "x^2-x^3/3"
+          ],
+          "feedback": "Integrate term by term."
+        },
+        {
+          "text": "Area = 4/3",
+          "marks": 1,
+          "accepted_variants": [
+            "4/3",
+            "1.33",
+            "1 1/3"
+          ],
+          "feedback": "Substitute the limits: 4 − 8/3."
+        }
+      ],
+      "explanation": "The intersections are at x = 0 and x = 2, and the curve is above the line between them. Area = ∫ from 0 to 2 of (2x − x²) dx = [x² − x³/3] = 4 − 8/3 = 4/3.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Area between curves",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find ∫ (4e^(2x) + 3 cos x) dx, where x is measured in radians.",
+      "question_type": "structured",
+      "correct_answer": "2e^(2x) + 3 sin x + c",
+      "model_answer": "∫ 4e^(2x) dx = 4e^(2x)/2 = 2e^(2x), and ∫ 3 cos x dx = 3 sin x. So the integral is 2e^(2x) + 3 sin x + c.",
+      "marking_points": [
+        {
+          "text": "∫ 4e^(2x) dx = 2e^(2x)",
+          "marks": 1,
+          "accepted_variants": [
+            "2e^(2x)",
+            "2e^2x"
+          ],
+          "feedback": "Integrating e^(kx) divides by k."
+        },
+        {
+          "text": "∫ 3 cos x dx = 3 sin x",
+          "marks": 1,
+          "accepted_variants": [
+            "3 sin x",
+            "3sinx"
+          ],
+          "feedback": "The integral of cos x is sin x."
+        },
+        {
+          "text": "Includes the constant of integration + c",
+          "marks": 1,
+          "accepted_variants": [
+            "+ c",
+            "+c",
+            "constant of integration"
+          ],
+          "feedback": "An indefinite integral always needs + c."
+        }
+      ],
+      "explanation": "∫ 4e^(2x) dx = 2e^(2x) and ∫ 3 cos x dx = 3 sin x, so the answer is 2e^(2x) + 3 sin x + c.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Integrating exponentials and trigonometric functions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Evaluate ∫ from 0 to π/3 of sin 3x dx, where x is measured in radians.",
+      "question_type": "calculation",
+      "correct_answer": "2/3",
+      "numeric_answer": 0.6667,
+      "tolerance": 0.005,
+      "explanation": "∫ sin 3x dx = −(1/3) cos 3x. At x = π/3, 3x = π and cos π = −1, giving −(1/3)(−1) = 1/3. At x = 0, cos 0 = 1, giving −1/3. The definite integral is 1/3 − (−1/3) = 2/3.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Integrating exponentials and trigonometric functions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Find ∫ (6/x + 2 sec²x) dx for x > 0, where x is measured in radians.",
+      "question_type": "structured",
+      "correct_answer": "6 ln x + 2 tan x + c",
+      "model_answer": "∫ 6/x dx = 6 ln x for x > 0, and ∫ 2 sec²x dx = 2 tan x since the derivative of tan x is sec²x. So the integral is 6 ln x + 2 tan x + c.",
+      "marking_points": [
+        {
+          "text": "∫ 6/x dx = 6 ln x",
+          "marks": 1,
+          "accepted_variants": [
+            "6 ln x",
+            "6lnx",
+            "6 ln|x|"
+          ],
+          "feedback": "The integral of 1/x is ln x for positive x."
+        },
+        {
+          "text": "∫ 2 sec²x dx = 2 tan x",
+          "marks": 1,
+          "accepted_variants": [
+            "2 tan x",
+            "2tanx"
+          ],
+          "feedback": "Recall that the derivative of tan x is sec²x."
+        },
+        {
+          "text": "Includes the constant of integration + c",
+          "marks": 1,
+          "accepted_variants": [
+            "+ c",
+            "+c",
+            "constant of integration"
+          ],
+          "feedback": "An indefinite integral always needs + c."
+        }
+      ],
+      "explanation": "∫ 6/x dx = 6 ln x and ∫ 2 sec²x dx = 2 tan x, so the answer is 6 ln x + 2 tan x + c.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Integrating exponentials and trigonometric functions",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Use the substitution u = x² + 1 to find ∫ 2x(x² + 1)⁵ dx.",
+      "question_type": "structured",
+      "correct_answer": "(x² + 1)⁶/6 + c",
+      "model_answer": "With u = x² + 1, du/dx = 2x, so du = 2x dx. The integral becomes ∫ u⁵ du = u⁶/6 + c. Substituting back gives (x² + 1)⁶/6 + c.",
+      "marking_points": [
+        {
+          "text": "du/dx = 2x, so du = 2x dx",
+          "marks": 1,
+          "accepted_variants": [
+            "du = 2x dx",
+            "du/dx = 2x"
+          ],
+          "feedback": "Differentiate the substitution."
+        },
+        {
+          "text": "The integral becomes ∫ u⁵ du",
+          "marks": 1,
+          "accepted_variants": [
+            "∫ u⁵ du",
+            "u^5 du"
+          ],
+          "feedback": "The 2x dx is exactly du."
+        },
+        {
+          "text": "Integrates to u⁶/6",
+          "marks": 1,
+          "accepted_variants": [
+            "u⁶/6",
+            "u^6/6"
+          ],
+          "feedback": "Use the standard power rule in u."
+        },
+        {
+          "text": "Substitutes back: (x² + 1)⁶/6 + c",
+          "marks": 1,
+          "accepted_variants": [
+            "(x² + 1)⁶/6 + c",
+            "(x^2+1)^6/6+c"
+          ],
+          "feedback": "Replace u by x² + 1 and add the constant."
+        }
+      ],
+      "explanation": "u = x² + 1 gives du = 2x dx, so ∫ 2x(x² + 1)⁵ dx = ∫ u⁵ du = u⁶/6 + c = (x² + 1)⁶/6 + c.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Integration by substitution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Use the substitution u = 3x + 1 to evaluate ∫ from 0 to 1 of x√(3x + 1) dx, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.859",
+      "numeric_answer": 0.859,
+      "tolerance": 0.002,
+      "explanation": "With u = 3x + 1, du = 3 dx and x = (u − 1)/3. When x = 0, u = 1; when x = 1, u = 4. The integral becomes ∫ from 1 to 4 of ((u − 1)/3) u^(1/2) (du/3) = (1/9) ∫ from 1 to 4 of (u^(3/2) − u^(1/2)) du = (1/9)[(2/5)u^(5/2) − (2/3)u^(3/2)]. At u = 4 this bracket is (2/5)(32) − (2/3)(8) = 12.8 − 5.3333 = 7.4667, and at u = 1 it is 0.4 − 0.6667 = −0.2667. The difference is 7.7333, so the integral is 7.7333/9 = 0.85926, which is 0.859 to 3 significant figures.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Integration by substitution",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Use the substitution u = cos x to find ∫ sin x cos⁴x dx, where x is measured in radians.",
+      "question_type": "structured",
+      "correct_answer": "−(cos⁵x)/5 + c",
+      "model_answer": "With u = cos x, du/dx = −sin x, so sin x dx = −du. The integral becomes ∫ u⁴(−du) = −∫ u⁴ du = −u⁵/5 + c. Substituting back gives −(cos⁵x)/5 + c. Checking by differentiation, d/dx[−(cos⁵x)/5] = −(5 cos⁴x)(−sin x)/5 = sin x cos⁴x.",
+      "marking_points": [
+        {
+          "text": "du/dx = −sin x, so sin x dx = −du",
+          "marks": 1,
+          "accepted_variants": [
+            "du = -sin x dx",
+            "sin x dx = -du",
+            "du/dx = −sin x"
+          ],
+          "feedback": "Differentiate the substitution and take care with the sign."
+        },
+        {
+          "text": "The integral becomes −∫ u⁴ du",
+          "marks": 1,
+          "accepted_variants": [
+            "-∫u⁴ du",
+            "-u^4 du",
+            "minus integral of u^4"
+          ],
+          "feedback": "Replace cos x by u and sin x dx by −du."
+        },
+        {
+          "text": "Integrates to −u⁵/5",
+          "marks": 1,
+          "accepted_variants": [
+            "-u⁵/5",
+            "−u⁵/5",
+            "-u^5/5"
+          ],
+          "feedback": "Use the standard power rule in u."
+        },
+        {
+          "text": "Substitutes back: −(cos⁵x)/5 + c",
+          "marks": 1,
+          "accepted_variants": [
+            "-(cos⁵x)/5 + c",
+            "-cos^5x/5+c",
+            "−(cos x)⁵/5 + c"
+          ],
+          "feedback": "Replace u by cos x and add the constant."
+        }
+      ],
+      "explanation": "u = cos x gives sin x dx = −du, so ∫ sin x cos⁴x dx = −∫ u⁴ du = −u⁵/5 + c = −(cos⁵x)/5 + c.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Integration by substitution",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Find ∫ xe^(2x) dx.",
+      "question_type": "structured",
+      "correct_answer": "½xe^(2x) − ¼e^(2x) + c",
+      "model_answer": "Take u = x and dv/dx = e^(2x), so du/dx = 1 and v = ½e^(2x). Integration by parts gives ∫ xe^(2x) dx = ½xe^(2x) − ∫ ½e^(2x) dx = ½xe^(2x) − ¼e^(2x) + c.",
+      "marking_points": [
+        {
+          "text": "Chooses u = x and dv/dx = e^(2x)",
+          "marks": 1,
+          "accepted_variants": [
+            "u = x",
+            "dv/dx = e^(2x)",
+            "integration by parts"
+          ],
+          "feedback": "Choose u to be the part that simplifies when differentiated."
+        },
+        {
+          "text": "v = ½e^(2x)",
+          "marks": 1,
+          "accepted_variants": [
+            "½e^(2x)",
+            "0.5e^2x",
+            "e^(2x)/2"
+          ],
+          "feedback": "Integrate e^(2x) by dividing by 2."
+        },
+        {
+          "text": "Obtains ½xe^(2x) − ∫ ½e^(2x) dx",
+          "marks": 1,
+          "accepted_variants": [
+            "½xe^(2x) − ∫½e^(2x) dx",
+            "uv - ∫v du"
+          ],
+          "feedback": "Apply the formula uv − ∫ v (du/dx) dx."
+        },
+        {
+          "text": "Answer ½xe^(2x) − ¼e^(2x) + c",
+          "marks": 1,
+          "accepted_variants": [
+            "½xe^(2x) − ¼e^(2x) + c",
+            "0.5xe^2x - 0.25e^2x + c"
+          ],
+          "feedback": "Integrate ½e^(2x) to get ¼e^(2x)."
+        }
+      ],
+      "explanation": "With u = x and v = ½e^(2x), integration by parts gives ½xe^(2x) − ∫ ½e^(2x) dx = ½xe^(2x) − ¼e^(2x) + c. Differentiating this back gives ½e^(2x) + xe^(2x) − ½e^(2x) = xe^(2x).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Integration by parts",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find ∫ x ln x dx for x > 0.",
+      "question_type": "structured",
+      "correct_answer": "½x² ln x − ¼x² + c",
+      "model_answer": "Take u = ln x and dv/dx = x, so du/dx = 1/x and v = ½x². Integration by parts gives ∫ x ln x dx = ½x² ln x − ∫ ½x² × (1/x) dx = ½x² ln x − ∫ ½x dx = ½x² ln x − ¼x² + c.",
+      "marking_points": [
+        {
+          "text": "Chooses u = ln x and dv/dx = x",
+          "marks": 1,
+          "accepted_variants": [
+            "u = ln x",
+            "dv/dx = x",
+            "integration by parts"
+          ],
+          "feedback": "Choose ln x as u, since it has no simple integral."
+        },
+        {
+          "text": "v = ½x² and du/dx = 1/x",
+          "marks": 1,
+          "accepted_variants": [
+            "½x²",
+            "v = x²/2",
+            "du/dx = 1/x"
+          ],
+          "feedback": "Integrate x and differentiate ln x."
+        },
+        {
+          "text": "Obtains ½x² ln x − ∫ ½x dx",
+          "marks": 1,
+          "accepted_variants": [
+            "½x² ln x − ∫½x dx",
+            "uv - ∫v du",
+            "x²/2 × 1/x = x/2"
+          ],
+          "feedback": "The x² and 1/x combine to give x/2 inside the integral."
+        },
+        {
+          "text": "∫ ½x dx = ¼x²",
+          "marks": 1,
+          "accepted_variants": [
+            "¼x²",
+            "x²/4",
+            "0.25x^2"
+          ],
+          "feedback": "Integrate ½x by the power rule."
+        },
+        {
+          "text": "Answer ½x² ln x − ¼x² + c",
+          "marks": 1,
+          "accepted_variants": [
+            "½x² ln x − ¼x² + c",
+            "x^2/2 lnx - x^2/4 + c"
+          ],
+          "feedback": "Combine the two parts and add the constant."
+        }
+      ],
+      "explanation": "With u = ln x and v = ½x², integration by parts gives ½x² ln x − ∫ ½x dx = ½x² ln x − ¼x² + c. Differentiating back gives x ln x + ½x − ½x = x ln x.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration by parts",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Show that ∫ from 0 to π of x sin x dx = π, where x is measured in radians.",
+      "question_type": "structured",
+      "correct_answer": "the integral equals π",
+      "model_answer": "Take u = x and dv/dx = sin x, so du/dx = 1 and v = −cos x. Integration by parts gives ∫ x sin x dx = −x cos x + ∫ cos x dx = −x cos x + sin x. Evaluating from 0 to π: at x = π, −π cos π + sin π = −π(−1) + 0 = π; at x = 0, −0 × cos 0 + sin 0 = 0. The definite integral is therefore π − 0 = π.",
+      "marking_points": [
+        {
+          "text": "Chooses u = x, dv/dx = sin x, so v = −cos x",
+          "marks": 1,
+          "accepted_variants": [
+            "u = x",
+            "v = -cos x",
+            "integration by parts"
+          ],
+          "feedback": "The integral of sin x is −cos x."
+        },
+        {
+          "text": "Writes the integral as [−x cos x] + ∫ cos x dx",
+          "marks": 1,
+          "accepted_variants": [
+            "-x cos x + ∫cos x dx",
+            "uv - ∫v du"
+          ],
+          "feedback": "Apply the formula and note the two minus signs give a plus."
+        },
+        {
+          "text": "Evaluates [−x cos x] from 0 to π to give π",
+          "marks": 1,
+          "accepted_variants": [
+            "π",
+            "-π cos π = π",
+            "pi"
+          ],
+          "feedback": "cos π = −1."
+        },
+        {
+          "text": "∫ from 0 to π of cos x dx = [sin x] = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "0",
+            "[sin x] from 0 to π = 0",
+            "sin π - sin 0"
+          ],
+          "feedback": "sin π and sin 0 are both zero."
+        },
+        {
+          "text": "Concludes the integral equals π",
+          "marks": 1,
+          "accepted_variants": [
+            "π",
+            "pi",
+            "= π"
+          ],
+          "feedback": "Add the two parts together."
+        }
+      ],
+      "explanation": "Integration by parts with u = x and v = −cos x gives [−x cos x] from 0 to π plus ∫ from 0 to π of cos x dx. The first part is π and the second is [sin x] from 0 to π = 0, so the integral is π.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration by parts",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Given that 5/((x − 1)(x + 4)) can be written as A/(x − 1) + B/(x + 4), find the values of A and B and hence find ∫ 5/((x − 1)(x + 4)) dx for x > 1.",
+      "question_type": "structured",
+      "correct_answer": "A = 1, B = −1, and the integral is ln(x − 1) − ln(x + 4) + c",
+      "model_answer": "Multiplying through gives 5 = A(x + 4) + B(x − 1). Putting x = 1 gives 5 = 5A, so A = 1. Putting x = −4 gives 5 = −5B, so B = −1. Then ∫ [1/(x − 1) − 1/(x + 4)] dx = ln(x − 1) − ln(x + 4) + c, which can be written as ln[(x − 1)/(x + 4)] + c.",
+      "marking_points": [
+        {
+          "text": "Writes 5 = A(x + 4) + B(x − 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "5 = A(x + 4) + B(x - 1)",
+            "clears the denominators"
+          ],
+          "feedback": "Multiply both sides by (x − 1)(x + 4)."
+        },
+        {
+          "text": "A = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 1",
+            "1"
+          ],
+          "feedback": "Substitute x = 1 to eliminate B."
+        },
+        {
+          "text": "B = −1",
+          "marks": 1,
+          "accepted_variants": [
+            "B = -1",
+            "B = −1",
+            "-1"
+          ],
+          "feedback": "Substitute x = −4 to eliminate A."
+        },
+        {
+          "text": "Integrates to ln(x − 1) − ln(x + 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "ln(x - 1) - ln(x + 4)",
+            "ln|x-1| - ln|x+4|"
+          ],
+          "feedback": "Each term integrates to a natural logarithm."
+        },
+        {
+          "text": "Includes + c, or gives ln[(x − 1)/(x + 4)] + c",
+          "marks": 1,
+          "accepted_variants": [
+            "+ c",
+            "ln((x-1)/(x+4)) + c",
+            "constant of integration"
+          ],
+          "feedback": "An indefinite integral always needs + c."
+        }
+      ],
+      "explanation": "5 = A(x + 4) + B(x − 1) gives A = 1 and B = −1, so the integral is ∫ [1/(x − 1) − 1/(x + 4)] dx = ln(x − 1) − ln(x + 4) + c.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Integration using partial fractions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Show that ∫ from 3 to 5 of 8/((x − 1)(x + 1)) dx = 4 ln(4/3).",
+      "question_type": "structured",
+      "correct_answer": "the integral equals 4 ln(4/3)",
+      "model_answer": "Write 8/((x − 1)(x + 1)) = A/(x − 1) + B/(x + 1), so 8 = A(x + 1) + B(x − 1). Putting x = 1 gives 8 = 2A, so A = 4. Putting x = −1 gives 8 = −2B, so B = −4. The integral is therefore ∫ from 3 to 5 of [4/(x − 1) − 4/(x + 1)] dx = [4 ln(x − 1) − 4 ln(x + 1)] from 3 to 5. At x = 5 this is 4 ln 4 − 4 ln 6 = 4 ln(2/3). At x = 3 it is 4 ln 2 − 4 ln 4 = 4 ln(1/2). The difference is 4[ln(2/3) − ln(1/2)] = 4 ln((2/3) × 2) = 4 ln(4/3), as required.",
+      "marking_points": [
+        {
+          "text": "Sets up 8/((x − 1)(x + 1)) = A/(x − 1) + B/(x + 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "A/(x-1) + B/(x+1)",
+            "partial fractions"
+          ],
+          "feedback": "Split into partial fractions before integrating."
+        },
+        {
+          "text": "Writes 8 = A(x + 1) + B(x − 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "8 = A(x + 1) + B(x - 1)",
+            "clears denominators"
+          ],
+          "feedback": "Multiply through by (x − 1)(x + 1)."
+        },
+        {
+          "text": "A = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 4",
+            "4"
+          ],
+          "feedback": "Substitute x = 1."
+        },
+        {
+          "text": "B = −4",
+          "marks": 1,
+          "accepted_variants": [
+            "B = -4",
+            "B = −4",
+            "-4"
+          ],
+          "feedback": "Substitute x = −1."
+        },
+        {
+          "text": "Integrates to 4 ln(x − 1) − 4 ln(x + 1)",
+          "marks": 2,
+          "accepted_variants": [
+            "4 ln(x - 1) - 4 ln(x + 1)",
+            "4ln|x-1|-4ln|x+1|"
+          ],
+          "feedback": "Each partial fraction integrates to a logarithm."
+        },
+        {
+          "text": "Substitutes the limits and simplifies to 4 ln(4/3)",
+          "marks": 1,
+          "accepted_variants": [
+            "4 ln(4/3)",
+            "4ln(4/3)",
+            "1.15"
+          ],
+          "feedback": "Combine the logarithms using the subtraction law."
+        }
+      ],
+      "explanation": "Partial fractions give 4/(x − 1) − 4/(x + 1). Integrating gives 4 ln[(x − 1)/(x + 1)], which is 4 ln(2/3) at x = 5 and 4 ln(1/2) at x = 3. The difference is 4 ln(4/3) = 1.151 to 4 significant figures.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Integration using partial fractions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Use the trapezium rule with 4 strips to estimate ∫ from 0 to 2 of √(1 + x³) dx, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "3.28",
+      "numeric_answer": 3.28,
+      "tolerance": 0.01,
+      "explanation": "With 4 strips, h = (2 − 0)/4 = 0.5 and the x-values are 0, 0.5, 1, 1.5, 2. The corresponding y-values are 1, √1.125 = 1.06066, √2 = 1.41421, √4.375 = 2.09165 and √9 = 3. The trapezium rule gives (0.5/2)[1 + 3 + 2(1.06066 + 1.41421 + 2.09165)] = 0.25[4 + 2(4.56652)] = 0.25 × 13.13305 = 3.2833, which is 3.28 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Trapezium rule",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The table gives values of y = 2ˣ. When x = 0, 0.25, 0.5, 0.75 and 1, the values of y are 1, 1.1892, 1.4142, 1.6818 and 2 respectively. Use the trapezium rule with all five values to estimate ∫ from 0 to 1 of 2ˣ dx, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "1.45",
+      "numeric_answer": 1.45,
+      "tolerance": 0.01,
+      "explanation": "Five values means four strips, with h = 0.25. The trapezium rule gives (0.25/2)[1 + 2 + 2(1.1892 + 1.4142 + 1.6818)] = 0.125[3 + 2(4.2852)] = 0.125 × 11.5704 = 1.4463, which is 1.45 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Trapezium rule",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain, with a reason, whether the trapezium rule with 4 strips gives an overestimate or an underestimate of ∫ from 0 to 1 of 2ˣ dx.",
+      "question_type": "short_answer",
+      "correct_answer": "An overestimate, because the curve y = 2ˣ bends upwards, so each chord lies above the curve.",
+      "accepted_answers": [
+        "overestimate",
+        "an overestimate because the curve is convex",
+        "overestimate, the chords lie above the curve",
+        "too big because the curve bends upwards",
+        "overestimate since the graph curves upwards"
+      ],
+      "explanation": "y = 2ˣ has a positive second derivative, so the curve bends upwards and lies below the straight chord joining any two points on it. Every trapezium therefore includes a little extra area, and the estimate is too large. The true value is 1/ln 2 = 1.4427, compared with the estimate 1.4463.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Trapezium rule",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve the differential equation dy/dx = 3xy², given that y = 1 when x = 0. Give your answer in the form y = f(x).",
+      "question_type": "structured",
+      "correct_answer": "y = 2/(2 − 3x²)",
+      "model_answer": "Separating the variables gives ∫ y^(−2) dy = ∫ 3x dx, so −1/y = (3/2)x² + c. Using y = 1 when x = 0 gives −1 = c. Therefore −1/y = (3/2)x² − 1, so 1/y = 1 − (3/2)x² and y = 1/(1 − 1.5x²) = 2/(2 − 3x²).",
+      "marking_points": [
+        {
+          "text": "Separates the variables: ∫ y^(−2) dy = ∫ 3x dx",
+          "marks": 1,
+          "accepted_variants": [
+            "∫y^-2 dy = ∫3x dx",
+            "separates variables",
+            "dy/y² = 3x dx"
+          ],
+          "feedback": "Move all the y terms to one side and all the x terms to the other."
+        },
+        {
+          "text": "Integrates to −1/y = (3/2)x² + c",
+          "marks": 2,
+          "accepted_variants": [
+            "-1/y = (3/2)x² + c",
+            "-1/y = 1.5x^2 + c"
+          ],
+          "feedback": "∫ y^(−2) dy = −y^(−1)."
+        },
+        {
+          "text": "Uses y = 1 at x = 0 to find c = −1",
+          "marks": 1,
+          "accepted_variants": [
+            "c = -1",
+            "c = −1",
+            "-1 = c"
+          ],
+          "feedback": "Substitute the given values to fix the constant."
+        },
+        {
+          "text": "Rearranges to 1/y = 1 − (3/2)x²",
+          "marks": 1,
+          "accepted_variants": [
+            "1/y = 1 - 1.5x²",
+            "1/y = 1 − (3/2)x²"
+          ],
+          "feedback": "Multiply through by −1."
+        },
+        {
+          "text": "y = 2/(2 − 3x²)",
+          "marks": 1,
+          "accepted_variants": [
+            "2/(2 - 3x²)",
+            "1/(1 - 1.5x²)",
+            "2/(2-3x^2)"
+          ],
+          "feedback": "Take the reciprocal, then clear the fractions."
+        }
+      ],
+      "explanation": "Separating and integrating gives −1/y = (3/2)x² + c. The condition y = 1 at x = 0 gives c = −1, so 1/y = 1 − (3/2)x² and y = 2/(2 − 3x²). Checking, dy/dx = 12x/(2 − 3x²)² and 3xy² = 12x/(2 − 3x²)².",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Differential equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the general solution of the differential equation dy/dx = (2x + 1)/y, giving your answer in the form y² = f(x).",
+      "question_type": "structured",
+      "correct_answer": "y² = 2x² + 2x + A",
+      "model_answer": "Separating the variables gives ∫ y dy = ∫ (2x + 1) dx, so y²/2 = x² + x + c. Multiplying by 2 gives y² = 2x² + 2x + A, where A = 2c is an arbitrary constant.",
+      "marking_points": [
+        {
+          "text": "Separates the variables: ∫ y dy = ∫ (2x + 1) dx",
+          "marks": 1,
+          "accepted_variants": [
+            "∫y dy = ∫(2x+1) dx",
+            "y dy = (2x + 1) dx",
+            "separates variables"
+          ],
+          "feedback": "Multiply both sides by y dx."
+        },
+        {
+          "text": "Integrates to y²/2 = x² + x + c",
+          "marks": 2,
+          "accepted_variants": [
+            "y²/2 = x² + x + c",
+            "y^2/2 = x^2+x+c"
+          ],
+          "feedback": "Integrate each side separately and include one constant."
+        },
+        {
+          "text": "y² = 2x² + 2x + A",
+          "marks": 1,
+          "accepted_variants": [
+            "y² = 2x² + 2x + A",
+            "y^2 = 2x^2+2x+A",
+            "y² = 2x² + 2x + k"
+          ],
+          "feedback": "Multiply through by 2, absorbing the 2 into the constant."
+        }
+      ],
+      "explanation": "∫ y dy = ∫ (2x + 1) dx gives y²/2 = x² + x + c, so y² = 2x² + 2x + A.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Differential equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. A tank contains V litres of water at time t minutes. Water leaks out so that dV/dt = −0.05√V. Initially the tank contains 400 litres. Find an expression for V in terms of t, and hence find the time taken for the tank to empty, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "V = (20 − 0.025t)² and the tank empties after 800 minutes",
+      "model_answer": "Separating the variables gives ∫ V^(−1/2) dV = ∫ −0.05 dt, so 2V^(1/2) = −0.05t + c. At t = 0, V = 400, so 2√400 = 2 × 20 = 40 = c. Therefore 2√V = 40 − 0.05t, so √V = 20 − 0.025t and V = (20 − 0.025t)². The tank is empty when V = 0, that is when 20 − 0.025t = 0, giving t = 20/0.025 = 800 minutes.",
+      "marking_points": [
+        {
+          "text": "Separates the variables: ∫ V^(−1/2) dV = ∫ −0.05 dt",
+          "marks": 1,
+          "accepted_variants": [
+            "∫V^(-1/2) dV = ∫-0.05 dt",
+            "separates variables"
+          ],
+          "feedback": "Divide both sides by √V and multiply by dt."
+        },
+        {
+          "text": "Integrates to 2V^(1/2) = −0.05t + c",
+          "marks": 2,
+          "accepted_variants": [
+            "2√V = -0.05t + c",
+            "2V^(1/2) = −0.05t + c"
+          ],
+          "feedback": "∫ V^(−1/2) dV = 2V^(1/2)."
+        },
+        {
+          "text": "Uses V = 400 at t = 0 to give c = 40",
+          "marks": 1,
+          "accepted_variants": [
+            "c = 40",
+            "40"
+          ],
+          "feedback": "Substitute the initial condition."
+        },
+        {
+          "text": "Obtains √V = 20 − 0.025t",
+          "marks": 1,
+          "accepted_variants": [
+            "√V = 20 - 0.025t",
+            "sqrt(V) = 20 − 0.025t"
+          ],
+          "feedback": "Divide the whole equation by 2."
+        },
+        {
+          "text": "V = (20 − 0.025t)²",
+          "marks": 1,
+          "accepted_variants": [
+            "(20 - 0.025t)²",
+            "V = (20−0.025t)^2"
+          ],
+          "feedback": "Square both sides."
+        },
+        {
+          "text": "Sets V = 0 to find the emptying time",
+          "marks": 1,
+          "accepted_variants": [
+            "V = 0",
+            "20 - 0.025t = 0",
+            "sets V to zero"
+          ],
+          "feedback": "The tank is empty when the volume is zero."
+        },
+        {
+          "text": "t = 800 minutes",
+          "marks": 1,
+          "accepted_variants": [
+            "800",
+            "800 minutes",
+            "t = 800"
+          ],
+          "feedback": "Divide 20 by 0.025."
+        }
+      ],
+      "explanation": "Separating gives 2√V = −0.05t + c, and V = 400 at t = 0 gives c = 40. So √V = 20 − 0.025t and V = (20 − 0.025t)². Setting V = 0 gives t = 800 minutes.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Differential equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The rate at which the mass m grams of a chemical decreases is proportional to the square of the mass present. Write down a differential equation to model this situation, using k as a positive constant.",
+      "question_type": "short_answer",
+      "correct_answer": "dm/dt = −km²",
+      "accepted_answers": [
+        "dm/dt = −km²",
+        "dm/dt = -km^2",
+        "dm/dt = −k m²",
+        "dm/dt=-km2",
+        "dm/dt = -k m squared"
+      ],
+      "explanation": "The rate of change of mass with respect to time is dm/dt. Proportional to the square of the mass means dm/dt = ±km², and since the mass is decreasing the sign must be negative, giving dm/dt = −km² with k > 0.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Forming a differential equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A spherical raindrop of radius r mm evaporates so that its volume V mm³ decreases at a rate proportional to its surface area. Given that V = (4/3)πr³ and that the surface area is 4πr², show that dr/dt = −k, where k is a positive constant.",
+      "question_type": "structured",
+      "correct_answer": "dr/dt = −k, so the radius decreases at a constant rate",
+      "model_answer": "The volume decreases at a rate proportional to the surface area, so dV/dt = −c × 4πr² for some positive constant c. Differentiating V = (4/3)πr³ with respect to r gives dV/dr = 4πr². By the chain rule, dV/dt = (dV/dr)(dr/dt) = 4πr² dr/dt. Equating the two expressions gives 4πr² dr/dt = −4πcr². Dividing by 4πr², which is non-zero, gives dr/dt = −c. Writing k = c, which is positive, gives dr/dt = −k.",
+      "marking_points": [
+        {
+          "text": "Writes dV/dt = −c × 4πr²",
+          "marks": 1,
+          "accepted_variants": [
+            "dV/dt = -4πcr²",
+            "proportional to surface area",
+            "dV/dt = -k(4πr^2)"
+          ],
+          "feedback": "Translate the proportionality into an equation with a negative sign."
+        },
+        {
+          "text": "dV/dr = 4πr²",
+          "marks": 1,
+          "accepted_variants": [
+            "4πr²",
+            "dV/dr = 4pi r^2"
+          ],
+          "feedback": "Differentiate the volume formula with respect to r."
+        },
+        {
+          "text": "Uses the chain rule dV/dt = (dV/dr)(dr/dt) = 4πr² dr/dt",
+          "marks": 1,
+          "accepted_variants": [
+            "chain rule",
+            "dV/dt = 4πr² dr/dt",
+            "(dV/dr)(dr/dt)"
+          ],
+          "feedback": "Link the two rates with the chain rule."
+        },
+        {
+          "text": "Equates and cancels 4πr² to give dr/dt = −k",
+          "marks": 1,
+          "accepted_variants": [
+            "dr/dt = -k",
+            "cancels 4πr²",
+            "dr/dt = −c"
+          ],
+          "feedback": "The r² terms cancel, leaving a constant."
+        }
+      ],
+      "explanation": "dV/dt = −4πcr² and dV/dt = 4πr² dr/dt, so 4πr² dr/dt = −4πcr². Cancelling 4πr² gives dr/dt = −c, that is dr/dt = −k with k positive: the radius shrinks at a constant rate.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Forming a differential equation",
+      "variation_number": 2
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Energy",
+  "questions": [
+    {
+      "question_text": "Which energy store increases when an object is lifted higher above the ground?",
+      "question_type": "mcq",
+      "options": ["A) Kinetic energy store", "B) Gravitational potential energy store", "C) Thermal energy store", "D) Chemical energy store"],
+      "correct_answer": "B) Gravitational potential energy store",
+      "explanation": "Lifting an object higher in a gravitational field increases its gravitational potential energy store, because energy is transferred to it by the lifting force.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Energy stores",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the kinetic energy of a ball of mass 2 kg moving at a speed of 10 m/s.",
+      "question_type": "calculation",
+      "correct_answer": "100 J",
+      "numeric_answer": 100,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "kinetic energy = ½ × mass × speed², KE = ½ × m × v² = ½ × 2 × 10² = ½ × 2 × 100 = 100 J.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Kinetic energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the gravitational potential energy gained when a mass of 5 kg is lifted through a height of 3 m. Gravitational field strength g = 9.8 N/kg.",
+      "question_type": "calculation",
+      "correct_answer": "147 J",
+      "numeric_answer": 147,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "gravitational potential energy = mass × gravitational field strength × height, Ep = m × g × h = 5 × 9.8 × 3 = 147 J.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Gravitational potential energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An electric motor transfers 4800 J of energy in 60 s. Calculate the power output of the motor.",
+      "question_type": "calculation",
+      "correct_answer": "80 W",
+      "numeric_answer": 80,
+      "tolerance": 0,
+      "unit": "W",
+      "explanation": "power = energy transferred ÷ time taken, P = E ÷ t = 4800 ÷ 60 = 80 W.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Power",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A homeowner wants to reduce the rate at which their house transfers thermal energy to the surroundings. (a) State two methods that would reduce this energy transfer. (b) Explain, for one of your methods, how it reduces the rate of energy transfer.",
+      "question_type": "structured",
+      "correct_answer": "Methods include loft insulation, cavity wall insulation, double glazing or draught excluders. These use materials with low thermal conductivity, or trapped air, to reduce the rate of energy transfer by conduction.",
+      "model_answer": "Two suitable methods are fitting loft insulation and installing double glazing. Loft insulation reduces the rate of energy transfer because it contains trapped air, which is a poor conductor, so less energy is conducted through the roof. Double glazing traps air or a vacuum between two panes, which has a low thermal conductivity and reduces conduction through the windows.",
+      "marking_points": [
+        {"text": "First method, for example loft insulation or cavity wall insulation", "marks": 1, "accepted_variants": ["loft insulation", "cavity wall", "insulation", "double glazing", "draught excluder"], "feedback": "Any recognised method of reducing heat loss."},
+        {"text": "Second method, for example double glazing or draught excluders", "marks": 1, "accepted_variants": ["double glazing", "draught excluder", "loft insulation", "cavity wall", "thicker walls"], "feedback": "A second recognised method."},
+        {"text": "Explanation refers to low thermal conductivity or trapped air being a poor conductor", "marks": 1, "accepted_variants": ["low thermal conductivity", "poor conductor", "trapped air", "insulator"], "feedback": "The material slows conduction."},
+        {"text": "so the rate of energy transfer by conduction is reduced", "marks": 1, "accepted_variants": ["reduces conduction", "less energy transferred", "slower rate", "less heat lost"], "feedback": "Links the property to a slower rate of transfer."}
+      ],
+      "explanation": "Two valid methods, then a clear link between low thermal conductivity or trapped air and a reduced rate of conduction.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Reducing energy transfers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Compare the use of renewable and non-renewable energy resources for generating electricity. In your answer, refer to reliability and to environmental impact.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Non-renewable resources such as coal, oil, gas and nuclear fuel are reliable because they can provide a constant, large supply of electricity whenever it is needed. However, they are finite and will eventually run out, and burning fossil fuels releases carbon dioxide, a greenhouse gas that causes global warming, while nuclear fuel produces radioactive waste. Renewable resources such as wind, solar, hydroelectric, tidal and geothermal will not run out and release little or no carbon dioxide when generating electricity, so their environmental impact is lower. Many of them are less reliable because they depend on the weather or time of day, for example solar power needs sunlight and wind power needs wind, and some have high set-up costs or affect habitats and the landscape.",
+      "marking_points": [
+        {"text": "Non-renewables are reliable and can supply a large, constant amount of electricity on demand", "marks": 2},
+        {"text": "Non-renewables are finite and release carbon dioxide or other pollution, causing environmental harm such as global warming", "marks": 2},
+        {"text": "Renewables will not run out and produce little or no carbon dioxide, but many are less reliable or have high set-up costs", "marks": 2}
+      ],
+      "explanation": "Credit balanced comparison covering reliability and environmental impact for both types of resource.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Energy resources",
+      "variation_number": 1
+    }
+  ]
+}

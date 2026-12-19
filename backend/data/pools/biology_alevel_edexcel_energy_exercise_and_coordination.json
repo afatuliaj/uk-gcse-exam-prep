@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Energy, Exercise and Coordination",
+  "questions": [
+    {
+      "question_text": "In aerobic respiration, where in the cell does the Krebs cycle (citric acid cycle) take place?",
+      "question_type": "mcq",
+      "options": ["A) The cytoplasm", "B) The matrix of the mitochondrion", "C) The inner mitochondrial membrane", "D) The outer mitochondrial membrane"],
+      "correct_answer": "B) The matrix of the mitochondrion",
+      "explanation": "The Krebs cycle takes place in the matrix of the mitochondrion, as does the link reaction. Glycolysis occurs in the cytoplasm, and oxidative phosphorylation (the electron transport chain) occurs on the inner mitochondrial membrane, which is folded into cristae.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Aerobic respiration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why the conduction of a nerve impulse is faster along a myelinated neurone than along a non-myelinated neurone.",
+      "question_type": "short_answer",
+      "correct_answer": "The myelin sheath insulates the axon so depolarisation only occurs at the nodes of Ranvier, and the impulse jumps from node to node (saltatory conduction)",
+      "accepted_answers": ["saltatory conduction", "impulse jumps between nodes of Ranvier", "myelin insulates so depolarisation only at nodes", "action potential jumps from node to node", "depolarisation only at the nodes"],
+      "explanation": "In a myelinated neurone the myelin sheath acts as an electrical insulator, so depolarisation and the action potential can only occur at the gaps between the myelin, called the nodes of Ranvier. The impulse therefore jumps from node to node in a process called saltatory conduction, which is much faster than the continuous wave of depolarisation along a non-myelinated axon.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Myelination",
+      "variation_number": 2
+    },
+    {
+      "question_text": "During intense exercise, muscle cells respire anaerobically. Name the product of anaerobic respiration in human muscle cells and state one problem that it causes.",
+      "question_type": "short_answer",
+      "correct_answer": "Lactate (lactic acid); it lowers the pH and causes muscle fatigue",
+      "accepted_answers": ["lactate, muscle fatigue", "lactic acid, lowers pH", "lactate causes fatigue", "lactic acid and fatigue", "lactate, muscle cramp"],
+      "explanation": "In human muscle cells, anaerobic respiration reduces pyruvate to lactate (lactic acid). A build-up of lactate lowers the pH of the cell, which can affect enzymes and causes muscle fatigue and cramp. It must later be broken down using oxygen, creating an oxygen debt. One mark for lactate and one for a valid problem it causes.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Anaerobic respiration",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe how a nerve impulse is transmitted across a cholinergic synapse from the presynaptic neurone to the postsynaptic neurone.",
+      "question_type": "structured",
+      "correct_answer": "An action potential opens calcium ion channels so calcium ions enter; vesicles release acetylcholine by exocytosis; it diffuses across and binds to receptors, opening sodium channels so the postsynaptic membrane depolarises; acetylcholinesterase then breaks down the acetylcholine.",
+      "model_answer": "When an action potential arrives at the presynaptic membrane, it causes voltage-gated calcium ion channels to open, and calcium ions diffuse into the presynaptic neurone. This causes synaptic vesicles containing the neurotransmitter acetylcholine to move to and fuse with the presynaptic membrane, releasing acetylcholine by exocytosis into the synaptic cleft. The acetylcholine diffuses across the cleft and binds to specific receptors on the postsynaptic membrane. This opens sodium ion channels, so sodium ions diffuse in and depolarise the postsynaptic membrane, and if the threshold is reached a new action potential is generated. The acetylcholine is then broken down by the enzyme acetylcholinesterase, so that the response does not continue.",
+      "marking_points": [
+        { "text": "Action potential causes calcium ion channels to open and calcium ions diffuse into the presynaptic neurone", "marks": 1, "accepted_variants": ["calcium ions enter", "calcium channels open", "calcium influx"], "feedback": "Calcium entry triggers neurotransmitter release." },
+        { "text": "Vesicles fuse with the presynaptic membrane and release acetylcholine by exocytosis into the cleft", "marks": 1, "accepted_variants": ["vesicles release neurotransmitter", "exocytosis of acetylcholine", "acetylcholine released"], "feedback": "Neurotransmitter is released into the synaptic cleft." },
+        { "text": "Acetylcholine diffuses across and binds to receptors on the postsynaptic membrane, opening sodium ion channels", "marks": 1, "accepted_variants": ["binds to receptors", "sodium channels open", "neurotransmitter binds postsynaptic receptors"], "feedback": "Binding opens ion channels in the next neurone." },
+        { "text": "Sodium ions cause depolarisation and a new action potential; acetylcholinesterase then breaks down the acetylcholine", "marks": 1, "accepted_variants": ["depolarisation triggers action potential", "acetylcholinesterase breaks it down", "sodium ions depolarise the membrane"], "feedback": "Depolarisation may reach threshold, then the neurotransmitter is removed." }
+      ],
+      "explanation": "One mark each for calcium entry, exocytosis of acetylcholine, binding to postsynaptic receptors opening sodium channels, and depolarisation followed by breakdown of the neurotransmitter.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Synaptic transmission",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe the sliding filament theory of how a sarcomere shortens during muscle contraction.",
+      "question_type": "structured",
+      "correct_answer": "Calcium ions bind to troponin, moving tropomyosin to expose binding sites on actin; myosin heads bind to form cross-bridges and tilt in a power stroke that pulls actin inwards; ATP then binds and is hydrolysed to detach and reset the heads, and the cycle repeats so the sarcomere shortens.",
+      "model_answer": "When a muscle is stimulated, calcium ions are released and bind to troponin, causing tropomyosin to move and expose the myosin binding sites on the actin filaments. The myosin heads then bind to the actin, forming cross-bridges. The myosin heads tilt in a power stroke, pulling the actin filaments past the myosin towards the centre of the sarcomere, and ADP is released. A molecule of ATP then binds to each myosin head, causing it to detach from the actin. The ATP is hydrolysed, which returns the myosin head to its original position so that it can bind again further along the actin. As this cycle repeats, the actin and myosin filaments slide past one another, the sarcomere shortens and the muscle contracts.",
+      "marking_points": [
+        { "text": "Calcium ions bind to troponin, moving tropomyosin to expose the binding sites on actin", "marks": 1, "accepted_variants": ["calcium binds troponin", "tropomyosin moves", "binding sites exposed"], "feedback": "Calcium exposes the actin binding sites." },
+        { "text": "Myosin heads bind to actin, forming cross-bridges", "marks": 1, "accepted_variants": ["cross-bridges form", "myosin binds actin", "myosin heads attach"], "feedback": "Cross-bridges connect the two filaments." },
+        { "text": "The power stroke: myosin heads tilt and pull the actin towards the centre of the sarcomere", "marks": 1, "accepted_variants": ["power stroke", "actin pulled inwards", "myosin heads tilt"], "feedback": "The power stroke slides actin over myosin." },
+        { "text": "ATP binds and is hydrolysed to detach the myosin head and reset it for the next cycle", "marks": 1, "accepted_variants": ["ATP causes detachment", "ATP hydrolysed to reset the head", "myosin detaches using ATP"], "feedback": "ATP breaks the cross-bridge and re-cocks the head." }
+      ],
+      "explanation": "One mark each for calcium exposing binding sites, cross-bridge formation, the power stroke pulling actin inwards, and the role of ATP in detaching and resetting the myosin heads.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Muscle contraction",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Explain how a resting potential is maintained across the membrane of a neurone and how an action potential is then generated.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "At rest, sodium-potassium pumps in the membrane use ATP to actively transport three sodium ions out of the neurone for every two potassium ions moved in. The membrane is more permeable to potassium ions than to sodium ions, and some potassium ions diffuse back out. This makes the inside of the axon negative compared with the outside, giving a resting potential of about minus 70 millivolts. When the neurone is stimulated above the threshold, voltage-gated sodium ion channels open and sodium ions diffuse rapidly into the axon down their electrochemical gradient. This depolarises the membrane, making the inside positive at about plus 40 millivolts, which is the action potential. The sodium ion channels then close and voltage-gated potassium ion channels open, so potassium ions diffuse out and the membrane repolarises back towards the resting potential.",
+      "marking_points": [
+        { "text": "Sodium-potassium pump uses ATP to move three sodium ions out and two potassium ions in", "marks": 2 },
+        { "text": "Membrane is more permeable to potassium, which diffuses out, making the inside negative (resting potential about minus 70 millivolts)", "marks": 2 },
+        { "text": "On stimulation above threshold, voltage-gated sodium channels open and sodium ions enter, depolarising the membrane to about plus 40 millivolts", "marks": 2 },
+        { "text": "Sodium channels close and potassium channels open, so potassium ions leave and the membrane repolarises", "marks": 1 }
+      ],
+      "explanation": "Credit the action of the sodium-potassium pump, the differential permeability that establishes the resting potential, sodium entry producing depolarisation, and potassium exit causing repolarisation.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Action potential",
+      "variation_number": 6
+    }
+  ]
+}

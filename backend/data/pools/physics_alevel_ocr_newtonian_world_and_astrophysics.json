@@ -1,0 +1,98 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Newtonian World and Astrophysics",
+  "questions": [
+    {
+      "question_text": "An object moves in a circle at constant speed. Which statement about its motion is correct?",
+      "question_type": "mcq",
+      "options": [
+        "A) The velocity of the object is constant",
+        "B) There is no resultant force on the object",
+        "C) The acceleration is directed towards the centre of the circle",
+        "D) The kinetic energy of the object changes continuously"
+      ],
+      "correct_answer": "C) The acceleration is directed towards the centre of the circle",
+      "explanation": "Although the speed is constant, the direction of the velocity changes continuously, so the object accelerates. This centripetal acceleration, and the resultant force that causes it, are directed towards the centre of the circle. The kinetic energy is constant because the speed does not change.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Circular motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the energy needed to raise the temperature of 0.50 kg of water from 20 °C to 100 °C. (Specific heat capacity of water = 4200 J kg^-1 K^-1)",
+      "question_type": "calculation",
+      "correct_answer": "1.68 x 10^5 J",
+      "numeric_answer": 168000,
+      "tolerance": 100,
+      "unit": "J",
+      "explanation": "Energy E = m c ΔT = 0.50 x 4200 x (100 - 20) = 0.50 x 4200 x 80 = 168000 J = 1.68 x 10^5 J.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Specific heat capacity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car of mass 1200 kg travels round a bend of radius 50 m at a constant speed of 15 m/s. Calculate the centripetal force acting on the car.",
+      "question_type": "calculation",
+      "correct_answer": "5400 N",
+      "numeric_answer": 5400,
+      "tolerance": 10,
+      "unit": "N",
+      "explanation": "Centripetal force F = m v^2 / r = 1200 x 15^2 / 50 = 1200 x 225 / 50 = 270000 / 50 = 5400 N, directed towards the centre of the bend.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Circular motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the gravitational field strength at the surface of a planet of mass 6.0 x 10^24 kg and radius 6.4 x 10^6 m. (Gravitational constant G = 6.67 x 10^-11 N m^2 kg^-2)",
+      "question_type": "calculation",
+      "correct_answer": "9.8 N/kg",
+      "numeric_answer": 9.77,
+      "tolerance": 0.1,
+      "unit": "N/kg",
+      "explanation": "g = G M / r^2 = (6.67 x 10^-11 x 6.0 x 10^24) / (6.4 x 10^6)^2 = (4.00 x 10^14) / (4.10 x 10^13) = 9.8 N/kg. This is close to the value at the Earth's surface.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Gravitational fields",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State the two conditions required for an object to perform simple harmonic motion. Define the amplitude and the period of the oscillation.",
+      "question_type": "structured",
+      "correct_answer": "Acceleration is proportional to displacement from equilibrium and directed towards equilibrium; amplitude is the maximum displacement from equilibrium; period is the time for one complete oscillation.",
+      "model_answer": "For simple harmonic motion the acceleration of the object must be directly proportional to its displacement from the equilibrium position, and the acceleration must always be directed towards the equilibrium position, that is opposite to the displacement. The amplitude is the maximum displacement of the object from its equilibrium position. The period is the time taken for the object to complete one full oscillation.",
+      "marking_points": [
+        { "text": "Acceleration is proportional to displacement from equilibrium", "marks": 1, "accepted_variants": ["proportional to displacement", "a proportional to x", "a ∝ x"], "feedback": "Acceleration must be proportional to displacement." },
+        { "text": "Acceleration is directed towards the equilibrium position (opposite to the displacement)", "marks": 1, "accepted_variants": ["towards equilibrium", "opposite to displacement", "restoring"], "feedback": "The acceleration always points back towards equilibrium." },
+        { "text": "Amplitude is the maximum displacement from equilibrium", "marks": 1, "accepted_variants": ["maximum displacement"], "feedback": "Amplitude is the greatest displacement from the equilibrium position." },
+        { "text": "Period is the time for one complete oscillation", "marks": 1, "accepted_variants": ["time for one oscillation", "time for one cycle", "one complete oscillation"], "feedback": "The period is the time for one full oscillation." }
+      ],
+      "explanation": "One mark for each SHM condition and one mark each for correct definitions of amplitude and period.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Simple harmonic motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Use the kinetic theory of gases to explain how the molecules of a gas exert a pressure on the walls of their container. Explain why the pressure increases when the gas is heated at constant volume.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A gas consists of a very large number of small molecules in rapid, random motion. When a molecule collides with a wall of the container it rebounds, so its momentum changes. By Newton's second law the wall must exert a force on the molecule to produce this change in momentum, and by Newton's third law the molecule exerts an equal and opposite force on the wall. The huge number of such collisions each second, spread over the area of the walls, produces a steady average force per unit area, which is the pressure. When the gas is heated at constant volume, the mean kinetic energy of the molecules increases, so on average they move faster. They therefore strike the walls harder, giving a greater change of momentum per collision, and they strike the walls more often. Both effects increase the total force on the walls, and since the area is unchanged, the pressure rises.",
+      "marking_points": [
+        { "text": "Molecules are in rapid random motion and collide with the walls of the container", "marks": 1 },
+        { "text": "Each collision changes the molecule's momentum, so a force is exerted on the wall (Newton's second and third laws)", "marks": 2 },
+        { "text": "Pressure is the total force from many collisions per unit area", "marks": 1 },
+        { "text": "Heating at constant volume raises the mean kinetic energy and mean speed of the molecules, so they hit the walls harder and more often, increasing the pressure", "marks": 2 }
+      ],
+      "explanation": "A full answer links molecular collisions and momentum change to force and pressure, then explains the pressure rise through increased mean kinetic energy and more frequent, harder collisions.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Kinetic theory",
+      "variation_number": 1
+    }
+  ]
+}

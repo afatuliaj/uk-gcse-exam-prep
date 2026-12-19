@@ -1,0 +1,94 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Lifestyle, Transport, Genes and Health",
+  "questions": [
+    {
+      "question_text": "During the development of atherosclerosis, which event occurs first?",
+      "question_type": "mcq",
+      "options": ["A) Cholesterol and white blood cells build up to form an atheroma", "B) The endothelium (inner lining) of the artery is damaged", "C) Calcium salts are deposited, hardening the artery wall", "D) A blood clot (thrombus) forms and blocks the artery"],
+      "correct_answer": "B) The endothelium (inner lining) of the artery is damaged",
+      "explanation": "Atherosclerosis begins when the endothelium lining an artery is damaged, for example by high blood pressure or toxins in cigarette smoke. This triggers an inflammatory response in which white blood cells and cholesterol accumulate to form a plaque (atheroma). Calcium salts and fibrous tissue later harden the plaque, and a thrombus may form on it. Endothelial damage is therefore the initial trigger.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Cardiovascular disease",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Some mineral ions are absorbed into a cell from a region where they are in a lower concentration to a region where they are in a higher concentration. Name this type of membrane transport and state the cellular requirement that makes it possible.",
+      "question_type": "short_answer",
+      "correct_answer": "Active transport, which requires ATP (energy from respiration)",
+      "accepted_answers": ["active transport, ATP", "active transport requires ATP", "active transport and energy from respiration", "active transport uses ATP", "active transport, energy"],
+      "explanation": "Movement of ions against a concentration gradient (from low to high concentration) is active transport, which uses carrier proteins. It requires energy in the form of ATP produced by respiration. One mark for naming active transport and one for identifying ATP (or energy from respiration) as the requirement.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Membrane transport",
+      "variation_number": 2
+    },
+    {
+      "question_text": "State the normal function of the CFTR protein found in the cell surface membrane of epithelial cells.",
+      "question_type": "short_answer",
+      "correct_answer": "It is a channel protein that transports chloride ions out of the cell",
+      "accepted_answers": ["channel protein for chloride ions", "transports chloride ions out of the cell", "chloride ion channel", "allows chloride ions to move across the membrane", "carries chloride ions across the membrane"],
+      "explanation": "CFTR (cystic fibrosis transmembrane conductance regulator) is a channel protein that transports chloride ions across the epithelial cell surface membrane. In cystic fibrosis the protein is faulty, chloride transport is disrupted, the movement of water by osmosis changes and the mucus produced becomes thick and sticky.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Cystic fibrosis",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe how a molecule of messenger RNA (mRNA) is produced from a gene during transcription.",
+      "question_type": "structured",
+      "correct_answer": "DNA unwinds and hydrogen bonds break to expose the template strand; RNA polymerase catalyses the pairing of free RNA nucleotides with complementary bases (uracil with adenine) and joins them by phosphodiester bonds to form mRNA, which leaves through a nuclear pore.",
+      "model_answer": "The DNA double helix unwinds and the hydrogen bonds between the two strands break, exposing the bases of the template strand. Free RNA nucleotides align opposite their complementary bases on the template strand, following base pairing rules, with uracil pairing with adenine. The enzyme RNA polymerase joins the RNA nucleotides together by forming phosphodiester bonds, building a single strand of mRNA. The completed mRNA then detaches and leaves the nucleus through a nuclear pore.",
+      "marking_points": [
+        { "text": "DNA helix unwinds and hydrogen bonds break to expose the template strand", "marks": 1, "accepted_variants": ["DNA unwinds", "hydrogen bonds break", "strands separate"], "feedback": "The two DNA strands separate so the template is exposed." },
+        { "text": "RNA polymerase catalyses the process", "marks": 1, "accepted_variants": ["RNA polymerase", "enzyme RNA polymerase"], "feedback": "RNA polymerase is the enzyme involved." },
+        { "text": "Free RNA nucleotides pair with complementary bases on the template strand (uracil pairs with adenine)", "marks": 1, "accepted_variants": ["complementary base pairing", "uracil pairs with adenine", "nucleotides align by base pairing"], "feedback": "Complementary base pairing selects the correct nucleotides." },
+        { "text": "Nucleotides are joined by phosphodiester bonds to form mRNA, which leaves through a nuclear pore", "marks": 1, "accepted_variants": ["phosphodiester bonds", "mRNA leaves the nucleus", "joined to form mRNA"], "feedback": "Phosphodiester bonds link the nucleotides into mRNA." }
+      ],
+      "explanation": "One mark each for strand separation, the enzyme RNA polymerase, complementary base pairing (U with A), and joining by phosphodiester bonds to form mRNA that leaves the nucleus.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Protein synthesis",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Cystic fibrosis is caused by a recessive allele (f). Two parents who are both carriers (heterozygous, Ff) have a child. Using a genetic diagram, determine the probability that the child will have cystic fibrosis and explain your answer.",
+      "question_type": "structured",
+      "correct_answer": "Ff x Ff gives offspring FF, Ff, Ff, ff in the ratio 1:2:1; only ff has cystic fibrosis, so the probability is 1 in 4 (0.25).",
+      "model_answer": "Both parents have the genotype Ff, so the gametes from each parent are F and f. Combining the gametes gives offspring genotypes FF, Ff, Ff and ff in the ratio 1:2:1. Only the ff genotype results in cystic fibrosis, because the allele is recessive and must be present on both chromosomes to be expressed. Therefore the probability that the child has cystic fibrosis is 1 in 4 (0.25 or 25 percent).",
+      "marking_points": [
+        { "text": "Parental genotypes Ff and Ff, with gametes F and f from each parent", "marks": 1, "accepted_variants": ["Ff x Ff", "gametes F and f", "both parents Ff"], "feedback": "Each carrier parent can pass on F or f." },
+        { "text": "Offspring genotypes FF, Ff, Ff, ff (ratio 1:2:1)", "marks": 1, "accepted_variants": ["FF Ff Ff ff", "1:2:1", "one FF two Ff one ff"], "feedback": "The four combinations of gametes give this ratio." },
+        { "text": "Only ff (homozygous recessive) has cystic fibrosis", "marks": 1, "accepted_variants": ["ff is affected", "homozygous recessive affected", "two recessive alleles needed"], "feedback": "Two copies of the recessive allele are needed for the condition." },
+        { "text": "Probability is 1 in 4 (0.25 or 25 percent)", "marks": 1, "accepted_variants": ["1/4", "25 percent", "0.25", "one in four"], "feedback": "One of the four outcomes is ff." }
+      ],
+      "explanation": "One mark for parental gametes, one for the offspring genotype ratio, one for identifying ff as affected, and one for the correct probability of 1 in 4.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Monohybrid inheritance",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Explain how the structures of arteries, veins and capillaries are each adapted to their functions in the circulatory system.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Arteries carry blood at high pressure away from the heart. They have thick walls containing a large amount of elastic tissue that stretches when the heart contracts and recoils when it relaxes, smoothing out the flow and maintaining pressure. They also contain smooth muscle and have a relatively narrow lumen, which help to maintain the high pressure. Veins carry blood at low pressure back to the heart. They have thinner walls with less muscle and elastic tissue and a wide lumen to reduce resistance to flow. They contain semilunar valves that prevent the backflow of blood, and blood is helped along by the contraction of surrounding skeletal muscles. Capillaries are the site of exchange between blood and tissues. Their walls are only one cell thick, a single layer of endothelium, which gives a short diffusion distance. They have a very narrow lumen, roughly the diameter of a red blood cell, which slows the flow of blood to allow more time for exchange, and they form highly branched networks that give a large surface area.",
+      "marking_points": [
+        { "text": "Arteries: thick wall with elastic tissue that stretches and recoils to maintain high pressure and smooth the flow", "marks": 2 },
+        { "text": "Arteries: narrow lumen and smooth muscle to maintain pressure and control blood flow", "marks": 1 },
+        { "text": "Veins: thin walls, wide lumen and valves that prevent backflow of low-pressure blood", "marks": 2 },
+        { "text": "Capillaries: wall one cell thick giving a short diffusion distance for exchange", "marks": 1 },
+        { "text": "Capillaries: narrow lumen and large surface area (highly branched) to slow flow and increase exchange", "marks": 1 }
+      ],
+      "explanation": "Credit adaptations clearly linked to function for each vessel type: arteries for high pressure, veins for low-pressure return, and capillaries for exchange.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Transport in the body",
+      "variation_number": 6
+    }
+  ]
+}

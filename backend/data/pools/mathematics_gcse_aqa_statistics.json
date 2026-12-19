@@ -1,0 +1,1499 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Statistics",
+  "questions": [
+    {
+      "question_text": "Here are seven numbers: 3, 8, 5, 9, 2, 8, 6. Work out the median.",
+      "question_type": "mcq",
+      "options": [
+        "A) 6",
+        "B) 8",
+        "C) 5.9",
+        "D) 7"
+      ],
+      "correct_answer": "A) 6",
+      "explanation": "Put the numbers in order: 2, 3, 5, 6, 8, 8, 9. With seven values the median is the 4th value, which is 6.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Averages and range",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out the mean of 4, 7, 9, 12 and 8.",
+      "question_type": "calculation",
+      "correct_answer": "8",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "explanation": "Mean = total ÷ how many = (4 + 7 + 9 + 12 + 8) ÷ 5 = 40 ÷ 5 = 8.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Averages and range",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The heights of five plants are 12 cm, 18 cm, 9 cm, 21 cm and 15 cm. Work out the range.",
+      "question_type": "calculation",
+      "correct_answer": "12 cm",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "unit": "cm",
+      "explanation": "Range = largest − smallest = 21 − 9 = 12 cm.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Averages and range",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The table shows the number of goals scored in 20 matches. Work out the mean number of goals per match.",
+      "question_type": "calculation",
+      "correct_answer": "1.25",
+      "numeric_answer": 1.25,
+      "tolerance": 0,
+      "explanation": "Total goals = 0×5 + 1×8 + 2×4 + 3×3 = 0 + 8 + 8 + 9 = 25. Mean = 25 ÷ 20 = 1.25.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Mean from a frequency table",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Goals",
+          "col_headers": [
+            "Frequency"
+          ],
+          "row_headers": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "cells": [
+            [
+              5
+            ],
+            [
+              8
+            ],
+            [
+              4
+            ],
+            [
+              3
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A grouped frequency table records the time t (in minutes) taken by 20 students to finish a puzzle. Estimate the mean time.",
+      "question_type": "structured",
+      "correct_answer": "14 minutes",
+      "model_answer": "Use the midpoints 5, 15 and 25. Σfx = 5×6 + 15×10 + 25×4 = 30 + 150 + 100 = 280. Estimated mean = 280 ÷ 20 = 14 minutes.",
+      "marking_points": [
+        {
+          "text": "Uses midpoints 5, 15 and 25",
+          "marks": 1,
+          "accepted_variants": [
+            "5, 15, 25",
+            "midpoints"
+          ]
+        },
+        {
+          "text": "Σfx = 30 + 150 + 100 = 280",
+          "marks": 1,
+          "accepted_variants": [
+            "280"
+          ]
+        },
+        {
+          "text": "Mean = 280 ÷ 20 = 14 minutes",
+          "marks": 1,
+          "accepted_variants": [
+            "14",
+            "14 minutes"
+          ]
+        }
+      ],
+      "explanation": "Estimated mean uses class midpoints: (5×6 + 15×10 + 25×4) ÷ 20 = 280 ÷ 20 = 14 minutes.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Estimated mean from grouped data",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Time, t (min)",
+          "col_headers": [
+            "Frequency"
+          ],
+          "row_headers": [
+            "0 < t ≤ 10",
+            "10 < t ≤ 20",
+            "20 < t ≤ 30"
+          ],
+          "cells": [
+            [
+              6
+            ],
+            [
+              10
+            ],
+            [
+              4
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "For the data set 7, 3, 9, 3, 8, 10, 3, 5, state the mode, work out the median, and work out the range.",
+      "question_type": "structured",
+      "correct_answer": "mode 3, median 6, range 7",
+      "model_answer": "In order: 3, 3, 3, 5, 7, 8, 9, 10. The mode is 3 (it appears most often). With eight values the median is the mean of the 4th and 5th values: (5 + 7) ÷ 2 = 6. The range is 10 − 3 = 7.",
+      "marking_points": [
+        {
+          "text": "Mode = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3",
+            "mode 3"
+          ]
+        },
+        {
+          "text": "Median = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "6",
+            "median 6"
+          ]
+        },
+        {
+          "text": "Range = 7",
+          "marks": 1,
+          "accepted_variants": [
+            "7",
+            "range 7"
+          ]
+        }
+      ],
+      "explanation": "Ordered data 3, 3, 3, 5, 7, 8, 9, 10: mode 3, median (5 + 7) ÷ 2 = 6, range 10 − 3 = 7.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Averages and range",
+      "variation_number": 4
+    },
+    {
+      "question_text": "The mean of five numbers is 12. Four of the numbers are 8, 15, 11 and 14. Work out the fifth number.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "The total of the five numbers = mean × how many = 12 × 5 = 60. The four known numbers total 8 + 15 + 11 + 14 = 48, so the fifth number = 60 − 48 = 12.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Reverse mean",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The mean of six numbers is 7. A seventh number is added to the list and the mean of all seven numbers is 8. Work out the seventh number.",
+      "question_type": "calculation",
+      "correct_answer": "14",
+      "numeric_answer": 14,
+      "tolerance": 0,
+      "explanation": "The six numbers total 6 × 7 = 42. All seven numbers total 7 × 8 = 56. So the seventh number = 56 − 42 = 14.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Reverse mean",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The table shows the number of pets owned by 25 students.\n\nWork out the mean number of pets per student.",
+      "question_type": "calculation",
+      "correct_answer": "1.44",
+      "numeric_answer": 1.44,
+      "tolerance": 0,
+      "explanation": "Total pets = (0 × 6) + (1 × 9) + (2 × 5) + (3 × 3) + (4 × 2) = 0 + 9 + 10 + 9 + 8 = 36. There are 25 students, so the mean = 36 ÷ 25 = 1.44.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Mean from a frequency table",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Number of pets",
+          "col_headers": [
+            "Frequency"
+          ],
+          "row_headers": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "cells": [
+            [
+              6
+            ],
+            [
+              9
+            ],
+            [
+              5
+            ],
+            [
+              3
+            ],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The table shows the number of siblings of 20 students.\n\nCircle the modal number of siblings.",
+      "question_type": "mcq",
+      "options": [
+        "A) 1",
+        "B) 9",
+        "C) 2",
+        "D) 1.25"
+      ],
+      "correct_answer": "A) 1",
+      "explanation": "The mode is the value with the highest frequency. The highest frequency is 9, and that belongs to 1 sibling, so the modal number of siblings is 1.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Mean from a frequency table",
+      "variation_number": 3,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Siblings",
+          "col_headers": [
+            "Frequency"
+          ],
+          "row_headers": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "cells": [
+            [
+              4
+            ],
+            [
+              9
+            ],
+            [
+              5
+            ],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The grouped frequency table shows the masses, m grams, of 40 apples.\n\nWork out an estimate for the mean mass of an apple.",
+      "question_type": "calculation",
+      "correct_answer": "138.5 g",
+      "numeric_answer": 138.5,
+      "tolerance": 0.05,
+      "unit": "g",
+      "explanation": "Use the class midpoints 110, 130, 150 and 170. Σfx = (110 × 7) + (130 × 15) + (150 × 12) + (170 × 6) = 770 + 1950 + 1800 + 1020 = 5540. Estimated mean = 5540 ÷ 40 = 138.5 g.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Estimated mean from grouped data",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Mass, m (g)",
+          "col_headers": [
+            "Frequency"
+          ],
+          "row_headers": [
+            "100 < m ≤ 120",
+            "120 < m ≤ 140",
+            "140 < m ≤ 160",
+            "160 < m ≤ 180"
+          ],
+          "cells": [
+            [
+              7
+            ],
+            [
+              15
+            ],
+            [
+              12
+            ],
+            [
+              6
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The grouped frequency table shows the times, t minutes, taken by 30 people to complete a task.\n\nCircle the class interval that contains the median time.",
+      "question_type": "mcq",
+      "options": [
+        "A) 10 < t ≤ 20",
+        "B) 0 < t ≤ 10",
+        "C) 20 < t ≤ 30",
+        "D) 30 < t ≤ 40"
+      ],
+      "correct_answer": "A) 10 < t ≤ 20",
+      "explanation": "There are 30 values, so the median lies halfway between the 15th and 16th values. The running totals are 4 and then 4 + 12 = 16, so both the 15th and 16th values lie in the class 10 < t ≤ 20.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Estimated mean from grouped data",
+      "variation_number": 3,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Time, t (min)",
+          "col_headers": [
+            "Frequency"
+          ],
+          "row_headers": [
+            "0 < t ≤ 10",
+            "10 < t ≤ 20",
+            "20 < t ≤ 30",
+            "30 < t ≤ 40"
+          ],
+          "cells": [
+            [
+              4
+            ],
+            [
+              12
+            ],
+            [
+              9
+            ],
+            [
+              5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "In a pictogram one full circle represents 10 books. The row for Monday shows 3 full circles and one half circle. Work out the number of books read on Monday.",
+      "question_type": "calculation",
+      "correct_answer": "35",
+      "numeric_answer": 35,
+      "tolerance": 0,
+      "explanation": "Each full circle is 10 books, so 3 full circles represent 30 books. A half circle represents half of 10, which is 5 books. Total = 30 + 5 = 35 books.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Bar charts and pictograms",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A bar chart shows the number of pets owned by 30 students. The bars have these heights.\n\n0 pets: 8\n1 pet: 12\n2 pets: 7\n3 pets: 3\n\nCircle the number of students who own at least 2 pets.",
+      "question_type": "mcq",
+      "options": [
+        "A) 10",
+        "B) 7",
+        "C) 22",
+        "D) 3"
+      ],
+      "correct_answer": "A) 10",
+      "explanation": "At least 2 pets means 2 pets or 3 pets, so the number of students = 7 + 3 = 10.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Bar charts and pictograms",
+      "variation_number": 2,
+      "diagram_kind": "bar_chart",
+      "diagram_spec": {
+        "type": "bar_chart",
+        "params": {
+          "categories": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "values": [
+            8,
+            12,
+            7,
+            3
+          ],
+          "x_label": "Number of pets",
+          "y_label": "Frequency"
+        }
+      }
+    },
+    {
+      "question_text": "A pie chart shows how 72 people travel to work. The sector representing walking has an angle of 90°. Work out the number of people who walk to work.",
+      "question_type": "calculation",
+      "correct_answer": "18",
+      "numeric_answer": 18,
+      "tolerance": 0,
+      "explanation": "The whole pie chart is 360° and represents 72 people, so 1° represents 72 ÷ 360 = 0.2 people. The walking sector is 90°, so it represents 90 × 0.2 = 18 people.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Pie charts",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A pie chart is drawn to show the favourite sports of 40 students. 10 of the students chose tennis. Work out the angle of the sector for tennis.",
+      "question_type": "calculation",
+      "correct_answer": "90°",
+      "numeric_answer": 90,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "Each student is represented by 360° ÷ 40 = 9°. The 10 students who chose tennis therefore need 10 × 9° = 90°.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Pie charts",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A scatter graph is drawn of the age of a car against its value. As the age of a car increases, its value decreases. Circle the type of correlation shown.",
+      "question_type": "mcq",
+      "options": [
+        "A) negative correlation",
+        "B) positive correlation",
+        "C) no correlation",
+        "D) zero gradient"
+      ],
+      "correct_answer": "A) negative correlation",
+      "explanation": "When one variable increases as the other decreases, the scatter graph shows negative correlation.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Scatter graphs and correlation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A line of best fit is drawn on a scatter graph of test score (y) against hours of revision (x). The line passes through the points (0, 22) and (10, 62). Use the line of best fit to estimate the test score of a student who revises for 6 hours.",
+      "question_type": "calculation",
+      "correct_answer": "46",
+      "numeric_answer": 46,
+      "tolerance": 0.5,
+      "explanation": "The gradient of the line = (62 − 22) ÷ (10 − 0) = 40 ÷ 10 = 4, and the line crosses the y-axis at 22, so y = 4x + 22. When x = 6, y = (4 × 6) + 22 = 24 + 22 = 46.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Scatter graphs and correlation",
+      "variation_number": 2,
+      "diagram_kind": "scatter",
+      "diagram_spec": {
+        "type": "scatter",
+        "params": {
+          "points": [
+            [
+              0,
+              22
+            ],
+            [
+              10,
+              62
+            ]
+          ],
+          "line_of_best_fit": true,
+          "x_label": "Revision time (hours)",
+          "y_label": "Test score"
+        }
+      }
+    },
+    {
+      "question_text": "Here is an ordered stem and leaf diagram showing the marks of 12 students.\n\nWork out the median mark.",
+      "question_type": "calculation",
+      "correct_answer": "25",
+      "numeric_answer": 25,
+      "tolerance": 0,
+      "explanation": "Reading the diagram gives 12, 15, 18, 20, 23, 23, 27, 29, 31, 34, 36 and 38. With 12 values the median is the mean of the 6th and 7th values: (23 + 27) ÷ 2 = 25.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Stem and leaf diagrams",
+      "variation_number": 1,
+      "diagram_kind": "stem_leaf",
+      "diagram_spec": {
+        "type": "stem_leaf",
+        "params": {
+          "rows": [
+            {
+              "stem": 1,
+              "leaves": [
+                2,
+                5,
+                8
+              ]
+            },
+            {
+              "stem": 2,
+              "leaves": [
+                0,
+                3,
+                3,
+                7,
+                9
+              ]
+            },
+            {
+              "stem": 3,
+              "leaves": [
+                1,
+                4,
+                6,
+                8
+              ]
+            }
+          ],
+          "key": "1 | 2 means 12 marks"
+        }
+      }
+    },
+    {
+      "question_text": "Here is an ordered stem and leaf diagram showing the marks of 12 students.\n\nCircle the range of the marks.",
+      "question_type": "mcq",
+      "options": [
+        "A) 26",
+        "B) 27",
+        "C) 36",
+        "D) 25"
+      ],
+      "correct_answer": "A) 26",
+      "explanation": "The largest mark is 38 and the smallest is 12, so the range = 38 − 12 = 26.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Stem and leaf diagrams",
+      "variation_number": 2,
+      "diagram_kind": "stem_leaf",
+      "diagram_spec": {
+        "type": "stem_leaf",
+        "params": {
+          "rows": [
+            {
+              "stem": 1,
+              "leaves": [
+                2,
+                5,
+                8
+              ]
+            },
+            {
+              "stem": 2,
+              "leaves": [
+                0,
+                3,
+                3,
+                7,
+                9
+              ]
+            },
+            {
+              "stem": 3,
+              "leaves": [
+                1,
+                4,
+                6,
+                8
+              ]
+            }
+          ],
+          "key": "1 | 2 means 12 marks"
+        }
+      }
+    },
+    {
+      "question_text": "The cumulative frequency table shows the times, t minutes, taken by 80 runners to finish a race.\n\nt ≤ 20: 8\nt ≤ 25: 26\nt ≤ 30: 54\nt ≤ 35: 72\nt ≤ 40: 80\n\nWork out an estimate for the number of runners who took between 25 and 35 minutes.",
+      "question_type": "calculation",
+      "correct_answer": "46",
+      "numeric_answer": 46,
+      "tolerance": 0,
+      "explanation": "72 runners took 35 minutes or less and 26 runners took 25 minutes or less, so the number taking between 25 and 35 minutes = 72 − 26 = 46.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Cumulative frequency (H)",
+      "variation_number": 1,
+      "diagram_kind": "cumulative_frequency",
+      "diagram_spec": {
+        "type": "cumulative_frequency",
+        "params": {
+          "points": [
+            [
+              20,
+              8
+            ],
+            [
+              25,
+              26
+            ],
+            [
+              30,
+              54
+            ],
+            [
+              35,
+              72
+            ],
+            [
+              40,
+              80
+            ]
+          ],
+          "x_label": "Time, t (minutes)",
+          "y_label": "Cumulative frequency"
+        }
+      }
+    },
+    {
+      "question_text": "The cumulative frequency table shows the times, t minutes, taken by 80 runners to finish a race.\n\nt ≤ 20: 8\nt ≤ 25: 26\nt ≤ 30: 54\nt ≤ 35: 72\nt ≤ 40: 80\n\nCircle the class interval that contains the median time.",
+      "question_type": "mcq",
+      "options": [
+        "A) 25 < t ≤ 30",
+        "B) 20 < t ≤ 25",
+        "C) 30 < t ≤ 35",
+        "D) 35 < t ≤ 40"
+      ],
+      "correct_answer": "A) 25 < t ≤ 30",
+      "explanation": "With 80 runners the median is estimated from the 40th value. The table shows 26 runners at 25 minutes or less and 54 at 30 minutes or less, so the 40th value lies in the interval 25 < t ≤ 30.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Cumulative frequency (H)",
+      "variation_number": 2,
+      "diagram_kind": "cumulative_frequency",
+      "diagram_spec": {
+        "type": "cumulative_frequency",
+        "params": {
+          "points": [
+            [
+              20,
+              8
+            ],
+            [
+              25,
+              26
+            ],
+            [
+              30,
+              54
+            ],
+            [
+              35,
+              72
+            ],
+            [
+              40,
+              80
+            ]
+          ],
+          "x_label": "Time, t (minutes)",
+          "y_label": "Cumulative frequency"
+        }
+      }
+    },
+    {
+      "question_text": "A box plot for the masses of 40 parcels shows these five values.\n\nMinimum: 1.2 kg\nLower quartile: 2.4 kg\nMedian: 3.1 kg\nUpper quartile: 4.6 kg\nMaximum: 7.0 kg\n\nWork out the interquartile range of the masses.",
+      "question_type": "calculation",
+      "correct_answer": "2.2 kg",
+      "numeric_answer": 2.2,
+      "tolerance": 0.01,
+      "unit": "kg",
+      "explanation": "Interquartile range = upper quartile − lower quartile = 4.6 − 2.4 = 2.2 kg.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Box plots (H)",
+      "variation_number": 1,
+      "diagram_kind": "box_plot",
+      "diagram_spec": {
+        "type": "box_plot",
+        "params": {
+          "min": 1.2,
+          "lq": 2.4,
+          "median": 3.1,
+          "uq": 4.6,
+          "max": 7.0,
+          "x_label": "Mass (kg)"
+        }
+      }
+    },
+    {
+      "question_text": "A box plot for the masses of 40 parcels shows these five values.\n\nMinimum: 1.2 kg\nLower quartile: 2.4 kg\nMedian: 3.1 kg\nUpper quartile: 4.6 kg\nMaximum: 7.0 kg\n\nCircle the number of parcels that have a mass greater than 4.6 kg.",
+      "question_type": "mcq",
+      "options": [
+        "A) 10",
+        "B) 25",
+        "C) 12",
+        "D) 20"
+      ],
+      "correct_answer": "A) 10",
+      "explanation": "The upper quartile has three quarters of the data below it, so one quarter of the parcels are heavier than 4.6 kg: 1/4 × 40 = 10 parcels.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Box plots (H)",
+      "variation_number": 2,
+      "diagram_kind": "box_plot",
+      "diagram_spec": {
+        "type": "box_plot",
+        "params": {
+          "min": 1.2,
+          "lq": 2.4,
+          "median": 3.1,
+          "uq": 4.6,
+          "max": 7.0,
+          "x_label": "Mass (kg)"
+        }
+      }
+    },
+    {
+      "question_text": "A histogram is drawn for the times, t minutes, taken by a group of people to complete a puzzle. The bar for the class 10 < t ≤ 20 has a frequency density of 2.4. Work out the frequency for this class.",
+      "question_type": "calculation",
+      "correct_answer": "24",
+      "numeric_answer": 24,
+      "tolerance": 0,
+      "explanation": "The class width is 20 − 10 = 10. Frequency = frequency density × class width = 2.4 × 10 = 24.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Histograms (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A histogram is drawn for the masses, m grams, of some parcels. The class 20 < m ≤ 50 has a frequency of 45. Work out the frequency density for this class.",
+      "question_type": "calculation",
+      "correct_answer": "1.5",
+      "numeric_answer": 1.5,
+      "tolerance": 0,
+      "explanation": "The class width is 50 − 20 = 30. Frequency density = frequency ÷ class width = 45 ÷ 30 = 1.5.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Histograms (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Two classes sat the same test.\n\nClass A: mean 62 marks, range 15 marks\nClass B: mean 58 marks, range 30 marks\n\nCompare the results of the two classes. You must refer to an average and to a measure of spread.",
+      "question_type": "structured",
+      "correct_answer": "Class A has the higher mean and the smaller range, so Class A scored better on average and was more consistent.",
+      "model_answer": "Class A has the higher mean, 62 marks compared with 58 marks, so on average Class A scored better in the test. Class A also has the smaller range, 15 marks compared with 30 marks, so the marks in Class A are less spread out. Class A was therefore both better on average and more consistent.",
+      "marking_points": [
+        {
+          "text": "Compares the means and says Class A did better on average",
+          "marks": 1,
+          "accepted_variants": [
+            "higher mean",
+            "62",
+            "A did better",
+            "on average"
+          ],
+          "feedback": "Quote both means when you compare them."
+        },
+        {
+          "text": "Compares the ranges and says Class A is less spread out",
+          "marks": 1,
+          "accepted_variants": [
+            "smaller range",
+            "15",
+            "less spread",
+            "narrower"
+          ],
+          "feedback": "A smaller range means less spread."
+        },
+        {
+          "text": "Interprets the spread in context, for example Class A was more consistent",
+          "marks": 1,
+          "accepted_variants": [
+            "more consistent",
+            "consistent",
+            "similar marks"
+          ],
+          "feedback": "Turn the range comparison into a statement about the students."
+        }
+      ],
+      "explanation": "Class A has the higher mean (62 against 58) so scored better on average, and the smaller range (15 against 30) so its marks are less spread out and more consistent.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Comparing data sets",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Two shops record the number of customers each day for a week. Shop P has a median of 84 and an interquartile range of 12. Shop Q has a median of 91 and an interquartile range of 25. Circle the statement that is correct.",
+      "question_type": "mcq",
+      "options": [
+        "A) Shop Q typically has more customers, but Shop P is more consistent",
+        "B) Shop P typically has more customers, but Shop Q is more consistent",
+        "C) Both shops are equally consistent",
+        "D) Shop Q is more consistent because its median is larger"
+      ],
+      "correct_answer": "A) Shop Q typically has more customers, but Shop P is more consistent",
+      "explanation": "The larger median (91 against 84) shows Shop Q typically has more customers. The smaller interquartile range (12 against 25) shows Shop P's daily numbers are less spread out, so Shop P is more consistent.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Comparing data sets",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Sam wants to find out how much exercise people in his town do. He asks 50 people as they leave a gym. Circle the reason his sample is biased.",
+      "question_type": "mcq",
+      "options": [
+        "A) People leaving a gym are more likely than average to exercise",
+        "B) He asked too many people",
+        "C) He should have asked people on a different day",
+        "D) 50 people is a sample, not a population"
+      ],
+      "correct_answer": "A) People leaving a gym are more likely than average to exercise",
+      "explanation": "The sample is not representative of the whole town because everyone asked has just been to a gym, so the results will overstate how much exercise people in the town do.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Sampling and bias",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A school has 1200 students. The head teacher wants to find out how students travel to school. She asks the first 30 students who arrive at the school gate one morning.\n(a) Give one reason why this sample may be biased.\n(b) Describe a better method she could use to choose a sample of 30 students.",
+      "question_type": "structured",
+      "correct_answer": "(a) students who arrive early are more likely to walk or live nearby, so the sample is not representative; (b) number every student on the school roll and use random numbers to pick 30",
+      "model_answer": "(a) The students who arrive first are more likely to live close to the school or to walk, so their answers will not represent students who travel further, for example by bus. (b) A better method is to list all 1200 students on the school roll, give each one a number, and use a random number generator to choose 30 of them, so every student has an equal chance of being asked.",
+      "marking_points": [
+        {
+          "text": "Identifies that early arrivals are not representative of all students",
+          "marks": 1,
+          "accepted_variants": [
+            "arrive early",
+            "live close",
+            "walk",
+            "not representative",
+            "biased"
+          ],
+          "feedback": "Think about what the students who arrive first have in common."
+        },
+        {
+          "text": "Describes listing or numbering all students",
+          "marks": 1,
+          "accepted_variants": [
+            "list",
+            "number every student",
+            "school roll",
+            "all students"
+          ],
+          "feedback": "A fair sample must be chosen from the whole school."
+        },
+        {
+          "text": "Uses random numbers so every student has an equal chance",
+          "marks": 1,
+          "accepted_variants": [
+            "random number",
+            "randomly",
+            "equal chance",
+            "at random"
+          ],
+          "feedback": "Say how the 30 are actually picked."
+        }
+      ],
+      "explanation": "Asking whoever arrives first is a form of opportunity sampling and is biased towards students who live nearby. A simple random sample from the full school roll gives every student an equal chance.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Sampling and bias",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A frequency polygon is drawn for grouped data by plotting the frequency against the midpoint of each class. One class is 20 < x ≤ 30 and its frequency is 14. Circle the coordinates of the point plotted for this class.",
+      "question_type": "mcq",
+      "options": [
+        "A) (25, 14)",
+        "B) (20, 14)",
+        "C) (30, 14)",
+        "D) (14, 25)"
+      ],
+      "correct_answer": "A) (25, 14)",
+      "explanation": "The midpoint of 20 < x ≤ 30 is (20 + 30) ÷ 2 = 25, and the frequency 14 is plotted on the vertical axis, so the point is (25, 14).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Frequency polygons and time series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The table shows the number of ice creams, in hundreds, sold by a shop in each quarter of one year.\n\nWork out the four-point moving average for this year.",
+      "question_type": "calculation",
+      "correct_answer": "7",
+      "numeric_answer": 7,
+      "tolerance": 0,
+      "explanation": "A four-point moving average is the mean of four consecutive values: (3 + 8 + 12 + 5) ÷ 4 = 28 ÷ 4 = 7 hundred ice creams.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Frequency polygons and time series",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Quarter",
+          "col_headers": [
+            "Ice creams"
+          ],
+          "row_headers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "cells": [
+            [
+              3
+            ],
+            [
+              8
+            ],
+            [
+              12
+            ],
+            [
+              5
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The table shows the times, t minutes, taken by 60 students to complete a puzzle.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Estimated mean from grouped data",
+      "variation_number": 99,
+      "correct_answer": "(a) 20 < t ≤ 30; (b) 24.5 minutes; (c) midpoints are used, not the actual times",
+      "explanation": "Modal class has the highest frequency. Estimated mean = Σfx ÷ Σf using class midpoints: (5×8 + 15×14 + 25×26 + 35×12) ÷ 60 = 1470 ÷ 60 = 24.5 minutes.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Time (t min)",
+          "col_headers": [
+            "0<t≤10",
+            "10<t≤20",
+            "20<t≤30",
+            "30<t≤40"
+          ],
+          "row_headers": [
+            "Frequency"
+          ],
+          "cells": [
+            [
+              8,
+              14,
+              26,
+              12
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the modal class.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "20 < t ≤ 30",
+          "accepted_answers": [
+            "20 < t ≤ 30",
+            "20<t≤30",
+            "20 to 30"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out an estimate for the mean time.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "24.5 minutes",
+          "numeric_answer": 24.5,
+          "tolerance": 0.1,
+          "unit": "minutes"
+        },
+        {
+          "label": "(c)",
+          "text": "Explain why your answer to part (b) is only an estimate.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "midpoints are used, not the actual times",
+          "marking_points": [
+            {
+              "text": "midpoints are used",
+              "marks": 1,
+              "accepted_variants": [
+                "midpoint",
+                "middle value"
+              ]
+            },
+            {
+              "text": "actual values are unknown",
+              "marks": 1,
+              "accepted_variants": [
+                "exact",
+                "actual",
+                "not known"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The cumulative frequency graph shows information about the times, in seconds, taken by 80 students to solve a puzzle.",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "higher",
+      "subcategory": "Cumulative frequency (H)",
+      "variation_number": 101,
+      "correct_answer": "(a) 34; (b)(i) about 42 seconds; (b)(ii) about 17 seconds; (c) the first group was faster on average but more spread out",
+      "explanation": "(a) Reading up from 40 seconds gives a cumulative frequency of 34 students. (b)(i) The median is the 40th value. Reading across from 40 gives about 42 seconds. (b)(ii) The lower quartile is the 20th value, which reads as about 33 seconds, and the upper quartile is the 60th value, which reads as about 50 seconds. The interquartile range is 50 − 33 = 17 seconds. (c) The first group has the lower median (about 42 seconds against 52 seconds), so on average they were faster. The first group has the larger interquartile range (17 seconds against 12 seconds), so their times were more spread out.",
+      "diagram_kind": "cumulative_frequency",
+      "diagram_spec": {
+        "type": "cumulative_frequency",
+        "params": {
+          "points": [
+            [
+              20,
+              4
+            ],
+            [
+              30,
+              14
+            ],
+            [
+              40,
+              34
+            ],
+            [
+              50,
+              60
+            ],
+            [
+              60,
+              72
+            ],
+            [
+              70,
+              80
+            ]
+          ],
+          "x_label": "Time (seconds)"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the number of students who took 40 seconds or less.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "34",
+          "numeric_answer": 34,
+          "tolerance": 1
+        },
+        {
+          "label": "(b)(i)",
+          "text": "Work out an estimate for the median time.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "42 seconds",
+          "numeric_answer": 42,
+          "tolerance": 3,
+          "unit": "seconds"
+        },
+        {
+          "label": "(b)(ii)",
+          "text": "Work out an estimate for the interquartile range of the times.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "17 seconds",
+          "numeric_answer": 17,
+          "tolerance": 3,
+          "unit": "seconds"
+        },
+        {
+          "label": "(c)",
+          "text": "A second group of 80 students has a median time of 52 seconds and an interquartile range of 12 seconds. Compare the times taken by the two groups.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the first group was faster on average, but their times were more spread out",
+          "marking_points": [
+            {
+              "text": "compares the medians, so the first group was faster on average",
+              "marks": 1,
+              "accepted_variants": [
+                "median",
+                "faster",
+                "lower average",
+                "quicker"
+              ],
+              "feedback": "A lower median means quicker times on average."
+            },
+            {
+              "text": "compares the interquartile ranges, so the first group is more spread out",
+              "marks": 1,
+              "accepted_variants": [
+                "interquartile",
+                "IQR",
+                "spread",
+                "more varied",
+                "consistent"
+              ],
+              "feedback": "A larger interquartile range means more variation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The box plots show the masses, in kilograms, of the parcels delivered by two couriers on one day.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Box plots (H)",
+      "variation_number": 102,
+      "correct_answer": "(a) 2.2 kg; (b) 1.2 kg; (c) courier B has the higher median, courier A has the larger spread",
+      "explanation": "(a) The median line for courier A is at 2.2 kg. (b) For courier B the upper quartile is 3.2 kg and the lower quartile is 2.0 kg, so the interquartile range is 3.2 − 2.0 = 1.2 kg. (c) Courier B has the higher median (2.6 kg against 2.2 kg), so B's parcels are heavier on average. Courier A has the larger interquartile range (3.6 − 1.4 = 2.2 kg against 1.2 kg) and the larger range (6.0 − 0.5 = 5.5 kg against 5.0 − 0.8 = 4.2 kg), so A's masses are more spread out.",
+      "diagram_kind": "box_plot",
+      "diagram_spec": {
+        "type": "box_plot",
+        "params": {
+          "plots": [
+            {
+              "label": "Courier A",
+              "min": 0.5,
+              "lq": 1.4,
+              "median": 2.2,
+              "uq": 3.6,
+              "max": 6.0
+            },
+            {
+              "label": "Courier B",
+              "min": 0.8,
+              "lq": 2.0,
+              "median": 2.6,
+              "uq": 3.2,
+              "max": 5.0
+            }
+          ],
+          "x_label": "Mass (kg)"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the median mass of the parcels delivered by courier A.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "2.2 kg",
+          "accepted_answers": [
+            "2.2 kg",
+            "2.2",
+            "2.2kg"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the interquartile range of the masses of the parcels delivered by courier B.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "1.2 kg",
+          "numeric_answer": 1.2,
+          "tolerance": 0.05,
+          "unit": "kg"
+        },
+        {
+          "label": "(c)",
+          "text": "Compare the distributions of the masses of the parcels delivered by the two couriers.",
+          "marks": 3,
+          "question_type": "structured",
+          "correct_answer": "courier B has the higher median, and courier A has the larger interquartile range and range",
+          "marking_points": [
+            {
+              "text": "compares the medians, so courier B's parcels are heavier on average",
+              "marks": 1,
+              "accepted_variants": [
+                "median",
+                "2.6",
+                "heavier",
+                "higher average"
+              ],
+              "feedback": "Compare 2.6 kg with 2.2 kg."
+            },
+            {
+              "text": "compares the interquartile ranges, so courier A is more spread out",
+              "marks": 1,
+              "accepted_variants": [
+                "interquartile",
+                "IQR",
+                "2.2",
+                "spread"
+              ],
+              "feedback": "Courier A has an interquartile range of 2.2 kg against 1.2 kg."
+            },
+            {
+              "text": "compares the ranges, so courier A has the larger range",
+              "marks": 1,
+              "accepted_variants": [
+                "range",
+                "5.5",
+                "4.2"
+              ],
+              "feedback": "Courier A's range is 5.5 kg and courier B's is 4.2 kg."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The scatter graph shows the age, in years, and the value, in pounds, of eight cars of the same model. A line of best fit has been drawn.",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Scatter graphs and correlation",
+      "variation_number": 103,
+      "correct_answer": "(a) strong negative correlation; (b) about £7700; (c) 15 years is outside the range of the data, so the estimate is unreliable",
+      "explanation": "(a) The points fall in a narrow band from top left to bottom right, so there is strong negative correlation: as the age increases, the value decreases. (b) Reading up from 4.5 years to the line of best fit and across gives a value of about £7700 (the mean point of the data is 4.5 years, £7675). (c) The oldest car in the data is 8 years old, so an age of 15 years is outside the range of the data. Using the line beyond the data is extrapolation, and the pattern may not continue, so the estimate is unreliable.",
+      "diagram_kind": "scatter",
+      "diagram_spec": {
+        "type": "scatter",
+        "params": {
+          "points": [
+            [
+              1,
+              12000
+            ],
+            [
+              2,
+              10500
+            ],
+            [
+              3,
+              9000
+            ],
+            [
+              4,
+              8200
+            ],
+            [
+              5,
+              6800
+            ],
+            [
+              6,
+              6000
+            ],
+            [
+              7,
+              4900
+            ],
+            [
+              8,
+              4000
+            ]
+          ],
+          "line_of_best_fit": true,
+          "x_label": "Age (years)",
+          "y_label": "Value (£)"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the type of correlation shown by the scatter graph.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "strong negative correlation",
+          "accepted_answers": [
+            "strong negative correlation",
+            "strong negative",
+            "negative",
+            "negative correlation"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Use the line of best fit to work out an estimate for the value of a car of this model that is 4.5 years old.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£7700 (accept £7300 to £8100)",
+          "numeric_answer": 7700,
+          "tolerance": 400,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "Explain why the line of best fit should not be used to estimate the value of a car of this model that is 15 years old.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "15 years is outside the range of the data, so the trend may not continue",
+          "marking_points": [
+            {
+              "text": "states that 15 years is outside the range of the data",
+              "marks": 1,
+              "accepted_variants": [
+                "outside the range",
+                "beyond the data",
+                "extrapolation",
+                "only up to 8"
+              ],
+              "feedback": "The data only covers cars from 1 to 8 years old."
+            },
+            {
+              "text": "states that the trend may not continue, so the estimate is unreliable",
+              "marks": 1,
+              "accepted_variants": [
+                "may not continue",
+                "unreliable",
+                "not accurate",
+                "pattern"
+              ],
+              "feedback": "A line of best fit is only reliable within the range of the data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The histogram shows information about the times, in minutes, taken by 100 people to complete a task.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Histograms (H)",
+      "variation_number": 104,
+      "correct_answer": "(a) 10 < t ≤ 20; (b) 30 people; (c) 27.8 minutes",
+      "explanation": "The four classes have frequency densities 12 ÷ 10 = 1.2, 28 ÷ 10 = 2.8, 40 ÷ 20 = 2.0 and 20 ÷ 30 = 0.667, giving frequencies 12, 28, 40 and 20. (a) The modal class is the one with the greatest frequency density, which is 10 < t ≤ 20. (b) The class 20 < t ≤ 40 has a frequency density of 2.0, so between 25 and 40 minutes the estimate is 15 × 2.0 = 30 people. (c) Using midpoints, Σfx = 5 × 12 + 15 × 28 + 30 × 40 + 55 × 20 = 60 + 420 + 1200 + 1100 = 2780, so the estimated mean is 2780 ÷ 100 = 27.8 minutes.",
+      "diagram_kind": "histogram",
+      "diagram_spec": {
+        "type": "histogram",
+        "params": {
+          "bars": [
+            {
+              "from": 0,
+              "to": 10,
+              "frequency": 12
+            },
+            {
+              "from": 10,
+              "to": 20,
+              "frequency": 28
+            },
+            {
+              "from": 20,
+              "to": 40,
+              "frequency": 40
+            },
+            {
+              "from": 40,
+              "to": 70,
+              "frequency": 20
+            }
+          ],
+          "x_label": "Time (minutes)"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the modal class.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "10 < t ≤ 20",
+          "accepted_answers": [
+            "10 < t ≤ 20",
+            "10<t≤20",
+            "10 to 20",
+            "10 < t <= 20"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out an estimate for the number of people who took between 25 and 40 minutes.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "30 people",
+          "numeric_answer": 30,
+          "tolerance": 1
+        },
+        {
+          "label": "(c)",
+          "text": "Work out an estimate for the mean time taken.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "27.8 minutes",
+          "numeric_answer": 27.8,
+          "tolerance": 0.5,
+          "unit": "minutes"
+        }
+      ]
+    },
+    {
+      "question_text": "The table shows the number of goals scored by a team in each of 30 matches.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Mean from a frequency table",
+      "variation_number": 105,
+      "correct_answer": "(a) 1; (b) 1.50; (c) 1.75",
+      "explanation": "(a) The largest frequency is 9, which is for 1 goal, so the modal number of goals is 1. (b) Σfx = 0 × 7 + 1 × 9 + 2 × 8 + 3 × 4 + 4 × 2 = 0 + 9 + 16 + 12 + 8 = 45, and there are 30 matches, so the mean is 45 ÷ 30 = 1.5, which is 1.50 to 2 decimal places. (c) The 40 matches give a total of 45 + 25 = 70 goals, so the mean is 70 ÷ 40 = 1.75 goals per match.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Goals",
+          "col_headers": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "row_headers": [
+            "Number of matches"
+          ],
+          "cells": [
+            [
+              7,
+              9,
+              8,
+              4,
+              2
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the modal number of goals.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "1",
+          "numeric_answer": 1,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "Work out, to 2 decimal places, the mean number of goals per match.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "1.50",
+          "numeric_answer": 1.5,
+          "tolerance": 0.01
+        },
+        {
+          "label": "(c)",
+          "text": "The team plays 10 more matches and scores 25 goals in these matches. Use your answer to part (b) to work out the mean number of goals per match for all 40 matches.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "1.75",
+          "numeric_answer": 1.75,
+          "tolerance": 0.01
+        }
+      ]
+    }
+  ]
+}

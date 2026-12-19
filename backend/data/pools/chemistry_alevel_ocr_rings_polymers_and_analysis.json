@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Rings, Polymers and Analysis",
+  "questions": [
+    {
+      "question_text": "Benzene reacts with electrophiles by substitution rather than by addition. Which statement best explains this?",
+      "question_type": "mcq",
+      "options": [
+        "A) Benzene has three localised C=C double bonds",
+        "B) Benzene has a delocalised ring of pi electrons that gives it extra stability",
+        "C) All the carbon atoms in benzene are sp3 hybridised",
+        "D) Benzene carries an overall positive charge"
+      ],
+      "correct_answer": "B) Benzene has a delocalised ring of pi electrons that gives it extra stability",
+      "explanation": "The six p electrons in benzene are delocalised into a ring above and below the plane of the carbon atoms. This delocalisation makes benzene more stable than a molecule with three separate double bonds, so it tends to undergo substitution, which keeps the stable delocalised ring, rather than addition, which would destroy it.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Structure of benzene",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a thin-layer chromatography experiment, a component moved 4.5 cm from the base line while the solvent front moved 6.0 cm. Calculate the Rf value of the component.",
+      "question_type": "calculation",
+      "correct_answer": "0.75",
+      "numeric_answer": 0.75,
+      "tolerance": 0.01,
+      "explanation": "Rf = distance moved by the component / distance moved by the solvent front = 4.5 / 6.0 = 0.75. An Rf value is a ratio of two distances, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Chromatography",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Ethanoic acid reacts with ethanol to form the ester ethyl ethanoate: CH3COOH + C2H5OH gives CH3COOC2H5 + H2O. Calculate the maximum mass of ethyl ethanoate that could be formed from 0.500 mol of ethanoic acid, assuming complete reaction. (Mr of ethyl ethanoate = 88.0)",
+      "question_type": "calculation",
+      "correct_answer": "44.0 g",
+      "numeric_answer": 44.0,
+      "tolerance": 0.1,
+      "unit": "g",
+      "explanation": "The ratio of ethanoic acid to ethyl ethanoate is 1 : 1, so 0.500 mol of acid can form at most 0.500 mol of ester. Mass = moles x Mr = 0.500 x 88.0 = 44.0 g.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Esters",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe a chemical test that distinguishes between propanal (an aldehyde) and propanone (a ketone). Give the reagent, the observation with each compound, and what the result shows.",
+      "question_type": "structured",
+      "correct_answer": "Warm with Tollens' reagent: propanal gives a silver mirror as it is oxidised; propanone gives no change.",
+      "model_answer": "Add Tollens' reagent, which is ammoniacal silver nitrate, to each compound and warm gently in a water bath. Propanal, which is an aldehyde, produces a silver mirror on the inside of the tube, because it is oxidised to a carboxylic acid and the silver ions are reduced to silver metal. Propanone, which is a ketone, gives no change because ketones are not oxidised by Tollens' reagent. The formation of a silver mirror therefore shows the presence of an aldehyde.",
+      "marking_points": [
+        { "text": "Reagent is Tollens' reagent (ammoniacal silver nitrate), warmed", "marks": 1, "accepted_variants": ["Tollens", "ammoniacal silver nitrate", "Fehling's", "Benedict's"], "feedback": "Name a suitable oxidising test reagent." },
+        { "text": "Propanal gives a silver mirror (or Fehling's gives a brick-red precipitate)", "marks": 1, "accepted_variants": ["silver mirror", "silver deposit", "brick-red precipitate"], "feedback": "The aldehyde gives a positive result." },
+        { "text": "Propanone gives no change / no reaction", "marks": 1, "accepted_variants": ["no change", "no reaction", "stays the same"], "feedback": "The ketone does not react." },
+        { "text": "The aldehyde is oxidised while the ketone is not", "marks": 1, "accepted_variants": ["aldehyde oxidised", "ketone not oxidised"], "feedback": "Explain the result in terms of oxidation." }
+      ],
+      "explanation": "Tollens' reagent oxidises the aldehyde, giving a silver mirror, but does not oxidise the ketone, so the two are distinguished.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Carbonyl compounds",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Nylon-6,6 is a polyamide made from a diamine and a dicarboxylic acid. State the type of polymerisation, name the linkage formed between the monomers, and name the small molecule eliminated.",
+      "question_type": "structured",
+      "correct_answer": "Condensation polymerisation; amide linkage; water eliminated.",
+      "model_answer": "Nylon-6,6 is made by condensation polymerisation, in which each time two monomers join a small molecule is lost. The linkage formed between the diamine and the dicarboxylic acid is an amide linkage, -CONH-. The small molecule eliminated each time a bond forms is water.",
+      "marking_points": [
+        { "text": "Condensation polymerisation", "marks": 1, "accepted_variants": ["condensation", "condensation polymerisation"], "feedback": "Joining with loss of a small molecule is condensation." },
+        { "text": "Amide (peptide) linkage, -CONH-", "marks": 1, "accepted_variants": ["amide link", "CONH", "peptide link"], "feedback": "A diamine and diacid form an amide linkage." },
+        { "text": "Water is eliminated", "marks": 1, "accepted_variants": ["water", "H2O"], "feedback": "Water is lost when the amide bond forms." }
+      ],
+      "explanation": "A diamine and a dicarboxylic acid join by condensation to form amide linkages, losing water each time.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Condensation polymers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A compound X has the molecular formula C3H6O. Explain how infrared spectroscopy, the reaction with 2,4-dinitrophenylhydrazine (2,4-DNPH), and Tollens' reagent could be used together to decide whether X is propanal or propanone.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Infrared spectroscopy would show a strong absorption at about 1700 cm⁻¹, which is characteristic of a carbonyl (C=O) group, confirming that X contains a carbonyl. The absence of a broad absorption between about 2500 and 3300 cm⁻¹ shows there is no O-H group, so X is not a carboxylic acid. Adding 2,4-dinitrophenylhydrazine gives an orange or yellow precipitate, which confirms that X is an aldehyde or a ketone. To decide which, add Tollens' reagent and warm: propanal, an aldehyde, is oxidised and gives a silver mirror, so a silver mirror shows X is propanal. Propanone, a ketone, gives no reaction with Tollens' reagent. Measuring the melting point of the purified 2,4-DNPH derivative and comparing it with known values can confirm exactly which carbonyl compound is present.",
+      "marking_points": [
+        { "text": "IR shows a strong C=O absorption near 1700 cm⁻¹ and no broad O-H, so a carbonyl but not a carboxylic acid", "marks": 2 },
+        { "text": "2,4-DNPH gives an orange/yellow precipitate, confirming an aldehyde or ketone", "marks": 2 },
+        { "text": "Tollens' reagent gives a silver mirror with propanal (aldehyde is oxidised), so X is propanal", "marks": 2 },
+        { "text": "Propanone (ketone) gives no reaction with Tollens'; the derivative's melting point can confirm the carbonyl", "marks": 1 }
+      ],
+      "explanation": "IR confirms the carbonyl, 2,4-DNPH confirms aldehyde or ketone, and Tollens' distinguishes the aldehyde from the ketone.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Spectroscopy and analysis",
+      "variation_number": 2
+    }
+  ]
+}

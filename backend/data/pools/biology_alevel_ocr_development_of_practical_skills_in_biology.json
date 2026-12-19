@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Development of Practical Skills in Biology",
+  "questions": [
+    {
+      "question_text": "A student investigates how temperature affects the rate of an enzyme-controlled reaction. Which of the following is the independent variable in this investigation?",
+      "question_type": "mcq",
+      "options": ["A) The rate of reaction", "B) The temperature", "C) The pH of the solution", "D) The concentration of enzyme"],
+      "correct_answer": "B) The temperature",
+      "explanation": "The independent variable is the variable the experimenter deliberately changes. Here the temperature is changed to see its effect. The rate of reaction is the dependent variable (the one measured), while pH and enzyme concentration should be kept constant as control variables.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Experimental variables",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A set of repeated measurements is described as precise. State what is meant by the term precise.",
+      "question_type": "short_answer",
+      "correct_answer": "The repeated measurements are close to one another (small spread)",
+      "accepted_answers": ["measurements are close to each other", "close together", "small spread of results", "little variation between repeats", "values are close to one another", "repeats agree closely"],
+      "explanation": "Precision refers to how closely repeated measurements agree with one another, shown by a small spread or range. It is different from accuracy, which is how close a measurement is to the true value.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Precision and accuracy",
+      "variation_number": 2
+    },
+    {
+      "question_text": "While processing a set of results, a student identifies a clearly anomalous value. State what the student should do with this anomalous value when calculating the mean.",
+      "question_type": "short_answer",
+      "correct_answer": "Exclude (ignore) the anomalous value from the mean",
+      "accepted_answers": ["exclude it from the mean", "ignore it", "do not include it in the mean", "leave it out of the calculation", "discard it when calculating the mean", "omit it"],
+      "explanation": "An anomalous result lies well outside the range of the other repeats. It should be identified and excluded from the calculation of the mean so that it does not distort the average. Ideally the reading would also be repeated to check it.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Processing results",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A student investigates the effect of substrate concentration on the rate of an enzyme-catalysed reaction. Identify the independent variable, the dependent variable and two variables that should be controlled.",
+      "question_type": "structured",
+      "correct_answer": "Independent variable: substrate concentration; dependent variable: rate of reaction; control variables (any two): temperature, pH, enzyme concentration.",
+      "model_answer": "The independent variable is the substrate concentration, which is deliberately changed. The dependent variable is the rate of reaction, which is measured. Variables that must be controlled to keep the investigation valid include the temperature, the pH, the concentration and volume of enzyme and the total volume of the reaction mixture. Keeping these constant ensures that any change in rate is caused only by the substrate concentration.",
+      "marking_points": [
+        { "text": "Independent variable: substrate concentration", "marks": 1, "accepted_variants": ["substrate concentration", "concentration of substrate"], "feedback": "The independent variable is deliberately changed." },
+        { "text": "Dependent variable: rate of reaction", "marks": 1, "accepted_variants": ["rate of reaction", "reaction rate"], "feedback": "The dependent variable is measured." },
+        { "text": "One control variable, for example temperature", "marks": 1, "accepted_variants": ["temperature", "pH", "enzyme concentration", "volume"], "feedback": "Control variables are kept constant." },
+        { "text": "A second control variable, for example pH", "marks": 1, "accepted_variants": ["pH", "temperature", "enzyme concentration", "volume of solution"], "feedback": "A valid second control variable." }
+      ],
+      "explanation": "One mark each for the independent variable, the dependent variable and two suitable control variables.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Experimental variables",
+      "variation_number": 4
+    },
+    {
+      "question_text": "A student measures the length of a leaf as 60 mm using a ruler that has a resolution of 1 mm. The uncertainty in the measurement is plus or minus 0.5 mm. (a) Calculate the percentage uncertainty in this measurement. (b) Suggest one way the percentage uncertainty could be reduced.",
+      "question_type": "structured",
+      "correct_answer": "(a) 0.83%; (b) measure a longer length, or use an instrument with a higher resolution.",
+      "model_answer": "(a) Percentage uncertainty = (uncertainty divided by measured value) times 100 = (0.5 divided by 60) times 100 = 0.83%. (b) The percentage uncertainty could be reduced by measuring a greater length, so the same absolute uncertainty is a smaller proportion of the value, or by using a measuring instrument with a higher resolution and therefore a smaller uncertainty.",
+      "marking_points": [
+        { "text": "Correct method: (0.5 divided by 60) times 100", "marks": 1, "accepted_variants": ["0.5/60 x 100", "uncertainty divided by value times 100", "0.5 over 60 times 100"], "feedback": "Percentage uncertainty = uncertainty / value x 100." },
+        { "text": "Correct answer: 0.83%", "marks": 1, "accepted_variants": ["0.83", "0.83%", "0.8%"], "feedback": "0.5/60 x 100 = 0.83%." },
+        { "text": "One valid improvement: measure a larger value or use higher-resolution apparatus", "marks": 1, "accepted_variants": ["measure a longer length", "measure a larger value", "use higher resolution apparatus", "use a more precise instrument", "smaller uncertainty instrument"], "feedback": "Reduce the proportion the uncertainty represents." }
+      ],
+      "explanation": "One mark for the method, one for the correct value 0.83%, and one for a valid way to reduce the percentage uncertainty.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Uncertainty and error",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Yeast respire and release carbon dioxide. A student wants to investigate how temperature affects the rate of respiration of yeast. Describe how the student could carry out a valid and reliable investigation to determine the effect of temperature on the rate of respiration of yeast.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The independent variable is temperature, controlled using water baths set to a range of values, for example 10, 20, 30, 40 and 50 degrees Celsius. The dependent variable is the rate of respiration, measured as the volume of carbon dioxide produced per unit time, for example using a gas syringe or by counting bubbles released in a fixed time. Control variables include the mass or concentration of yeast, the volume and concentration of glucose (respiratory substrate), the pH and the total time. The student mixes a fixed volume of yeast suspension with glucose solution, places the mixture in a water bath and allows it to equilibrate to the set temperature before taking readings. The volume of gas is measured over a fixed time at each temperature. Each temperature is repeated several times and a mean calculated to improve reliability, and the mean rate is plotted against temperature.",
+      "marking_points": [
+        { "text": "Independent variable: use a range of temperatures controlled by water baths", "marks": 2 },
+        { "text": "Dependent variable: measure the rate of carbon dioxide production, for example volume of gas per unit time using a gas syringe", "marks": 2 },
+        { "text": "Control variables: keep the volume and concentration of yeast and glucose, and pH, constant", "marks": 1 },
+        { "text": "Improve reliability: allow the mixture to equilibrate, repeat at each temperature and calculate a mean", "marks": 1 }
+      ],
+      "explanation": "Credit a clear independent variable with a range of temperatures, a valid measured rate, sensible control variables and a method that improves reliability.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Planning investigations",
+      "variation_number": 6
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Energy Transfers In and Between Organisms",
+  "questions": [
+    {
+      "question_text": "In aerobic respiration, in which part of the mitochondrion do the link reaction and the Krebs cycle take place?",
+      "question_type": "mcq",
+      "options": ["A) The cytoplasm", "B) The mitochondrial matrix", "C) The inner mitochondrial membrane", "D) The outer mitochondrial membrane"],
+      "correct_answer": "B) The mitochondrial matrix",
+      "explanation": "The link reaction and Krebs cycle occur in the mitochondrial matrix. Glycolysis takes place in the cytoplasm, and oxidative phosphorylation occurs on the inner mitochondrial membrane (the cristae), where the electron transfer chain is located.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Respiration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the final electron acceptor at the end of the electron transfer chain in aerobic respiration.",
+      "question_type": "short_answer",
+      "correct_answer": "Oxygen",
+      "accepted_answers": ["oxygen", "o2", "molecular oxygen"],
+      "explanation": "Oxygen is the final electron acceptor. It combines with electrons from the electron transfer chain and protons (hydrogen ions) to form water. Without oxygen the chain becomes blocked and oxidative phosphorylation stops.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Respiration",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A plant community has a gross primary production (GPP) of 24000 kJ per square metre per year. The energy lost in respiration (R) is 9000 kJ per square metre per year. Calculate the net primary production (NPP).",
+      "question_type": "calculation",
+      "correct_answer": "15000 kJ/m2/year",
+      "numeric_answer": 15000,
+      "tolerance": 0,
+      "unit": "kJ/m2/year",
+      "explanation": "net primary production = gross primary production - respiratory losses = 24000 - 9000 = 15000 kJ/m2/year. NPP is the energy available to the next trophic level and for plant growth.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Energy and ecosystems",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe what happens during the light-dependent reaction of photosynthesis.",
+      "question_type": "structured",
+      "correct_answer": "Light excites electrons in chlorophyll (photoionisation); electrons pass along an electron transfer chain releasing energy to make ATP; water is split by photolysis; and NADP is reduced.",
+      "model_answer": "Light energy is absorbed by chlorophyll, exciting electrons so that they leave the chlorophyll molecule, which is photoionisation. These electrons pass along a chain of electron carriers, releasing energy that is used to produce ATP from ADP and inorganic phosphate, called photophosphorylation. Water is split by light in a process called photolysis, producing protons, electrons and oxygen. NADP accepts protons and electrons and is reduced to form reduced NADP, which is used in the light-independent reaction.",
+      "marking_points": [
+        { "text": "Light absorbed by chlorophyll excites electrons, which leave the chlorophyll (photoionisation)", "marks": 1, "accepted_variants": ["electrons excited", "photoionisation", "electrons leave chlorophyll"], "feedback": "Light energy raises electrons to a higher level." },
+        { "text": "Electrons pass along an electron transfer chain, releasing energy to make ATP (photophosphorylation)", "marks": 1, "accepted_variants": ["electron transfer chain", "ATP produced", "photophosphorylation"], "feedback": "Energy released is used to synthesise ATP." },
+        { "text": "Water is split by photolysis into protons, electrons and oxygen", "marks": 1, "accepted_variants": ["photolysis of water", "water split", "oxygen produced"], "feedback": "Photolysis provides electrons and releases oxygen." },
+        { "text": "NADP is reduced to form reduced NADP", "marks": 1, "accepted_variants": ["NADP reduced", "reduced NADP", "NADP accepts hydrogen"], "feedback": "Reduced NADP passes to the light-independent reaction." }
+      ],
+      "explanation": "Four marks: photoionisation, ATP synthesis via the electron transfer chain, photolysis of water, and reduction of NADP.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Photosynthesis",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe the process of nitrification in the soil and explain why it is important for plant growth.",
+      "question_type": "structured",
+      "correct_answer": "Nitrifying bacteria oxidise ammonium ions to nitrites and then to nitrates; plants absorb nitrates to make amino acids and proteins.",
+      "model_answer": "Nitrification is carried out by nitrifying bacteria in the soil. These bacteria oxidise ammonium ions to nitrites, and then other nitrifying bacteria oxidise the nitrites to nitrates. This is an oxidation process, so it requires oxygen and works best in well-aerated soil. Nitrification is important because plants absorb nitrogen mainly as nitrate ions through their roots, and they use this nitrogen to make amino acids, proteins and nucleic acids needed for growth.",
+      "marking_points": [
+        { "text": "Nitrification is carried out by nitrifying bacteria in the soil", "marks": 1, "accepted_variants": ["nitrifying bacteria", "carried out by bacteria", "bacteria in soil"], "feedback": "Named nitrifying bacteria drive the process." },
+        { "text": "Ammonium ions are oxidised to nitrites and then nitrites are oxidised to nitrates", "marks": 1, "accepted_variants": ["ammonium to nitrite to nitrate", "oxidised to nitrites then nitrates", "ammonium oxidised"], "feedback": "Two oxidation steps convert ammonium to nitrate." },
+        { "text": "Plants absorb nitrates to make amino acids and proteins (nitrification needs oxygen)", "marks": 1, "accepted_variants": ["plants absorb nitrates", "used to make amino acids", "needs oxygen"], "feedback": "Nitrate is the main nitrogen source for plants." }
+      ],
+      "explanation": "Three marks: nitrifying bacteria, the two oxidation steps, and the use of nitrate by plants.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Nutrient cycles",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe how ATP is synthesised by oxidative phosphorylation in the mitochondria during aerobic respiration.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Reduced NAD and reduced FAD donate electrons to the electron transfer chain on the inner mitochondrial membrane, and release their hydrogen as protons. As the electrons pass along the chain of carriers they lose energy at each step, and this energy is used to pump protons from the matrix into the intermembrane space, setting up a proton gradient. The protons then move back into the matrix down their gradient through the enzyme ATP synthase, and this flow provides the energy to combine ADP and inorganic phosphate to form ATP, a process called chemiosmosis. At the end of the chain, oxygen acts as the final electron acceptor and combines with the electrons and protons to form water.",
+      "marking_points": [
+        { "text": "Reduced NAD and reduced FAD donate electrons to the electron transfer chain on the inner membrane", "marks": 2 },
+        { "text": "Electrons pass along the carriers, releasing energy that pumps protons into the intermembrane space", "marks": 2 },
+        { "text": "Protons move back into the matrix through ATP synthase (chemiosmosis), forming ATP from ADP and Pi", "marks": 2 },
+        { "text": "Oxygen is the final electron acceptor, combining with electrons and protons to form water", "marks": 1 }
+      ],
+      "explanation": "Credit the donation of electrons by reduced coenzymes, proton pumping and the electron transfer chain, chemiosmosis through ATP synthase, and the role of oxygen.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Respiration",
+      "variation_number": 6
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Oxidation, Reduction and Redox Equations",
+  "questions": [
+    {
+      "question_text": "What is the oxidation state of manganese in the manganate(VII) ion, MnO4⁻?",
+      "question_type": "mcq",
+      "options": [
+        "A) +2",
+        "B) +4",
+        "C) +7",
+        "D) -1"
+      ],
+      "correct_answer": "C) +7",
+      "explanation": "Each oxygen has an oxidation state of -2, giving 4 x (-2) = -8. The overall charge on the ion is -1. So Mn + (-8) = -1, which gives Mn = +7.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Oxidation states",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Deduce the oxidation state of nitrogen in the nitrate ion, NO3⁻. Give your answer as a number (for example, +5).",
+      "question_type": "calculation",
+      "correct_answer": "+5",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "explanation": "Each oxygen is -2, giving 3 x (-2) = -6. The overall charge is -1. So N + (-6) = -1, which gives N = +5. An oxidation state has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Oxidation states",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Deduce the oxidation state of chromium in the dichromate(VI) ion, Cr2O7²⁻. Give your answer as a number (for example, +6).",
+      "question_type": "calculation",
+      "correct_answer": "+6",
+      "numeric_answer": 6,
+      "tolerance": 0,
+      "explanation": "Each oxygen is -2, giving 7 x (-2) = -14. The overall charge is -2. So 2Cr + (-14) = -2, which gives 2Cr = +12, so each Cr = +6. An oxidation state has no unit.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Oxidation states",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Acidified manganate(VII) ions react with iron(II) ions. The two half-equations are: MnO4⁻ + 8H⁺ + 5e⁻ gives Mn²⁺ + 4H2O, and Fe²⁺ gives Fe³⁺ + e⁻. Construct the overall ionic equation for the reaction.",
+      "question_type": "structured",
+      "correct_answer": "MnO4⁻ + 8H⁺ + 5Fe²⁺ gives Mn²⁺ + 4H2O + 5Fe³⁺",
+      "model_answer": "The manganate(VII) half-equation gains 5 electrons, but the iron half-equation loses only 1, so the iron half-equation is multiplied by 5 to give 5Fe²⁺ gives 5Fe³⁺ + 5e⁻. Adding the two half-equations and cancelling the 5 electrons gives the overall equation: MnO4⁻ + 8H⁺ + 5Fe²⁺ gives Mn²⁺ + 4H2O + 5Fe³⁺.",
+      "marking_points": [
+        { "text": "Multiply the iron(II) half-equation by 5 to balance the 5 electrons", "marks": 1, "accepted_variants": ["multiply by 5", "5Fe2+", "x5", "balance electrons"], "feedback": "Scale the iron half-equation so the electrons cancel." },
+        { "text": "Correct overall equation: MnO4⁻ + 8H⁺ + 5Fe²⁺ gives Mn²⁺ + 4H2O + 5Fe³⁺", "marks": 1, "accepted_variants": ["MnO4- + 8H+ + 5Fe2+", "Mn2+ + 4H2O + 5Fe3+", "5Fe2+ ... 5Fe3+"], "feedback": "Add the half-equations and cancel the electrons." }
+      ],
+      "explanation": "Combining half-equations requires equal numbers of electrons. Scaling the iron half-equation by 5 balances the 5 electrons gained by manganate(VII).",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Half-equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In the reaction Zn + Cu²⁺ gives Zn²⁺ + Cu, identify which species is oxidised and which is reduced, name the reducing agent, and explain your answer in terms of electron transfer.",
+      "question_type": "structured",
+      "correct_answer": "Zinc is oxidised, Cu²⁺ is reduced, and zinc is the reducing agent.",
+      "model_answer": "Zinc is oxidised because its oxidation state increases from 0 to +2 as it loses two electrons. The copper(II) ion is reduced because its oxidation state decreases from +2 to 0 as it gains two electrons. Zinc is the reducing agent because it donates electrons to the copper ions and is itself oxidised.",
+      "marking_points": [
+        { "text": "Zinc is oxidised (loses electrons, oxidation state 0 to +2)", "marks": 1, "accepted_variants": ["zinc oxidised", "Zn loses electrons", "0 to +2"], "feedback": "Zinc loses electrons, so it is oxidised." },
+        { "text": "Copper(II) ion is reduced (gains electrons, +2 to 0)", "marks": 1, "accepted_variants": ["Cu2+ reduced", "copper gains electrons", "+2 to 0"], "feedback": "The copper ion gains electrons, so it is reduced." },
+        { "text": "Zinc is the reducing agent because it donates electrons", "marks": 1, "accepted_variants": ["zinc reducing agent", "donates electrons", "Zn is reductant"], "feedback": "The species that is oxidised is the reducing agent." }
+      ],
+      "explanation": "Oxidation is loss of electrons and reduction is gain. The reducing agent is the species that is oxidised, here zinc.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Redox and electron transfer",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the terms oxidation and reduction in terms of both oxidation states and electron transfer. Using the reaction Mg + 2HCl gives MgCl2 + H2, identify the species oxidised and reduced, write the two half-equations, and identify the oxidising and reducing agents.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Oxidation is the loss of electrons and an increase in oxidation state. Reduction is the gain of electrons and a decrease in oxidation state. In the reaction, magnesium is oxidised because its oxidation state increases from 0 to +2, shown by the half-equation Mg gives Mg²⁺ + 2e⁻. Hydrogen is reduced because its oxidation state decreases from +1 in HCl to 0 in H2, shown by the half-equation 2H⁺ + 2e⁻ gives H2. Magnesium is the reducing agent because it donates electrons, and the hydrogen ions (from the hydrochloric acid) are the oxidising agent because they accept electrons. The chloride ions are spectator ions and are not oxidised or reduced.",
+      "marking_points": [
+        { "text": "Oxidation is loss of electrons and increase in oxidation state; reduction is gain of electrons and decrease", "marks": 2 },
+        { "text": "Magnesium is oxidised: Mg gives Mg²⁺ + 2e⁻", "marks": 1 },
+        { "text": "Hydrogen ions are reduced: 2H⁺ + 2e⁻ gives H2", "marks": 2 },
+        { "text": "Magnesium is the reducing agent and the hydrogen ions are the oxidising agent", "marks": 1 }
+      ],
+      "explanation": "A full answer defines oxidation and reduction both ways, writes correct half-equations, and correctly assigns the oxidising and reducing agents.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Redox reactions",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Organic Chemistry I",
+  "questions": [
+    {
+      "question_text": "Which type of mechanism occurs when bromine reacts with ethene at room temperature?",
+      "question_type": "mcq",
+      "options": [
+        "A) Free radical substitution",
+        "B) Electrophilic addition",
+        "C) Nucleophilic substitution",
+        "D) Electrophilic substitution"
+      ],
+      "correct_answer": "B) Electrophilic addition",
+      "explanation": "Ethene has a carbon to carbon double bond that is a region of high electron density. It attracts electrophiles, and the bromine adds across the double bond, so the mechanism is electrophilic addition. Substitution mechanisms apply to saturated or aromatic compounds, not to the addition across a C=C double bond.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Alkene reactions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Propane undergoes complete combustion: C3H8 + 5O2 gives 3CO2 + 4H2O. Calculate the volume of carbon dioxide produced at room temperature and pressure when 0.10 mol of propane is completely burned. (Molar gas volume at RTP = 24.0 dm³/mol)",
+      "question_type": "calculation",
+      "correct_answer": "7.2 dm³",
+      "numeric_answer": 7.2,
+      "tolerance": 0.1,
+      "unit": "dm³",
+      "explanation": "The ratio C3H8 to CO2 is 1 to 3, so amount of CO2 = 0.10 x 3 = 0.30 mol. Volume = amount x molar volume = 0.30 x 24.0 = 7.2 dm³.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Combustion of alkanes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the percentage by mass of hydrogen in propene, C3H6. (Ar: C = 12.0, H = 1.0)",
+      "question_type": "calculation",
+      "correct_answer": "14.3%",
+      "numeric_answer": 14.3,
+      "tolerance": 0.2,
+      "explanation": "Mr of C3H6 = (3 x 12.0) + (6 x 1.0) = 36.0 + 6.0 = 42.0. Mass of hydrogen = 6 x 1.0 = 6.0. Percentage by mass of hydrogen = (6.0 / 42.0) x 100 = 14.3%. A percentage is a ratio, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Percentage composition",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Methane reacts with chlorine in the presence of ultraviolet light to form chloromethane by free radical substitution. Write equations for the initiation step and the two propagation steps of this mechanism.",
+      "question_type": "structured",
+      "correct_answer": "Initiation: Cl2 gives 2Cl•. Propagation: Cl• + CH4 gives •CH3 + HCl, then •CH3 + Cl2 gives CH3Cl + Cl•.",
+      "model_answer": "Initiation involves ultraviolet light breaking the Cl to Cl bond homolytically: Cl2 gives 2Cl•. The first propagation step is Cl• + CH4 gives •CH3 + HCl, in which a chlorine radical removes a hydrogen atom. The second propagation step is •CH3 + Cl2 gives CH3Cl + Cl•, in which the methyl radical reacts with a chlorine molecule to form chloromethane and regenerate a chlorine radical.",
+      "marking_points": [
+        { "text": "Initiation Cl2 gives 2Cl• (homolytic fission by UV light)", "marks": 1, "accepted_variants": ["Cl2 -> 2Cl", "Cl2 gives 2 chlorine radicals", "homolytic fission"], "feedback": "UV light splits Cl2 into two chlorine radicals." },
+        { "text": "Propagation Cl• + CH4 gives •CH3 + HCl", "marks": 1, "accepted_variants": ["Cl + CH4 -> CH3 + HCl", "chlorine radical removes H"], "feedback": "A chlorine radical abstracts a hydrogen atom from methane." },
+        { "text": "Propagation •CH3 + Cl2 gives CH3Cl + Cl•", "marks": 1, "accepted_variants": ["CH3 + Cl2 -> CH3Cl + Cl", "methyl radical reacts with Cl2"], "feedback": "The methyl radical reacts with Cl2 to form chloromethane and regenerate Cl•." }
+      ],
+      "explanation": "Initiation produces radicals by homolytic fission of Cl2. The two propagation steps use and regenerate radicals, forming chloromethane and a chlorine radical to continue the chain.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Free radical substitution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "But-2-ene, CH3CH=CHCH3, shows E/Z stereoisomerism but but-1-ene, CH2=CHCH2CH3, does not. Explain why, and state which feature defines the E isomer.",
+      "question_type": "structured",
+      "correct_answer": "E/Z isomerism needs restricted rotation about C=C and two different groups on each double-bond carbon. But-1-ene has two identical H atoms on one carbon, so it cannot show it. In the E isomer the higher priority groups are on opposite sides.",
+      "model_answer": "E/Z stereoisomerism arises because there is restricted rotation about the carbon to carbon double bond, and it requires each carbon of the double bond to carry two different groups. In but-2-ene each double-bond carbon has a CH3 group and an H atom, which are different, so E and Z isomers exist. In but-1-ene one of the double-bond carbons carries two identical hydrogen atoms, so the requirement is not met and it cannot show E/Z isomerism. In the E isomer the two higher priority groups are on opposite sides of the double bond.",
+      "marking_points": [
+        { "text": "There is restricted rotation about the C=C double bond", "marks": 1, "accepted_variants": ["no rotation about double bond", "restricted rotation", "double bond cannot rotate"], "feedback": "The double bond prevents free rotation." },
+        { "text": "Each double-bond carbon needs two different groups; but-1-ene has two identical H atoms on one carbon", "marks": 1, "accepted_variants": ["two different groups", "two identical H", "same groups on one carbon"], "feedback": "But-1-ene has two H atoms on the terminal carbon, so no E/Z." },
+        { "text": "In the E isomer the higher priority groups are on opposite sides", "marks": 1, "accepted_variants": ["higher priority on opposite sides", "E is opposite", "opposite sides"], "feedback": "E has the higher priority groups on opposite sides of the double bond." }
+      ],
+      "explanation": "Restricted rotation plus two different groups on each carbon are both needed. But-1-ene fails the second condition, and the E isomer is defined by the higher priority groups being on opposite sides.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "E/Z isomerism",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the mechanism for the electrophilic addition of hydrogen bromide to propene, CH3CH=CH2, and explain why 2-bromopropane is the major product.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The H to Br bond in hydrogen bromide is polar, with the hydrogen carrying a small positive charge. The high electron density of the carbon to carbon double bond in propene attacks the hydrogen atom, and the H to Br bond breaks heterolytically so that both electrons go to the bromine, forming a bromide ion. This produces a positively charged carbocation intermediate. The bromide ion then bonds to the positive carbon to form the product. Two carbocations are possible. The secondary carbocation, with the positive charge on the middle carbon, is more stable than the primary carbocation because the alkyl groups on either side release electron density towards the positive carbon and help to spread the charge. The more stable secondary carbocation forms in preference, so bromide adds to the middle carbon and 2-bromopropane is the major product.",
+      "marking_points": [
+        { "text": "The double bond attacks the H of the polar H-Br bond, which breaks heterolytically to give a bromide ion", "marks": 2 },
+        { "text": "A carbocation intermediate forms and the bromide ion then bonds to the positive carbon", "marks": 2 },
+        { "text": "The secondary carbocation is more stable than the primary (alkyl groups release electron density), so 2-bromopropane is the major product", "marks": 2 }
+      ],
+      "explanation": "Full marks require the attack of the double bond on the partially positive hydrogen, heterolytic fission to give a carbocation and bromide ion, and the greater stability of the secondary carbocation explaining the major product.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Electrophilic addition",
+      "variation_number": 1
+    }
+  ]
+}

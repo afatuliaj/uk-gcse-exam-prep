@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Gene Expression",
+  "questions": [
+    {
+      "question_text": "A gene mutation involves the substitution of one base for another. Because the genetic code is degenerate, this substitution may have no effect on the protein produced. Why?",
+      "question_type": "mcq",
+      "options": ["A) The mutation is always repaired before translation", "B) The new triplet may still code for the same amino acid", "C) Introns are removed before translation", "D) The mutation causes the gene to be switched off"],
+      "correct_answer": "B) The new triplet may still code for the same amino acid",
+      "explanation": "Because the code is degenerate, most amino acids are coded for by more than one triplet. A base substitution may change the triplet to a different one that still codes for the same amino acid, so the primary structure of the protein is unchanged. This is a silent mutation.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Gene mutations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the epigenetic change that involves adding methyl groups to DNA and usually switches off, or decreases the expression of, a gene.",
+      "question_type": "short_answer",
+      "correct_answer": "Increased methylation of DNA",
+      "accepted_answers": ["methylation", "dna methylation", "increased methylation", "increased methylation of dna"],
+      "explanation": "Increased methylation of DNA adds methyl groups to the DNA, which prevents transcription factors and RNA polymerase from binding, so the gene is not transcribed. This is an epigenetic change because it alters gene expression without changing the DNA base sequence.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Regulation of gene expression",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the enzyme used to produce a molecule of complementary DNA (cDNA) from a messenger RNA template.",
+      "question_type": "short_answer",
+      "correct_answer": "Reverse transcriptase",
+      "accepted_answers": ["reverse transcriptase", "reverse transcriptase enzyme"],
+      "explanation": "Reverse transcriptase catalyses the production of a single strand of complementary DNA (cDNA) using messenger RNA as a template. This is useful because mRNA for a desired protein is often easier to obtain than the gene itself, and the cDNA can then be made double-stranded.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "DNA technology",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe the three main steps that occur in each cycle of the polymerase chain reaction (PCR) used to amplify DNA.",
+      "question_type": "structured",
+      "correct_answer": "Denaturation: heat to about 95 degrees Celsius to separate the strands; annealing: cool to about 55 degrees Celsius so primers bind; extension: about 72 degrees Celsius so DNA polymerase builds new strands.",
+      "model_answer": "In the first step, denaturation, the DNA is heated to about 95 degrees Celsius, which breaks the hydrogen bonds and separates the two strands. In the second step, annealing, the mixture is cooled to about 55 degrees Celsius so that primers can bind to complementary base sequences at the ends of the target DNA. In the third step, extension, the temperature is raised to about 72 degrees Celsius, the optimum for the enzyme DNA polymerase (Taq polymerase), which joins free nucleotides to build a new complementary strand on each template. The cycle is repeated many times, doubling the amount of DNA each cycle.",
+      "marking_points": [
+        { "text": "Denaturation: DNA heated to about 95 degrees Celsius to break hydrogen bonds and separate the strands", "marks": 1, "accepted_variants": ["denaturation", "heated to separate strands", "hydrogen bonds break"], "feedback": "High temperature separates the two DNA strands." },
+        { "text": "Annealing: cooled to about 55 degrees Celsius so primers bind to the target sequences", "marks": 1, "accepted_variants": ["annealing", "primers bind", "cooled so primers attach"], "feedback": "Primers bind at the ends of the target DNA." },
+        { "text": "Extension: about 72 degrees Celsius so DNA polymerase joins nucleotides to make new strands", "marks": 1, "accepted_variants": ["extension", "DNA polymerase builds new strand", "nucleotides joined"], "feedback": "DNA polymerase extends the new strands." }
+      ],
+      "explanation": "Three marks: denaturation to separate the strands, annealing of primers, and extension by DNA polymerase.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "DNA technology",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how a mutation in a tumour suppressor gene, or increased methylation of it, can lead to the formation of a tumour.",
+      "question_type": "structured",
+      "correct_answer": "Tumour suppressor genes normally slow cell division or cause apoptosis; a mutation or increased methylation inactivates the gene, so cell division is no longer controlled and rapid mitosis forms a tumour.",
+      "model_answer": "A tumour suppressor gene normally produces a protein that slows down cell division or causes the cell to die by apoptosis if it is abnormal. A mutation in the gene, or increased methylation of it, can stop the gene being expressed, so the tumour suppressor protein is not made or does not work. As a result, cell division is no longer controlled and the cells divide rapidly and repeatedly by mitosis. This uncontrolled division produces a mass of cells known as a tumour, which may become cancerous.",
+      "marking_points": [
+        { "text": "Tumour suppressor genes normally slow cell division or cause apoptosis of abnormal cells", "marks": 1, "accepted_variants": ["slow cell division", "cause apoptosis", "control cell division"], "feedback": "They normally restrain cell division." },
+        { "text": "A mutation or increased methylation inactivates the gene, so its protein is not made or does not work", "marks": 1, "accepted_variants": ["gene inactivated", "not expressed", "protein not made"], "feedback": "The gene is switched off or its product is faulty." },
+        { "text": "Cell division is no longer controlled, so cells divide rapidly by mitosis", "marks": 1, "accepted_variants": ["uncontrolled cell division", "rapid mitosis", "cells divide uncontrollably"], "feedback": "Division becomes uncontrolled." },
+        { "text": "A mass of cells (tumour) forms, which may become cancerous", "marks": 1, "accepted_variants": ["tumour forms", "mass of cells", "may become cancerous"], "feedback": "Uncontrolled division produces a tumour." }
+      ],
+      "explanation": "Four marks: the normal role of the gene, its inactivation, uncontrolled mitosis, and the formation of a tumour.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Gene expression and cancer",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe how transcription factors, including the hormone oestrogen, control the transcription of genes in eukaryotic cells.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Transcription factors are proteins that move from the cytoplasm into the nucleus. A specific transcription factor binds to a specific base sequence in the promoter region of DNA, near the start of a target gene. When it binds it can stimulate (or in some cases inhibit) RNA polymerase, controlling whether the gene is transcribed into messenger RNA and therefore whether the protein is made. Oestrogen is a lipid-soluble steroid hormone, so it can diffuse through the cell membrane and bind to a receptor on a transcription factor in the cytoplasm. This changes the shape of the receptor, forming an oestrogen-receptor complex that can then move into the nucleus, bind to DNA and switch on the transcription of specific genes.",
+      "marking_points": [
+        { "text": "Transcription factors are proteins that move from the cytoplasm into the nucleus", "marks": 1 },
+        { "text": "A transcription factor binds to a specific base sequence (promoter region) near the start of the target gene", "marks": 2 },
+        { "text": "Binding stimulates or inhibits RNA polymerase, controlling transcription of the gene into mRNA", "marks": 2 },
+        { "text": "Oestrogen is lipid-soluble, enters the cell and binds a receptor to form an oestrogen-receptor complex that binds DNA and switches on transcription", "marks": 2 }
+      ],
+      "explanation": "Credit the movement of transcription factors, binding to a specific DNA sequence, the effect on RNA polymerase and transcription, and the specific action of oestrogen.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Regulation of gene expression",
+      "variation_number": 6
+    }
+  ]
+}

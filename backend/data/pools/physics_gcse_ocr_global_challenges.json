@@ -1,0 +1,91 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Global Challenges",
+  "questions": [
+    {
+      "question_text": "Which of the following is a renewable energy resource?",
+      "question_type": "mcq",
+      "options": ["A) Coal", "B) Natural gas", "C) Wind", "D) Nuclear fuel"],
+      "correct_answer": "C) Wind",
+      "explanation": "A renewable resource is one that is replenished as fast as it is used and will not run out. Wind is renewable. Coal, natural gas and nuclear fuel are non-renewable because they are used up faster than they form.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Energy resources",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A gas-fired power station transfers 800 MJ of energy from the fuel each second and produces 360 MJ of electrical energy each second. Calculate the efficiency of the power station.",
+      "question_type": "calculation",
+      "correct_answer": "0.45 (45%)",
+      "numeric_answer": 0.45,
+      "tolerance": 0.01,
+      "explanation": "efficiency = useful energy output ÷ total energy input = 360 ÷ 800 = 0.45, which is 45%. Efficiency is a ratio, so it has no unit.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Efficiency of generation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wind turbine has a useful output power of 2000 W. Calculate the energy it transfers in a time of 3600 s.",
+      "question_type": "calculation",
+      "correct_answer": "7200000 J",
+      "numeric_answer": 7200000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "energy transferred = power × time = 2000 × 3600 = 7200000 J.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Generating electricity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car of mass 1000 kg travels along a road at a speed of 12 m/s. Calculate the kinetic energy of the car.",
+      "question_type": "calculation",
+      "correct_answer": "72000 J",
+      "numeric_answer": 72000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "kinetic energy = 0.5 × mass × speed squared = 0.5 × 1000 × 12² = 0.5 × 1000 × 144 = 72000 J. This energy must be transferred away by the brakes to stop the car.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Transport and safety",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Electricity can be generated from different energy resources. (a) State one advantage and one disadvantage of using fossil fuels to generate electricity. (b) State one advantage and one disadvantage of using wind power to generate electricity.",
+      "question_type": "structured",
+      "correct_answer": "(a) Advantage: fossil fuels are reliable and can be used on demand. Disadvantage: burning them releases carbon dioxide and they are non-renewable. (b) Advantage: wind is renewable and releases no carbon dioxide when generating. Disadvantage: wind is unreliable because it only works when the wind blows.",
+      "model_answer": "An advantage of fossil fuels is that they are reliable and can be burned on demand to give a large, steady output of electricity. A disadvantage is that burning them releases carbon dioxide, which contributes to climate change, and they are non-renewable so they will run out. An advantage of wind power is that it is renewable and does not release carbon dioxide while generating electricity. A disadvantage is that it is unreliable, because it only generates when the wind is blowing.",
+      "marking_points": [
+        {"text": "A valid advantage of fossil fuels, such as reliable or available on demand", "marks": 1, "accepted_variants": ["reliable", "on demand", "always available", "high output", "cheap to build"], "feedback": "Fossil fuel stations give a controllable, steady supply."},
+        {"text": "A valid disadvantage of fossil fuels, such as releasing carbon dioxide or being non-renewable", "marks": 1, "accepted_variants": ["carbon dioxide", "co2", "greenhouse", "pollution", "non-renewable", "will run out", "climate change"], "feedback": "Burning fuels pollutes and the fuels run out."},
+        {"text": "A valid advantage of wind power, such as renewable or no carbon dioxide", "marks": 1, "accepted_variants": ["renewable", "no carbon dioxide", "no co2", "no fuel cost", "clean"], "feedback": "Wind is clean and will not run out."},
+        {"text": "A valid disadvantage of wind power, such as being unreliable", "marks": 1, "accepted_variants": ["unreliable", "only when windy", "no wind", "intermittent", "visual", "noise"], "feedback": "Wind power depends on the weather."}
+      ],
+      "explanation": "One mark each for a valid advantage and disadvantage of fossil fuels, and a valid advantage and disadvantage of wind power.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Comparing energy resources",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Discuss the advantages and disadvantages of using renewable energy resources instead of fossil fuels to generate electricity. Refer to the impact on the environment and the reliability of the supply in your answer.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Fossil fuels such as coal, oil and gas release carbon dioxide and other pollutants when they are burned, which contributes to global warming and climate change. Most renewable resources, such as wind, solar and hydroelectric power, do not release carbon dioxide while generating electricity, so they have a smaller impact on the environment. Fossil fuels are also non-renewable and will eventually run out, whereas renewable resources will not run out. However, many renewable resources are less reliable because they depend on the weather or the time of day, for example wind turbines only work when it is windy and solar panels only work in daylight. Fossil fuel and nuclear stations can supply a steady, controllable output. For this reason a mix of energy resources, together with ways of storing energy, is needed to meet demand reliably while reducing harm to the environment.",
+      "marking_points": [
+        {"text": "Fossil fuels release carbon dioxide and pollutants that cause climate change, while most renewables do not release carbon dioxide when generating", "marks": 2},
+        {"text": "Fossil fuels are non-renewable and will run out, whereas renewable resources will not run out", "marks": 2},
+        {"text": "Many renewables are less reliable because they depend on weather or time of day, so a mix of resources or energy storage is needed to meet demand", "marks": 2}
+      ],
+      "explanation": "Credit the environmental impact of carbon dioxide, the finite nature of fossil fuels, and a balanced point about the reliability of renewable supplies.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Meeting energy demand",
+      "variation_number": 1
+    }
+  ]
+}

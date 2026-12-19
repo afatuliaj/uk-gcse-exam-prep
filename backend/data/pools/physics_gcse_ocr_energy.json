@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Energy",
+  "questions": [
+    {
+      "question_text": "Which energy store increases when an object is lifted higher above the ground?",
+      "question_type": "mcq",
+      "options": ["A) Kinetic", "B) Gravitational potential", "C) Thermal", "D) Nuclear"],
+      "correct_answer": "B) Gravitational potential",
+      "explanation": "Lifting an object higher increases its gravitational potential energy store, because work is done against gravity. The kinetic store depends on speed, the thermal store on temperature, and the nuclear store on the nucleus of atoms.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Energy stores",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the kinetic energy of a car of mass 1500 kg travelling at a speed of 20 m/s.",
+      "question_type": "calculation",
+      "correct_answer": "300000 J",
+      "numeric_answer": 300000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "kinetic energy = 0.5 × mass × speed squared = 0.5 × 1500 × 20² = 0.5 × 1500 × 400 = 300000 J.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Kinetic energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the gravitational potential energy gained when a mass of 5 kg is lifted through a height of 3 m. The gravitational field strength g = 9.8 N/kg.",
+      "question_type": "calculation",
+      "correct_answer": "147 J",
+      "numeric_answer": 147,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "gravitational potential energy = mass × gravitational field strength × height = 5 × 9.8 × 3 = 147 J.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Gravitational potential energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An electric motor transfers 4800 J of energy in a time of 60 s. Calculate the power of the motor.",
+      "question_type": "calculation",
+      "correct_answer": "80 W",
+      "numeric_answer": 80,
+      "tolerance": 0,
+      "unit": "W",
+      "explanation": "power = energy transferred ÷ time = 4800 ÷ 60 = 80 W.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Power",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A lamp is supplied with 100 J of electrical energy. Of this, 20 J is transferred usefully as light. (a) Calculate the efficiency of the lamp. (b) State what happens to the rest of the energy. (c) State the principle of conservation of energy.",
+      "question_type": "structured",
+      "correct_answer": "(a) Efficiency = 20 ÷ 100 = 0.2, or 20%. (b) The remaining 80 J is transferred to the surroundings as thermal energy (wasted heat). (c) Energy cannot be created or destroyed, only transferred from one store to another, stored or dissipated.",
+      "model_answer": "The efficiency is the useful energy transferred divided by the total energy supplied, so efficiency = 20 ÷ 100 = 0.2, which is 20%. The other 80 J is transferred to the surroundings as thermal energy, which is wasted heat. The principle of conservation of energy states that energy cannot be created or destroyed, it can only be transferred from one store to another, stored or dissipated to the surroundings.",
+      "marking_points": [
+        {"text": "Uses efficiency = useful energy ÷ total energy = 20 ÷ 100", "marks": 1, "accepted_variants": ["20/100", "useful over total", "useful divided by total"], "feedback": "Efficiency compares useful output with total input."},
+        {"text": "Efficiency = 0.2 or 20%", "marks": 1, "accepted_variants": ["0.2", "20%", "20 percent", "0.20"], "feedback": "20 ÷ 100 = 0.2 = 20%."},
+        {"text": "The rest of the energy is wasted as thermal energy to the surroundings", "marks": 1, "accepted_variants": ["heat", "thermal", "wasted", "to the surroundings", "dissipated"], "feedback": "Wasted energy is dissipated as heat."},
+        {"text": "Energy cannot be created or destroyed, only transferred, stored or dissipated", "marks": 1, "accepted_variants": ["cannot be created or destroyed", "conserved", "only transferred", "total energy stays the same"], "feedback": "This is conservation of energy."}
+      ],
+      "explanation": "Two marks for calculating the efficiency, one for the fate of the wasted energy, and one for the conservation of energy statement.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Efficiency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A homeowner wants to reduce the amount of thermal energy lost from their house. Explain how loft insulation and double glazing reduce the energy lost from the house, and why this makes the house more energy efficient.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Loft insulation contains pockets of trapped air, and trapped air is a poor conductor of thermal energy, so it reduces the energy lost by conduction and convection through the roof. Double glazing has a gap of air, or a vacuum, between two panes of glass. This gap is also a poor conductor, so it reduces the energy conducted through the windows. Both measures reduce the rate at which thermal energy is transferred from the warm house to the cooler surroundings. Because less energy is wasted, the house needs less energy to stay at a comfortable temperature, so it is more energy efficient and the heating bills are lower.",
+      "marking_points": [
+        {"text": "Loft insulation and double glazing contain trapped air or a gap that is a poor conductor of thermal energy", "marks": 2},
+        {"text": "This reduces the rate at which thermal energy is transferred from the house to the cooler surroundings", "marks": 2},
+        {"text": "Less energy is wasted, so the house needs less energy to stay warm, making it more efficient", "marks": 2}
+      ],
+      "explanation": "Credit the role of trapped air as an insulator, the reduced rate of energy transfer, and the link to improved efficiency.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Reducing energy loss",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Development of Practical Skills in Chemistry",
+  "questions": [
+    {
+      "question_text": "Which piece of apparatus should be used to measure out a fixed 25.0 cm³ aliquot of a solution to the greatest precision during a titration?",
+      "question_type": "mcq",
+      "options": [
+        "A) A 100 cm³ measuring cylinder",
+        "B) A 25.0 cm³ volumetric (bulb) pipette",
+        "C) A 250 cm³ beaker",
+        "D) A 250 cm³ conical flask"
+      ],
+      "correct_answer": "B) A 25.0 cm³ volumetric (bulb) pipette",
+      "explanation": "A volumetric pipette delivers a single fixed volume (25.0 cm³) with a very small uncertainty, typically ±0.06 cm³. A measuring cylinder is far less precise, and beakers and conical flasks are not designed to measure accurate volumes.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Choosing apparatus",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a titration, 25.0 cm³ of sodium hydroxide solution was exactly neutralised by 20.0 cm³ of 0.100 mol/dm³ hydrochloric acid. The equation is NaOH + HCl gives NaCl + H2O. Calculate the concentration of the sodium hydroxide solution.",
+      "question_type": "calculation",
+      "correct_answer": "0.0800 mol/dm³",
+      "numeric_answer": 0.08,
+      "tolerance": 0.001,
+      "unit": "mol/dm³",
+      "explanation": "Moles of HCl = concentration x volume = 0.100 x (20.0 / 1000) = 0.00200 mol. The ratio NaOH : HCl is 1 : 1, so moles of NaOH = 0.00200 mol. Concentration of NaOH = moles / volume = 0.00200 / (25.0 / 1000) = 0.00200 / 0.0250 = 0.0800 mol/dm³.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Titration calculations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A burette can be read with an uncertainty of ±0.05 cm³ for each reading. A titre of 25.00 cm³ is found from an initial and a final burette reading. Calculate the total percentage uncertainty in this titre.",
+      "question_type": "calculation",
+      "correct_answer": "0.40 %",
+      "numeric_answer": 0.4,
+      "tolerance": 0.02,
+      "unit": "%",
+      "explanation": "Two readings are taken, so the absolute uncertainties add: total uncertainty = 2 x 0.05 = 0.10 cm³. Percentage uncertainty = (uncertainty / titre) x 100 = (0.10 / 25.00) x 100 = 0.40 %.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Measurement uncertainty",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how to accurately prepare 250 cm³ of a standard solution of sodium carbonate, starting from a weighed sample of the solid.",
+      "question_type": "structured",
+      "correct_answer": "Weigh the solid accurately, dissolve fully, transfer with washings to a 250 cm³ volumetric flask and make up to the mark.",
+      "model_answer": "Weigh the sample of sodium carbonate accurately, for example by weighing by difference, and dissolve it completely in distilled water in a beaker, stirring to help it dissolve. Transfer the solution, together with all the rinsings from the beaker and stirring rod, into a 250 cm³ volumetric flask. Add distilled water until the bottom of the meniscus sits exactly on the 250 cm³ graduation mark, then stopper the flask and invert it several times to mix thoroughly.",
+      "marking_points": [
+        { "text": "Weigh the solid accurately (e.g. by difference) and dissolve it fully in distilled water", "marks": 1, "accepted_variants": ["weigh accurately", "weigh by difference", "dissolve fully"], "feedback": "An accurate mass and complete dissolving are essential." },
+        { "text": "Transfer the solution and all rinsings into a 250 cm³ volumetric flask", "marks": 1, "accepted_variants": ["volumetric flask", "wash the beaker", "rinsings", "washings"], "feedback": "Rinse the beaker so no solute is left behind." },
+        { "text": "Make up to the 250 cm³ mark with distilled water and mix by inverting", "marks": 1, "accepted_variants": ["make up to the mark", "meniscus on the line", "invert to mix"], "feedback": "Fill to the graduation mark and mix well." }
+      ],
+      "explanation": "Accurate mass, complete transfer with washings, and making up carefully to the mark give a solution of known, reliable concentration.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Preparing a standard solution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student recorded the following titres: 24.10, 23.55, 23.60 and 23.65 cm³. (a) State which titres should be used to find the mean and calculate the mean titre. (b) Explain why the first titre is not used. (c) Suggest one change that would reduce the percentage uncertainty in the titre.",
+      "question_type": "structured",
+      "correct_answer": "Concordant titres 23.55, 23.60 and 23.65 give a mean of 23.60 cm³; the first is a rough result; use a larger titre.",
+      "model_answer": "The concordant titres are 23.55, 23.60 and 23.65 cm³ because they lie within 0.10 cm³ of one another. Their mean is (23.55 + 23.60 + 23.65) / 3 = 70.80 / 3 = 23.60 cm³. The first titre of 24.10 cm³ is a rough or trial result that is much larger than the others, so it is treated as anomalous and left out. The percentage uncertainty could be reduced by using a larger titre volume, for example by using a larger sample or a more dilute titrant, so that the fixed apparatus uncertainty is a smaller fraction of the reading.",
+      "marking_points": [
+        { "text": "Concordant titres are 23.55, 23.60 and 23.65 cm³ (within 0.10 cm³)", "marks": 1, "accepted_variants": ["23.55 23.60 23.65", "the last three", "within 0.10"], "feedback": "Choose titres agreeing to within 0.10 cm³." },
+        { "text": "Mean titre = 23.60 cm³", "marks": 1, "accepted_variants": ["23.60", "23.6"], "feedback": "Average only the concordant titres." },
+        { "text": "The first titre is a rough or trial run, so it is anomalous and not used", "marks": 1, "accepted_variants": ["rough titre", "trial run", "anomalous", "too high"], "feedback": "The rough titre is not concordant with the rest." },
+        { "text": "Use a larger titre / bigger sample (or apparatus of smaller uncertainty) to reduce the percentage uncertainty", "marks": 1, "accepted_variants": ["larger titre", "bigger volume", "larger sample", "smaller uncertainty"], "feedback": "A larger reading makes the fixed uncertainty a smaller percentage." }
+      ],
+      "explanation": "Only concordant titres are averaged; the rough titre is discarded; a larger titre reduces the percentage uncertainty.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Analysis and evaluation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student is asked to find the concentration of a solution of ethanoic acid by titrating it against a standard solution of sodium hydroxide. Describe how the titration should be carried out to obtain accurate and precise results, including the apparatus used and how errors are minimised.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Use a pipette to measure exactly 25.0 cm³ of the ethanoic acid into a clean conical flask and add a few drops of a suitable indicator, such as phenolphthalein. Fill a burette with the sodium hydroxide solution, having first rinsed it with that solution, and record the initial reading to the nearest 0.05 cm³ with the eye level with the bottom of the meniscus. Run the alkali into the flask while swirling, adding it dropwise as the end point approaches, until the indicator just changes colour permanently, then record the final reading. Repeat the titration until concordant titres within 0.10 cm³ are obtained and use their mean. Rinsing the apparatus with the solutions it will hold, and reading at eye level, avoids dilution and parallax errors.",
+      "marking_points": [
+        { "text": "Pipette 25.0 cm³ of acid into a conical flask and add a suitable indicator (phenolphthalein)", "marks": 2 },
+        { "text": "Fill the burette with alkali and record the initial reading to the nearest 0.05 cm³", "marks": 1 },
+        { "text": "Add the alkali while swirling, dropwise near the end point, until the indicator changes colour, and record the final reading", "marks": 2 },
+        { "text": "Repeat for concordant titres and take the mean; rinse apparatus with the solutions used to avoid dilution", "marks": 1 }
+      ],
+      "explanation": "A full answer describes measuring the acid with a pipette, using an indicator, careful burette technique, and repeating to obtain concordant titres.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Titration technique",
+      "variation_number": 2
+    }
+  ]
+}

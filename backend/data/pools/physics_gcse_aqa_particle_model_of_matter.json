@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Particle Model of Matter",
+  "questions": [
+    {
+      "question_text": "In which state of matter are the particles arranged in a regular pattern and able only to vibrate about fixed positions?",
+      "question_type": "mcq",
+      "options": ["A) Solid", "B) Liquid", "C) Gas", "D) Plasma"],
+      "correct_answer": "A) Solid",
+      "explanation": "In a solid the particles are packed closely in a regular fixed arrangement and can only vibrate about fixed positions. In liquids and gases the particles are free to move around.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "States of matter",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A metal block has a mass of 4800 kg and a volume of 0.6 m³. Calculate its density.",
+      "question_type": "calculation",
+      "correct_answer": "8000 kg/m³",
+      "numeric_answer": 8000,
+      "tolerance": 0,
+      "unit": "kg/m³",
+      "explanation": "density = mass ÷ volume, ρ = m ÷ V = 4800 ÷ 0.6 = 8000 kg/m³.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Density",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the energy needed to melt 2 kg of ice at 0 °C. The specific latent heat of fusion of ice is 334000 J/kg.",
+      "question_type": "calculation",
+      "correct_answer": "668000 J",
+      "numeric_answer": 668000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "energy for a change of state = mass × specific latent heat, E = m × L = 2 × 334000 = 668000 J.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Specific latent heat",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the energy needed to raise the temperature of 0.5 kg of aluminium by 20 °C. The specific heat capacity of aluminium is 900 J/kg °C.",
+      "question_type": "calculation",
+      "correct_answer": "9000 J",
+      "numeric_answer": 9000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "energy = mass × specific heat capacity × temperature change, E = m × c × Δθ = 0.5 × 900 × 20 = 9000 J.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Specific heat capacity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A solid is heated steadily until it melts, and heating continues until it boils. (a) Describe what happens to the internal energy of the substance as it is heated. (b) Explain why the temperature stays constant while the substance is melting, even though energy is still being supplied. (c) State whether a change of state is a physical change or a chemical change.",
+      "question_type": "structured",
+      "correct_answer": "(a) The internal energy increases. (b) The energy supplied is used to break the bonds between particles rather than to increase their kinetic energy, so the temperature stays constant. (c) It is a physical change.",
+      "model_answer": "As the substance is heated, its internal energy increases because energy is transferred to its particles. While the substance is melting the temperature stays constant because the energy being supplied is used to overcome and break the forces or bonds between the particles, rather than to increase the kinetic energy of the particles. Since the kinetic energy does not change, the temperature does not change. A change of state is a physical change, because no new substance is made and the change can be reversed.",
+      "marking_points": [
+        {"text": "The internal energy increases as the substance is heated", "marks": 1, "accepted_variants": ["internal energy increases", "increases", "goes up"], "feedback": "Heating raises the internal energy."},
+        {"text": "During melting the energy is used to break the bonds or forces between particles", "marks": 1, "accepted_variants": ["break bonds", "break forces", "overcome forces", "separate particles"], "feedback": "Energy goes into breaking bonds, not raising temperature."},
+        {"text": "rather than increasing the kinetic energy of the particles, so the temperature stays constant", "marks": 1, "accepted_variants": ["kinetic energy", "temperature constant", "no temperature change"], "feedback": "Constant kinetic energy means constant temperature."},
+        {"text": "A change of state is a physical change", "marks": 1, "accepted_variants": ["physical", "physical change", "reversible"], "feedback": "Mass is conserved and the change is reversible."}
+      ],
+      "explanation": "One mark for increasing internal energy, two for the explanation of constant temperature during melting, and one for physical change.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Changes of state",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A fixed mass of gas is sealed in a rigid container of constant volume. Explain, in terms of the particle model, why the pressure of the gas increases when the gas is heated.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A gas is made up of many particles that are in constant, random motion. The particles repeatedly collide with the walls of the container, and each collision exerts a small force on the wall. The total force per unit area caused by all these collisions is the pressure of the gas. When the gas is heated, energy is transferred to the particles and their average kinetic energy increases, so they move faster. Because they move faster, the particles collide with the walls more often and each collision exerts a greater force. As the volume is kept constant, these more frequent and harder collisions increase the total force per unit area on the walls, so the pressure of the gas increases.",
+      "marking_points": [
+        {"text": "Gas particles are in constant random motion and collide with the walls, and these collisions cause the pressure", "marks": 2},
+        {"text": "Heating increases the kinetic energy of the particles so they move faster", "marks": 2},
+        {"text": "Faster particles collide with the walls more often and with greater force, so at constant volume the pressure increases", "marks": 2}
+      ],
+      "explanation": "Credit collisions causing pressure, heating raising kinetic energy, and more frequent, harder collisions raising the pressure at constant volume.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Gas pressure",
+      "variation_number": 1
+    }
+  ]
+}

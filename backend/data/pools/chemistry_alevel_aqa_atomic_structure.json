@@ -1,0 +1,99 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Atomic Structure",
+  "questions": [
+    {
+      "question_text": "Which of the following is the correct full electron configuration of a copper atom (Z = 29)?",
+      "question_type": "mcq",
+      "options": [
+        "A) 1s2 2s2 2p6 3s2 3p6 3d9 4s2",
+        "B) 1s2 2s2 2p6 3s2 3p6 3d10 4s1",
+        "C) 1s2 2s2 2p6 3s2 3p6 4s2 3d9",
+        "D) 1s2 2s2 2p6 3s2 3p6 3d10 4s2"
+      ],
+      "correct_answer": "B) 1s2 2s2 2p6 3s2 3p6 3d10 4s1",
+      "explanation": "Copper is an exception to the normal filling order. A fully filled 3d subshell is more stable, so one 4s electron moves into 3d, giving 1s2 2s2 2p6 3s2 3p6 3d10 4s1. This accounts for all 29 electrons.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Electron configuration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sample of boron contains 19.9% of the isotope boron-10 and 80.1% of the isotope boron-11. Calculate the relative atomic mass of boron. Give your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "10.8",
+      "numeric_answer": 10.8,
+      "tolerance": 0.1,
+      "explanation": "Relative atomic mass = sum of (isotope mass x % abundance) divided by 100 = ((10 x 19.9) + (11 x 80.1)) / 100 = (199 + 881.1) / 100 = 1080.1 / 100 = 10.8. This is a ratio of masses, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Mass spectrometry",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a time of flight mass spectrometer, an ion of mass 3.32 x 10⁻²⁶ kg is accelerated to a velocity of 1.50 x 10⁴ m/s. Calculate its kinetic energy in J. Use KE = 0.5 x m x v².",
+      "question_type": "calculation",
+      "correct_answer": "3.74 x 10⁻¹⁸ J",
+      "numeric_answer": 3.735e-18,
+      "tolerance": 1e-20,
+      "unit": "J",
+      "explanation": "KE = 0.5 x m x v² = 0.5 x (3.32 x 10⁻²⁶) x (1.50 x 10⁴)². First (1.50 x 10⁴)² = 2.25 x 10⁸. Then 3.32 x 10⁻²⁶ x 2.25 x 10⁸ = 7.47 x 10⁻¹⁸. Times 0.5 = 3.74 x 10⁻¹⁸ J.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Time of flight mass spectrometry",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why the first ionisation energy of magnesium is greater than the first ionisation energy of sodium.",
+      "question_type": "structured",
+      "correct_answer": "Magnesium has a greater nuclear charge with similar shielding, so its outer electron is held more strongly.",
+      "model_answer": "Magnesium has one more proton than sodium, so it has a greater nuclear charge. The outer electron is removed from the same third shell and the shielding by inner electrons is very similar. The greater nuclear charge means the outer electron is attracted more strongly to the nucleus, so more energy is needed to remove it.",
+      "marking_points": [
+        { "text": "Magnesium has a greater nuclear charge (one more proton, 12 compared with 11)", "marks": 1, "accepted_variants": ["greater nuclear charge", "more protons", "12 protons", "higher nuclear charge"], "feedback": "State that Mg has more protons and so a greater nuclear charge." },
+        { "text": "Shielding is similar and the electron is removed from the same shell", "marks": 1, "accepted_variants": ["same shielding", "similar shielding", "same shell", "same energy level"], "feedback": "The outer electron is in the same third shell with similar shielding." },
+        { "text": "Stronger attraction to the nucleus so more energy is needed", "marks": 1, "accepted_variants": ["stronger attraction", "held more strongly", "more energy needed", "greater attraction"], "feedback": "Greater attraction means more energy is required to remove the electron." }
+      ],
+      "explanation": "The comparison rests on nuclear charge, shielding and distance. With similar shielding and the same shell, the extra proton in magnesium raises the ionisation energy.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Ionisation energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The first four successive ionisation energies of an element, in kJ/mol, are 738, 1451, 7733 and 10541. Deduce which group of the periodic table this element is in and explain your reasoning.",
+      "question_type": "structured",
+      "correct_answer": "Group 2, because there is a large jump between the second and third ionisation energies.",
+      "model_answer": "The element is in Group 2. There is a large increase between the second ionisation energy (1451) and the third ionisation energy (7733). This shows that the third electron is much harder to remove because it comes from a shell that is closer to the nucleus and has less shielding. Therefore only two electrons are in the outer shell, placing the element in Group 2.",
+      "marking_points": [
+        { "text": "Group 2", "marks": 1, "accepted_variants": ["group 2", "group two", "2"], "feedback": "The correct group is Group 2." },
+        { "text": "Large jump between the second and third ionisation energies", "marks": 1, "accepted_variants": ["big jump", "large increase", "between 2nd and 3rd", "large jump 2 to 3"], "feedback": "Identify the large increase between the 2nd and 3rd ionisation energies." },
+        { "text": "Third electron is removed from a shell closer to the nucleus, so two electrons are in the outer shell", "marks": 1, "accepted_variants": ["closer to nucleus", "inner shell", "less shielding", "two outer electrons"], "feedback": "The jump shows the next electron comes from an inner shell, so two electrons are outermost." }
+      ],
+      "explanation": "A large jump between successive ionisation energies marks the point where an electron is taken from a shell nearer the nucleus. The jump after the second electron means two electrons occupy the outer shell, so Group 2.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Ionisation energy",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Describe how a time of flight (TOF) mass spectrometer produces a mass spectrum, and explain how the spectrum is used to calculate the relative atomic mass of an element.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The sample is first ionised, for example by electron impact or electrospray ionisation, to form positive ions. The ions are then accelerated by an electric field so that they all gain the same kinetic energy. They pass into a field free flight tube and drift towards the detector. Because they have the same kinetic energy, lighter ions travel faster and reach the detector in a shorter time, so the time of flight depends on the mass to charge ratio. The detector records the time of flight and the relative abundance of each ion, producing peaks at each mass to charge ratio. The relative atomic mass is found by multiplying each isotope mass by its relative abundance, adding these together, and dividing by the total abundance (100 if percentages are used).",
+      "marking_points": [
+        { "text": "Ionisation to form positive ions (electron impact or electrospray)", "marks": 2 },
+        { "text": "Ions accelerated by an electric field to the same kinetic energy, lighter ions travel faster", "marks": 2 },
+        { "text": "Detector records time of flight and abundance to give peaks at each mass to charge ratio", "marks": 1 },
+        { "text": "Relative atomic mass = sum of (isotope mass x abundance) divided by total abundance", "marks": 1 }
+      ],
+      "explanation": "Full marks require the stages of ionisation, acceleration to equal kinetic energy, flight and detection, plus the correct method for calculating relative atomic mass from abundances.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Mass spectrometry",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Animal Coordination, Control, and Homeostasis",
+  "questions": [
+    {
+      "question_text": "Which gland releases the hormone insulin to help control blood glucose concentration?",
+      "question_type": "mcq",
+      "options": ["A) Pancreas", "B) Thyroid gland", "C) Pituitary gland", "D) Adrenal gland"],
+      "correct_answer": "A) Pancreas",
+      "explanation": "The pancreas monitors and controls blood glucose concentration. It releases insulin when blood glucose is too high. The thyroid releases thyroxine, the adrenal glands release adrenaline, and the pituitary is the master gland.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The endocrine system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the hormone released by the pancreas that lowers blood glucose concentration by causing the liver to store glucose as glycogen.",
+      "question_type": "short_answer",
+      "correct_answer": "insulin",
+      "accepted_answers": ["insulin"],
+      "explanation": "Insulin is released when blood glucose is too high. It causes cells to take up glucose and the liver to convert excess glucose into glycogen for storage, which lowers the blood glucose concentration.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Control of blood glucose",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the hormone, released by the pituitary gland, that controls the amount of water reabsorbed by the kidneys.",
+      "question_type": "short_answer",
+      "correct_answer": "ADH",
+      "accepted_answers": ["adh", "antidiuretic hormone"],
+      "explanation": "ADH (antidiuretic hormone) is released by the pituitary gland. It makes the kidney tubules more permeable, so more water is reabsorbed back into the blood and less is lost in the urine.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Osmoregulation and the kidney",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how the body responds when the blood glucose concentration rises too high after a meal.",
+      "question_type": "structured",
+      "correct_answer": "the pancreas detects the rise and releases insulin; insulin causes cells and the liver to take up glucose; the liver stores glucose as glycogen, lowering blood glucose",
+      "model_answer": "The pancreas detects that the blood glucose concentration has risen too high. In response, it releases the hormone insulin into the blood. Insulin causes body cells, and especially the liver, to take up glucose from the blood. The liver converts the excess glucose into glycogen, which is stored. This removes glucose from the blood, so the blood glucose concentration returns to normal.",
+      "marking_points": [
+        {"text": "The pancreas detects the rise and releases insulin", "marks": 1, "accepted_variants": ["pancreas releases insulin", "insulin secreted"], "feedback": "The pancreas is the monitoring organ."},
+        {"text": "Insulin causes cells and the liver to take up glucose", "marks": 1, "accepted_variants": ["cells take up glucose", "glucose moves into cells"], "feedback": "Insulin makes cells absorb glucose."},
+        {"text": "The liver stores the excess glucose as glycogen, lowering blood glucose", "marks": 1, "accepted_variants": ["glucose stored as glycogen", "converted to glycogen"], "feedback": "Glycogen is the storage form in the liver."}
+      ],
+      "explanation": "One mark each for the pancreas releasing insulin, glucose uptake by cells, and storage as glycogen.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Control of blood glucose",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain how the body reduces its core temperature when a person becomes too hot.",
+      "question_type": "structured",
+      "correct_answer": "temperature receptors and the hypothalamus detect the change; sweat is produced and evaporates, transferring energy away; blood vessels near the skin surface widen (vasodilation) so more heat is lost",
+      "model_answer": "Temperature receptors in the skin and the hypothalamus in the brain detect that the body is too hot. The body responds by producing more sweat. As the sweat evaporates from the skin, it transfers energy away from the body, cooling it down. In addition, the blood vessels supplying the skin capillaries widen, which is called vasodilation. This means more blood flows near the surface of the skin, so more heat is lost to the surroundings by radiation.",
+      "marking_points": [
+        {"text": "Temperature receptors and the hypothalamus detect that the body is too hot", "marks": 1, "accepted_variants": ["receptors detect", "hypothalamus", "brain detects"], "feedback": "The hypothalamus coordinates the response."},
+        {"text": "Sweat is produced and evaporates, transferring energy from the skin", "marks": 1, "accepted_variants": ["sweating", "sweat evaporates", "cooling by evaporation"], "feedback": "Evaporation of sweat removes heat."},
+        {"text": "Vasodilation: blood vessels near the skin surface widen", "marks": 1, "accepted_variants": ["vasodilation", "blood vessels widen", "dilate"], "feedback": "The arterioles supplying the skin dilate."},
+        {"text": "More blood flows near the surface so more heat is lost (by radiation)", "marks": 1, "accepted_variants": ["more heat lost", "more blood near surface", "lose heat to surroundings"], "feedback": "Bringing blood to the surface increases heat loss."}
+      ],
+      "explanation": "One mark each for detection, sweating, vasodilation, and increased heat loss.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Thermoregulation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The menstrual cycle is controlled by hormones. Describe the roles of FSH, oestrogen, LH and progesterone in the menstrual cycle.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "FSH is released by the pituitary gland. It causes an egg to mature in a follicle in the ovary and stimulates the ovary to produce oestrogen. Oestrogen is produced by the ovary. It causes the lining of the uterus to thicken and grow, and it stimulates a surge of LH while inhibiting FSH. LH is released by the pituitary gland and triggers ovulation, the release of the mature egg, at around day 14. Progesterone is produced by the ovary after ovulation. It maintains the thick uterus lining ready for a fertilised egg, and it inhibits both FSH and LH. If the egg is not fertilised, progesterone levels fall and the lining breaks down.",
+      "marking_points": [
+        {"text": "FSH from the pituitary makes an egg mature and stimulates oestrogen production", "marks": 2},
+        {"text": "Oestrogen thickens the uterus lining and stimulates LH (and inhibits FSH)", "marks": 2},
+        {"text": "LH from the pituitary triggers ovulation, the release of the egg", "marks": 1},
+        {"text": "Progesterone maintains the uterus lining and inhibits FSH and LH", "marks": 1}
+      ],
+      "explanation": "Credit the source and role of each hormone: FSH, oestrogen, LH and progesterone.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Hormones and the menstrual cycle",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Working as a Physicist",
+  "questions": [
+    {
+      "question_text": "Which of the following is an SI base unit?",
+      "question_type": "mcq",
+      "options": [
+        "A) newton",
+        "B) kelvin",
+        "C) volt",
+        "D) watt"
+      ],
+      "correct_answer": "B) kelvin",
+      "explanation": "The kelvin is the SI base unit of temperature. The newton, volt and watt are all derived units built from base units.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "SI base units",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The wavelength of red light is 700 nm. Express this wavelength in metres, giving your answer in standard form.",
+      "question_type": "calculation",
+      "correct_answer": "7.0 x 10^-7 m",
+      "numeric_answer": 7e-07,
+      "tolerance": 0.0,
+      "unit": "m",
+      "explanation": "The prefix nano (n) means 10^-9, so 700 nm = 700 x 10^-9 m = 7.0 x 10^-7 m.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Units and prefixes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student measures a current as 2.50 A with an uncertainty of plus or minus 0.05 A. Calculate the percentage uncertainty in the current.",
+      "question_type": "calculation",
+      "correct_answer": "2.0%",
+      "numeric_answer": 2.0,
+      "tolerance": 0.0,
+      "explanation": "percentage uncertainty = (absolute uncertainty / value) x 100 = (0.05 / 2.50) x 100 = 2.0%. A percentage uncertainty is a ratio, so it has no unit.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Uncertainties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A rectangular block measures 2.0 cm by 3.0 cm by 5.0 cm and has a mass of 240 g. Calculate its density in kg/m^3.",
+      "question_type": "calculation",
+      "correct_answer": "8000 kg/m^3",
+      "numeric_answer": 8000.0,
+      "tolerance": 0.0,
+      "unit": "kg/m^3",
+      "explanation": "Volume = 2.0 x 3.0 x 5.0 = 30 cm^3 = 30 x 10^-6 m^3 = 3.0 x 10^-5 m^3. Mass = 240 g = 0.240 kg. Density = mass / volume = 0.240 / (3.0 x 10^-5) = 8000 kg/m^3.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "SI units and density",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State what is meant by a systematic error and by a random error, and give one method of reducing the effect of random errors on a set of measurements.",
+      "question_type": "structured",
+      "correct_answer": "A systematic error shifts every reading by the same amount in the same direction (for example a zero error); a random error causes unpredictable scatter about the true value; repeating readings and taking a mean reduces random error.",
+      "model_answer": "A systematic error is one that affects all readings in the same way, shifting them by the same amount and in the same direction, for example a zero error on an instrument or a consistent calibration fault. A random error causes readings to scatter unpredictably above and below the true value, for example from reaction time or judging a scale. The effect of random errors can be reduced by taking repeat readings and calculating the mean.",
+      "marking_points": [
+        {
+          "text": "Systematic error: same size and direction each time (e.g. zero/calibration error)",
+          "marks": 1,
+          "accepted_variants": [
+            "systematic",
+            "zero error",
+            "same direction",
+            "calibration",
+            "constant offset"
+          ],
+          "feedback": "A systematic error biases every reading the same way."
+        },
+        {
+          "text": "Random error: unpredictable scatter about the true value",
+          "marks": 1,
+          "accepted_variants": [
+            "random",
+            "scatter",
+            "unpredictable",
+            "varies"
+          ],
+          "feedback": "Random errors scatter readings both sides of the true value."
+        },
+        {
+          "text": "Reduce random error by repeating and taking a mean",
+          "marks": 1,
+          "accepted_variants": [
+            "repeat",
+            "average",
+            "mean",
+            "many readings"
+          ],
+          "feedback": "Averaging repeated readings reduces random scatter."
+        }
+      ],
+      "explanation": "One mark each for the two definitions and one for a valid method of reducing random error.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Errors and uncertainties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student determines the acceleration due to gravity, g, by measuring the length L and the period T of a simple pendulum and using g = 4(pi^2)L / T^2. Explain the main sources of uncertainty in this experiment and describe how the student could reduce the overall percentage uncertainty in the value of g.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The largest random uncertainty is usually in timing, because human reaction time is significant compared with a single swing. This is reduced by timing a large number of complete oscillations (for example 20) and dividing to find one period, and by repeating and averaging. The length should be measured from the support to the centre of mass of the bob using a rule read to the nearest millimetre, avoiding a systematic error from measuring to the wrong point. Because g depends on T^2, the percentage uncertainty in T contributes twice as much to the percentage uncertainty in g as an equal percentage uncertainty in L, so accurate timing matters most. The overall percentage uncertainty in g is found by adding the percentage uncertainty in L to twice the percentage uncertainty in T.",
+      "marking_points": [
+        {
+          "text": "Main random error is timing (reaction time); reduce by timing many oscillations and averaging",
+          "marks": 2
+        },
+        {
+          "text": "Measure length to the centre of mass of the bob with a millimetre rule; avoid systematic error",
+          "marks": 2
+        },
+        {
+          "text": "Combine percentage uncertainties; T is squared so its percentage uncertainty counts twice",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards identifying the dominant timing uncertainty and its reduction, careful length measurement, and correct combination of percentage uncertainties (factor of two for T).",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Uncertainties in experiments",
+      "variation_number": 1
+    }
+  ]
+}

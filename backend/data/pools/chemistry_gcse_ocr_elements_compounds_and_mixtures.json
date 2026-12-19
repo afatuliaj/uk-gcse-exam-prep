@@ -1,0 +1,98 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Elements, Compounds and Mixtures",
+  "questions": [
+    {
+      "question_text": "Which of these substances is a compound?",
+      "question_type": "mcq",
+      "options": ["A) Air", "B) Oxygen", "C) Water", "D) Brass"],
+      "correct_answer": "C) Water",
+      "explanation": "A compound contains two or more elements chemically bonded together. Water is hydrogen and oxygen chemically joined. Air and brass are mixtures, and oxygen is an element.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Elements, compounds and mixtures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the amount, in moles, of carbon dioxide in 88 g of CO₂. (Ar: C = 12, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "2 mol",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "mol",
+      "explanation": "Mr of CO₂ = 12 + (2 × 16) = 12 + 32 = 44. Moles = mass ÷ Mr = 88 ÷ 44 = 2 mol.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative formula mass and moles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the percentage by mass of calcium in calcium carbonate, CaCO₃. (Ar: Ca = 40, C = 12, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "40%",
+      "numeric_answer": 40,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Mr of CaCO₃ = 40 + 12 + (3 × 16) = 40 + 12 + 48 = 100. Percentage of calcium = (40 ÷ 100) × 100 = 40%.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Percentage by mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student has a mixture of sand and salt. Describe how to separate the mixture to obtain pure, dry salt.",
+      "question_type": "structured",
+      "correct_answer": "Dissolve in water, filter out the sand, then evaporate the water from the salt solution.",
+      "model_answer": "Add water to the mixture and stir so that the salt dissolves but the sand does not. Filter the mixture so the sand is left behind as the residue and the salt solution passes through as the filtrate. Heat the filtrate to evaporate the water, leaving the salt behind. Continue until the salt is dry.",
+      "marking_points": [
+        {"text": "Add water and stir to dissolve the salt (sand does not dissolve)", "marks": 1, "accepted_variants": ["add water", "dissolve the salt", "stir in water"], "feedback": "Salt is soluble in water, sand is not."},
+        {"text": "Filter to leave sand as the residue and salt solution as the filtrate", "marks": 1, "accepted_variants": ["filter", "filtration", "sand is the residue"], "feedback": "Filtration separates the insoluble sand from the salt solution."},
+        {"text": "Evaporate the water from the filtrate by heating", "marks": 1, "accepted_variants": ["evaporate", "heat the solution", "boil off the water"], "feedback": "Evaporating the water leaves the dissolved salt behind."},
+        {"text": "Leave to crystallise or evaporate to dryness to get dry salt", "marks": 1, "accepted_variants": ["crystallise", "evaporate to dryness", "dry salt"], "feedback": "The salt is left as a solid once the water has gone."}
+      ],
+      "explanation": "Dissolving, filtration then evaporation separate a soluble solid from an insoluble one.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Separating mixtures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A mixture of iron filings and sulfur can be separated using a magnet, but the compound iron sulfide cannot. Explain why.",
+      "question_type": "structured",
+      "correct_answer": "In the mixture the elements are not chemically bonded and keep their own properties, but in the compound they are chemically bonded with new properties.",
+      "model_answer": "In the mixture, the iron and sulfur are simply mixed and not chemically bonded, so each element keeps its own properties. This means the iron is still magnetic and can be pulled out with a magnet. When the mixture is heated it reacts to form iron sulfide, a compound in which the atoms are chemically bonded together. The compound has new properties and is not magnetic, so it cannot be separated with a magnet.",
+      "marking_points": [
+        {"text": "In the mixture the iron and sulfur are not chemically bonded / just mixed", "marks": 1, "accepted_variants": ["not bonded", "just mixed", "not chemically joined"], "feedback": "Mixtures are not chemically combined."},
+        {"text": "So each element keeps its own properties (iron is still magnetic)", "marks": 1, "accepted_variants": ["keep their properties", "iron still magnetic", "iron is magnetic"], "feedback": "Components of a mixture keep their individual properties."},
+        {"text": "Iron sulfide is a compound in which the atoms are chemically bonded", "marks": 1, "accepted_variants": ["chemically bonded", "chemically joined", "compound"], "feedback": "A compound has its elements chemically bonded."},
+        {"text": "The compound has new properties and is not magnetic, so a magnet will not separate it", "marks": 1, "accepted_variants": ["new properties", "not magnetic", "cannot be separated by magnet"], "feedback": "Compounds have different properties from their elements."}
+      ],
+      "explanation": "Mixtures keep component properties and can be separated physically; compounds have new properties and need a chemical change to separate.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Mixtures versus compounds",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain the differences between elements, compounds and mixtures, and describe how mixtures can be separated. Use examples in your answer. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "An element contains only one type of atom, for example oxygen or copper, and cannot be broken down into simpler substances. A compound contains two or more elements chemically bonded together in fixed proportions, for example water or carbon dioxide, and has different properties from the elements it is made from. A mixture contains two or more substances that are not chemically bonded, such as air or salty water, so each substance keeps its own properties and the mixture can be separated by physical methods. Filtration separates an insoluble solid from a liquid. Crystallisation or evaporation obtains a soluble solid from its solution. Simple distillation separates a solvent from a solution, and fractional distillation separates liquids with different boiling points. Chromatography separates soluble coloured substances such as dyes.",
+      "marking_points": [
+        {"text": "Element = one type of atom; compound = two or more elements chemically bonded; mixture = substances not chemically bonded", "marks": 2},
+        {"text": "Compounds have a fixed composition and new properties, while mixtures keep the properties of their parts", "marks": 1},
+        {"text": "Filtration separates an insoluble solid from a liquid", "marks": 1},
+        {"text": "Crystallisation or evaporation obtains a soluble solid from a solution", "marks": 1},
+        {"text": "Distillation or chromatography separates liquids or dissolved substances", "marks": 1}
+      ],
+      "explanation": "Credit clear definitions with examples and correct separation techniques matched to the type of mixture.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Elements, compounds, mixtures and separation",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Bonding, Structure, and Properties of Matter",
+  "questions": [
+    {
+      "question_text": "Which type of bonding involves the transfer of electrons from a metal atom to a non-metal atom?",
+      "question_type": "mcq",
+      "options": ["A) Covalent bonding", "B) Ionic bonding", "C) Metallic bonding", "D) Intermolecular forces"],
+      "correct_answer": "B) Ionic bonding",
+      "explanation": "In ionic bonding a metal atom loses electrons to become a positive ion and a non-metal atom gains them to become a negative ion. Covalent bonding shares electrons and metallic bonding involves delocalised electrons.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Types of Bonding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A nanoparticle is a cube with sides of length 2 nm. Calculate its surface area to volume ratio (surface area ÷ volume).",
+      "question_type": "calculation",
+      "correct_answer": "3",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "explanation": "Surface area = 6 × (2 × 2) = 24 nm². Volume = 2 × 2 × 2 = 8 nm³. Surface area to volume ratio = 24 ÷ 8 = 3 (that is 3:1).",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Nanoparticles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Cube A has sides of 100 nm and cube B has sides of 10 nm. How many times greater is the surface area to volume ratio of cube B than that of cube A?",
+      "question_type": "calculation",
+      "correct_answer": "10",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "explanation": "For a cube of side L the surface area to volume ratio is 6L² ÷ L³ = 6 ÷ L. Cube A: 6 ÷ 100 = 0.06. Cube B: 6 ÷ 10 = 0.6. 0.6 ÷ 0.06 = 10 times greater. As particles get smaller the ratio increases.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Nanoparticles",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Sodium chloride is an ionic compound with a high melting point. It conducts electricity when molten or dissolved in water, but not when solid. Explain these properties in terms of its structure and bonding.",
+      "question_type": "structured",
+      "correct_answer": "Strong electrostatic forces of attraction act between oppositely charged ions, needing a lot of energy to overcome, so the melting point is high; when solid the ions are held in fixed positions and cannot move, but when molten or dissolved the ions are free to move and carry charge.",
+      "model_answer": "Sodium chloride has a giant ionic lattice. There are strong electrostatic forces of attraction between the oppositely charged ions. A large amount of energy is needed to overcome these forces, so the melting point is high. When it is solid the ions are held in fixed positions and cannot move, so it cannot conduct. When it is molten or dissolved in water the ions are free to move and carry charge, so it conducts electricity.",
+      "marking_points": [
+        {"text": "Strong electrostatic forces of attraction between oppositely charged ions", "marks": 1, "accepted_variants": ["electrostatic attraction", "strong forces between ions", "oppositely charged ions attract"], "feedback": "Ionic lattices are held by strong electrostatic attraction."},
+        {"text": "A lot of energy is needed to overcome these forces, so a high melting point", "marks": 1, "accepted_variants": ["lots of energy to break bonds", "high melting point", "energy to overcome forces"], "feedback": "Strong forces mean much energy is required to melt it."},
+        {"text": "When solid the ions cannot move so it does not conduct", "marks": 1, "accepted_variants": ["ions fixed", "ions cannot move when solid", "held in place"], "feedback": "In the solid the ions are locked in the lattice."},
+        {"text": "When molten or dissolved the ions are free to move and carry charge", "marks": 1, "accepted_variants": ["ions free to move", "molten ions carry charge", "dissolved ions move"], "feedback": "Mobile ions carry the current when molten or in solution."}
+      ],
+      "explanation": "Two marks for melting point (strong forces, much energy) and two for conductivity (fixed vs mobile ions).",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Ionic Compounds",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Diamond and graphite are both giant covalent forms of carbon. Graphite conducts electricity but diamond does not. Explain this difference in terms of their structure and bonding.",
+      "question_type": "structured",
+      "correct_answer": "In diamond each carbon atom forms four covalent bonds and has no delocalised electrons, so it cannot conduct; in graphite each carbon atom forms three covalent bonds, leaving one delocalised electron per atom that is free to move and carry charge, so graphite conducts.",
+      "model_answer": "In diamond each carbon atom is bonded to four other carbon atoms by strong covalent bonds. All the outer electrons are used in bonding, so there are no delocalised (free) electrons and diamond cannot conduct electricity. In graphite each carbon atom is bonded to only three others, arranged in layers. This leaves one electron per atom that is delocalised. These delocalised electrons are free to move through the layers and carry charge, so graphite conducts electricity.",
+      "marking_points": [
+        {"text": "In diamond each carbon forms four covalent bonds", "marks": 1, "accepted_variants": ["four bonds", "4 covalent bonds", "bonded to four carbons"], "feedback": "Every carbon in diamond bonds to four others."},
+        {"text": "Diamond has no delocalised electrons, so it cannot conduct", "marks": 1, "accepted_variants": ["no free electrons", "no delocalised electrons", "cannot conduct"], "feedback": "All outer electrons are used in bonding."},
+        {"text": "In graphite each carbon forms three covalent bonds", "marks": 1, "accepted_variants": ["three bonds", "3 covalent bonds", "bonded to three carbons"], "feedback": "Each carbon in graphite bonds to three others in layers."},
+        {"text": "Graphite has one delocalised electron per atom that is free to move and carry charge", "marks": 1, "accepted_variants": ["delocalised electron", "free electron carries charge", "one free electron per atom"], "feedback": "The spare electron per atom carries the current."}
+      ],
+      "explanation": "Two marks for diamond (four bonds, no free electrons) and two for graphite (three bonds, delocalised electrons).",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Giant Covalent Structures",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Metals are good conductors of electricity, are malleable, and generally have high melting points. Explain each of these properties in terms of metallic bonding and structure. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A metal is a giant structure of positive metal ions arranged in regular layers, surrounded by a sea of delocalised electrons. There is a strong electrostatic force of attraction between the positive ions and the delocalised electrons, which is the metallic bond. High melting points occur because a large amount of energy is needed to overcome these strong forces. Metals conduct electricity because the delocalised electrons are free to move through the structure and carry charge. Metals are malleable because the layers of ions can slide over each other when a force is applied without breaking the metallic bonding.",
+      "marking_points": [
+        {"text": "Giant structure of positive metal ions surrounded by a sea of delocalised electrons", "marks": 2},
+        {"text": "Strong electrostatic attraction between the positive ions and delocalised electrons (the metallic bond)", "marks": 1},
+        {"text": "High melting point because a lot of energy is needed to overcome the strong metallic bonds", "marks": 1},
+        {"text": "Conducts electricity because delocalised electrons are free to move and carry charge, and is malleable because layers of ions slide over each other", "marks": 2}
+      ],
+      "explanation": "Credit the model (ions plus delocalised electrons), the nature of the bond, and each property linked to it.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Metallic Bonding",
+      "variation_number": 1
+    }
+  ]
+}

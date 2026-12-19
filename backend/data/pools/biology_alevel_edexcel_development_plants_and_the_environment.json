@@ -1,0 +1,91 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Development, Plants and the Environment",
+  "questions": [
+    {
+      "question_text": "Which term describes a stem cell that can differentiate into any type of cell, including the cells of the placenta?",
+      "question_type": "mcq",
+      "options": ["A) Pluripotent", "B) Totipotent", "C) Multipotent", "D) Unipotent"],
+      "correct_answer": "B) Totipotent",
+      "explanation": "Totipotent stem cells can differentiate into every cell type in the body as well as extra-embryonic tissues such as the placenta. Pluripotent cells can form all the cell types of the body but not the placenta, multipotent cells form only a limited range of cell types, and unipotent cells form just one type.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Stem cells",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the tissue that transports water and dissolved mineral ions through a plant, and state whether the mature cells of this tissue are living or dead.",
+      "question_type": "short_answer",
+      "correct_answer": "Xylem, made of dead cells",
+      "accepted_answers": ["xylem, dead cells", "xylem and it is dead", "xylem, dead", "xylem vessels, dead cells", "xylem made of dead cells"],
+      "explanation": "Xylem transports water and dissolved mineral ions from the roots to the leaves. Mature xylem vessels are dead, hollow cells with no cell contents and no end walls, and their walls are strengthened with lignin. One mark for xylem and one for stating that the cells are dead.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Transport in plants",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Fibres from plant tissue such as sclerenchyma can be used to make products like rope. State one property of these fibres that makes them suitable for this use.",
+      "question_type": "short_answer",
+      "correct_answer": "They are strong (they have a high tensile strength)",
+      "accepted_answers": ["strong", "high tensile strength", "strong and flexible", "strengthened with lignin", "do not break easily"],
+      "explanation": "Sclerenchyma fibres have thick walls strengthened by lignin, and the arrangement of their cellulose microfibrils gives them a high tensile strength. This makes them strong and flexible, so they are suitable for products such as rope and fabric. Any one correct property is credited.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Plant fibres",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe two ways in which meiosis brings about genetic variation in the gametes that are produced.",
+      "question_type": "structured",
+      "correct_answer": "Independent assortment of homologous chromosomes in metaphase I and crossing over between homologous chromosomes in prophase I both produce new combinations of alleles.",
+      "model_answer": "During meiosis, independent assortment of the homologous chromosomes occurs in metaphase I, so the maternal and paternal chromosomes are distributed into the gametes in many different combinations. Crossing over also occurs in prophase I, when homologous chromosomes pair up and sections of chromatids are exchanged at points called chiasmata, producing new combinations of alleles on the chromosomes. Together these processes mean that the gametes are genetically different from one another and from the parent cell.",
+      "marking_points": [
+        { "text": "Independent assortment (segregation) of homologous chromosomes in metaphase I gives different combinations of chromosomes", "marks": 2, "accepted_variants": ["independent assortment", "independent segregation", "random arrangement of homologous chromosomes"], "feedback": "Homologous pairs line up randomly, so chromosomes combine in many ways." },
+        { "text": "Crossing over in prophase I exchanges sections of chromatids, giving new combinations of alleles", "marks": 2, "accepted_variants": ["crossing over", "chiasmata", "exchange of alleles between homologous chromosomes"], "feedback": "Swapping sections of chromatids produces new allele combinations." }
+      ],
+      "explanation": "Two marks for independent assortment and two for crossing over, each with a valid explanation of how it increases variation.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Meiosis",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Seed banks are used to conserve plant biodiversity. Describe how seeds are stored in a seed bank and explain why this method is an effective way to conserve plant species.",
+      "question_type": "structured",
+      "correct_answer": "Seeds are dried and stored at low temperature to keep them dormant and viable; large numbers can be stored cheaply in a small space, conserving genetic diversity, and samples are tested for viability and can be used to restore species.",
+      "model_answer": "Seeds are first dried to reduce their water content and then stored at low temperatures, often around minus 20 degrees Celsius. These conditions slow down the metabolism of the seeds and prevent germination, so they remain dormant and viable for long periods. Storing seeds is effective because very large numbers, representing a wide range of genetic diversity, can be kept cheaply in a small space. Samples are germinated from time to time to test that they are still viable, and the stored seeds provide a source that can be used to grow plants and re-establish species that become rare or extinct in the wild.",
+      "marking_points": [
+        { "text": "Seeds are dried to reduce their water content", "marks": 1, "accepted_variants": ["dried", "reduced water content", "low moisture"], "feedback": "Drying lowers the seeds' metabolic activity." },
+        { "text": "Stored at low temperature (around minus 20 degrees Celsius) to slow metabolism and prevent germination", "marks": 1, "accepted_variants": ["low temperature", "frozen", "minus 20", "slows metabolism"], "feedback": "Cold storage keeps the seeds dormant." },
+        { "text": "Large numbers of seeds are stored cheaply in a small space, conserving genetic diversity", "marks": 1, "accepted_variants": ["large numbers stored", "genetic diversity conserved", "cheap and small space"], "feedback": "Many seeds preserve a wide gene pool." },
+        { "text": "Viability is tested by germinating samples and stored seeds can restore species in the wild", "marks": 1, "accepted_variants": ["test viability", "germinate samples", "reintroduce species"], "feedback": "Seeds can be used to re-establish rare or extinct species." }
+      ],
+      "explanation": "Two marks for the storage method (dried, cold) and two for why it is effective (many seeds, genetic diversity, testing and reintroduction).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Conservation",
+      "variation_number": 5
+    },
+    {
+      "question_text": "All the body cells of an organism are produced from the same fertilised egg and contain the same genes. Explain how these cells become specialised into different types, such as muscle cells and nerve cells.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "All the body cells of an organism are produced by mitosis from the zygote, so they contain the same genes, that is the same genome. Cells become specialised because different genes are switched on or off, so different genes are expressed in different types of cell. Only the genes needed for a particular cell's function are transcribed into mRNA and translated into proteins, while other genes are not expressed. Transcription factors are proteins that bind to DNA and control whether a gene is transcribed. The proteins that are produced, such as enzymes and structural proteins, determine the structure and functions of the cell, so it develops features suited to its role. For example, a red blood cell loses its nucleus and fills with haemoglobin. In this way cells with identical DNA can develop into many different specialised types.",
+      "marking_points": [
+        { "text": "All cells are produced from the zygote by mitosis, so they contain the same genes (genome)", "marks": 1 },
+        { "text": "Cells differ because different genes are expressed (switched on or off) in different cell types", "marks": 2 },
+        { "text": "Only the required genes are transcribed and translated; transcription factors control transcription", "marks": 2 },
+        { "text": "The proteins produced determine the cell's structure and function, giving it specialised features", "marks": 1 }
+      ],
+      "explanation": "Credit that cells share the same genome, that differentiation results from differential gene expression controlled by transcription factors, and that the proteins made give the cell its specialised structure and function.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Cell differentiation and gene expression",
+      "variation_number": 6
+    }
+  ]
+}

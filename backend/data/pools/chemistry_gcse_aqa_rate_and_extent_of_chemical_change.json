@@ -1,0 +1,181 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Rate and Extent of Chemical Change",
+  "questions": [
+    {
+      "question_text": "Which change will increase the rate of the reaction between marble chips and hydrochloric acid?",
+      "question_type": "mcq",
+      "options": [
+        "A) Using larger marble chips",
+        "B) Lowering the temperature",
+        "C) Using more concentrated acid",
+        "D) Using less acid"
+      ],
+      "correct_answer": "C) Using more concentrated acid",
+      "explanation": "A higher concentration means more acid particles in the same volume, so more frequent collisions and a faster rate. Larger chips reduce surface area and a lower temperature slows the reaction.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Factors Affecting Rate",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a reaction, 48 cm³ of gas is produced in 24 s. Calculate the mean rate of reaction in cm³/s.",
+      "question_type": "calculation",
+      "correct_answer": "2 cm³/s",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "cm³/s",
+      "explanation": "Mean rate = quantity of product ÷ time = 48 ÷ 24 = 2 cm³/s.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Mean Rate of Reaction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In an experiment, 20 cm³ of gas had been collected after 10 s and a total of 30 cm³ after 30 s. Calculate the mean rate of reaction between 10 s and 30 s in cm³/s.",
+      "question_type": "calculation",
+      "correct_answer": "0.5 cm³/s",
+      "numeric_answer": 0.5,
+      "tolerance": 0,
+      "unit": "cm³/s",
+      "explanation": "Change in volume = 30 − 20 = 10 cm³. Time interval = 30 − 10 = 20 s. Mean rate = 10 ÷ 20 = 0.5 cm³/s.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Mean Rate of Reaction",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain, in terms of collision theory, why increasing the temperature increases the rate of a chemical reaction.",
+      "question_type": "structured",
+      "correct_answer": "The particles gain more energy and move faster, so they collide more frequently, and a greater proportion of collisions have at least the activation energy, so more collisions are successful.",
+      "model_answer": "When the temperature is increased, the particles gain more kinetic energy and move faster. Because they move faster they collide more often (more frequent collisions). They also have more energy, so a greater proportion of the collisions have energy greater than or equal to the activation energy. This means a larger proportion of collisions are successful, so the rate of reaction increases.",
+      "marking_points": [
+        {
+          "text": "Particles gain more energy and move faster",
+          "marks": 1,
+          "accepted_variants": [
+            "more kinetic energy",
+            "move faster",
+            "particles have more energy"
+          ],
+          "feedback": "Higher temperature means faster-moving particles."
+        },
+        {
+          "text": "Collisions become more frequent (more collisions per second)",
+          "marks": 1,
+          "accepted_variants": [
+            "more frequent collisions",
+            "collide more often",
+            "more collisions per second"
+          ],
+          "feedback": "Faster particles collide more often."
+        },
+        {
+          "text": "A greater proportion of collisions have energy above the activation energy (more successful collisions)",
+          "marks": 1,
+          "accepted_variants": [
+            "more collisions exceed activation energy",
+            "more successful collisions",
+            "energy above activation energy"
+          ],
+          "feedback": "More collisions have enough energy to react."
+        }
+      ],
+      "explanation": "Credit faster particles, more frequent collisions, and more collisions exceeding the activation energy.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Collision Theory",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The reaction N₂ + 3H₂ ⇌ 2NH₃ is exothermic in the forward direction and is at equilibrium in a sealed container. Predict and explain the effect on the amount of ammonia of (a) increasing the pressure and (b) increasing the temperature.",
+      "question_type": "structured",
+      "correct_answer": "(a) Increasing pressure shifts the equilibrium towards the side with fewer gas molecules, the ammonia side, so more ammonia forms. (b) Increasing temperature shifts the equilibrium in the endothermic (reverse) direction, so less ammonia forms.",
+      "model_answer": "(a) There are 4 moles of gas on the left (1 + 3) and 2 moles on the right. Increasing the pressure shifts the equilibrium towards the side with fewer gas molecules, which is the ammonia side, so more ammonia is produced. (b) The forward reaction is exothermic, so the reverse reaction is endothermic. Increasing the temperature shifts the equilibrium in the endothermic direction, which is the reverse reaction, so less ammonia is produced.",
+      "marking_points": [
+        {
+          "text": "Increasing pressure shifts the equilibrium to the side with fewer gas molecules",
+          "marks": 1,
+          "accepted_variants": [
+            "fewer moles of gas",
+            "fewer molecules",
+            "side with less gas"
+          ],
+          "feedback": "Higher pressure favours the side with fewer gas moles."
+        },
+        {
+          "text": "That side is the ammonia side, so more ammonia is made",
+          "marks": 1,
+          "accepted_variants": [
+            "more ammonia",
+            "ammonia side",
+            "yield increases"
+          ],
+          "feedback": "Fewer moles are on the ammonia side (2 vs 4)."
+        },
+        {
+          "text": "The reverse reaction is endothermic, so raising temperature favours it",
+          "marks": 1,
+          "accepted_variants": [
+            "endothermic direction",
+            "reverse is endothermic",
+            "shifts backward"
+          ],
+          "feedback": "Heating favours the endothermic (reverse) direction."
+        },
+        {
+          "text": "So increasing temperature makes less ammonia",
+          "marks": 1,
+          "accepted_variants": [
+            "less ammonia",
+            "yield decreases",
+            "ammonia decreases"
+          ],
+          "feedback": "The equilibrium shifts away from ammonia."
+        }
+      ],
+      "explanation": "Apply the equilibrium rules: pressure favours fewer gas moles (more NH₃); higher temperature favours the endothermic reverse reaction (less NH₃).",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Equilibrium",
+      "variation_number": 1,
+      "diagram_kind": "reaction_profile",
+      "diagram_spec": {
+        "type": "reaction_profile",
+        "params": {
+          "type": "exothermic",
+          "reactants": "N₂ + 3H₂",
+          "products": "2NH₃"
+        }
+      }
+    },
+    {
+      "question_text": "Using collision theory, explain how each of the following increases the rate of a chemical reaction: increasing the concentration of a reactant, increasing the surface area of a solid reactant, and adding a catalyst. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Increasing the concentration means there are more reactant particles in the same volume, so the particles collide more frequently and the rate increases. Increasing the surface area of a solid (for example by using a powder or smaller pieces) exposes more particles at the surface, so there are more frequent collisions and the rate increases. Adding a catalyst provides a different reaction pathway that has a lower activation energy, so a greater proportion of collisions are successful and the rate increases, without the catalyst being used up.",
+      "marking_points": [
+        {
+          "text": "Increasing concentration puts more particles in the same volume, giving more frequent collisions and a faster rate",
+          "marks": 2
+        },
+        {
+          "text": "Increasing surface area exposes more particles, giving more frequent collisions and a faster rate",
+          "marks": 2
+        },
+        {
+          "text": "A catalyst provides a pathway with a lower activation energy, so more collisions are successful and the rate increases",
+          "marks": 2
+        }
+      ],
+      "explanation": "Two marks per factor: link each change to collision frequency or activation energy and then to rate.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Collision Theory",
+      "variation_number": 2
+    }
+  ]
+}

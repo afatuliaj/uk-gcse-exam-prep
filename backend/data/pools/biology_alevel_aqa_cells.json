@@ -1,0 +1,95 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Cells",
+  "questions": [
+    {
+      "question_text": "Which organelle produces most of a cell's ATP through aerobic respiration?",
+      "question_type": "mcq",
+      "options": ["A) Golgi apparatus", "B) Mitochondrion", "C) Lysosome", "D) Ribosome"],
+      "correct_answer": "B) Mitochondrion",
+      "explanation": "The mitochondrion is the site of aerobic respiration (the link reaction, Krebs cycle and oxidative phosphorylation), producing most of the cell's ATP. The Golgi modifies and packages proteins, lysosomes contain hydrolytic enzymes and ribosomes are the site of protein synthesis.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Cell structure",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An electron microscope produces images with a higher resolution than an optical (light) microscope. State the reason for this higher resolution.",
+      "question_type": "short_answer",
+      "correct_answer": "Electrons have a shorter wavelength than light",
+      "accepted_answers": ["shorter wavelength", "electrons have a shorter wavelength", "smaller wavelength than light", "electrons have a smaller wavelength"],
+      "explanation": "Resolution depends on the wavelength of the radiation used. A beam of electrons has a much shorter wavelength than visible light, so an electron microscope can distinguish between two points that are closer together, giving higher resolution and more detail.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Microscopy",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A structure appears 45 mm long in a photomicrograph taken at a magnification of x1500. Calculate the actual length of the structure. Give your answer in micrometres.",
+      "question_type": "calculation",
+      "correct_answer": "30 µm",
+      "numeric_answer": 30,
+      "tolerance": 0,
+      "unit": "µm",
+      "explanation": "actual size = image size ÷ magnification = 45 mm ÷ 1500 = 0.03 mm. Convert to micrometres: 0.03 × 1000 = 30 µm.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Magnification",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe what happens to the chromosomes during the four stages of mitosis: prophase, metaphase, anaphase and telophase.",
+      "question_type": "structured",
+      "correct_answer": "Prophase: chromosomes condense and the spindle forms; metaphase: chromosomes line up on the equator; anaphase: chromatids are pulled to opposite poles; telophase: nuclear envelopes re-form.",
+      "model_answer": "In prophase the chromosomes condense and become visible, the spindle fibres form and the nuclear envelope breaks down. In metaphase the chromosomes line up along the equator of the cell, attached to the spindle fibres by their centromeres. In anaphase the centromeres divide and the sister chromatids are pulled to opposite poles of the cell by the shortening spindle fibres. In telophase the chromatids reach the poles, the nuclear envelopes re-form and the chromosomes uncoil.",
+      "marking_points": [
+        { "text": "Prophase: chromosomes condense and become visible, spindle forms, nuclear envelope breaks down", "marks": 1, "accepted_variants": ["chromosomes condense", "spindle forms", "nuclear envelope breaks down"], "feedback": "Chromosomes become visible and the spindle forms." },
+        { "text": "Metaphase: chromosomes line up on the equator, attached by centromeres to the spindle", "marks": 1, "accepted_variants": ["line up on the equator", "align on metaphase plate", "attached by centromeres"], "feedback": "Chromosomes align on the equator." },
+        { "text": "Anaphase: centromeres divide and chromatids are pulled to opposite poles", "marks": 1, "accepted_variants": ["chromatids pulled to poles", "centromeres divide", "sister chromatids separate"], "feedback": "Chromatids move to opposite poles." },
+        { "text": "Telophase: chromatids reach poles, nuclear envelopes re-form, chromosomes uncoil", "marks": 1, "accepted_variants": ["nuclear envelope re-forms", "chromatids reach poles", "chromosomes uncoil"], "feedback": "Two new nuclei form." }
+      ],
+      "explanation": "One mark for the correct events at each of the four stages.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Cell cycle and mitosis",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe the role of T lymphocytes (T cells) in the response of the body to infection by a pathogen.",
+      "question_type": "structured",
+      "correct_answer": "T cell receptors bind to a specific antigen presented by an antigen-presenting cell; helper T cells release cytokines that stimulate B cells and phagocytes, and cytotoxic T cells destroy infected cells.",
+      "model_answer": "A T cell has receptors on its surface that are complementary to a specific antigen. When this antigen is presented on the surface of an antigen-presenting cell, the T cell binds to it and becomes activated, dividing by mitosis to form clones. Helper T cells release chemical signals called cytokines that stimulate B cells to divide and stimulate phagocytes to carry out phagocytosis. Cytotoxic T cells destroy infected cells, for example by producing perforin that makes holes in the cell membrane.",
+      "marking_points": [
+        { "text": "T cell receptor is complementary to and binds a specific antigen presented by an antigen-presenting cell", "marks": 1, "accepted_variants": ["receptor binds specific antigen", "complementary antigen", "antigen presented"], "feedback": "Binding is specific to the antigen." },
+        { "text": "Activated T cell divides by mitosis to form clones", "marks": 1, "accepted_variants": ["divides by mitosis", "clonal expansion", "forms clones"], "feedback": "Clonal expansion produces many identical T cells." },
+        { "text": "Helper T cells release cytokines that stimulate B cells and phagocytes", "marks": 1, "accepted_variants": ["helper T cells stimulate B cells", "release cytokines", "stimulate phagocytes"], "feedback": "Helper T cells coordinate other cells." },
+        { "text": "Cytotoxic T cells destroy infected cells", "marks": 1, "accepted_variants": ["cytotoxic T cells kill infected cells", "killer T cells", "perforin"], "feedback": "Cytotoxic T cells kill body cells that are infected." }
+      ],
+      "explanation": "Four marks for antigen binding, clonal division, the role of helper T cells and the role of cytotoxic T cells.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Immune system",
+      "variation_number": 5
+    },
+    {
+      "question_text": "A pathogen carrying a specific antigen enters the body for the first time. Describe the humoral immune response that follows.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The antigen is taken up and presented, and a B cell with a complementary antibody on its surface binds to the antigen; this is clonal selection. The B cell is activated, helped by cytokines from helper T cells, and divides rapidly by mitosis to form a clone of identical cells, which is clonal expansion. Many of these cells become plasma cells that secrete large quantities of a specific antibody (a monoclonal antibody). The antibodies bind to the antigens on the pathogen and lead to its destruction. Some cells become memory B cells, which remain in the blood and allow a faster, stronger secondary response if the same antigen is met again.",
+      "marking_points": [
+        { "text": "A specific B cell with a complementary antibody binds the antigen (clonal selection), helped by helper T cells", "marks": 2 },
+        { "text": "The B cell divides by mitosis to form a clone of identical cells (clonal expansion)", "marks": 1 },
+        { "text": "Plasma cells secrete large amounts of a specific (monoclonal) antibody that binds the antigen", "marks": 2 },
+        { "text": "Memory B cells remain, giving a faster and stronger secondary response", "marks": 2 }
+      ],
+      "explanation": "Credit clonal selection, clonal expansion, antibody secretion by plasma cells and the role of memory cells.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Immune system",
+      "variation_number": 6
+    }
+  ]
+}

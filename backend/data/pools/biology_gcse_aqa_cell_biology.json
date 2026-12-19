@@ -1,0 +1,87 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Cell Biology",
+  "questions": [
+    {
+      "question_text": "Which structure is present in a plant cell but absent from an animal cell?",
+      "question_type": "mcq",
+      "options": ["A) Ribosome", "B) Mitochondria", "C) Cell wall", "D) Nucleus"],
+      "correct_answer": "C) Cell wall",
+      "explanation": "A cellulose cell wall is found in plant cells (also chloroplasts and a permanent vacuole). Ribosomes, mitochondria and a nucleus are found in both plant and animal cells.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Cell structure",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The image of a cell measures 30 mm across. The microscope magnification is x1500. Calculate the actual width of the cell. Give your answer in micrometres.",
+      "question_type": "calculation",
+      "correct_answer": "20 µm",
+      "numeric_answer": 20,
+      "tolerance": 0,
+      "unit": "µm",
+      "explanation": "actual size = image size ÷ magnification = 30 mm ÷ 1500 = 0.02 mm. Convert to micrometres: 0.02 × 1000 = 20 µm.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Microscopy and magnification",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the process by which water molecules move across a partially permeable membrane, from a dilute solution to a more concentrated solution.",
+      "question_type": "short_answer",
+      "correct_answer": "osmosis",
+      "accepted_answers": ["osmosis"],
+      "explanation": "Osmosis is the net movement of water across a partially permeable membrane from a region of higher water concentration (dilute) to a region of lower water concentration (concentrated).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Transport in cells",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the transport process that moves substances against a concentration gradient using energy released by respiration.",
+      "question_type": "short_answer",
+      "correct_answer": "active transport",
+      "accepted_answers": ["active transport"],
+      "explanation": "Active transport moves substances from a lower to a higher concentration (against the gradient), which requires energy transferred by respiration, for example mineral ion uptake in root hair cells.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Transport in cells",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Describe three ways in which a bacterial (prokaryotic) cell differs from an animal (eukaryotic) cell.",
+      "question_type": "structured",
+      "correct_answer": "no nucleus (single loop of DNA), much smaller, has plasmids or no membrane-bound organelles",
+      "model_answer": "A bacterial cell has no nucleus; its genetic material is a single loop of DNA free in the cytoplasm. It is much smaller than an animal cell. It may carry small rings of DNA called plasmids and it has no membrane-bound organelles such as mitochondria.",
+      "marking_points": [
+        {"text": "Genetic material is not enclosed in a nucleus (single loop of DNA in the cytoplasm)", "marks": 1, "accepted_variants": ["no nucleus", "single loop of DNA", "DNA free in cytoplasm"], "feedback": "Prokaryotes have no true nucleus."},
+        {"text": "Much smaller in size than an animal cell", "marks": 1, "accepted_variants": ["smaller", "much smaller"], "feedback": "Bacteria are typically a few micrometres across."},
+        {"text": "Has plasmids or lacks membrane-bound organelles (e.g. mitochondria)", "marks": 1, "accepted_variants": ["plasmids", "no mitochondria", "no membrane-bound organelles"], "feedback": "Plasmids and the absence of organelles are prokaryotic features."}
+      ],
+      "explanation": "Any three valid differences. Prokaryotic cells lack a nucleus and membrane-bound organelles, are smaller, and may contain plasmids.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Prokaryotic and eukaryotic cells",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Stem cells are used in research and medicine. Describe what stem cells are and evaluate the use of stem cells to treat human conditions.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A stem cell is an undifferentiated cell that can divide to produce many more cells of the same type, and can then differentiate into specialised cells. Embryonic stem cells can form almost any cell type, while adult stem cells (for example from bone marrow) form a limited range. In medicine, stem cells can be used to replace faulty cells, for example to treat diabetes or paralysis, and therapeutic cloning could produce cells that are not rejected. However, there are ethical objections to using embryos, a risk of transferring viral infection, and some people have religious or moral concerns. A good answer states clear benefits and drawbacks and reaches a judgement.",
+      "marking_points": [
+        {"text": "Stem cells are undifferentiated cells that divide and can differentiate into specialised cells", "marks": 2},
+        {"text": "Sources and uses: embryonic and adult (bone marrow) stem cells, plant meristems, therapeutic cloning to treat conditions such as diabetes or paralysis", "marks": 2},
+        {"text": "Evaluation of benefits against risks and ethical or religious objections, with a conclusion", "marks": 2}
+      ],
+      "explanation": "Credit a clear definition, correct sources and medical uses, and a balanced evaluation reaching a judgement.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Stem cells",
+      "variation_number": 1
+    }
+  ]
+}

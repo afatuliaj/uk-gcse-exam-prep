@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Plant Structures and Functions",
+  "questions": [
+    {
+      "question_text": "Which word equation correctly represents photosynthesis?",
+      "question_type": "mcq",
+      "options": ["A) carbon dioxide + water to glucose + oxygen", "B) glucose + oxygen to carbon dioxide + water", "C) glucose to lactic acid", "D) carbon dioxide + oxygen to glucose + water"],
+      "correct_answer": "A) carbon dioxide + water to glucose + oxygen",
+      "explanation": "In photosynthesis, plants use light energy absorbed by chlorophyll to convert carbon dioxide and water into glucose and oxygen. Option B is respiration, and option C is anaerobic respiration in muscle.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Photosynthesis",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the tissue that transports water and dissolved mineral ions from the roots to the leaves of a plant.",
+      "question_type": "short_answer",
+      "correct_answer": "xylem",
+      "accepted_answers": ["xylem"],
+      "explanation": "Xylem vessels carry water and mineral ions in one direction, from the roots up to the leaves. Phloem, in contrast, transports dissolved sugars around the plant.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Transport in plants",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the process by which water evaporates from the cells inside a leaf and is lost as water vapour through the stomata.",
+      "question_type": "short_answer",
+      "correct_answer": "transpiration",
+      "accepted_answers": ["transpiration"],
+      "explanation": "Transpiration is the loss of water vapour from a plant, mainly through the stomata in the leaves. It creates the transpiration stream that pulls water up through the xylem.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Transpiration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how each of the following four environmental factors affects the rate of transpiration from a plant: light intensity, temperature, air movement and humidity.",
+      "question_type": "structured",
+      "correct_answer": "higher light opens stomata and increases rate; higher temperature increases evaporation and rate; more air movement removes vapour and increases rate; higher humidity reduces the gradient and decreases rate",
+      "model_answer": "Increasing the light intensity causes the stomata to open, so more water vapour is lost and the rate of transpiration increases. Increasing the temperature gives water molecules more energy, so they evaporate and diffuse faster, increasing the rate. Increasing air movement, such as wind, removes water vapour from around the leaf and keeps a steep concentration gradient, so the rate increases. Increasing the humidity means there is already a lot of water vapour in the air, which reduces the concentration gradient, so the rate of transpiration decreases.",
+      "marking_points": [
+        {"text": "Higher light intensity opens the stomata, increasing the rate", "marks": 1, "accepted_variants": ["light opens stomata", "more light increases rate"], "feedback": "Stomata open in the light for photosynthesis."},
+        {"text": "Higher temperature increases evaporation and diffusion, increasing the rate", "marks": 1, "accepted_variants": ["temperature increases rate", "more evaporation"], "feedback": "Warmth gives molecules more energy."},
+        {"text": "More air movement removes water vapour and maintains the gradient, increasing the rate", "marks": 1, "accepted_variants": ["wind increases rate", "removes water vapour", "air movement"], "feedback": "Moving air keeps the gradient steep."},
+        {"text": "Higher humidity reduces the concentration gradient, decreasing the rate", "marks": 1, "accepted_variants": ["humidity decreases rate", "smaller gradient", "more vapour in air"], "feedback": "Humid air slows diffusion out of the leaf."}
+      ],
+      "explanation": "One mark for the correct effect of each of the four factors.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Transpiration",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Describe how light intensity, carbon dioxide concentration and temperature can each limit the rate of photosynthesis.",
+      "question_type": "structured",
+      "correct_answer": "too little light limits the rate because light provides energy; too little carbon dioxide limits the rate because it is a raw material; low temperature slows the reactions and very high temperature denatures enzymes",
+      "model_answer": "Light provides the energy for photosynthesis, so if the light intensity is too low it limits the rate. Carbon dioxide is a raw material for photosynthesis, so if there is too little carbon dioxide it limits the rate. Temperature affects the enzymes that control photosynthesis. If the temperature is too low the reactions are slow, and if it is too high the enzymes denature, so the rate falls.",
+      "marking_points": [
+        {"text": "Light provides energy, so low light intensity limits the rate", "marks": 1, "accepted_variants": ["light provides energy", "low light limits rate"], "feedback": "Light is needed to drive the reaction."},
+        {"text": "Carbon dioxide is a raw material, so a low concentration limits the rate", "marks": 1, "accepted_variants": ["carbon dioxide is a reactant", "low CO2 limits rate", "raw material"], "feedback": "Carbon dioxide is used to make glucose."},
+        {"text": "Temperature affects enzymes: too low is slow, too high denatures them", "marks": 1, "accepted_variants": ["low temperature slows reaction", "high temperature denatures enzymes", "enzymes"], "feedback": "Photosynthesis is controlled by enzymes."}
+      ],
+      "explanation": "One mark each for light as an energy source, carbon dioxide as a raw material, and the effect of temperature on enzymes.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Limiting factors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Leaves are the main organs of photosynthesis. Describe how the structure of a leaf is adapted for efficient photosynthesis.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A leaf has a large surface area so that it can absorb as much light as possible. It is thin, so that carbon dioxide only has to diffuse a short distance to reach the cells, and it has many stomata that let carbon dioxide diffuse in and oxygen diffuse out. The palisade mesophyll cells near the top of the leaf are packed with chloroplasts containing chlorophyll, which absorb light for photosynthesis. The spongy mesophyll has air spaces that allow gases to diffuse easily. The leaf also has a network of xylem to bring water and phloem to carry away the glucose made.",
+      "marking_points": [
+        {"text": "Large surface area to absorb more light", "marks": 1},
+        {"text": "Thin with many stomata, so gases diffuse a short distance in and out", "marks": 1},
+        {"text": "Palisade mesophyll near the top is packed with chloroplasts and chlorophyll to absorb light", "marks": 2},
+        {"text": "Air spaces in the spongy mesophyll allow gases to diffuse easily", "marks": 1},
+        {"text": "Xylem and phloem bring water and remove the glucose produced", "marks": 1}
+      ],
+      "explanation": "Credit adaptations linking structure to function: surface area, thinness and stomata, chloroplasts in the palisade layer, air spaces, and the transport tissues.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Leaf structure",
+      "variation_number": 1
+    }
+  ]
+}

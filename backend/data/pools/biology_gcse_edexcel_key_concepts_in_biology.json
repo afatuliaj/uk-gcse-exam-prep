@@ -1,0 +1,91 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Key Concepts in Biology",
+  "questions": [
+    {
+      "question_text": "An enzyme stops working after it is heated to a high temperature of 60 degrees Celsius. Which statement best explains why?",
+      "question_type": "mcq",
+      "options": ["A) The shape of the active site changes, so the substrate no longer fits", "B) The enzyme is used up during the reaction", "C) The substrate becomes a permanent catalyst", "D) The enzyme moves faster than the substrate"],
+      "correct_answer": "A) The shape of the active site changes, so the substrate no longer fits",
+      "explanation": "High temperatures denature an enzyme. The bonds holding its shape break, so the active site changes shape and the substrate can no longer bind. Enzymes are catalysts and are not used up, so the other options are wrong.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Enzymes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the process by which oxygen moves into a cell, down a concentration gradient, without using energy from respiration.",
+      "question_type": "short_answer",
+      "correct_answer": "diffusion",
+      "accepted_answers": ["diffusion"],
+      "explanation": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration (down the gradient). It is a passive process and does not require energy.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Transport across membranes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the digestive enzyme that breaks down starch into smaller sugars such as maltose.",
+      "question_type": "short_answer",
+      "correct_answer": "amylase",
+      "accepted_answers": ["amylase", "carbohydrase"],
+      "explanation": "Amylase (a carbohydrase) is produced in the salivary glands and pancreas and breaks down starch into maltose and other simple sugars.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Enzymes in digestion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how the lock and key model explains the action of an enzyme on its substrate.",
+      "question_type": "structured",
+      "correct_answer": "the substrate has a complementary shape to the active site, binds to it, and the reaction is catalysed to form products",
+      "model_answer": "Each enzyme has an active site with a specific shape. The substrate has a shape that is complementary to the active site, so it fits into it like a key in a lock. When the substrate binds, the enzyme catalyses the reaction, and the products are released from the active site.",
+      "marking_points": [
+        {"text": "The substrate has a complementary shape to the enzyme's active site", "marks": 1, "accepted_variants": ["complementary shape", "fits the active site", "specific shape"], "feedback": "Only a substrate with the right shape fits the active site."},
+        {"text": "The substrate binds to the active site", "marks": 1, "accepted_variants": ["binds to active site", "fits into active site", "forms enzyme-substrate complex"], "feedback": "Binding is like a key fitting a lock."},
+        {"text": "The enzyme catalyses the reaction and products are released", "marks": 1, "accepted_variants": ["speeds up reaction", "products formed", "products released"], "feedback": "The enzyme lowers the activation energy and is not used up."}
+      ],
+      "explanation": "Credit understanding that a specific substrate shape fits the active site, binds, and the reaction is catalysed.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Enzymes",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain why an electron microscope allows scientists to see smaller sub-cellular structures than a light microscope, and give one limitation of using an electron microscope.",
+      "question_type": "structured",
+      "correct_answer": "electron microscopes have higher magnification and higher resolution, so more detail is seen, but they cannot view living specimens",
+      "model_answer": "An electron microscope has a much higher magnification than a light microscope. It also has a much higher resolution (resolving power), so two points close together can still be seen separately. This means smaller structures, such as ribosomes and the internal detail of organelles, can be seen. A limitation is that electron microscopes cannot be used to view living specimens, and they are large and expensive.",
+      "marking_points": [
+        {"text": "Electron microscope has a much higher magnification", "marks": 1, "accepted_variants": ["higher magnification", "magnifies more"], "feedback": "Magnification is how many times larger the image is."},
+        {"text": "Electron microscope has a much higher resolution / resolving power", "marks": 1, "accepted_variants": ["higher resolution", "resolving power", "more resolution"], "feedback": "Resolution is the ability to distinguish two close points."},
+        {"text": "So smaller structures or more detail can be seen (e.g. ribosomes)", "marks": 1, "accepted_variants": ["more detail", "smaller structures", "see ribosomes"], "feedback": "Greater resolution reveals fine detail."},
+        {"text": "Limitation: cannot view living specimens (or very expensive / large / needs skill)", "marks": 1, "accepted_variants": ["cannot view living", "specimens must be dead", "expensive", "large"], "feedback": "Samples must be prepared and are non-living."}
+      ],
+      "explanation": "Two marks for higher magnification and resolution, one for the consequence, one for a valid limitation.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Microscopy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Cells move substances across their membranes in different ways. Describe and compare diffusion, osmosis and active transport.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, down the concentration gradient, and it does not require energy. Osmosis is the movement of water molecules across a partially permeable membrane from a dilute solution (higher water concentration) to a more concentrated solution (lower water concentration), and it also does not require energy. Active transport is the movement of substances against the concentration gradient, from a lower to a higher concentration, and this requires energy released by respiration. A strong answer clearly contrasts the direction of movement and whether energy is needed.",
+      "marking_points": [
+        {"text": "Diffusion: net movement of particles from high to low concentration, no energy required", "marks": 2},
+        {"text": "Osmosis: movement of water across a partially permeable membrane from higher to lower water concentration, no energy required", "marks": 2},
+        {"text": "Active transport: movement against the concentration gradient (low to high), requires energy from respiration", "marks": 2}
+      ],
+      "explanation": "Credit correct direction of movement and energy requirement for each of the three processes.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Transport across membranes",
+      "variation_number": 2
+    }
+  ]
+}

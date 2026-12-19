@@ -1,0 +1,93 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Atomic Structure",
+  "questions": [
+    {
+      "question_text": "What is the relative charge of a proton?",
+      "question_type": "mcq",
+      "options": ["A) -1", "B) 0", "C) +1", "D) +2"],
+      "correct_answer": "C) +1",
+      "explanation": "A proton has a relative charge of +1. A neutron has no charge (0) and an electron has a relative charge of -1. In a neutral atom the number of protons equals the number of electrons.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Subatomic Particles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Chlorine has two isotopes. 75% of chlorine atoms are chlorine-35 (mass 35) and 25% are chlorine-37 (mass 37). Calculate the relative atomic mass of chlorine.",
+      "question_type": "calculation",
+      "correct_answer": "35.5",
+      "numeric_answer": 35.5,
+      "tolerance": 0.1,
+      "explanation": "Relative atomic mass = [(75 × 35) + (25 × 37)] ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = 35.5. It is a weighted mean of the isotope masses, so it has no units.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Isotopes and Relative Atomic Mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An atom of iron has a mass number of 56 and an atomic number of 26. Calculate the number of neutrons in this atom.",
+      "question_type": "calculation",
+      "correct_answer": "30",
+      "numeric_answer": 30,
+      "tolerance": 0,
+      "explanation": "Number of neutrons = mass number - atomic number = 56 - 26 = 30. The mass number counts protons plus neutrons, and the atomic number is the number of protons.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Mass Number and Atomic Number",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State the relative mass and the relative charge of a proton, a neutron and an electron.",
+      "question_type": "structured",
+      "correct_answer": "Proton: relative mass 1, charge +1. Neutron: relative mass 1, charge 0. Electron: very small (about 1/1836) relative mass, charge -1.",
+      "model_answer": "A proton has a relative mass of 1 and a relative charge of +1. A neutron has a relative mass of 1 and a relative charge of 0, so it is neutral. An electron has a very small relative mass (about 1/1836 of a proton, usually taken as negligible) and a relative charge of -1.",
+      "marking_points": [
+        {"text": "Proton: relative mass 1 and relative charge +1", "marks": 1, "accepted_variants": ["mass 1 charge +1", "+1", "1 and +1"], "feedback": "Proton: mass 1, charge +1."},
+        {"text": "Neutron: relative mass 1 and relative charge 0", "marks": 1, "accepted_variants": ["mass 1 charge 0", "neutral", "1 and 0"], "feedback": "Neutron: mass 1, charge 0."},
+        {"text": "Electron: very small (negligible) relative mass and relative charge -1", "marks": 1, "accepted_variants": ["very small mass", "negligible", "-1"], "feedback": "Electron: negligible mass, charge -1."}
+      ],
+      "explanation": "One mark for each particle with both its relative mass and relative charge correct.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Subatomic Particles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An atom of sodium has the electronic configuration 2,8,1. (a) State the total number of electrons in the atom. (b) State the number of occupied electron shells. (c) State the group and period of sodium in the periodic table, and explain how you worked them out.",
+      "question_type": "structured",
+      "correct_answer": "(a) 11 electrons. (b) 3 shells. (c) Group 1 and Period 3, because it has 1 electron in its outer shell (giving the group) and 3 occupied shells (giving the period).",
+      "model_answer": "The total number of electrons is 2 + 8 + 1 = 11. There are 3 occupied electron shells. Sodium is in Group 1 because it has 1 electron in its outer shell, and in Period 3 because it has 3 occupied electron shells.",
+      "marking_points": [
+        {"text": "Total number of electrons = 11", "marks": 1, "accepted_variants": ["11", "2+8+1"], "feedback": "Add the electrons: 2 + 8 + 1 = 11."},
+        {"text": "Number of occupied shells = 3", "marks": 1, "accepted_variants": ["3", "three shells"], "feedback": "There are three numbers, so three shells."},
+        {"text": "Group 1 (1 outer electron) and Period 3 (3 shells)", "marks": 1, "accepted_variants": ["group 1 period 3", "group 1", "period 3"], "feedback": "Outer electrons give the group, number of shells gives the period."}
+      ],
+      "explanation": "One mark for the electron count, one for the number of shells, and one for linking the configuration to group and period.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Electronic Configuration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The model of the atom has changed over time as new experimental evidence was gathered. Describe how the model of the atom developed from the plum pudding model to the nuclear model, and explain how experimental evidence led to these changes. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In the plum pudding model the atom was thought to be a ball of positive charge with negative electrons dotted throughout it. In the alpha particle scattering experiment, positively charged alpha particles were fired at a thin sheet of gold foil. Most passed straight through, showing that the atom is mostly empty space. A few were deflected and a very small number bounced back, showing that the centre of the atom contains a small, dense, positively charged region. This evidence could not be explained by the plum pudding model, so it was replaced by the nuclear model, in which there is a tiny positive nucleus at the centre with the electrons around the outside. Later, scientists such as Bohr showed that the electrons orbit the nucleus in fixed shells, and the nucleus was found to contain protons and neutrons.",
+      "marking_points": [
+        {"text": "Plum pudding model: ball of positive charge with electrons embedded in it", "marks": 1},
+        {"text": "Alpha scattering experiment: most particles passed through, showing the atom is mostly empty space", "marks": 1},
+        {"text": "Some alpha particles were deflected or bounced back, showing a small dense positive nucleus", "marks": 2},
+        {"text": "Evidence led to the nuclear model (tiny positive nucleus, electrons around it); later electrons in shells and a nucleus of protons and neutrons", "marks": 2}
+      ],
+      "explanation": "Credit a clear development from the plum pudding model through the scattering evidence to the nuclear model.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "History of the Atom",
+      "variation_number": 1
+    }
+  ]
+}

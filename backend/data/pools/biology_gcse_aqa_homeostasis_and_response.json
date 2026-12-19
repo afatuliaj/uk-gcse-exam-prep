@@ -1,0 +1,91 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Homeostasis and Response",
+  "questions": [
+    {
+      "question_text": "Which hormone reduces blood glucose concentration when it becomes too high?",
+      "question_type": "mcq",
+      "options": ["A) Glucagon", "B) Insulin", "C) Adrenaline", "D) Testosterone"],
+      "correct_answer": "B) Insulin",
+      "explanation": "Insulin is released by the pancreas when blood glucose is too high. It causes liver and muscle cells to take up glucose and store it as glycogen, lowering blood glucose. Glucagon has the opposite effect.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Control of blood glucose",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a reflex arc, name the type of neurone that carries impulses from a receptor to the central nervous system.",
+      "question_type": "short_answer",
+      "correct_answer": "sensory neurone",
+      "accepted_answers": ["sensory neurone", "sensory neuron", "sensory"],
+      "explanation": "The sensory neurone carries electrical impulses from the receptor to the central nervous system. The motor neurone carries impulses from the CNS to the effector.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The nervous system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the small gap between two neurones across which an impulse is passed by chemicals.",
+      "question_type": "short_answer",
+      "correct_answer": "synapse",
+      "accepted_answers": ["synapse", "synaptic gap"],
+      "explanation": "At a synapse, the impulse triggers the release of chemicals (neurotransmitters) that diffuse across the gap and set off a new impulse in the next neurone.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "The nervous system",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A person touches a hot object and quickly pulls their hand away. Describe the pathway of this reflex action, in order, from stimulus to response.",
+      "question_type": "structured",
+      "correct_answer": "receptor detects stimulus, sensory neurone to CNS, relay neurone, motor neurone to effector, muscle contracts",
+      "model_answer": "The heat (stimulus) is detected by receptors in the skin. An electrical impulse travels along a sensory neurone to the central nervous system (spinal cord). The impulse passes across a synapse to a relay neurone and then to a motor neurone. The motor neurone carries the impulse to the effector, a muscle in the arm, which contracts to pull the hand away (the response).",
+      "marking_points": [
+        {"text": "Receptor in the skin detects the stimulus (heat)", "marks": 1, "accepted_variants": ["receptor", "detects stimulus"], "feedback": "Receptors detect the change."},
+        {"text": "Impulse travels along a sensory neurone to the CNS (spinal cord)", "marks": 1, "accepted_variants": ["sensory neurone", "to CNS", "to spinal cord"], "feedback": "The sensory neurone carries the impulse in."},
+        {"text": "Impulse passes to a relay neurone then a motor neurone (across synapses)", "marks": 1, "accepted_variants": ["relay neurone", "motor neurone", "synapse"], "feedback": "The relay and motor neurones pass the impulse on."},
+        {"text": "Motor neurone carries the impulse to the effector (muscle) which contracts to produce the response", "marks": 1, "accepted_variants": ["effector", "muscle contracts", "response"], "feedback": "The effector brings about the response."}
+      ],
+      "explanation": "Credit the correct sequence: receptor, sensory neurone, CNS with relay neurone, motor neurone, effector.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Reflex actions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how the body reduces blood glucose concentration when it rises too high after a meal.",
+      "question_type": "structured",
+      "correct_answer": "pancreas detects the rise and releases insulin, which causes liver and muscle cells to take up glucose and store it as glycogen",
+      "model_answer": "The rise in blood glucose is detected by the pancreas. The pancreas responds by releasing the hormone insulin into the blood. Insulin causes the liver and muscle cells to take up glucose from the blood and convert it into glycogen for storage. This lowers the blood glucose concentration back towards normal.",
+      "marking_points": [
+        {"text": "The rise in blood glucose is detected by the pancreas", "marks": 1, "accepted_variants": ["pancreas detects", "pancreas"], "feedback": "The pancreas monitors blood glucose."},
+        {"text": "The pancreas releases insulin", "marks": 1, "accepted_variants": ["insulin", "releases insulin"], "feedback": "Insulin is the hormone that lowers blood glucose."},
+        {"text": "Insulin causes liver and muscle cells to take up glucose and store it as glycogen", "marks": 1, "accepted_variants": ["glycogen", "stored as glycogen", "cells take up glucose"], "feedback": "Glucose is stored as glycogen, lowering blood glucose."}
+      ],
+      "explanation": "Credit detection by the pancreas, release of insulin, and storage of glucose as glycogen.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Control of blood glucose",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Compare Type 1 and Type 2 diabetes. Describe the cause of each and explain how each type is treated.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In Type 1 diabetes the pancreas does not produce enough insulin, so blood glucose can rise to dangerously high levels. It usually begins in childhood and is treated with insulin injections, together with attention to diet and exercise, and monitoring of blood glucose. In Type 2 diabetes the body cells no longer respond properly to the insulin that is produced (insulin resistance). Being overweight or obese is a major risk factor. It is usually treated first with a carbohydrate-controlled diet and regular exercise, and sometimes with medication. A good answer contrasts the causes and the treatments of the two types.",
+      "marking_points": [
+        {"text": "Type 1: the pancreas produces too little or no insulin, so blood glucose rises; treated with insulin injections", "marks": 2},
+        {"text": "Type 2: body cells stop responding properly to insulin (resistance); obesity is a risk factor", "marks": 2},
+        {"text": "Type 2 treatment: carbohydrate-controlled diet and exercise (and sometimes medication); clear comparison of the two types", "marks": 2}
+      ],
+      "explanation": "Credit correct causes and treatments for both types and a clear comparison.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Diabetes",
+      "variation_number": 1
+    }
+  ]
+}

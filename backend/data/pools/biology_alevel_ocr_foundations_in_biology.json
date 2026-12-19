@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Foundations in Biology",
+  "questions": [
+    {
+      "question_text": "Which type of bond joins two monosaccharides together in a disaccharide such as maltose?",
+      "question_type": "mcq",
+      "options": ["A) Peptide bond", "B) Glycosidic bond", "C) Ester bond", "D) Hydrogen bond"],
+      "correct_answer": "B) Glycosidic bond",
+      "explanation": "Monosaccharides join by a condensation reaction to form a glycosidic bond, releasing a molecule of water. Peptide bonds join amino acids, ester bonds join glycerol and fatty acids in lipids, and hydrogen bonds hold complementary DNA strands together.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Carbohydrates",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of bond that forms between adjacent amino acids in the primary structure of a protein.",
+      "question_type": "short_answer",
+      "correct_answer": "Peptide bond",
+      "accepted_answers": ["peptide bond", "peptide", "peptide bonds"],
+      "explanation": "Amino acids join by condensation reactions that form peptide bonds between the amino group of one amino acid and the carboxyl group of the next, releasing water. This gives the primary structure, the sequence of amino acids.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Proteins",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the reagent used to test for a reducing sugar and state the colour change seen for a positive result.",
+      "question_type": "short_answer",
+      "correct_answer": "Benedict's solution; blue to brick-red (orange-red)",
+      "accepted_answers": ["Benedict's solution, blue to brick red", "benedicts, turns brick red", "Benedict's reagent, blue to orange-red", "benedicts solution, red precipitate", "Benedict's, blue to red"],
+      "explanation": "Benedict's solution (blue) is heated with the sample. A reducing sugar reduces the copper(II) ions, forming a brick-red (orange-red) precipitate of copper(I) oxide. The more reducing sugar present, the further the colour changes from blue through green, yellow and orange to brick-red.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Testing for biological molecules",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Explain, in terms of enzyme structure, why an enzyme catalyses only one type of reaction.",
+      "question_type": "structured",
+      "correct_answer": "The active site has a specific tertiary shape complementary to only one substrate, which binds to form an enzyme-substrate complex, so only that reaction is catalysed.",
+      "model_answer": "Each enzyme has an active site with a specific three-dimensional shape, determined by its tertiary structure. Only a substrate with a complementary shape can bind to the active site to form an enzyme-substrate complex. Because the active site is complementary to only one substrate, the enzyme can catalyse only one type of reaction. In the induced-fit model the active site changes shape slightly as the substrate binds, ensuring a close fit.",
+      "marking_points": [
+        { "text": "The active site has a specific three-dimensional (tertiary) shape", "marks": 1, "accepted_variants": ["specific shape active site", "tertiary structure gives active site shape", "3D shape of active site"], "feedback": "Shape comes from the tertiary structure." },
+        { "text": "The active site is complementary to only one (specific) substrate", "marks": 1, "accepted_variants": ["complementary to the substrate", "only a specific substrate fits", "shape matches one substrate"], "feedback": "Only a complementary substrate fits." },
+        { "text": "The substrate binds to form an enzyme-substrate complex", "marks": 1, "accepted_variants": ["enzyme-substrate complex", "substrate binds to active site", "forms ES complex"], "feedback": "Binding forms the enzyme-substrate complex." },
+        { "text": "Only one substrate fits, so only one reaction is catalysed (induced fit)", "marks": 1, "accepted_variants": ["only one reaction catalysed", "induced fit", "specificity"], "feedback": "This gives enzyme specificity." }
+      ],
+      "explanation": "Credit the specific tertiary shape of the active site, complementarity to one substrate, formation of the enzyme-substrate complex and the resulting specificity.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Enzymes",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe how a molecule of DNA is copied by semi-conservative replication.",
+      "question_type": "structured",
+      "correct_answer": "Helicase breaks the hydrogen bonds and separates the strands; each strand acts as a template; free nucleotides join by complementary base pairing; DNA polymerase forms phosphodiester bonds, giving two molecules each with one old and one new strand.",
+      "model_answer": "The enzyme DNA helicase breaks the hydrogen bonds between the complementary base pairs, unwinding and separating the two strands of the DNA. Each original strand acts as a template. Free DNA nucleotides line up and pair with the exposed bases by complementary base pairing, adenine with thymine and cytosine with guanine. DNA polymerase catalyses the formation of phosphodiester bonds between adjacent nucleotides, building a new strand on each template. Each new DNA molecule contains one original strand and one newly made strand, which is why replication is described as semi-conservative.",
+      "marking_points": [
+        { "text": "DNA helicase breaks the hydrogen bonds and separates the two strands", "marks": 1, "accepted_variants": ["helicase breaks hydrogen bonds", "strands separate", "unwinds the DNA"], "feedback": "Helicase unwinds and separates the strands." },
+        { "text": "Each strand acts as a template", "marks": 1, "accepted_variants": ["strand acts as a template", "template strand"], "feedback": "Both strands are templates." },
+        { "text": "Free nucleotides pair by complementary base pairing (A with T, C with G)", "marks": 1, "accepted_variants": ["complementary base pairing", "A-T and C-G", "bases pair up"], "feedback": "Bases pair specifically." },
+        { "text": "DNA polymerase forms phosphodiester bonds; each new molecule has one old and one new strand", "marks": 1, "accepted_variants": ["DNA polymerase joins nucleotides", "phosphodiester bonds", "one old and one new strand"], "feedback": "Polymerase joins the new strand." }
+      ],
+      "explanation": "Credit the role of helicase, the template strands, complementary base pairing and the role of DNA polymerase producing semi-conservative molecules.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Nucleic acids",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe the structure of the cell surface (plasma) membrane and explain how different substances are transported across it.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The membrane is described by the fluid mosaic model. It consists of a phospholipid bilayer with hydrophilic phosphate heads facing the watery surroundings and hydrophobic fatty acid tails pointing inwards. Proteins are scattered through the bilayer, including channel and carrier proteins, along with cholesterol that maintains stability and fluidity, and glycoproteins and glycolipids used in cell recognition. Small non-polar molecules such as oxygen and carbon dioxide cross by simple diffusion down their concentration gradient. Polar or charged particles cross by facilitated diffusion through channel or carrier proteins, also down a gradient. Water moves by osmosis from a higher to a lower water potential. Active transport uses carrier proteins and energy from ATP to move substances against their concentration gradient.",
+      "marking_points": [
+        { "text": "Fluid mosaic model: phospholipid bilayer with hydrophilic heads and hydrophobic tails", "marks": 2 },
+        { "text": "Membrane proteins (channel and carrier), plus cholesterol and glycoproteins/glycolipids", "marks": 1 },
+        { "text": "Simple and facilitated diffusion down a concentration gradient; osmosis of water", "marks": 2 },
+        { "text": "Active transport uses carrier proteins and ATP to move substances against the gradient", "marks": 2 }
+      ],
+      "explanation": "Credit an accurate fluid mosaic structure and correct descriptions of diffusion, facilitated diffusion, osmosis and active transport.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Biological membranes",
+      "variation_number": 6
+    }
+  ]
+}

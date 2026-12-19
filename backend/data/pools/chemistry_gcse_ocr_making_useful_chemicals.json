@@ -1,0 +1,98 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Making Useful Chemicals",
+  "questions": [
+    {
+      "question_text": "What name is given to the reaction between an acid and an alkali?",
+      "question_type": "mcq",
+      "options": ["A) Combustion", "B) Neutralisation", "C) Displacement", "D) Electrolysis"],
+      "correct_answer": "B) Neutralisation",
+      "explanation": "An acid reacts with an alkali (a soluble base) in a neutralisation reaction to form a salt and water.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Acids and alkalis",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a chemical synthesis the theoretical (maximum) mass of product is 50 g, but only 40 g is actually made. Calculate the percentage yield.",
+      "question_type": "calculation",
+      "correct_answer": "80%",
+      "numeric_answer": 80,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Percentage yield = (actual yield ÷ theoretical yield) × 100 = (40 ÷ 50) × 100 = 80%.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Percentage yield",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Magnesium oxide reacts with sulfuric acid: MgO + H₂SO₄ → MgSO₄ + H₂O. Calculate the mass of magnesium sulfate (MgSO₄) made from 0.25 mol of magnesium oxide, assuming it is fully converted. (Ar: Mg = 24, S = 32, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "30 g",
+      "numeric_answer": 30,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "The ratio MgO : MgSO₄ is 1 : 1, so 0.25 mol of MgO gives 0.25 mol of MgSO₄. Mr of MgSO₄ = 24 + 32 + (4 × 16) = 120. Mass = moles × Mr = 0.25 × 120 = 30 g.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Reacting masses",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Copper sulfate is a soluble salt. Describe how to make pure, dry crystals of copper sulfate from copper oxide (an insoluble base) and dilute sulfuric acid.",
+      "question_type": "structured",
+      "correct_answer": "Add excess copper oxide to warm acid until no more reacts, filter off the excess, then evaporate and crystallise the filtrate.",
+      "model_answer": "Warm the dilute sulfuric acid and add copper oxide a little at a time until no more dissolves, so the acid is used up and the copper oxide is in excess. Filter the mixture to remove the excess copper oxide, leaving copper sulfate solution as the filtrate. Heat the solution to evaporate some of the water until it is ready to crystallise. Leave it to cool so that crystals form, then remove them and pat them dry.",
+      "marking_points": [
+        {"text": "Add excess copper oxide to warm sulfuric acid until no more reacts", "marks": 1, "accepted_variants": ["excess copper oxide", "add until no more dissolves", "warm the acid"], "feedback": "Excess base makes sure all the acid reacts."},
+        {"text": "Filter to remove the excess copper oxide", "marks": 1, "accepted_variants": ["filter", "filtration", "remove excess"], "feedback": "Filtering removes the unreacted solid."},
+        {"text": "Evaporate some water from the filtrate to concentrate it", "marks": 1, "accepted_variants": ["evaporate", "heat the solution", "concentrate"], "feedback": "Evaporation prepares the solution for crystallisation."},
+        {"text": "Leave to cool and crystallise, then dry the crystals", "marks": 1, "accepted_variants": ["crystallise", "leave to cool", "dry the crystals"], "feedback": "Cooling forms crystals of the salt."}
+      ],
+      "explanation": "Excess insoluble base, filtration, then evaporation and crystallisation give pure dry salt crystals.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Making salts",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain, using collision theory, why increasing the temperature increases the rate of a chemical reaction.",
+      "question_type": "structured",
+      "correct_answer": "Particles gain more energy and move faster, so they collide more often and more collisions have enough energy to react, increasing the rate.",
+      "model_answer": "When the temperature is increased, the particles gain more kinetic energy and move faster. This means they collide more frequently. It also means a greater proportion of the collisions have energy equal to or greater than the activation energy. Because there are more successful collisions each second, the rate of reaction increases.",
+      "marking_points": [
+        {"text": "Particles gain more energy and move faster", "marks": 1, "accepted_variants": ["more kinetic energy", "move faster", "more energy"], "feedback": "Higher temperature means faster particles."},
+        {"text": "Particles collide more frequently", "marks": 1, "accepted_variants": ["collide more often", "more frequent collisions", "more collisions"], "feedback": "Faster particles collide more often."},
+        {"text": "A greater proportion of collisions have energy above the activation energy", "marks": 1, "accepted_variants": ["more energy than activation energy", "enough energy to react", "exceed activation energy"], "feedback": "More collisions are successful."},
+        {"text": "So there are more successful collisions per second and the rate increases", "marks": 1, "accepted_variants": ["more successful collisions", "rate increases", "faster reaction"], "feedback": "More successful collisions means a faster rate."}
+      ],
+      "explanation": "Higher temperature increases both collision frequency and the fraction of collisions with enough energy, so the rate rises.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Rates of reaction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how you could investigate the effect of temperature on the rate of the reaction between sodium thiosulfate solution and dilute hydrochloric acid. Include the measurements you would take and how you would make it a fair test. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Measure a set volume of sodium thiosulfate solution into a conical flask and place the flask on a piece of paper marked with a cross. Add a set volume of dilute hydrochloric acid and start a stopwatch. The mixture slowly turns cloudy, so time how long it takes for the cross to disappear when viewed from above. Repeat the experiment at several temperatures, for example 20, 30, 40 and 50 °C, warming the solutions in a water bath before mixing. Keep the volumes and concentrations of both solutions the same each time so it is a fair test, changing only the temperature. A shorter time means a faster rate, and the rate can be calculated as 1 divided by the time. Repeat each temperature and take a mean time to make the results more reliable.",
+      "marking_points": [
+        {"text": "React sodium thiosulfate with hydrochloric acid in a flask over a marked cross", "marks": 1},
+        {"text": "Time how long the cross takes to disappear as the mixture turns cloudy", "marks": 1},
+        {"text": "Repeat at several temperatures using a water bath to warm the solutions", "marks": 1},
+        {"text": "Keep the volumes and concentrations the same (fair test), changing only temperature", "marks": 2},
+        {"text": "Shorter time means a faster rate (rate = 1 ÷ time); repeat and take a mean", "marks": 1}
+      ],
+      "explanation": "Credit a workable method, the disappearing-cross measurement, control variables for a fair test, and linking time to rate.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Investigating rates",
+      "variation_number": 1
+    }
+  ]
+}

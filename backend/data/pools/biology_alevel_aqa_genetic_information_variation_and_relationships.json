@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Genetic Information, Variation and Relationships",
+  "questions": [
+    {
+      "question_text": "The genetic code is described as degenerate. What does this mean?",
+      "question_type": "mcq",
+      "options": ["A) Each triplet codes for more than one amino acid", "B) Most amino acids are coded for by more than one triplet", "C) Some triplets do not code for any amino acid", "D) The code is the same in nearly all organisms"],
+      "correct_answer": "B) Most amino acids are coded for by more than one triplet",
+      "explanation": "A degenerate code means most amino acids have more than one triplet (codon) coding for them. Option C describes stop codons and option D describes the code being universal, which are separate features of the genetic code.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Genetic code",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the enzyme that joins adjacent nucleotides together to form a new strand during DNA replication.",
+      "question_type": "short_answer",
+      "correct_answer": "DNA polymerase",
+      "accepted_answers": ["dna polymerase", "polymerase"],
+      "explanation": "DNA polymerase catalyses the condensation reactions that join adjacent nucleotides on the new strand by phosphodiester bonds, using each original strand as a template in semi-conservative replication.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "DNA replication",
+      "variation_number": 2
+    },
+    {
+      "question_text": "During meiosis, independent segregation of homologous chromosomes produces different combinations of chromosomes in the gametes. The number of possible combinations is 2 to the power n, where n is the haploid number. For a human, where n = 23, calculate the number of possible chromosome combinations.",
+      "question_type": "calculation",
+      "correct_answer": "8388608",
+      "numeric_answer": 8388608,
+      "tolerance": 0,
+      "explanation": "The number of combinations from independent segregation is 2 to the power n. For n = 23 this is 2 to the power 23 = 8388608 different combinations. The value is a count, so it has no unit.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Genetic diversity and meiosis",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe how a molecule of messenger RNA (mRNA) is produced from a gene during transcription.",
+      "question_type": "structured",
+      "correct_answer": "DNA unwinds and the hydrogen bonds break exposing one strand as a template; free RNA nucleotides align by complementary base pairing and RNA polymerase joins them to form mRNA, which leaves through a nuclear pore.",
+      "model_answer": "The DNA double helix unwinds and the hydrogen bonds between the two strands break, catalysed by RNA polymerase, exposing the bases. One of the strands acts as a template. Free RNA nucleotides line up alongside the template by complementary base pairing, with uracil pairing to adenine and cytosine to guanine. RNA polymerase joins the RNA nucleotides together to form a molecule of messenger RNA, which then leaves the nucleus through a nuclear pore.",
+      "marking_points": [
+        { "text": "DNA unwinds and hydrogen bonds between the strands break to expose the bases", "marks": 1, "accepted_variants": ["DNA unwinds", "hydrogen bonds break", "helix unzips"], "feedback": "The two strands separate to expose the bases." },
+        { "text": "One strand acts as a template", "marks": 1, "accepted_variants": ["template strand", "one strand as template", "acts as a template"], "feedback": "Only one strand is used as the template." },
+        { "text": "Free RNA nucleotides align by complementary base pairing (uracil to adenine, cytosine to guanine)", "marks": 1, "accepted_variants": ["complementary base pairing", "RNA nucleotides line up", "uracil pairs with adenine"], "feedback": "RNA uses uracil in place of thymine." },
+        { "text": "RNA polymerase joins the nucleotides to form mRNA, which leaves through a nuclear pore", "marks": 1, "accepted_variants": ["RNA polymerase joins nucleotides", "forms mRNA", "leaves through nuclear pore"], "feedback": "RNA polymerase catalyses bond formation." }
+      ],
+      "explanation": "Four marks: unwinding, template strand, complementary RNA nucleotides, and joining by RNA polymerase.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Protein synthesis",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how meiosis produces gametes that are genetically different from one another.",
+      "question_type": "structured",
+      "correct_answer": "Independent segregation of homologous chromosomes and crossing over between them produce new combinations of alleles, so gametes are genetically different.",
+      "model_answer": "During meiosis the homologous chromosomes line up and are separated independently of one another, which is independent segregation, so the maternal and paternal chromosomes are mixed in different combinations in the gametes. In addition, crossing over occurs when homologous chromosomes pair up and exchange sections of chromatids at chiasmata, producing new combinations of alleles. Together these processes mean each gamete carries a different combination of alleles, creating genetic variation, which is increased further by random fertilisation.",
+      "marking_points": [
+        { "text": "Independent segregation of homologous chromosomes gives different combinations in the gametes", "marks": 1, "accepted_variants": ["independent segregation", "independent assortment", "random distribution of chromosomes"], "feedback": "Homologous chromosomes are separated independently." },
+        { "text": "Crossing over exchanges sections between homologous chromosomes, forming new allele combinations", "marks": 1, "accepted_variants": ["crossing over", "exchange of alleles", "chiasmata"], "feedback": "Crossing over swaps sections of chromatids." },
+        { "text": "Gametes carry different combinations of alleles, producing genetic variation", "marks": 1, "accepted_variants": ["new combinations of alleles", "genetic variation", "genetically different gametes"], "feedback": "Each gamete is genetically unique." }
+      ],
+      "explanation": "Three marks: independent segregation, crossing over, and the resulting new combinations of alleles.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Genetic diversity and meiosis",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Explain how comparing the DNA base sequences and the amino acid sequences of proteins from different species can be used to investigate their evolutionary relationships.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Closely related species have more similar DNA base sequences because they diverged from a common ancestor more recently. Over time, mutations occur and build up in the DNA, so the more differences there are between the base sequences of two species, the longer ago they shared a common ancestor. Because the sequence of amino acids in a protein is determined by the DNA base sequence, comparing the amino acid sequences of the same protein (for example haemoglobin) gives the same information: similar sequences indicate a close relationship. Scientists use these molecular comparisons to classify organisms and to build phylogenetic trees that show how species are related.",
+      "marking_points": [
+        { "text": "Closely related species have more similar DNA base sequences because of a more recent common ancestor", "marks": 2 },
+        { "text": "Mutations accumulate over time, so more differences means longer since the species diverged", "marks": 2 },
+        { "text": "Amino acid sequences are determined by DNA, so similar proteins also indicate a close relationship", "marks": 1 },
+        { "text": "Data are used to classify species and construct phylogenetic trees", "marks": 1 }
+      ],
+      "explanation": "Credit the link between similarity and relatedness, the role of accumulated mutations, the use of protein sequences, and phylogenetic classification.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Species and taxonomy",
+      "variation_number": 6
+    }
+  ]
+}

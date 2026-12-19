@@ -1,0 +1,1203 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Geometry and Measures",
+  "questions": [
+    {
+      "question_text": "The rectangle below has length 14 cm and width 8 cm. Work out its perimeter.",
+      "question_type": "calculation",
+      "correct_answer": "44 cm",
+      "numeric_answer": 44,
+      "tolerance": 0,
+      "unit": "cm",
+      "explanation": "Perimeter = 2 × (14 + 8) = 44 cm.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Area and perimeter",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 14,
+          "height": 8,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A rectangle with length 14 cm and width 8 cm."
+    },
+    {
+      "question_text": "Work out the area of a rectangle with length 14 cm and width 8 cm.",
+      "question_type": "calculation",
+      "correct_answer": "112 cm²",
+      "numeric_answer": 112,
+      "tolerance": 0,
+      "unit": "cm²",
+      "explanation": "Area = 14 × 8 = 112 cm².",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Area and perimeter",
+      "variation_number": 2,
+      "calculator_required": false,
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 14,
+          "height": 8,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A rectangle with length 14 cm and width 8 cm."
+    },
+    {
+      "question_text": "A right-angled triangle has two shorter sides of length 3 cm and 4 cm. Work out the length of the hypotenuse.",
+      "question_type": "calculation",
+      "correct_answer": "5 cm",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "unit": "cm",
+      "explanation": "By Pythagoras, hypotenuse = √(3² + 4²) = √25 = 5 cm.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Pythagoras",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "base": 4,
+          "height": 3,
+          "unit": "cm",
+          "unknown": "hypotenuse"
+        }
+      },
+      "diagram_description": "A right-angled triangle with legs 4 cm and 3 cm; the hypotenuse is unknown."
+    },
+    {
+      "question_text": "A triangle has a base of 10 cm and a perpendicular height of 6 cm. Work out its area.",
+      "question_type": "calculation",
+      "correct_answer": "30 cm²",
+      "numeric_answer": 30,
+      "tolerance": 0,
+      "unit": "cm²",
+      "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm².",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Area and perimeter",
+      "variation_number": 3,
+      "calculator_required": false,
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "base": 10,
+          "height": 6,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A triangle with base 10 cm and perpendicular height 6 cm."
+    },
+    {
+      "question_text": "A circle has a radius of 5 cm. Work out its area. Use π = 3.142 and give your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "≈ 78.6 cm²",
+      "numeric_answer": 78.55,
+      "tolerance": 0.2,
+      "unit": "cm²",
+      "explanation": "Area = πr² = 3.142 × 5² = 78.55 ≈ 78.6 cm².",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Circles, arcs and sectors",
+      "variation_number": 1,
+      "calculator_required": true,
+      "diagram_kind": "circle",
+      "diagram_spec": {
+        "type": "circle",
+        "params": {
+          "radius": 5,
+          "unit": "cm",
+          "show": "radius"
+        }
+      },
+      "diagram_description": "A circle with radius 5 cm."
+    },
+    {
+      "question_text": "Work out the circumference of a circle with radius 7 cm. Use π = 3.142 and give your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "≈ 44.0 cm",
+      "numeric_answer": 43.988,
+      "tolerance": 0.3,
+      "unit": "cm",
+      "explanation": "Circumference = 2πr = 2 × 3.142 × 7 = 43.988 ≈ 44.0 cm.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Circles, arcs and sectors",
+      "variation_number": 2,
+      "calculator_required": true,
+      "diagram_kind": "circle",
+      "diagram_spec": {
+        "type": "circle",
+        "params": {
+          "radius": 7,
+          "unit": "cm",
+          "show": "radius"
+        }
+      },
+      "diagram_description": "A circle with radius 7 cm."
+    },
+    {
+      "question_text": "The angle shown in the diagram is 130°. This angle and the angle marked x lie on a straight line. Circle the size of angle x.",
+      "question_type": "mcq",
+      "options": [
+        "A) 50°",
+        "B) 40°",
+        "C) 30°",
+        "D) 230°"
+      ],
+      "correct_answer": "A) 50°",
+      "explanation": "Angles on a straight line add up to 180°, so x = 180° − 130° = 50°.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Angle facts",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "angle",
+      "diagram_spec": {
+        "type": "angle",
+        "params": {
+          "degrees": 130
+        }
+      },
+      "diagram_description": "An angle of 130° between two rays."
+    },
+    {
+      "question_text": "The diagram shows a triangle. Two of its angles are 40° and 65°. Work out the size of the third angle, marked x.",
+      "question_type": "calculation",
+      "correct_answer": "75°",
+      "numeric_answer": 75,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "The angles in a triangle add up to 180°, so x = 180° − 40° − 65° = 75°.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Angle facts",
+      "variation_number": 2,
+      "calculator_required": false,
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "angles": {
+            "a": 40,
+            "b": 65,
+            "c": "?"
+          }
+        }
+      },
+      "diagram_description": "A triangle with angles 40°, 65° and an unknown third angle."
+    },
+    {
+      "question_text": "Two parallel lines are crossed by a straight line. Circle the word that correctly completes this sentence. Alternate angles are always ______.",
+      "question_type": "mcq",
+      "options": [
+        "A) equal",
+        "B) supplementary",
+        "C) complementary",
+        "D) reflex"
+      ],
+      "correct_answer": "A) equal",
+      "explanation": "Alternate angles, the pair that form a Z shape when a straight line crosses two parallel lines, are always equal.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Angles in parallel lines",
+      "variation_number": 1,
+      "calculator_required": false
+    },
+    {
+      "question_text": "Two parallel lines are crossed by a straight line. This forms a pair of co-interior (allied) angles. One of these two angles is 118°. Work out the size of the other co-interior angle.",
+      "question_type": "calculation",
+      "correct_answer": "62°",
+      "numeric_answer": 62,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "Co-interior (allied) angles on parallel lines add up to 180°, so the other angle = 180° − 118° = 62°.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Angles in parallel lines",
+      "variation_number": 2,
+      "calculator_required": false
+    },
+    {
+      "question_text": "The diagram shows a regular hexagon. Work out the size of one interior angle of the hexagon.",
+      "question_type": "calculation",
+      "correct_answer": "120°",
+      "numeric_answer": 120,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "Each exterior angle = 360° ÷ 6 = 60°. An interior angle and its exterior angle lie on a straight line, so the interior angle = 180° − 60° = 120°.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Angles in polygons",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "polygon",
+      "diagram_spec": {
+        "type": "polygon",
+        "params": {
+          "sides": 6
+        }
+      },
+      "diagram_description": "A regular hexagon."
+    },
+    {
+      "question_text": "The diagram shows a regular decagon, which has 10 sides. Circle the sum of the interior angles of a decagon.",
+      "question_type": "mcq",
+      "options": [
+        "A) 1440°",
+        "B) 1800°",
+        "C) 1260°",
+        "D) 3600°"
+      ],
+      "correct_answer": "A) 1440°",
+      "explanation": "Sum of interior angles = (n − 2) × 180° = (10 − 2) × 180° = 8 × 180° = 1440°.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Angles in polygons",
+      "variation_number": 2,
+      "calculator_required": false,
+      "diagram_kind": "polygon",
+      "diagram_spec": {
+        "type": "polygon",
+        "params": {
+          "sides": 10
+        }
+      },
+      "diagram_description": "A regular decagon with 10 sides."
+    },
+    {
+      "question_text": "The diagram shows a sector of a circle of radius 10 cm. The angle of the sector is 45°.\n(a) Work out the length of the arc of the sector.\n(b) Work out the area of the sector.\nGive each answer to 1 decimal place.",
+      "question_type": "structured",
+      "correct_answer": "arc 7.9 cm; area 39.3 cm²",
+      "model_answer": "The sector is 45/360 = 1/8 of the whole circle. Arc length = 1/8 × 2 × π × 10 = 1/8 × 62.832 = 7.854, which is 7.9 cm to 1 decimal place. Sector area = 1/8 × π × 10² = 1/8 × 314.159 = 39.270, which is 39.3 cm² to 1 decimal place.",
+      "marking_points": [
+        {
+          "text": "Uses the fraction 45/360 = 1/8 of a full circle",
+          "marks": 1,
+          "accepted_variants": [
+            "45/360",
+            "1/8",
+            "0.125"
+          ],
+          "feedback": "The sector angle over 360° gives the fraction of the circle."
+        },
+        {
+          "text": "Arc length = 1/8 × 2π × 10 = 7.9 cm",
+          "marks": 1,
+          "accepted_variants": [
+            "7.9",
+            "7.85",
+            "7.854"
+          ],
+          "feedback": "Arc length uses the circumference 2πr."
+        },
+        {
+          "text": "Sector area = 1/8 × π × 10²",
+          "marks": 1,
+          "accepted_variants": [
+            "π × 100",
+            "314",
+            "1/8 × π × 10²"
+          ],
+          "feedback": "Sector area uses the circle area πr²."
+        },
+        {
+          "text": "Area = 39.3 cm²",
+          "marks": 1,
+          "accepted_variants": [
+            "39.3",
+            "39.27",
+            "39.270"
+          ],
+          "feedback": "Round only at the end."
+        }
+      ],
+      "explanation": "The sector is 45/360 = 1/8 of the circle. Arc = 1/8 × 2π × 10 = 7.854 ≈ 7.9 cm. Area = 1/8 × π × 10² = 39.270 ≈ 39.3 cm².",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Circles, arcs and sectors",
+      "variation_number": 3,
+      "calculator_required": true,
+      "diagram_kind": "sector",
+      "diagram_spec": {
+        "type": "sector",
+        "params": {
+          "radius": 10,
+          "angle": 45,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A sector of a circle of radius 10 cm with a sector angle of 45°."
+    },
+    {
+      "question_text": "The diagram shows a cuboid measuring 4 cm by 5 cm by 8 cm. Work out the volume of the cuboid.",
+      "question_type": "calculation",
+      "correct_answer": "160 cm³",
+      "numeric_answer": 160,
+      "tolerance": 0,
+      "unit": "cm³",
+      "explanation": "Volume of a cuboid = length × width × height = 4 × 5 × 8 = 160 cm³.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Volume and surface area",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "cuboid",
+      "diagram_spec": {
+        "type": "cuboid",
+        "params": {
+          "width": 4,
+          "height": 5,
+          "depth": 8,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A cuboid measuring 4 cm by 5 cm by 8 cm."
+    },
+    {
+      "question_text": "The diagram shows a cuboid with width 6 cm, height 3 cm and depth 10 cm. Work out the total surface area of the cuboid.",
+      "question_type": "calculation",
+      "correct_answer": "216 cm²",
+      "numeric_answer": 216,
+      "tolerance": 0,
+      "unit": "cm²",
+      "explanation": "The cuboid has three pairs of identical faces: 6 × 3 = 18 cm², 6 × 10 = 60 cm² and 3 × 10 = 30 cm². Total surface area = 2 × (18 + 60 + 30) = 2 × 108 = 216 cm².",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Volume and surface area",
+      "variation_number": 2,
+      "calculator_required": false,
+      "diagram_kind": "cuboid",
+      "diagram_spec": {
+        "type": "cuboid",
+        "params": {
+          "width": 6,
+          "height": 3,
+          "depth": 10,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A cuboid with width 6 cm, height 3 cm and depth 10 cm."
+    },
+    {
+      "question_text": "The diagram shows a right-angled triangle. The hypotenuse is 13 cm and one of the shorter sides is 5 cm. Work out the length of the other shorter side.",
+      "question_type": "calculation",
+      "correct_answer": "12 cm",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "unit": "cm",
+      "explanation": "By Pythagoras' theorem the missing shorter side = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Pythagoras",
+      "variation_number": 2,
+      "calculator_required": false,
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "base": 5,
+          "height": "?",
+          "hyp": 13,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A right-angled triangle with hypotenuse 13 cm, one shorter side 5 cm and the other shorter side unknown."
+    },
+    {
+      "question_text": "A ladder of length 5 m rests against a vertical wall. The foot of the ladder is 1.4 m from the base of the wall. Work out how far up the wall the ladder reaches. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "4.8 m",
+      "numeric_answer": 4.8,
+      "tolerance": 0.05,
+      "unit": "m",
+      "explanation": "The wall, the ground and the ladder form a right-angled triangle with the ladder as the hypotenuse. Height = √(5² − 1.4²) = √(25 − 1.96) = √23.04 = 4.8 m.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Pythagoras",
+      "variation_number": 3,
+      "calculator_required": true,
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "base": 1.4,
+          "height": "?",
+          "hyp": 5,
+          "unit": "m"
+        }
+      },
+      "diagram_description": "A right-angled triangle formed by the wall, the ground and a 5 m ladder whose foot is 1.4 m from the wall."
+    },
+    {
+      "question_text": "The diagram shows a right-angled triangle. The hypotenuse is 12 cm and one of the acute angles is 30°. Work out the length of the side opposite the 30° angle.",
+      "question_type": "calculation",
+      "correct_answer": "6 cm",
+      "numeric_answer": 6,
+      "tolerance": 0.05,
+      "unit": "cm",
+      "explanation": "The opposite side and the hypotenuse are linked by sine: sin 30° = opposite ÷ 12, so opposite = 12 × sin 30° = 12 × 0.5 = 6 cm.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Trigonometry",
+      "variation_number": 1,
+      "calculator_required": true,
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "hyp": 12,
+          "height": "?",
+          "angle": 30,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A right-angled triangle with hypotenuse 12 cm, an acute angle of 30° and the opposite side unknown."
+    },
+    {
+      "question_text": "The diagram shows a right-angled triangle. The side opposite the angle marked x is 8 cm and the hypotenuse is 17 cm. Work out the size of angle x. Give your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "28.1°",
+      "numeric_answer": 28.1,
+      "tolerance": 0.15,
+      "unit": "°",
+      "explanation": "sin x = opposite ÷ hypotenuse = 8 ÷ 17 = 0.4706 (4 dp). Taking the inverse sine gives x = 28.07°, which is 28.1° to 1 decimal place.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Trigonometry",
+      "variation_number": 2,
+      "calculator_required": true,
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "height": 8,
+          "hyp": 17,
+          "angle": "?",
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A right-angled triangle with the side opposite the unknown angle 8 cm and hypotenuse 17 cm."
+    },
+    {
+      "question_text": "Circle the exact value of tan 45°.",
+      "question_type": "mcq",
+      "options": [
+        "A) 1",
+        "B) 0",
+        "C) √3",
+        "D) 1/2"
+      ],
+      "correct_answer": "A) 1",
+      "explanation": "A right-angled triangle containing a 45° angle is isosceles, so the opposite and adjacent sides are equal and tan 45° = opposite ÷ adjacent = 1.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Trigonometry",
+      "variation_number": 3,
+      "calculator_required": false
+    },
+    {
+      "question_text": "In triangle ABC, AB = 7 cm, AC = 9 cm and angle BAC = 40°. Work out the length of BC. Give your answer to 2 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "5.79 cm",
+      "numeric_answer": 5.79,
+      "tolerance": 0.02,
+      "unit": "cm",
+      "explanation": "Use the cosine rule: BC² = 7² + 9² − 2 × 7 × 9 × cos 40° = 49 + 81 − 126 × 0.76604 = 130 − 96.52 = 33.48. BC = √33.48 = 5.79 cm to 2 decimal places.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Sine and cosine rule (H)",
+      "variation_number": 1,
+      "calculator_required": true,
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "unit": "cm",
+          "labels": {
+            "ab": 7,
+            "ac": 9,
+            "bc": "?"
+          },
+          "angle": 40
+        }
+      },
+      "diagram_description": "Triangle ABC with AB = 7 cm, AC = 9 cm, angle BAC = 40° and BC unknown."
+    },
+    {
+      "question_text": "In triangle ABC, angle BAC = 40°, angle ABC = 75° and AC = 9 cm. Work out the length of BC. Give your answer to 2 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "5.99 cm",
+      "numeric_answer": 5.99,
+      "tolerance": 0.02,
+      "unit": "cm",
+      "explanation": "Use the sine rule, pairing each side with the angle opposite it. BC is opposite angle A and AC is opposite angle B, so BC ÷ sin 40° = 9 ÷ sin 75°. BC = 9 × sin 40° ÷ sin 75° = 9 × 0.64279 ÷ 0.96593 = 5.99 cm to 2 decimal places.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Sine and cosine rule (H)",
+      "variation_number": 2,
+      "calculator_required": true,
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "unit": "cm",
+          "labels": {
+            "ac": 9,
+            "bc": "?"
+          },
+          "angle": 40
+        }
+      },
+      "diagram_description": "Triangle ABC with AC = 9 cm, angle BAC = 40° and BC unknown."
+    },
+    {
+      "question_text": "The point P has coordinates (2, 5). P is reflected in the x-axis. Circle the coordinates of the image of P.",
+      "question_type": "mcq",
+      "options": [
+        "A) (2, −5)",
+        "B) (−2, 5)",
+        "C) (5, 2)",
+        "D) (−2, −5)"
+      ],
+      "correct_answer": "A) (2, −5)",
+      "explanation": "Reflecting in the x-axis leaves the x-coordinate unchanged and changes the sign of the y-coordinate, so (2, 5) maps to (2, −5).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Transformations",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 2,
+              "y": 5,
+              "label": "P"
+            }
+          ]
+        }
+      },
+      "diagram_description": "A coordinate grid showing the point P at (2, 5)."
+    },
+    {
+      "question_text": "The point A has coordinates (3, 1). A is rotated 90° anticlockwise about the origin O. Write down the coordinates of the image of A.",
+      "question_type": "short_answer",
+      "correct_answer": "(−1, 3)",
+      "accepted_answers": [
+        "(−1, 3)",
+        "(-1, 3)",
+        "(−1,3)",
+        "(-1,3)",
+        "−1, 3",
+        "-1, 3",
+        "−1,3",
+        "-1,3"
+      ],
+      "explanation": "A rotation of 90° anticlockwise about the origin maps the point (x, y) to (−y, x). So (3, 1) maps to (−1, 3).",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Transformations",
+      "variation_number": 2,
+      "calculator_required": false,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 3,
+              "y": 1,
+              "label": "A"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "label": "O"
+            }
+          ]
+        }
+      },
+      "diagram_description": "A coordinate grid showing the point A at (3, 1) and the origin O."
+    },
+    {
+      "question_text": "Rectangle A measures 6 cm by 4 cm, as shown. Rectangle B is mathematically similar to rectangle A. The shorter side of rectangle B is 10 cm. Work out the length of the longer side of rectangle B.",
+      "question_type": "calculation",
+      "correct_answer": "15 cm",
+      "numeric_answer": 15,
+      "tolerance": 0,
+      "unit": "cm",
+      "explanation": "The scale factor from A to B = 10 ÷ 4 = 2.5. The longer side of B = 6 × 2.5 = 15 cm.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Similar shapes and congruence",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 6,
+          "height": 4,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "Rectangle A measuring 6 cm by 4 cm."
+    },
+    {
+      "question_text": "Two triangles have three pairs of equal sides. Circle the condition that proves the two triangles are congruent.",
+      "question_type": "mcq",
+      "options": [
+        "A) SSS",
+        "B) SAS",
+        "C) ASA",
+        "D) RHS"
+      ],
+      "correct_answer": "A) SSS",
+      "explanation": "Three pairs of equal sides is the side, side, side (SSS) condition for congruence.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Similar shapes and congruence",
+      "variation_number": 2,
+      "calculator_required": false
+    },
+    {
+      "question_text": "A, B and C are points on the circumference of a circle. AB is a diameter of the circle. Circle the size of angle ACB.",
+      "question_type": "mcq",
+      "options": [
+        "A) 90°",
+        "B) 45°",
+        "C) 60°",
+        "D) 180°"
+      ],
+      "correct_answer": "A) 90°",
+      "explanation": "The angle in a semicircle is a right angle, so angle ACB = 90°.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Circle theorems (H)",
+      "variation_number": 1,
+      "calculator_required": false
+    },
+    {
+      "question_text": "ABCD is a cyclic quadrilateral, so all four of its vertices lie on the circumference of a circle. Angle ABC = 108°. Work out the size of angle ADC.",
+      "question_type": "calculation",
+      "correct_answer": "72°",
+      "numeric_answer": 72,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "Opposite angles of a cyclic quadrilateral add up to 180°. Angles ABC and ADC are opposite, so angle ADC = 180° − 108° = 72°.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Circle theorems (H)",
+      "variation_number": 2,
+      "calculator_required": false
+    },
+    {
+      "question_text": "The point A has coordinates (1, 2) and the point B has coordinates (6, 5). Circle the column vector that describes the translation from A to B, written as (across, up).",
+      "question_type": "mcq",
+      "options": [
+        "A) (5, 3)",
+        "B) (3, 5)",
+        "C) (7, 7)",
+        "D) (−5, −3)"
+      ],
+      "correct_answer": "A) (5, 3)",
+      "explanation": "Subtract the coordinates of A from the coordinates of B: (6 − 1, 5 − 2) = (5, 3).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Vectors",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 1,
+              "y": 2,
+              "label": "A"
+            },
+            {
+              "x": 6,
+              "y": 5,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                1,
+                2
+              ],
+              "to": [
+                6,
+                5
+              ]
+            }
+          ]
+        }
+      },
+      "diagram_description": "A coordinate grid showing A at (1, 2), B at (6, 5) and the line segment AB."
+    },
+    {
+      "question_text": "OACB is a parallelogram. Vector OA = a and vector OB = b. M is the midpoint of AC. Express the vector OM in terms of a and b.",
+      "question_type": "short_answer",
+      "correct_answer": "a + ½b",
+      "accepted_answers": [
+        "a + ½b",
+        "a + ½ b",
+        "a + 1/2b",
+        "a + 1/2 b",
+        "a+1/2b",
+        "a + 0.5b",
+        "a+0.5b",
+        "a + b/2",
+        "a+b/2"
+      ],
+      "explanation": "In parallelogram OACB the side AC is parallel and equal to OB, so vector AC = b. M is the midpoint of AC, so vector AM = ½b. Therefore OM = OA + AM = a + ½b.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Vectors",
+      "variation_number": 2,
+      "calculator_required": false
+    },
+    {
+      "question_text": "Circle the name of the locus of all the points that are the same distance from point A as they are from point B.",
+      "question_type": "mcq",
+      "options": [
+        "A) the perpendicular bisector of AB",
+        "B) the bisector of angle A",
+        "C) a circle with centre A",
+        "D) the line AB extended"
+      ],
+      "correct_answer": "A) the perpendicular bisector of AB",
+      "explanation": "Every point on the perpendicular bisector of AB is the same distance from A as it is from B, so the perpendicular bisector is the required locus.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Constructions and loci",
+      "variation_number": 1,
+      "calculator_required": false
+    },
+    {
+      "question_text": "A goat is tied to a post in the middle of a large field by a rope of length 6 m. The goat can eat any grass it can reach. Work out the area of grass the goat can reach. Use π = 3.142 and give your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "≈ 113.1 m²",
+      "numeric_answer": 113.112,
+      "tolerance": 0.2,
+      "unit": "m²",
+      "explanation": "The locus of the points within 6 m of the post is a circle of radius 6 m. Area = πr² = 3.142 × 6² = 3.142 × 36 = 113.112, which is 113.1 m² to 1 decimal place.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Constructions and loci",
+      "variation_number": 2,
+      "calculator_required": true,
+      "diagram_kind": "circle",
+      "diagram_spec": {
+        "type": "circle",
+        "params": {
+          "radius": 6,
+          "unit": "m",
+          "show": "radius"
+        }
+      },
+      "diagram_description": "A circle of radius 6 m showing the region the goat can reach."
+    },
+    {
+      "question_text": "The bearing of B from A is 070°. Circle the bearing of A from B.",
+      "question_type": "mcq",
+      "options": [
+        "A) 250°",
+        "B) 110°",
+        "C) 290°",
+        "D) 020°"
+      ],
+      "correct_answer": "A) 250°",
+      "explanation": "A back bearing differs from the original bearing by 180°. Since 070° is less than 180°, add 180°: 070° + 180° = 250°.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Bearings and scale drawings",
+      "variation_number": 1,
+      "calculator_required": false
+    },
+    {
+      "question_text": "A map is drawn to a scale of 1 : 25 000. Two villages are 8 cm apart on the map. Work out the real distance between the villages, in kilometres.",
+      "question_type": "calculation",
+      "correct_answer": "2 km",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "km",
+      "explanation": "Real distance = 8 × 25 000 = 200 000 cm. There are 100 cm in 1 m, so this is 2000 m, and there are 1000 m in 1 km, so the real distance is 2 km.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Bearings and scale drawings",
+      "variation_number": 2,
+      "calculator_required": true
+    },
+    {
+      "question_text": "The diagram shows a cuboid with width 5 cm, height 3 cm and depth 4 cm. Circle the correct description of its plan view, which is the view looking down on it from directly above.",
+      "question_type": "mcq",
+      "options": [
+        "A) a 5 cm by 4 cm rectangle",
+        "B) a 5 cm by 3 cm rectangle",
+        "C) a 4 cm by 3 cm rectangle",
+        "D) a 5 cm by 4 cm triangle"
+      ],
+      "correct_answer": "A) a 5 cm by 4 cm rectangle",
+      "explanation": "Looking down from directly above you see the top face. That face has the width and the depth of the cuboid, so the plan view is a 5 cm by 4 cm rectangle.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Plans and elevations",
+      "variation_number": 1,
+      "calculator_required": false,
+      "diagram_kind": "cuboid",
+      "diagram_spec": {
+        "type": "cuboid",
+        "params": {
+          "width": 5,
+          "height": 3,
+          "depth": 4,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A cuboid with width 5 cm, height 3 cm and depth 4 cm."
+    },
+    {
+      "question_text": "The diagram shows a solid cuboid with width 6 cm, height 2 cm and depth 4 cm. The front of the cuboid is the 6 cm by 2 cm face. Work out the area of the side elevation, which is the view looking at the cuboid from the side.",
+      "question_type": "calculation",
+      "correct_answer": "8 cm²",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "unit": "cm²",
+      "explanation": "The side elevation is the view of the face that has the depth and the height of the cuboid, so its area = 4 × 2 = 8 cm².",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Plans and elevations",
+      "variation_number": 2,
+      "calculator_required": false,
+      "diagram_kind": "cuboid",
+      "diagram_spec": {
+        "type": "cuboid",
+        "params": {
+          "width": 6,
+          "height": 2,
+          "depth": 4,
+          "unit": "cm"
+        }
+      },
+      "diagram_description": "A solid cuboid with width 6 cm, height 2 cm and depth 4 cm."
+    },
+    {
+      "question_text": "The diagram shows a right-angled triangle. The two shorter sides are 9.6 cm and 4.5 cm. Not drawn accurately.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Pythagoras",
+      "variation_number": 101,
+      "correct_answer": "(a) the hypotenuse; (b) 10.6 cm; (c) 25.1°",
+      "explanation": "(a) The longest side of a right-angled triangle is the hypotenuse, which is opposite the right angle. (b) By Pythagoras' theorem the hypotenuse is √(9.6² + 4.5²) = √(92.16 + 20.25) = √112.41 = 10.602... = 10.6 cm to 1 decimal place. (c) The smallest angle is opposite the shortest side, so tan x = 4.5 ÷ 9.6 = 0.46875 and x = 25.114...° = 25.1° to 1 decimal place.",
+      "diagram_kind": "right_triangle",
+      "diagram_spec": {
+        "type": "right_triangle",
+        "params": {
+          "base": 9.6,
+          "height": 4.5,
+          "hyp": "?",
+          "angle": "?",
+          "unit": "cm"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the name of the longest side of a right-angled triangle.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "the hypotenuse",
+          "accepted_answers": [
+            "hypotenuse",
+            "the hypotenuse"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out, to 1 decimal place, the length of the longest side of this triangle.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "10.6 cm",
+          "numeric_answer": 10.6,
+          "tolerance": 0.05,
+          "unit": "cm"
+        },
+        {
+          "label": "(c)",
+          "text": "Work out, to 1 decimal place, the size of the smallest angle in this triangle.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "25.1°",
+          "numeric_answer": 25.1,
+          "tolerance": 0.1,
+          "unit": "°"
+        }
+      ]
+    },
+    {
+      "question_text": "The diagram shows a sector of a circle of radius 12 cm. The angle of the sector is 75°. Not drawn accurately.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Circles, arcs and sectors",
+      "variation_number": 102,
+      "correct_answer": "(a) 5/24; (b) 94.2 cm²; (c) 39.7 cm",
+      "explanation": "(a) The sector is 75 ÷ 360 of the whole circle, and 75/360 simplifies to 5/24 (divide both by 15). (b) The area of the whole circle is π × 12² = 144π cm², so the sector area is 5/24 × 144π = 30π = 94.247... = 94.2 cm² to 1 decimal place. (c) The circumference is 2 × π × 12 = 24π cm, so the arc length is 5/24 × 24π = 5π = 15.707... cm. The perimeter of the sector adds the two radii: 15.707... + 12 + 12 = 39.707... = 39.7 cm to 1 decimal place.",
+      "diagram_kind": "sector",
+      "diagram_spec": {
+        "type": "sector",
+        "params": {
+          "radius": 12,
+          "angle": 75,
+          "unit": "cm"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the fraction of the whole circle that this sector represents. Give your fraction in its simplest form.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "5/24",
+          "accepted_answers": [
+            "5/24",
+            "75/360",
+            "5 over 24"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out, to 1 decimal place, the area of the sector.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "94.2 cm²",
+          "numeric_answer": 94.2,
+          "tolerance": 0.1,
+          "unit": "cm²"
+        },
+        {
+          "label": "(c)",
+          "text": "Work out, to 1 decimal place, the perimeter of the sector.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "39.7 cm",
+          "numeric_answer": 39.7,
+          "tolerance": 0.1,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "question_text": "The diagram shows a regular polygon with 12 sides. Not drawn accurately.",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Angles in polygons",
+      "variation_number": 103,
+      "correct_answer": "(a) 360°; (b) 150°; (c) it is not possible, because 360 ÷ 80 = 4.5 is not a whole number",
+      "explanation": "(a) The exterior angles of any polygon add up to 360°. (b) Each exterior angle of the regular 12-sided polygon is 360 ÷ 12 = 30°, so each interior angle is 180 − 30 = 150°. (c) An interior angle of 100° gives an exterior angle of 180 − 100 = 80°. The number of sides would be 360 ÷ 80 = 4.5, which is not a whole number, so no regular polygon has an interior angle of 100°.",
+      "diagram_kind": "polygon",
+      "diagram_spec": {
+        "type": "polygon",
+        "params": {
+          "sides": 12
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the sum of the exterior angles of any polygon.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "360°",
+          "accepted_answers": [
+            "360°",
+            "360",
+            "360 degrees"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the size of one interior angle of this regular polygon.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "150°",
+          "numeric_answer": 150,
+          "tolerance": 0,
+          "unit": "°"
+        },
+        {
+          "label": "(c)",
+          "text": "Sam says that a regular polygon can have an interior angle of 100°. Explain why Sam is wrong.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the exterior angle would be 80°, and 360 ÷ 80 = 4.5 is not a whole number",
+          "marking_points": [
+            {
+              "text": "works out the exterior angle as 180 − 100 = 80°",
+              "marks": 1,
+              "accepted_variants": [
+                "80",
+                "180 - 100",
+                "exterior"
+              ],
+              "feedback": "Interior and exterior angles at a vertex add to 180°."
+            },
+            {
+              "text": "states that 360 ÷ 80 = 4.5 is not a whole number of sides",
+              "marks": 1,
+              "accepted_variants": [
+                "4.5",
+                "not a whole number",
+                "not an integer",
+                "360 ÷ 80"
+              ],
+              "feedback": "The number of sides must be a whole number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The diagram shows a solid metal cuboid measuring 12 cm by 5 cm by 8 cm. The metal has a density of 7.8 g/cm³. Not drawn accurately.",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "foundation",
+      "subcategory": "Volume and surface area",
+      "variation_number": 104,
+      "correct_answer": "(a) 6; (b)(i) 480 cm³; (b)(ii) 392 cm²; (c) 3.744 kg",
+      "explanation": "(a) A cuboid has 6 faces. (b)(i) Volume = 12 × 5 × 8 = 480 cm³. (b)(ii) The three different faces have areas 12 × 5 = 60 cm², 12 × 8 = 96 cm² and 5 × 8 = 40 cm². Each occurs twice, so the surface area is 2 × (60 + 96 + 40) = 2 × 196 = 392 cm². (c) Mass = density × volume = 7.8 × 480 = 3744 g, and 3744 ÷ 1000 = 3.744 kg.",
+      "diagram_kind": "cuboid",
+      "diagram_spec": {
+        "type": "cuboid",
+        "params": {
+          "width": 12,
+          "height": 5,
+          "depth": 8,
+          "unit": "cm"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the number of faces of a cuboid.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "6",
+          "numeric_answer": 6,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)(i)",
+          "text": "Work out the volume of the cuboid.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "480 cm³",
+          "numeric_answer": 480,
+          "tolerance": 0,
+          "unit": "cm³"
+        },
+        {
+          "label": "(b)(ii)",
+          "text": "Work out the total surface area of the cuboid.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "392 cm²",
+          "numeric_answer": 392,
+          "tolerance": 0,
+          "unit": "cm²"
+        },
+        {
+          "label": "(c)",
+          "text": "Hence work out the mass of the cuboid in kilograms.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "3.744 kg",
+          "numeric_answer": 3.744,
+          "tolerance": 0.001,
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "question_text": "The diagram shows triangle ABC. AB = 6 cm, AC = 9 cm and angle BAC = 50°. Not drawn accurately.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Sine and cosine rule (H)",
+      "variation_number": 105,
+      "correct_answer": "(a) B) the cosine rule; (b) 6.9 cm; (c) 20.7 cm²",
+      "explanation": "(a) Two sides and the angle between them are known, so the cosine rule is needed to work out the third side. (b) BC² = 6² + 9² − 2 × 6 × 9 × cos 50° = 36 + 81 − 108 × 0.642787... = 117 − 69.421... = 47.578..., so BC = 6.897... = 6.9 cm to 1 decimal place. (c) Area = 1/2 × 6 × 9 × sin 50° = 27 × 0.766044... = 20.683... = 20.7 cm² to 1 decimal place.",
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "unit": "cm",
+          "labels": {
+            "ab": 6,
+            "ac": 9,
+            "bc": "?"
+          },
+          "angle": 50
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the rule needed to work out the length of BC. Circle your answer.",
+          "marks": 1,
+          "question_type": "mcq",
+          "correct_answer": "B) the cosine rule",
+          "options": [
+            "A) the sine rule",
+            "B) the cosine rule",
+            "C) Pythagoras' theorem",
+            "D) the tangent ratio"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out, to 1 decimal place, the length of BC.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "6.9 cm",
+          "numeric_answer": 6.9,
+          "tolerance": 0.1,
+          "unit": "cm"
+        },
+        {
+          "label": "(c)",
+          "text": "Work out, to 1 decimal place, the area of triangle ABC.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "20.7 cm²",
+          "numeric_answer": 20.7,
+          "tolerance": 0.1,
+          "unit": "cm²"
+        }
+      ]
+    }
+  ]
+}

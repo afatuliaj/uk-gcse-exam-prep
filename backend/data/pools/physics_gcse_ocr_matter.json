@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Matter",
+  "questions": [
+    {
+      "question_text": "Which state of matter has a fixed volume but takes the shape of its container?",
+      "question_type": "mcq",
+      "options": ["A) Solid", "B) Liquid", "C) Gas", "D) Plasma"],
+      "correct_answer": "B) Liquid",
+      "explanation": "In a liquid the particles are close together but can move past one another, so a liquid keeps a fixed volume yet flows to take the shape of its container. A solid keeps a fixed shape, and a gas fills the whole container.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "States of matter",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A metal block has a mass of 2.7 kg and a volume of 0.001 m³. Calculate the density of the metal.",
+      "question_type": "calculation",
+      "correct_answer": "2700 kg/m³",
+      "numeric_answer": 2700,
+      "tolerance": 0,
+      "unit": "kg/m³",
+      "explanation": "density = mass ÷ volume = 2.7 ÷ 0.001 = 2700 kg/m³.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Density",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the energy needed to raise the temperature of 2 kg of water by 15°C. The specific heat capacity of water is 4200 J/kg°C.",
+      "question_type": "calculation",
+      "correct_answer": "126000 J",
+      "numeric_answer": 126000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "energy = mass × specific heat capacity × temperature change = 2 × 4200 × 15 = 126000 J.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Specific heat capacity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The specific latent heat of fusion of ice is 334000 J/kg. Calculate the energy needed to melt 0.5 kg of ice at 0°C.",
+      "question_type": "calculation",
+      "correct_answer": "167000 J",
+      "numeric_answer": 167000,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "energy = mass × specific latent heat = 0.5 × 334000 = 167000 J. The temperature stays constant while the ice melts, so the energy only changes the state.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Specific latent heat",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The particle model can be used to describe solids, liquids and gases. (a) Describe the arrangement and movement of the particles in a solid. (b) Describe what happens to the particles when a solid is heated until it melts.",
+      "question_type": "structured",
+      "correct_answer": "(a) Particles are close together in a regular arrangement and vibrate about fixed positions. (b) The particles gain energy and vibrate more until the forces holding them in place are overcome, so they can move past each other and the solid becomes a liquid.",
+      "model_answer": "In a solid the particles are packed closely together in a regular, fixed arrangement, and they vibrate about fixed positions. When the solid is heated the particles gain kinetic energy and vibrate faster. Eventually they have enough energy to overcome the forces holding them in fixed positions, so they can move past one another and the solid melts into a liquid.",
+      "marking_points": [
+        {"text": "Particles in a solid are close together in a regular arrangement", "marks": 1, "accepted_variants": ["close together", "packed", "regular", "fixed arrangement", "touching"], "feedback": "Solids have a closely packed, regular structure."},
+        {"text": "Particles in a solid vibrate about fixed positions", "marks": 1, "accepted_variants": ["vibrate", "fixed positions", "do not move around"], "feedback": "Solid particles vibrate but stay in place."},
+        {"text": "On heating, the particles gain energy and vibrate more", "marks": 1, "accepted_variants": ["gain energy", "more energy", "vibrate more", "move faster"], "feedback": "Heating transfers energy to the particles."},
+        {"text": "The forces holding the particles are overcome so they can move past each other, forming a liquid", "marks": 1, "accepted_variants": ["move past each other", "flow", "bonds break", "forces overcome", "becomes a liquid"], "feedback": "Melting lets the particles move past one another."}
+      ],
+      "explanation": "Two marks for the solid structure and movement, and two marks for the change during melting.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Particle model",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A beaker of ice is heated steadily until it melts to water and then boils. Explain, in terms of energy and particles, why the temperature stays constant while the ice is melting and again while the water is boiling.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "When a substance is heated steadily its particles usually gain kinetic energy and the temperature rises. However, while the ice is melting the energy supplied is used to break the forces of attraction between the particles rather than to make them move faster, so the kinetic energy and therefore the temperature stay constant until all the ice has melted. The same happens while the water is boiling: the energy supplied is used to overcome the remaining forces between the particles so they can escape as a gas, so the temperature stays constant at the boiling point until all the liquid has turned to vapour. This energy is the latent heat and it changes the potential energy of the particles, not their kinetic energy.",
+      "marking_points": [
+        {"text": "Energy supplied during a change of state is used to break the forces between particles, not to increase their speed", "marks": 2},
+        {"text": "Because the kinetic energy of the particles does not increase, the temperature stays constant during melting and boiling", "marks": 2},
+        {"text": "This energy is the latent heat, which changes the arrangement or potential energy of the particles as the state changes", "marks": 2}
+      ],
+      "explanation": "Credit the idea that latent heat breaks the forces between particles, that kinetic energy and temperature stay constant, and correct use of the term latent heat.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Changes of state",
+      "variation_number": 1
+    }
+  ]
+}

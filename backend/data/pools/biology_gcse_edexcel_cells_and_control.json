@@ -1,0 +1,91 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Cells and Control",
+  "questions": [
+    {
+      "question_text": "Mitosis produces daughter cells that are:",
+      "question_type": "mcq",
+      "options": ["A) genetically identical and diploid", "B) genetically different and haploid", "C) genetically identical and haploid", "D) genetically different and diploid"],
+      "correct_answer": "A) genetically identical and diploid",
+      "explanation": "Mitosis produces two daughter cells that are genetically identical to the parent cell and to each other. Each daughter cell is diploid, keeping the full number of chromosomes. This is used for growth, repair and asexual reproduction.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Mitosis and the cell cycle",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of cell division that produces two genetically identical diploid cells for growth and repair.",
+      "question_type": "short_answer",
+      "correct_answer": "mitosis",
+      "accepted_answers": ["mitosis"],
+      "explanation": "Mitosis produces two identical diploid cells and is used for growth, repair and replacing worn-out cells, as well as asexual reproduction.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Mitosis and the cell cycle",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the part of the brain that controls balance and the coordination of muscular activity.",
+      "question_type": "short_answer",
+      "correct_answer": "cerebellum",
+      "accepted_answers": ["cerebellum"],
+      "explanation": "The cerebellum coordinates muscular activity and balance. The cerebral cortex controls consciousness, memory and language, and the medulla oblongata controls unconscious activities such as heart rate and breathing.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "The brain and nervous system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the pathway of a reflex arc, from a stimulus through to a response.",
+      "question_type": "structured",
+      "correct_answer": "stimulus detected by receptor, sensory neurone to CNS, relay neurone to motor neurone, motor neurone to effector, response",
+      "model_answer": "A stimulus is detected by a receptor. The receptor sends an electrical impulse along a sensory neurone to the central nervous system (spinal cord). Here a relay neurone passes the impulse to a motor neurone. The motor neurone carries the impulse to an effector, such as a muscle, which brings about the response. Because the reflex does not involve the conscious brain, it is fast and automatic.",
+      "marking_points": [
+        {"text": "A stimulus is detected by a receptor", "marks": 1, "accepted_variants": ["receptor detects stimulus", "receptor"], "feedback": "The receptor is where the reflex begins."},
+        {"text": "Impulse passes along a sensory neurone to the CNS (spinal cord)", "marks": 1, "accepted_variants": ["sensory neurone", "to CNS", "to spinal cord"], "feedback": "The sensory neurone carries the impulse inwards."},
+        {"text": "A relay neurone connects to a motor neurone (across synapses)", "marks": 1, "accepted_variants": ["relay neurone", "connector neurone"], "feedback": "The relay neurone is in the CNS."},
+        {"text": "The motor neurone carries the impulse to an effector, which produces the response", "marks": 1, "accepted_variants": ["motor neurone", "effector", "muscle contracts"], "feedback": "The effector is a muscle or gland."}
+      ],
+      "explanation": "One mark for each correct component in the reflex arc pathway, in the right order.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "The brain and nervous system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what stem cells are and give one way stem cells could be used in medicine.",
+      "question_type": "structured",
+      "correct_answer": "stem cells are undifferentiated cells that can divide and differentiate into specialised cells; they could replace damaged cells to treat conditions such as diabetes",
+      "model_answer": "Stem cells are undifferentiated cells. They can divide many times and can differentiate into different types of specialised cell. In medicine, they could be used to replace cells that are damaged or not working, for example to make insulin-producing cells to treat diabetes, or nerve cells to treat paralysis.",
+      "marking_points": [
+        {"text": "Stem cells are undifferentiated cells", "marks": 1, "accepted_variants": ["undifferentiated", "unspecialised"], "feedback": "They have not yet become a specific cell type."},
+        {"text": "They can divide and differentiate into specialised cell types", "marks": 1, "accepted_variants": ["differentiate", "become specialised cells", "divide"], "feedback": "This is what makes them useful."},
+        {"text": "A valid medical use, e.g. replacing damaged cells to treat diabetes or paralysis", "marks": 1, "accepted_variants": ["treat diabetes", "treat paralysis", "replace damaged cells", "grow new tissue"], "feedback": "Any sensible therapeutic use is credited."}
+      ],
+      "explanation": "Two marks for a correct definition, one for a valid medical use.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Stem cells",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe the stages of the cell cycle, including mitosis, and explain why it is important that mitosis produces genetically identical cells.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "During the first stage, interphase, the cell grows and its sub-cellular structures (such as mitochondria and ribosomes) increase in number, and the DNA replicates so each chromosome is copied. During mitosis, the chromosomes line up in the centre of the cell and the copies are pulled to opposite ends. The nucleus divides, and finally the cytoplasm and cell membrane divide (cytokinesis) to form two daughter cells. It is important that these cells are genetically identical so that growth, repair and the replacement of cells produce cells that work in exactly the same way, and so that asexual reproduction produces identical offspring.",
+      "marking_points": [
+        {"text": "Interphase: the cell grows, sub-cellular structures increase, and DNA replicates so each chromosome is copied", "marks": 2},
+        {"text": "Mitosis: chromosomes line up and copies separate to opposite ends, then the nucleus divides and the cytoplasm divides to form two cells", "marks": 2},
+        {"text": "Identical cells are needed for growth, repair, replacing cells and for asexual reproduction", "marks": 2}
+      ],
+      "explanation": "Credit the sequence of interphase then mitosis then cytokinesis, and the importance of genetically identical daughter cells.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Mitosis and the cell cycle",
+      "variation_number": 2
+    }
+  ]
+}

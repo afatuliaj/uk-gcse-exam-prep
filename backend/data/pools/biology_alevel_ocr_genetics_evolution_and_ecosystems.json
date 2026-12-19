@@ -1,0 +1,213 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Genetics, Evolution and Ecosystems",
+  "questions": [
+    {
+      "question_text": "Two organisms that are each heterozygous for two different genes are crossed. Both genes show complete dominance and assort independently. What is the expected phenotypic ratio of the offspring?",
+      "question_type": "mcq",
+      "options": [
+        "A) 3:1",
+        "B) 1:1",
+        "C) 9:3:3:1",
+        "D) 1:2:1"
+      ],
+      "correct_answer": "C) 9:3:3:1",
+      "explanation": "A dihybrid cross between two organisms heterozygous for both genes (for example AaBb x AaBb) gives the classic 9:3:3:1 phenotypic ratio when the genes assort independently and show complete dominance. A 3:1 ratio comes from a monohybrid cross, and 1:1 from a test cross of a heterozygote.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Patterns of inheritance",
+      "variation_number": 1,
+      "diagram_kind": "punnett",
+      "diagram_spec": {
+        "type": "punnett",
+        "params": {
+          "parent1": "AaBb",
+          "parent2": "AaBb",
+          "blank": true
+        }
+      }
+    },
+    {
+      "question_text": "State what is meant by the term genotype.",
+      "question_type": "short_answer",
+      "correct_answer": "The alleles (genetic makeup) that an organism possesses",
+      "accepted_answers": [
+        "the alleles an organism has",
+        "genetic makeup of an organism",
+        "the set of alleles present",
+        "the alleles present in an organism"
+      ],
+      "explanation": "The genotype is the genetic composition of an organism, that is the alleles it possesses for a particular gene or genes. It is distinct from the phenotype, which is the observable characteristics that result from the genotype and its interaction with the environment.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Patterns of inheritance",
+      "variation_number": 2
+    },
+    {
+      "question_text": "State the word equation that relates net primary productivity (NPP), gross primary productivity (GPP) and respiratory losses (R).",
+      "question_type": "short_answer",
+      "correct_answer": "NPP = GPP minus respiratory losses (R)",
+      "accepted_answers": [
+        "NPP = GPP - R",
+        "net primary productivity = gross primary productivity minus respiration",
+        "NPP equals GPP minus R",
+        "GPP - R"
+      ],
+      "explanation": "Gross primary productivity is the total chemical energy fixed by producers in photosynthesis. Producers use some of this energy in respiration (R). Net primary productivity is the energy that remains and is available to the next trophic level, so NPP = GPP minus R.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Ecosystems",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In pea plants the allele for tall (T) is dominant to the allele for short (t). A heterozygous tall plant is crossed with a short plant. State the genotypes of the parents and determine the expected ratio of tall to short offspring.",
+      "question_type": "structured",
+      "correct_answer": "Parents Tt and tt; gametes T and t, and t; offspring Tt and tt; ratio 1 tall : 1 short.",
+      "model_answer": "The heterozygous tall plant has the genotype Tt and the short plant has the genotype tt. The tall plant produces gametes carrying T or t, while the short plant produces gametes carrying only t. Combining these gives offspring with the genotypes Tt (tall) and tt (short) in equal numbers. The expected ratio of tall to short offspring is therefore 1:1.",
+      "marking_points": [
+        {
+          "text": "Parental genotypes: Tt (tall) and tt (short)",
+          "marks": 1,
+          "accepted_variants": [
+            "Tt and tt",
+            "tall is Tt",
+            "short is tt"
+          ],
+          "feedback": "Heterozygous tall is Tt, short is tt."
+        },
+        {
+          "text": "Gametes: T and t from the tall parent; t from the short parent",
+          "marks": 1,
+          "accepted_variants": [
+            "gametes T and t",
+            "gametes t and t",
+            "T or t and t"
+          ],
+          "feedback": "Correct gametes from each parent."
+        },
+        {
+          "text": "Offspring genotypes: Tt and tt",
+          "marks": 1,
+          "accepted_variants": [
+            "Tt and tt offspring",
+            "half Tt half tt"
+          ],
+          "feedback": "Offspring are Tt and tt."
+        },
+        {
+          "text": "Ratio 1 tall : 1 short (1:1)",
+          "marks": 1,
+          "accepted_variants": [
+            "1:1",
+            "1 tall to 1 short",
+            "50% tall 50% short"
+          ],
+          "feedback": "The phenotypic ratio is 1:1."
+        }
+      ],
+      "explanation": "Credit the parental genotypes, the correct gametes, the offspring genotypes and the 1:1 phenotypic ratio.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Patterns of inheritance",
+      "variation_number": 4,
+      "diagram_kind": "punnett",
+      "diagram_spec": {
+        "type": "punnett",
+        "params": {
+          "parent1": "Tt",
+          "parent2": "tt",
+          "blank": true
+        }
+      }
+    },
+    {
+      "question_text": "Describe how the polymerase chain reaction (PCR) is used to amplify a sample of DNA.",
+      "question_type": "structured",
+      "correct_answer": "The mixture is heated to about 95 degrees Celsius to break hydrogen bonds and separate the strands, cooled to about 55 degrees Celsius so primers anneal, then heated to about 72 degrees Celsius so DNA polymerase adds nucleotides; the cycle is repeated and the DNA doubles each time.",
+      "model_answer": "The DNA sample is mixed with primers, free nucleotides and DNA polymerase. It is first heated to about 95 degrees Celsius, which breaks the hydrogen bonds between the bases and separates the two strands (denaturation). The mixture is then cooled to about 55 degrees Celsius so that the primers anneal to their complementary sequences at the ends of the target DNA. Next it is heated to about 72 degrees Celsius, the optimum temperature for the heat-stable DNA polymerase, which adds complementary nucleotides to build new strands from the primers. This cycle is repeated many times, and the amount of DNA doubles with each cycle, producing millions of copies.",
+      "marking_points": [
+        {
+          "text": "Heated to about 95 degrees Celsius to break hydrogen bonds and separate the two strands (denaturation)",
+          "marks": 1,
+          "accepted_variants": [
+            "heat to 95 to separate strands",
+            "denaturation breaks hydrogen bonds",
+            "strands separate when heated"
+          ],
+          "feedback": "High heat separates the strands."
+        },
+        {
+          "text": "Cooled to about 55 degrees Celsius so that primers anneal (bind) to the DNA",
+          "marks": 1,
+          "accepted_variants": [
+            "cool so primers anneal",
+            "primers bind at 55",
+            "annealing of primers"
+          ],
+          "feedback": "Cooling lets primers bind."
+        },
+        {
+          "text": "Heated to about 72 degrees Celsius; DNA polymerase adds complementary nucleotides to build new strands",
+          "marks": 1,
+          "accepted_variants": [
+            "DNA polymerase adds nucleotides",
+            "extension at 72",
+            "new strands built"
+          ],
+          "feedback": "Polymerase extends the strands."
+        },
+        {
+          "text": "The cycle is repeated many times; the amount of DNA doubles each cycle",
+          "marks": 1,
+          "accepted_variants": [
+            "cycle repeated",
+            "DNA doubles each cycle",
+            "many copies made"
+          ],
+          "feedback": "Repeating the cycle amplifies the DNA."
+        }
+      ],
+      "explanation": "Credit denaturation at about 95 degrees, annealing of primers at about 55 degrees, extension by DNA polymerase at about 72 degrees and the repeated doubling of the DNA.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Manipulating genomes",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe how energy is transferred through an ecosystem and explain why the transfer of energy between trophic levels is inefficient.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Producers such as plants convert a small proportion of light energy into chemical energy by photosynthesis, forming the first trophic level. This energy is passed on to primary consumers when they eat the producers, and then to secondary and tertiary consumers along the food chain. However, the transfer between trophic levels is inefficient. At each level a large amount of energy is lost as heat from respiration. Energy is also lost in the egestion of undigested material and in the excretion of waste such as urea, and not all parts of an organism are eaten or are digestible. As a result, only around 10 per cent of the energy in one trophic level is passed on to the next. This loss limits the number of trophic levels a food chain can support and explains why pyramids of energy narrow towards the top.",
+      "marking_points": [
+        {
+          "text": "Producers convert light energy into chemical energy by photosynthesis",
+          "marks": 2
+        },
+        {
+          "text": "Energy passes to consumers along the food chain when organisms are eaten",
+          "marks": 1
+        },
+        {
+          "text": "Energy is lost as heat from respiration at each trophic level",
+          "marks": 2
+        },
+        {
+          "text": "Energy is also lost in egestion and excretion, and not all of an organism is eaten or digestible",
+          "marks": 2
+        },
+        {
+          "text": "Only about 10 per cent is transferred, limiting the number of trophic levels",
+          "marks": 1
+        }
+      ],
+      "explanation": "Credit energy capture by producers, transfer along the food chain, losses through respiration, losses through egestion and excretion, and the resulting low efficiency limiting trophic levels.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Energy transfer in ecosystems",
+      "variation_number": 6
+    }
+  ]
+}

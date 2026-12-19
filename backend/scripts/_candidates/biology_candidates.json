@@ -1,0 +1,90 @@
+[
+  {
+    "file": "biology_alevel_aqa_biological_molecules.json",
+    "index": 4,
+    "subcategory": "Enzymes",
+    "marks": 4,
+    "question_text": "Explain how a competitive inhibitor reduces the rate of an enzyme-controlled reaction, and describe the effect of increasing the substrate concentration on this inhibition.",
+    "hint": "line_graph:peak"
+  },
+  {
+    "file": "biology_alevel_aqa_genetics_populations_evolution_and_ecosystems.json",
+    "index": 0,
+    "subcategory": "Inheritance",
+    "marks": 1,
+    "question_text": "Two heterozygous tall pea plants (Tt) are crossed. The allele for tall (T) is dominant to the allele for short (t). What is the expected ratio of tall to short offspring?",
+    "hint": "punnett"
+  },
+  {
+    "file": "biology_alevel_edexcel_general_and_practical_principles_in_biology.json",
+    "index": 5,
+    "subcategory": "Planning experiments",
+    "marks": 6,
+    "question_text": "Describe how you would plan a valid and reliable experiment to investigate the effect of temperature on the rate of an enzyme-controlled reaction.",
+    "hint": "line_graph:peak"
+  },
+  {
+    "file": "biology_alevel_ocr_development_of_practical_skills_in_biology.json",
+    "index": 0,
+    "subcategory": "Experimental variables",
+    "marks": 1,
+    "question_text": "A student investigates how temperature affects the rate of an enzyme-controlled reaction. Which of the following is the independent variable in this investigation?",
+    "hint": "line_graph:peak"
+  },
+  {
+    "file": "biology_alevel_ocr_development_of_practical_skills_in_biology.json",
+    "index": 3,
+    "subcategory": "Experimental variables",
+    "marks": 4,
+    "question_text": "A student investigates the effect of substrate concentration on the rate of an enzyme-catalysed reaction. Identify the independent variable, the dependent variable and two variables that should be controlled.",
+    "hint": "line_graph:peak"
+  },
+  {
+    "file": "biology_alevel_ocr_genetics_evolution_and_ecosystems.json",
+    "index": 0,
+    "subcategory": "Patterns of inheritance",
+    "marks": 1,
+    "question_text": "Two organisms that are each heterozygous for two different genes are crossed. Both genes show complete dominance and assort independently. What is the expected phenotypic ratio of the offspring?",
+    "hint": "punnett"
+  },
+  {
+    "file": "biology_alevel_ocr_genetics_evolution_and_ecosystems.json",
+    "index": 3,
+    "subcategory": "Patterns of inheritance",
+    "marks": 4,
+    "question_text": "In pea plants the allele for tall (T) is dominant to the allele for short (t). A heterozygous tall plant is crossed with a short plant. State the genotypes of the parents and determine the expected ratio of tall to short offspring.",
+    "hint": "punnett"
+  },
+  {
+    "file": "biology_gcse_aqa_inheritance_variation_and_evolution.json",
+    "index": 3,
+    "subcategory": "Genetic inheritance",
+    "marks": 3,
+    "question_text": "Cystic fibrosis is caused by a recessive allele (f). Two parents are each carriers with the genotype Ff. Use a genetic cross to find the probability that a child will have cystic fibrosis.",
+    "hint": "punnett"
+  },
+  {
+    "file": "biology_gcse_edexcel_genetics.json",
+    "index": 3,
+    "subcategory": "Monohybrid inheritance",
+    "marks": 4,
+    "question_text": "A pea plant that is heterozygous for tall (Tt) is crossed with a short pea plant (tt). The allele for tall (T) is dominant. Use a genetic cross to work out the ratio of tall to short offspring.",
+    "hint": "punnett"
+  },
+  {
+    "file": "biology_gcse_ocr_cell_level_systems.json",
+    "index": 4,
+    "subcategory": "Enzymes",
+    "marks": 4,
+    "question_text": "A student measures the rate of an enzyme-controlled reaction at different temperatures. Explain why the rate increases from 10 °C to 40 °C but then falls sharply above about 45 °C.",
+    "hint": "line_graph:peak"
+  },
+  {
+    "file": "biology_gcse_ocr_genes_inheritance_and_selection.json",
+    "index": 2,
+    "subcategory": "Genetic crosses",
+    "marks": 1,
+    "question_text": "Two plants that are heterozygous for flower colour (Rr) are crossed. Red (R) is dominant to white (r). What is the probability that any one offspring has white flowers? Give your answer as a fraction.",
+    "hint": "punnett"
+  }
+]

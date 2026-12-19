@@ -1,0 +1,1303 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Algebra and Functions",
+  "questions": [
+    {
+      "question_text": "Simplify √50 + √8, giving your answer in the form k√2.",
+      "question_type": "short_answer",
+      "correct_answer": "7√2",
+      "explanation": "√50 = √(25 × 2) = 5√2 and √8 = √(4 × 2) = 2√2. Adding gives 5√2 + 2√2 = 7√2.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Surds and indices",
+      "variation_number": 1,
+      "accepted_answers": [
+        "7√2"
+      ]
+    },
+    {
+      "question_text": "Given f(x) = 2x³ − 3x² − 11x + 6, use the factor theorem to evaluate f(3).",
+      "question_type": "calculation",
+      "correct_answer": "0",
+      "numeric_answer": 0,
+      "tolerance": 0,
+      "explanation": "f(3) = 2(3)³ − 3(3)² − 11(3) + 6 = 2(27) − 3(9) − 33 + 6 = 54 − 27 − 33 + 6 = 0. Since f(3) = 0, (x − 3) is a factor.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Factor theorem and algebraic division",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The equation 2x² + kx + 8 = 0 has equal roots, where k > 0. Find the value of k.",
+      "question_type": "calculation",
+      "correct_answer": "8",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "explanation": "Equal roots means the discriminant b² − 4ac = 0. Here k² − 4(2)(8) = 0, so k² − 64 = 0, giving k² = 64 and k = ±8. Since k > 0, k = 8.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Discriminant",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The functions f and g are defined by f(x) = 3x − 2 and g(x) = x². Find the value of the composite function fg(4).",
+      "question_type": "calculation",
+      "correct_answer": "46",
+      "numeric_answer": 46,
+      "tolerance": 0,
+      "explanation": "fg(4) = f(g(4)). First g(4) = 4² = 16, then f(16) = 3(16) − 2 = 48 − 2 = 46.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Composite and inverse functions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the simultaneous equations y = 2x + 1 and y = x² − 2x + 4.",
+      "question_type": "structured",
+      "correct_answer": "x = 1, y = 3 and x = 3, y = 7",
+      "model_answer": "Set the expressions equal: x² − 2x + 4 = 2x + 1, so x² − 4x + 3 = 0, which factorises to (x − 1)(x − 3) = 0. Hence x = 1 or x = 3. Substituting into y = 2x + 1 gives y = 3 when x = 1, and y = 7 when x = 3.",
+      "marking_points": [
+        {
+          "text": "Forms x² − 4x + 3 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "x² − 4x + 3 = 0",
+            "x^2-4x+3=0",
+            "x²-4x+3"
+          ]
+        },
+        {
+          "text": "Solves to x = 1 and x = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 1 and x = 3",
+            "1 and 3",
+            "x=1, x=3"
+          ]
+        },
+        {
+          "text": "Finds y = 3 and y = 7",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 3 and y = 7",
+            "3 and 7",
+            "y=3, y=7"
+          ]
+        }
+      ],
+      "explanation": "Substitution gives x² − 4x + 3 = 0, so x = 1 or 3, with corresponding y-values 3 and 7.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Simultaneous Equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Express x² + 6x + 11 in the form (x + a)² + b, and hence state the coordinates of the minimum point of the curve y = x² + 6x + 11.",
+      "question_type": "structured",
+      "correct_answer": "(x + 3)² + 2, minimum point (−3, 2)",
+      "model_answer": "Completing the square: x² + 6x + 11 = (x + 3)² − 9 + 11 = (x + 3)² + 2, so a = 3 and b = 2. The minimum value of (x + 3)² is 0, occurring at x = −3, so the minimum point is (−3, 2).",
+      "marking_points": [
+        {
+          "text": "a = 3, giving (x + 3)²",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 3",
+            "(x + 3)²",
+            "(x+3)^2"
+          ]
+        },
+        {
+          "text": "b = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "b = 2",
+            "+ 2",
+            "2"
+          ]
+        },
+        {
+          "text": "Minimum point (−3, 2)",
+          "marks": 2,
+          "accepted_variants": [
+            "(−3, 2)",
+            "(-3, 2)",
+            "x = −3, y = 2"
+          ]
+        }
+      ],
+      "explanation": "(x + 3)² = x² + 6x + 9, so x² + 6x + 11 = (x + 3)² + 2. The vertex is at (−3, 2).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Completing the square",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The polynomial p(x) = x³ + ax² + 3x − 10 has (x − 2) as a factor. Find the value of a.",
+      "question_type": "calculation",
+      "correct_answer": "a = −1",
+      "numeric_answer": -1,
+      "tolerance": 0,
+      "explanation": "By the factor theorem, p(2) = 0. p(2) = 2³ + a(2²) + 3(2) − 10 = 8 + 4a + 6 − 10 = 4a + 4. Setting 4a + 4 = 0 gives a = −1. Check: x³ − x² + 3x − 10 at x = 2 gives 8 − 4 + 6 − 10 = 0.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Factor theorem and algebraic division",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. The polynomial p(x) = 2x³ + ax² + bx − 6, where a and b are constants, is exactly divisible by (x − 2) and leaves a remainder of 6 when it is divided by (x + 1). Find the values of a and b, factorise p(x) completely, and hence solve the equation p(x) = 0. [9]",
+      "question_type": "structured",
+      "correct_answer": "a = 3, b = −11; p(x) = (x − 2)(2x + 1)(x + 3); x = 2, x = −1/2, x = −3",
+      "model_answer": "Since (x − 2) is a factor, p(2) = 0: 16 + 4a + 2b − 6 = 0, so 4a + 2b = −10 and 2a + b = −5. By the remainder theorem p(−1) = 6: −2 + a − b − 6 = 6, so a − b = 14. Adding 2a + b = −5 and a − b = 14 gives 3a = 9, so a = 3 and b = 3 − 14 = −11. Then p(x) = 2x³ + 3x² − 11x − 6. Dividing by (x − 2) gives 2x² + 7x + 3, which factorises as (2x + 1)(x + 3). So p(x) = (x − 2)(2x + 1)(x + 3) and p(x) = 0 when x = 2, x = −1/2 or x = −3.",
+      "marking_points": [
+        {
+          "text": "Uses p(2) = 0 to form 2a + b = −5",
+          "marks": 2,
+          "accepted_variants": [
+            "p(2) = 0",
+            "2a + b = −5",
+            "4a + 2b = −10"
+          ],
+          "feedback": "Exactly divisible by (x − 2) means p(2) = 0."
+        },
+        {
+          "text": "Uses p(−1) = 6 to form a − b = 14",
+          "marks": 2,
+          "accepted_variants": [
+            "p(−1) = 6",
+            "a − b = 14",
+            "a-b=14"
+          ],
+          "feedback": "The remainder theorem gives p(−1) = 6, not 0."
+        },
+        {
+          "text": "Solves simultaneously to give a = 3 and b = −11",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 3",
+            "b = −11",
+            "a=3, b=-11"
+          ]
+        },
+        {
+          "text": "Divides p(x) by (x − 2) to obtain the quadratic factor 2x² + 7x + 3",
+          "marks": 2,
+          "accepted_variants": [
+            "2x² + 7x + 3",
+            "2x^2+7x+3"
+          ]
+        },
+        {
+          "text": "Factorises fully as (x − 2)(2x + 1)(x + 3)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x − 2)(2x + 1)(x + 3)",
+            "(x-2)(2x+1)(x+3)"
+          ]
+        },
+        {
+          "text": "States x = 2, x = −1/2 and x = −3",
+          "marks": 1,
+          "accepted_variants": [
+            "2, −1/2, −3",
+            "x = 2, −0.5, −3",
+            "2,-0.5,-3"
+          ]
+        }
+      ],
+      "explanation": "p(2) = 0 gives 2a + b = −5 and p(−1) = 6 gives a − b = 14, so a = 3 and b = −11. Then 2x³ + 3x² − 11x − 6 = (x − 2)(2x² + 7x + 3) = (x − 2)(2x + 1)(x + 3), with roots x = 2, −1/2 and −3.",
+      "marks": 9,
+      "difficulty": "AS",
+      "subcategory": "Factor theorem and algebraic division",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The line with equation y = mx + 3 is a tangent to the curve with equation y = x² + 5x + 7. Find the two possible values of m, and for each value find the coordinates of the point of contact. [7]",
+      "question_type": "structured",
+      "correct_answer": "m = 1 with point of contact (−2, 1); m = 9 with point of contact (2, 21)",
+      "model_answer": "Setting the equations equal gives x² + 5x + 7 = mx + 3, so x² + (5 − m)x + 4 = 0. A tangent gives equal roots, so the discriminant is zero: (5 − m)² − 4(1)(4) = 0, giving (5 − m)² = 16 and 5 − m = ±4. Hence m = 1 or m = 9. When m = 1 the equation becomes x² + 4x + 4 = 0, so x = −2 and y = 1(−2) + 3 = 1, giving (−2, 1). When m = 9 the equation becomes x² − 4x + 4 = 0, so x = 2 and y = 9(2) + 3 = 21, giving (2, 21).",
+      "marking_points": [
+        {
+          "text": "Forms x² + (5 − m)x + 4 = 0",
+          "marks": 2,
+          "accepted_variants": [
+            "x² + (5 − m)x + 4 = 0",
+            "x^2+(5-m)x+4=0"
+          ]
+        },
+        {
+          "text": "Sets the discriminant equal to zero for a tangent",
+          "marks": 1,
+          "accepted_variants": [
+            "b² − 4ac = 0",
+            "discriminant = 0",
+            "equal roots"
+          ],
+          "feedback": "A tangent meets the curve once, so the discriminant is zero."
+        },
+        {
+          "text": "Solves (5 − m)² = 16 to give m = 1 and m = 9",
+          "marks": 2,
+          "accepted_variants": [
+            "m = 1 and m = 9",
+            "m=1, m=9",
+            "1 and 9"
+          ]
+        },
+        {
+          "text": "Point of contact (−2, 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "(−2, 1)",
+            "(-2,1)"
+          ]
+        },
+        {
+          "text": "Point of contact (2, 21)",
+          "marks": 1,
+          "accepted_variants": [
+            "(2, 21)",
+            "(2,21)"
+          ]
+        }
+      ],
+      "explanation": "Equating gives x² + (5 − m)x + 4 = 0. Tangency requires (5 − m)² − 16 = 0, so m = 1 or m = 9. Substituting back gives repeated roots x = −2 and x = 2, and the corresponding points (−2, 1) and (2, 21).",
+      "marks": 7,
+      "difficulty": "AS",
+      "subcategory": "Discriminant",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve y = f(x) has a minimum point at (3, −4). State the coordinates of the minimum point of the curve y = 2f(x + 1).",
+      "question_type": "short_answer",
+      "correct_answer": "(2, −8)",
+      "accepted_answers": [
+        "(2, −8)",
+        "(2, -8)",
+        "(2,-8)",
+        "2, −8",
+        "x = 2, y = −8",
+        "x=2 y=-8"
+      ],
+      "explanation": "Replacing x by x + 1 translates the curve 1 unit in the negative x-direction, moving the minimum from (3, −4) to (2, −4). Multiplying by 2 stretches the curve by scale factor 2 parallel to the y-axis, so the y-coordinate becomes 2 × (−4) = −8. The minimum point is (2, −8).",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Graph transformations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve C has equation y = x² − 4x + 7. Curve C is translated by 3 units in the positive x-direction to give curve D. Find the equation of D in the form y = x² + bx + c.",
+      "question_type": "structured",
+      "correct_answer": "y = x² − 10x + 28",
+      "model_answer": "A translation of 3 units in the positive x-direction replaces x by (x − 3). So y = (x − 3)² − 4(x − 3) + 7 = x² − 6x + 9 − 4x + 12 + 7 = x² − 10x + 28.",
+      "marking_points": [
+        {
+          "text": "Replaces x by (x − 3)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x − 3)",
+            "x - 3",
+            "f(x−3)"
+          ],
+          "feedback": "A shift of +3 in x replaces x by x − 3, not x + 3."
+        },
+        {
+          "text": "Expands correctly",
+          "marks": 1,
+          "accepted_variants": [
+            "x² − 6x + 9 − 4x + 12 + 7",
+            "expands"
+          ]
+        },
+        {
+          "text": "y = x² − 10x + 28",
+          "marks": 1,
+          "accepted_variants": [
+            "y = x² − 10x + 28",
+            "x^2-10x+28"
+          ]
+        }
+      ],
+      "explanation": "Replacing x by x − 3 gives (x − 3)² − 4(x − 3) + 7 = x² − 6x + 9 − 4x + 12 + 7 = x² − 10x + 28.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Graph transformations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A ball is thrown upwards from a window. Its height h metres above the ground t seconds after release is modelled by h = 14 + 8t − 5t². Find the maximum height of the ball above the ground, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "17.2 m",
+      "numeric_answer": 17.2,
+      "tolerance": 0.05,
+      "unit": "m",
+      "explanation": "Completing the square: h = −5(t² − 1.6t) + 14 = −5[(t − 0.8)² − 0.64] + 14 = −5(t − 0.8)² + 3.2 + 14 = −5(t − 0.8)² + 17.2. The squared term is never positive, so the greatest value of h is 17.2, reached when t = 0.8. The maximum height is 17.2 m (3 s.f.).",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Quadratic modelling",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A company models its monthly profit £P from selling x hundred units of a product by P = 400x − 8x² − 1200, for 0 ≤ x ≤ 50. (a) Find the number of units that must be sold each month to maximise the profit. (b) Find this maximum profit. (c) State one limitation of the model.",
+      "question_type": "structured",
+      "correct_answer": "2500 units; maximum profit £3800; the model predicts a loss of £1200 at x = 50, so it cannot describe sales at the top of the stated range sensibly",
+      "model_answer": "P = −8x² + 400x − 1200. Completing the square, P = −8(x² − 50x) − 1200 = −8[(x − 25)² − 625] − 1200 = −8(x − 25)² + 5000 − 1200 = −8(x − 25)² + 3800. The maximum occurs at x = 25, that is 2500 units, and the maximum profit is £3800. One limitation is that at x = 50 the model gives P = −1200, so it predicts a loss when sales are high, which is not a realistic description of selling more product.",
+      "marking_points": [
+        {
+          "text": "Differentiates or completes the square to obtain x = 25",
+          "marks": 2,
+          "accepted_variants": [
+            "x = 25",
+            "−8(x − 25)²",
+            "400 − 16x = 0"
+          ]
+        },
+        {
+          "text": "States 2500 units",
+          "marks": 1,
+          "accepted_variants": [
+            "2500",
+            "2500 units",
+            "25 hundred"
+          ],
+          "feedback": "x is measured in hundreds of units, so multiply by 100."
+        },
+        {
+          "text": "Maximum profit £3800",
+          "marks": 1,
+          "accepted_variants": [
+            "3800",
+            "£3800",
+            "£3,800"
+          ]
+        },
+        {
+          "text": "Gives a valid limitation of this model in context",
+          "marks": 1,
+          "accepted_variants": [
+            "predicts a loss for large x",
+            "profit falls to −£1200 at x = 50",
+            "ignores production capacity",
+            "ignores demand"
+          ],
+          "feedback": "The criticism must attack this quadratic profit model, not models in general."
+        }
+      ],
+      "explanation": "P = −8(x − 25)² + 3800, so the vertex is at x = 25 (2500 units) with P = 3800. At the top of the range, x = 50 gives P = 400(50) − 8(2500) − 1200 = −1200, a predicted loss, which is the clearest weakness of the model.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Quadratic modelling",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Express 3x² − 12x + 5 in the form a(x + b)² + c, where a, b and c are constants. Hence solve the equation 3x² − 12x + 5 = 0, giving your answers in exact form.",
+      "question_type": "structured",
+      "correct_answer": "3(x − 2)² − 7; x = 2 ± √21/3",
+      "model_answer": "3x² − 12x + 5 = 3(x² − 4x) + 5 = 3[(x − 2)² − 4] + 5 = 3(x − 2)² − 12 + 5 = 3(x − 2)² − 7, so a = 3, b = −2 and c = −7. Setting this equal to zero gives 3(x − 2)² = 7, so (x − 2)² = 7/3 and x − 2 = ±√(7/3) = ±√21/3. Hence x = 2 + √21/3 or x = 2 − √21/3.",
+      "marking_points": [
+        {
+          "text": "a = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 3",
+            "3(x² − 4x)",
+            "takes out a factor of 3"
+          ]
+        },
+        {
+          "text": "b = −2",
+          "marks": 1,
+          "accepted_variants": [
+            "b = −2",
+            "(x − 2)²",
+            "(x-2)^2"
+          ]
+        },
+        {
+          "text": "c = −7",
+          "marks": 1,
+          "accepted_variants": [
+            "c = −7",
+            "− 7",
+            "-7"
+          ]
+        },
+        {
+          "text": "Rearranges to (x − 2)² = 7/3",
+          "marks": 1,
+          "accepted_variants": [
+            "(x − 2)² = 7/3",
+            "(x-2)^2=7/3"
+          ]
+        },
+        {
+          "text": "x = 2 ± √21/3 in exact form",
+          "marks": 2,
+          "accepted_variants": [
+            "2 ± √21/3",
+            "2 ± √(7/3)",
+            "2+√21/3 and 2-√21/3"
+          ],
+          "feedback": "√(7/3) rationalises to √21/3."
+        }
+      ],
+      "explanation": "3x² − 12x + 5 = 3(x − 2)² − 7. Solving 3(x − 2)² = 7 gives (x − 2)² = 7/3, so x = 2 ± √(7/3) = 2 ± √21/3.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Completing the square",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the inequality 2x² − 5x − 12 < 0.",
+      "question_type": "short_answer",
+      "correct_answer": "−1.5 < x < 4",
+      "accepted_answers": [
+        "−1.5 < x < 4",
+        "-1.5 < x < 4",
+        "−3/2 < x < 4",
+        "-3/2<x<4",
+        "-1.5<x<4",
+        "x > −1.5 and x < 4"
+      ],
+      "explanation": "2x² − 5x − 12 = (2x + 3)(x − 4), so the critical values are x = −3/2 and x = 4. The coefficient of x² is positive, so the curve is below the x-axis between the roots. Hence −1.5 < x < 4.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Inequalities",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Find the set of values of x for which both 3x − 5 > 7 and x² − 9x + 14 < 0 are satisfied.",
+      "question_type": "structured",
+      "correct_answer": "4 < x < 7",
+      "model_answer": "From 3x − 5 > 7, 3x > 12 so x > 4. Factorising, x² − 9x + 14 = (x − 2)(x − 7), so the critical values are 2 and 7. The quadratic has a positive x² coefficient, so it is negative between the roots, giving 2 < x < 7. The values satisfying both conditions are 4 < x < 7.",
+      "marking_points": [
+        {
+          "text": "x > 4 from the linear inequality",
+          "marks": 1,
+          "accepted_variants": [
+            "x > 4",
+            "x>4"
+          ]
+        },
+        {
+          "text": "Factorises x² − 9x + 14 as (x − 2)(x − 7)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x − 2)(x − 7)",
+            "(x-2)(x-7)"
+          ]
+        },
+        {
+          "text": "Solves the quadratic inequality to give 2 < x < 7",
+          "marks": 2,
+          "accepted_variants": [
+            "2 < x < 7",
+            "2<x<7"
+          ],
+          "feedback": "A positive quadratic is negative between its roots."
+        },
+        {
+          "text": "Combines both to give 4 < x < 7",
+          "marks": 1,
+          "accepted_variants": [
+            "4 < x < 7",
+            "4<x<7"
+          ]
+        }
+      ],
+      "explanation": "3x − 5 > 7 gives x > 4. (x − 2)(x − 7) < 0 gives 2 < x < 7. The overlap of the two sets is 4 < x < 7.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Inequalities",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Express (3 + √5)/(2 − √5) in the form a + b√5, where a and b are integers.",
+      "question_type": "structured",
+      "correct_answer": "−11 − 5√5",
+      "model_answer": "Multiply the numerator and the denominator by the conjugate 2 + √5. The numerator becomes (3 + √5)(2 + √5) = 6 + 3√5 + 2√5 + 5 = 11 + 5√5. The denominator becomes (2 − √5)(2 + √5) = 4 − 5 = −1. So the expression equals (11 + 5√5)/(−1) = −11 − 5√5, giving a = −11 and b = −5.",
+      "marking_points": [
+        {
+          "text": "Multiplies numerator and denominator by 2 + √5",
+          "marks": 1,
+          "accepted_variants": [
+            "2 + √5",
+            "conjugate",
+            "rationalise"
+          ]
+        },
+        {
+          "text": "Numerator 11 + 5√5",
+          "marks": 1,
+          "accepted_variants": [
+            "11 + 5√5",
+            "11+5√5"
+          ]
+        },
+        {
+          "text": "Denominator −1",
+          "marks": 1,
+          "accepted_variants": [
+            "−1",
+            "-1",
+            "4 − 5"
+          ]
+        },
+        {
+          "text": "Answer −11 − 5√5",
+          "marks": 1,
+          "accepted_variants": [
+            "−11 − 5√5",
+            "-11-5√5",
+            "a = −11, b = −5"
+          ]
+        }
+      ],
+      "explanation": "Rationalising gives (3 + √5)(2 + √5)/[(2 − √5)(2 + √5)] = (11 + 5√5)/(−1) = −11 − 5√5.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Surds and indices",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Given that (16x⁸)^(3/4) = k xⁿ, where k and n are constants, find the values of k and n.",
+      "question_type": "short_answer",
+      "correct_answer": "k = 8 and n = 6",
+      "accepted_answers": [
+        "k = 8 and n = 6",
+        "k = 8, n = 6",
+        "k=8, n=6",
+        "k=8 n=6",
+        "8 and 6",
+        "8, 6"
+      ],
+      "explanation": "(16x⁸)^(3/4) = 16^(3/4) × (x⁸)^(3/4). Now 16^(3/4) = (2⁴)^(3/4) = 2³ = 8, and (x⁸)^(3/4) = x^(8 × 3/4) = x⁶. So k = 8 and n = 6.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Surds and indices",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve the equation x − 7√x + 10 = 0.",
+      "question_type": "short_answer",
+      "correct_answer": "x = 4 and x = 25",
+      "accepted_answers": [
+        "x = 4 and x = 25",
+        "4 and 25",
+        "x = 4, x = 25",
+        "4, 25",
+        "x=4 x=25",
+        "25 and 4"
+      ],
+      "explanation": "Let u = √x, so x = u² and the equation becomes u² − 7u + 10 = 0. Factorising gives (u − 2)(u − 5) = 0, so u = 2 or u = 5. Since u = √x, x = 2² = 4 or x = 5² = 25. Both satisfy the original equation.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Disguised quadratics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the equation 3^(2x) − 10(3^x) + 9 = 0.",
+      "question_type": "structured",
+      "correct_answer": "x = 0 and x = 2",
+      "model_answer": "Since 3^(2x) = (3^x)², let y = 3^x. The equation becomes y² − 10y + 9 = 0, which factorises as (y − 1)(y − 9) = 0, so y = 1 or y = 9. Then 3^x = 1 gives x = 0, and 3^x = 9 = 3² gives x = 2.",
+      "marking_points": [
+        {
+          "text": "Uses y = 3^x to form y² − 10y + 9 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "y² − 10y + 9 = 0",
+            "y^2-10y+9=0",
+            "let y = 3^x"
+          ],
+          "feedback": "3^(2x) is (3^x)², so the equation is a quadratic in 3^x."
+        },
+        {
+          "text": "Solves to y = 1 and y = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 1 and y = 9",
+            "1 and 9"
+          ]
+        },
+        {
+          "text": "x = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 0",
+            "0"
+          ]
+        },
+        {
+          "text": "x = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 2",
+            "2"
+          ]
+        }
+      ],
+      "explanation": "Writing y = 3^x gives y² − 10y + 9 = 0, so (y − 1)(y − 9) = 0 and y = 1 or 9. Hence 3^x = 1 gives x = 0 and 3^x = 9 gives x = 2.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Disguised quadratics",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The curve C has equation y = (x + 2)(x − 1)². Find the coordinates of the points where C meets the coordinate axes, stating clearly what happens to the curve at each point on the x-axis, and describe the behaviour of C for large positive values of x.",
+      "question_type": "structured",
+      "correct_answer": "Crosses at (−2, 0), touches at (1, 0), meets the y-axis at (0, 2); y tends to +∞ as x tends to +∞",
+      "model_answer": "Setting y = 0 gives (x + 2)(x − 1)² = 0, so x = −2 or x = 1. The factor (x + 2) is single, so C crosses the x-axis at (−2, 0). The factor (x − 1) is repeated, so C touches the x-axis at (1, 0). Setting x = 0 gives y = (2)(−1)² = 2, so C meets the y-axis at (0, 2). The expanded form has leading term x³ with a positive coefficient, so y tends to +∞ as x tends to +∞.",
+      "marking_points": [
+        {
+          "text": "Crosses the x-axis at (−2, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "(−2, 0)",
+            "(-2,0)",
+            "x = −2"
+          ]
+        },
+        {
+          "text": "Touches the x-axis at (1, 0) because the factor is repeated",
+          "marks": 1,
+          "accepted_variants": [
+            "touches at (1, 0)",
+            "repeated root at x = 1",
+            "(1,0) touch"
+          ],
+          "feedback": "A squared factor gives a touch, not a crossing."
+        },
+        {
+          "text": "Meets the y-axis at (0, 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "(0, 2)",
+            "(0,2)",
+            "y = 2"
+          ]
+        },
+        {
+          "text": "y tends to +∞ as x tends to +∞",
+          "marks": 1,
+          "accepted_variants": [
+            "tends to infinity",
+            "y → +∞",
+            "increases without limit"
+          ]
+        }
+      ],
+      "explanation": "The roots are x = −2 (single, so a crossing) and x = 1 (repeated, so a touch). At x = 0, y = 2 × 1 = 2. The cubic has a positive leading coefficient, so y increases without limit as x increases.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Sketching polynomials",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve C has equation y = (x − 3)(x² − 4). (a) Find the coordinates of the points where C crosses the x-axis. (b) Find the coordinates of the point where C crosses the y-axis. (c) Describe the behaviour of C for large negative values of x.",
+      "question_type": "structured",
+      "correct_answer": "(−2, 0), (2, 0) and (3, 0); (0, 12); y tends to −∞ as x tends to −∞",
+      "model_answer": "Since x² − 4 = (x − 2)(x + 2), the curve is y = (x − 3)(x − 2)(x + 2). Setting y = 0 gives x = 3, x = 2 and x = −2, so C crosses the x-axis at (−2, 0), (2, 0) and (3, 0). Setting x = 0 gives y = (−3)(−4) = 12, so C crosses the y-axis at (0, 12). Expanding gives a leading term x³ with a positive coefficient, so y tends to −∞ as x tends to −∞.",
+      "marking_points": [
+        {
+          "text": "Identifies the three linear factors (x − 3)(x − 2)(x + 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x − 3)(x − 2)(x + 2)",
+            "(x-3)(x-2)(x+2)",
+            "difference of two squares"
+          ]
+        },
+        {
+          "text": "Crosses the x-axis at (−2, 0), (2, 0) and (3, 0)",
+          "marks": 2,
+          "accepted_variants": [
+            "(−2, 0), (2, 0), (3, 0)",
+            "-2, 2, 3",
+            "x = −2, 2, 3"
+          ]
+        },
+        {
+          "text": "Crosses the y-axis at (0, 12)",
+          "marks": 1,
+          "accepted_variants": [
+            "(0, 12)",
+            "(0,12)",
+            "y = 12"
+          ]
+        },
+        {
+          "text": "y tends to −∞ as x tends to −∞",
+          "marks": 1,
+          "accepted_variants": [
+            "tends to −∞",
+            "y → −∞",
+            "decreases without limit"
+          ]
+        }
+      ],
+      "explanation": "y = (x − 3)(x − 2)(x + 2) gives x-axis crossings at x = −2, 2 and 3. At x = 0, y = (−3)(0 − 4) = 12. The cubic has a positive leading coefficient, so y tends to −∞ as x tends to −∞.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Sketching polynomials",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Prove that the sum of the squares of any two consecutive odd numbers is 2 more than a multiple of 8.",
+      "question_type": "structured",
+      "correct_answer": "(2n + 1)² + (2n + 3)² = 8(n + 1)² + 2",
+      "model_answer": "Let the two consecutive odd numbers be 2n + 1 and 2n + 3, where n is an integer. Then (2n + 1)² = 4n² + 4n + 1 and (2n + 3)² = 4n² + 12n + 9. Adding gives 8n² + 16n + 10 = 8(n² + 2n + 1) + 2 = 8(n + 1)² + 2. Since n + 1 is an integer, 8(n + 1)² is a multiple of 8, so the sum of the squares is always 2 more than a multiple of 8.",
+      "marking_points": [
+        {
+          "text": "Writes the consecutive odd numbers algebraically as 2n + 1 and 2n + 3",
+          "marks": 1,
+          "accepted_variants": [
+            "2n + 1 and 2n + 3",
+            "2n+1, 2n+3",
+            "2n − 1 and 2n + 1"
+          ],
+          "feedback": "Consecutive odd numbers differ by 2, so use 2n + 1 and 2n + 3."
+        },
+        {
+          "text": "Expands both squares correctly",
+          "marks": 1,
+          "accepted_variants": [
+            "4n² + 4n + 1",
+            "4n² + 12n + 9",
+            "expands"
+          ]
+        },
+        {
+          "text": "Obtains the sum 8n² + 16n + 10",
+          "marks": 1,
+          "accepted_variants": [
+            "8n² + 16n + 10",
+            "8n^2+16n+10"
+          ]
+        },
+        {
+          "text": "Writes the sum as 8(n + 1)² + 2 and concludes",
+          "marks": 1,
+          "accepted_variants": [
+            "8(n + 1)² + 2",
+            "8(n+1)^2+2",
+            "2 more than a multiple of 8"
+          ]
+        }
+      ],
+      "explanation": "(2n + 1)² + (2n + 3)² = 8n² + 16n + 10 = 8(n + 1)² + 2, which is 2 more than a multiple of 8 for every integer n.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Proof by deduction and counter-example",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Kaya claims that x² > x for every real number x. Give a counter-example to disprove this claim, and explain why it disproves the claim.",
+      "question_type": "short_answer",
+      "correct_answer": "x = 0.5, because 0.5² = 0.25, which is less than 0.5",
+      "accepted_answers": [
+        "0.5",
+        "x = 0.5",
+        "1/2",
+        "0.25 < 0.5",
+        "0",
+        "x = 0",
+        "1",
+        "x = 1",
+        "0.1",
+        "x = 0.1"
+      ],
+      "explanation": "Any value of x with 0 ≤ x ≤ 1 disproves the claim. For example, taking x = 0.5 gives x² = 0.25, and 0.25 is not greater than 0.5. A single counter-example is enough to disprove a statement claimed to hold for all x. (x = 0 and x = 1 also work, since there x² = x.)",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Proof by deduction and counter-example",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The function f is defined by f(x) = (3x + 1)/(x − 2), for x ∈ ℝ, x ≠ 2. Find f⁻¹(x) and state its domain.",
+      "question_type": "structured",
+      "correct_answer": "f⁻¹(x) = (2x + 1)/(x − 3), with domain x ∈ ℝ, x ≠ 3",
+      "model_answer": "Let y = (3x + 1)/(x − 2). Multiplying up gives y(x − 2) = 3x + 1, so yx − 2y = 3x + 1. Collecting the x terms gives yx − 3x = 2y + 1, so x(y − 3) = 2y + 1 and x = (2y + 1)/(y − 3). Hence f⁻¹(x) = (2x + 1)/(x − 3). The domain of the inverse is the range of f, and the expression is undefined at x = 3, so the domain is x ∈ ℝ, x ≠ 3.",
+      "marking_points": [
+        {
+          "text": "Sets y = f(x) and multiplies up to y(x − 2) = 3x + 1",
+          "marks": 1,
+          "accepted_variants": [
+            "y(x − 2) = 3x + 1",
+            "yx - 2y = 3x + 1"
+          ]
+        },
+        {
+          "text": "Collects the terms in x on one side",
+          "marks": 1,
+          "accepted_variants": [
+            "yx − 3x = 2y + 1",
+            "yx-3x=2y+1"
+          ]
+        },
+        {
+          "text": "Factorises to x(y − 3) = 2y + 1",
+          "marks": 1,
+          "accepted_variants": [
+            "x(y − 3) = 2y + 1",
+            "x(y-3)=2y+1"
+          ]
+        },
+        {
+          "text": "f⁻¹(x) = (2x + 1)/(x − 3)",
+          "marks": 1,
+          "accepted_variants": [
+            "(2x + 1)/(x − 3)",
+            "(2x+1)/(x-3)"
+          ]
+        },
+        {
+          "text": "Domain x ≠ 3",
+          "marks": 1,
+          "accepted_variants": [
+            "x ≠ 3",
+            "x not equal to 3",
+            "x ∈ ℝ, x ≠ 3"
+          ],
+          "feedback": "The inverse is undefined where its denominator is zero."
+        }
+      ],
+      "explanation": "Rearranging y = (3x + 1)/(x − 2) gives x = (2y + 1)/(y − 3), so f⁻¹(x) = (2x + 1)/(x − 3), defined for all real x except x = 3.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Composite and inverse functions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The functions f and g are defined for all real x by f(x) = 3x − 4 and g(x) = x² + 2. (a) Find an expression for fg(x), simplifying your answer. (b) Solve the equation fg(x) = 11, giving your answers in exact form.",
+      "question_type": "structured",
+      "correct_answer": "fg(x) = 3x² + 2; x = √3 and x = −√3",
+      "model_answer": "fg(x) = f(g(x)) = f(x² + 2) = 3(x² + 2) − 4 = 3x² + 6 − 4 = 3x² + 2. Setting 3x² + 2 = 11 gives 3x² = 9, so x² = 3 and x = ±√3.",
+      "marking_points": [
+        {
+          "text": "Substitutes g into f to give 3(x² + 2) − 4",
+          "marks": 1,
+          "accepted_variants": [
+            "3(x² + 2) − 4",
+            "f(x^2+2)"
+          ],
+          "feedback": "fg means apply g first, then f."
+        },
+        {
+          "text": "Simplifies to fg(x) = 3x² + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "3x² + 2",
+            "3x^2+2"
+          ]
+        },
+        {
+          "text": "Forms 3x² = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "3x² = 9",
+            "x² = 3"
+          ]
+        },
+        {
+          "text": "x = √3",
+          "marks": 1,
+          "accepted_variants": [
+            "√3",
+            "root 3",
+            "sqrt3"
+          ]
+        },
+        {
+          "text": "x = −√3",
+          "marks": 1,
+          "accepted_variants": [
+            "−√3",
+            "-√3",
+            "-root 3"
+          ],
+          "feedback": "Do not lose the negative square root."
+        }
+      ],
+      "explanation": "fg(x) = 3(x² + 2) − 4 = 3x² + 2. Then 3x² + 2 = 11 gives x² = 3, so x = ±√3.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Composite and inverse functions",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve the equation |2x − 5| = 9.",
+      "question_type": "short_answer",
+      "correct_answer": "x = 7 and x = −2",
+      "accepted_answers": [
+        "x = 7 and x = −2",
+        "7 and −2",
+        "7 and -2",
+        "x = 7, x = -2",
+        "7, -2",
+        "-2, 7"
+      ],
+      "explanation": "The modulus equation gives two cases. Either 2x − 5 = 9, so 2x = 14 and x = 7; or 2x − 5 = −9, so 2x = −4 and x = −2. Both values satisfy the original equation.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Modulus function",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the inequality |3x + 2| < |x − 4|.",
+      "question_type": "structured",
+      "correct_answer": "−3 < x < 1/2",
+      "model_answer": "Both sides are non-negative, so squaring preserves the inequality: (3x + 2)² < (x − 4)². Expanding gives 9x² + 12x + 4 < x² − 8x + 16, so 8x² + 20x − 12 < 0. Dividing by 4 gives 2x² + 5x − 3 < 0, which factorises as (2x − 1)(x + 3) < 0. The critical values are x = 1/2 and x = −3, and the quadratic is negative between them, so −3 < x < 1/2.",
+      "marking_points": [
+        {
+          "text": "Squares both sides",
+          "marks": 1,
+          "accepted_variants": [
+            "(3x + 2)² < (x − 4)²",
+            "squares both sides"
+          ],
+          "feedback": "Squaring is valid because both sides are non-negative."
+        },
+        {
+          "text": "Forms 2x² + 5x − 3 < 0",
+          "marks": 2,
+          "accepted_variants": [
+            "2x² + 5x − 3 < 0",
+            "8x² + 20x − 12 < 0",
+            "2x^2+5x-3<0"
+          ]
+        },
+        {
+          "text": "Critical values x = −3 and x = 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "(2x − 1)(x + 3)",
+            "−3 and 1/2",
+            "-3 and 0.5"
+          ]
+        },
+        {
+          "text": "−3 < x < 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "−3 < x < 1/2",
+            "-3 < x < 0.5",
+            "-3<x<0.5"
+          ]
+        }
+      ],
+      "explanation": "Squaring gives 9x² + 12x + 4 < x² − 8x + 16, so 2x² + 5x − 3 < 0 after dividing by 4. Factorising, (2x − 1)(x + 3) < 0, so −3 < x < 0.5.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Modulus function",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The functions f and g are defined for all real x by f(x) = |2x − 6| and g(x) = x + 1. (a) Solve the equation f(x) = g(x). (b) Hence solve the inequality f(x) > g(x). [7]",
+      "question_type": "structured",
+      "correct_answer": "x = 5/3 and x = 7; f(x) > g(x) for x < 5/3 or x > 7",
+      "model_answer": "For f(x) = g(x) there are two cases. If 2x − 6 = x + 1 then x = 7. If −(2x − 6) = x + 1 then 6 − 2x = x + 1, so 5 = 3x and x = 5/3. Both are valid since x + 1 is non-negative at each. These two values split the real line into three intervals. Testing x = 0 gives f = 6 and g = 1, so f > g. Testing x = 3 gives f = 0 and g = 4, so f < g. Testing x = 8 gives f = 10 and g = 9, so f > g. Hence f(x) > g(x) for x < 5/3 or x > 7.",
+      "marking_points": [
+        {
+          "text": "Solves 2x − 6 = x + 1 to give x = 7",
+          "marks": 2,
+          "accepted_variants": [
+            "x = 7",
+            "2x - 6 = x + 1"
+          ]
+        },
+        {
+          "text": "Solves 6 − 2x = x + 1 to give x = 5/3",
+          "marks": 2,
+          "accepted_variants": [
+            "x = 5/3",
+            "5/3",
+            "1.67",
+            "6 - 2x = x + 1"
+          ],
+          "feedback": "The second case comes from the negative branch of the modulus."
+        },
+        {
+          "text": "Considers the three regions determined by the two solutions",
+          "marks": 1,
+          "accepted_variants": [
+            "tests each interval",
+            "sketch",
+            "regions"
+          ]
+        },
+        {
+          "text": "x < 5/3",
+          "marks": 1,
+          "accepted_variants": [
+            "x < 5/3",
+            "x<1.67",
+            "x < 1.67"
+          ]
+        },
+        {
+          "text": "x > 7",
+          "marks": 1,
+          "accepted_variants": [
+            "x > 7",
+            "x>7"
+          ]
+        }
+      ],
+      "explanation": "|2x − 6| = x + 1 gives x = 7 from the positive branch and x = 5/3 from the negative branch. Between these values the line lies above the V-shaped graph, so the modulus is greater outside them: x < 5/3 or x > 7.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Modulus function",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Express (5x + 1)/((x − 1)(x + 2)) in partial fractions.",
+      "question_type": "structured",
+      "correct_answer": "2/(x − 1) + 3/(x + 2)",
+      "model_answer": "Write (5x + 1)/((x − 1)(x + 2)) = A/(x − 1) + B/(x + 2). Multiplying by (x − 1)(x + 2) gives 5x + 1 = A(x + 2) + B(x − 1). Substituting x = 1 gives 6 = 3A, so A = 2. Substituting x = −2 gives −9 = −3B, so B = 3. Hence the expression is 2/(x − 1) + 3/(x + 2).",
+      "marking_points": [
+        {
+          "text": "Writes the correct form A/(x − 1) + B/(x + 2) and clears the denominators",
+          "marks": 1,
+          "accepted_variants": [
+            "A/(x − 1) + B/(x + 2)",
+            "5x + 1 = A(x + 2) + B(x − 1)"
+          ]
+        },
+        {
+          "text": "A = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 2",
+            "2/(x − 1)"
+          ]
+        },
+        {
+          "text": "B = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "B = 3",
+            "3/(x + 2)"
+          ]
+        },
+        {
+          "text": "Gives the complete answer 2/(x − 1) + 3/(x + 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "2/(x − 1) + 3/(x + 2)",
+            "2/(x-1)+3/(x+2)"
+          ]
+        }
+      ],
+      "explanation": "5x + 1 = A(x + 2) + B(x − 1). Putting x = 1 gives 6 = 3A so A = 2; putting x = −2 gives −9 = −3B so B = 3. Hence the result is 2/(x − 1) + 3/(x + 2).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Partial fractions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Express (6x² + 2x − 2)/(x(x − 1)(x + 2)) in partial fractions.",
+      "question_type": "structured",
+      "correct_answer": "1/x + 2/(x − 1) + 3/(x + 2)",
+      "model_answer": "Write the expression as A/x + B/(x − 1) + C/(x + 2), so 6x² + 2x − 2 = A(x − 1)(x + 2) + Bx(x + 2) + Cx(x − 1). Substituting x = 0 gives −2 = A(−1)(2) = −2A, so A = 1. Substituting x = 1 gives 6 + 2 − 2 = 6 = B(1)(3) = 3B, so B = 2. Substituting x = −2 gives 24 − 4 − 2 = 18 = C(−2)(−3) = 6C, so C = 3. Hence the expression is 1/x + 2/(x − 1) + 3/(x + 2).",
+      "marking_points": [
+        {
+          "text": "Uses the correct three-term form A/x + B/(x − 1) + C/(x + 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "A/x + B/(x − 1) + C/(x + 2)",
+            "three partial fractions"
+          ]
+        },
+        {
+          "text": "Forms the identity 6x² + 2x − 2 = A(x − 1)(x + 2) + Bx(x + 2) + Cx(x − 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "A(x − 1)(x + 2) + Bx(x + 2) + Cx(x − 1)",
+            "clears denominators"
+          ]
+        },
+        {
+          "text": "A = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "A = 1",
+            "1/x"
+          ]
+        },
+        {
+          "text": "B = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "B = 2",
+            "2/(x − 1)"
+          ]
+        },
+        {
+          "text": "C = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "C = 3",
+            "3/(x + 2)"
+          ]
+        }
+      ],
+      "explanation": "Substituting x = 0, x = 1 and x = −2 into 6x² + 2x − 2 = A(x − 1)(x + 2) + Bx(x + 2) + Cx(x − 1) gives A = 1, B = 2 and C = 3, so the expression is 1/x + 2/(x − 1) + 3/(x + 2).",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Partial fractions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. Prove by contradiction that √2 is irrational.",
+      "question_type": "structured",
+      "correct_answer": "Assuming √2 = a/b in lowest terms forces both a and b to be even, a contradiction",
+      "model_answer": "Assume that √2 is rational, so √2 = a/b where a and b are integers with no common factor and b ≠ 0. Squaring gives 2 = a²/b², so a² = 2b². Hence a² is even, and since the square of an odd number is odd, a must be even. Write a = 2k. Then 4k² = 2b², so b² = 2k² and b² is even, so b is also even. But then a and b share the factor 2, which contradicts the assumption that the fraction was in its lowest terms. The assumption must be false, so √2 is irrational.",
+      "marking_points": [
+        {
+          "text": "Assumes √2 = a/b with a and b integers having no common factor",
+          "marks": 1,
+          "accepted_variants": [
+            "assume √2 = a/b",
+            "lowest terms",
+            "no common factor"
+          ],
+          "feedback": "Proof by contradiction must begin by assuming the opposite."
+        },
+        {
+          "text": "Obtains a² = 2b² and deduces that a is even",
+          "marks": 1,
+          "accepted_variants": [
+            "a² = 2b²",
+            "a is even",
+            "a^2=2b^2"
+          ]
+        },
+        {
+          "text": "Substitutes a = 2k to obtain b² = 2k²",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 2k",
+            "b² = 2k²",
+            "4k^2 = 2b^2"
+          ]
+        },
+        {
+          "text": "Deduces that b is even, contradicting the lowest terms assumption",
+          "marks": 1,
+          "accepted_variants": [
+            "b is even",
+            "common factor 2",
+            "contradiction"
+          ]
+        },
+        {
+          "text": "Concludes that √2 is irrational",
+          "marks": 1,
+          "accepted_variants": [
+            "√2 is irrational",
+            "irrational"
+          ]
+        }
+      ],
+      "explanation": "The assumption √2 = a/b in lowest terms leads to a² = 2b², so a is even; writing a = 2k gives b² = 2k², so b is even too. Both being even contradicts the lowest terms assumption, so √2 cannot be rational.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Proof by contradiction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Prove by contradiction that there is no greatest even integer.",
+      "question_type": "structured",
+      "correct_answer": "If N were the greatest even integer, N + 2 would be a larger even integer",
+      "model_answer": "Assume that there is a greatest even integer and call it N. Then N = 2k for some integer k. Consider N + 2 = 2k + 2 = 2(k + 1). Since k + 1 is an integer, N + 2 is even, and clearly N + 2 > N. This contradicts the assumption that N is the greatest even integer. The assumption must be false, so there is no greatest even integer.",
+      "marking_points": [
+        {
+          "text": "Assumes there is a greatest even integer N",
+          "marks": 1,
+          "accepted_variants": [
+            "assume N is the greatest even integer",
+            "suppose there is a greatest even integer"
+          ]
+        },
+        {
+          "text": "Considers N + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "N + 2",
+            "2k + 2",
+            "adds 2"
+          ]
+        },
+        {
+          "text": "Shows that N + 2 is even and greater than N",
+          "marks": 1,
+          "accepted_variants": [
+            "2(k + 1) is even",
+            "N + 2 > N",
+            "even and larger"
+          ]
+        },
+        {
+          "text": "States the contradiction and concludes",
+          "marks": 1,
+          "accepted_variants": [
+            "contradiction",
+            "no greatest even integer"
+          ]
+        }
+      ],
+      "explanation": "If N = 2k were the greatest even integer, then N + 2 = 2(k + 1) is also even and is larger than N, contradicting the assumption. Hence no greatest even integer exists.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Proof by contradiction",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the simultaneous equations x + y = 7 and x² + y² = 25.",
+      "question_type": "structured",
+      "correct_answer": "x = 3, y = 4 and x = 4, y = 3",
+      "model_answer": "From the first equation, y = 7 − x. Substituting into the second gives x² + (7 − x)² = 25, so x² + 49 − 14x + x² = 25 and 2x² − 14x + 24 = 0. Dividing by 2 gives x² − 7x + 12 = 0, which factorises as (x − 3)(x − 4) = 0. So x = 3 or x = 4. When x = 3, y = 4; when x = 4, y = 3.",
+      "marking_points": [
+        {
+          "text": "Substitutes y = 7 − x into the second equation",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 7 − x",
+            "x² + (7 − x)² = 25"
+          ]
+        },
+        {
+          "text": "Forms x² − 7x + 12 = 0",
+          "marks": 2,
+          "accepted_variants": [
+            "x² − 7x + 12 = 0",
+            "2x² − 14x + 24 = 0",
+            "x^2-7x+12=0"
+          ]
+        },
+        {
+          "text": "x = 3 with y = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 3, y = 4",
+            "(3, 4)"
+          ]
+        },
+        {
+          "text": "x = 4 with y = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 4, y = 3",
+            "(4, 3)"
+          ]
+        }
+      ],
+      "explanation": "Substituting y = 7 − x gives 2x² − 14x + 24 = 0, that is x² − 7x + 12 = 0, so x = 3 or x = 4, with corresponding y-values 4 and 3.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Simultaneous Equations",
+      "variation_number": 2
+    }
+  ]
+}

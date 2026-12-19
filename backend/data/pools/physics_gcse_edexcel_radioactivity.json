@@ -1,0 +1,167 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Radioactivity",
+  "questions": [
+    {
+      "question_text": "Which type of nuclear radiation is stopped by a single sheet of paper?",
+      "question_type": "mcq",
+      "options": [
+        "A) Alpha",
+        "B) Beta",
+        "C) Gamma",
+        "D) X-ray"
+      ],
+      "correct_answer": "A) Alpha",
+      "explanation": "Alpha particles are the most ionising but least penetrating, and are stopped by a sheet of paper or a few centimetres of air. Beta is stopped by a few millimetres of aluminium and gamma by thick lead or concrete.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Properties of Radiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radioactive source has an activity of 800 Bq. Its half-life is 2 days. Calculate the activity of the source after 4 days.",
+      "question_type": "calculation",
+      "correct_answer": "200 Bq",
+      "numeric_answer": 200,
+      "tolerance": 0,
+      "unit": "Bq",
+      "explanation": "4 days is 2 half-lives (4 ÷ 2 = 2). The activity halves each half-life: 800 becomes 400 after the first half-life, then 400 becomes 200 after the second. So the activity is 200 Bq.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Half-life",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (days)",
+          "y_label": "Activity (Bq)"
+        }
+      }
+    },
+    {
+      "question_text": "A sample initially contains 6400 undecayed nuclei. After 12 hours, only 400 undecayed nuclei remain. Calculate the half-life of the sample.",
+      "question_type": "calculation",
+      "correct_answer": "3 hours",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "unit": "hours",
+      "explanation": "The number of undecayed nuclei falls from 6400 to 400, a factor of 16. Halving four times gives 16 (6400, 3200, 1600, 800, 400), so 12 hours is 4 half-lives. Half-life = 12 ÷ 4 = 3 hours.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Half-life",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (hours)",
+          "y_label": "Number of undecayed nuclei",
+          "half_life_marks": true
+        }
+      }
+    },
+    {
+      "question_text": "The half-life of a radioactive isotope is 5 years. Calculate the fraction of the original isotope remaining after 20 years.",
+      "question_type": "calculation",
+      "correct_answer": "1/16 (0.0625)",
+      "numeric_answer": 0.0625,
+      "tolerance": 0.0001,
+      "explanation": "20 years is 4 half-lives (20 ÷ 5 = 4). The fraction remaining is (½) to the power 4 = 1 ÷ 16 = 0.0625. This is a ratio, so it has no unit.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Half-life",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (years)",
+          "y_label": "Fraction of isotope remaining"
+        }
+      }
+    },
+    {
+      "question_text": "Uranium-238 has a mass number of 238 and an atomic number of 92. It decays by emitting an alpha particle to form a nucleus of thorium (Th). (a) State the mass number of the thorium nucleus formed. (b) State the atomic number of the thorium nucleus formed. (c) Explain the change in the mass number and the atomic number during alpha decay.",
+      "question_type": "structured",
+      "correct_answer": "mass number = 234, atomic number = 90",
+      "model_answer": "An alpha particle is a helium nucleus with a mass number of 4 and an atomic number of 2. Emitting it reduces the mass number by 4, so the thorium nucleus has a mass number of 238 - 4 = 234. It reduces the atomic number by 2, so the atomic number is 92 - 2 = 90. So during alpha decay the mass number decreases by 4 and the atomic number decreases by 2.",
+      "marking_points": [
+        {
+          "text": "Mass number of thorium = 234",
+          "marks": 1,
+          "accepted_variants": [
+            "234",
+            "238-4"
+          ],
+          "feedback": "The alpha particle removes 4 from the mass number."
+        },
+        {
+          "text": "Atomic number of thorium = 90",
+          "marks": 1,
+          "accepted_variants": [
+            "90",
+            "92-2"
+          ],
+          "feedback": "The alpha particle removes 2 from the atomic number."
+        },
+        {
+          "text": "Mass number decreases by 4",
+          "marks": 1,
+          "accepted_variants": [
+            "decreases by 4",
+            "down by 4",
+            "loses 4"
+          ],
+          "feedback": "An alpha particle has a mass number of 4."
+        },
+        {
+          "text": "Atomic number decreases by 2",
+          "marks": 1,
+          "accepted_variants": [
+            "decreases by 2",
+            "down by 2",
+            "loses 2"
+          ],
+          "feedback": "An alpha particle has an atomic number of 2."
+        }
+      ],
+      "explanation": "Alpha emission removes 2 protons and 2 neutrons, so the mass number is 238 - 4 = 234 and the atomic number is 92 - 2 = 90.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Nuclear Equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Compare alpha, beta and gamma radiation in terms of their nature, penetrating power and ionising ability. Explain which type is most dangerous when a source is outside the body and which is most dangerous when a source is inside the body. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "An alpha particle is a helium nucleus (2 protons and 2 neutrons), a beta particle is a fast moving electron emitted from the nucleus, and gamma is a high frequency electromagnetic wave. Alpha is the most strongly ionising but the least penetrating, being stopped by paper or skin. Beta is moderately ionising and penetrating and is stopped by a few millimetres of aluminium. Gamma is the least ionising but the most penetrating, needing thick lead or concrete to reduce it. Outside the body, alpha is the least dangerous because it cannot pass through the skin, while beta and gamma can penetrate into the body. Inside the body, alpha is the most dangerous because it is strongly ionising and all of its energy is absorbed by nearby cells, causing the most damage.",
+      "marking_points": [
+        {
+          "text": "Nature: alpha is a helium nucleus, beta is an electron, gamma is an electromagnetic wave",
+          "marks": 2
+        },
+        {
+          "text": "Alpha is most ionising and least penetrating, gamma is least ionising and most penetrating, beta is in between",
+          "marks": 2
+        },
+        {
+          "text": "Outside the body alpha is least dangerous (stopped by skin); inside the body alpha is most dangerous because it is highly ionising and absorbed by nearby cells",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit the nature of each radiation, the comparison of ionising and penetrating power, and the reasoning for danger inside versus outside the body.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Properties of Radiation",
+      "variation_number": 1
+    }
+  ]
+}

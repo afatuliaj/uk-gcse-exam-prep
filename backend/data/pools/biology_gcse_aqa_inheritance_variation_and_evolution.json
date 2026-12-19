@@ -1,0 +1,181 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Inheritance, Variation and Evolution",
+  "questions": [
+    {
+      "question_text": "Which pair of sex chromosomes is found in the body cells of a typical human male?",
+      "question_type": "mcq",
+      "options": [
+        "A) XX",
+        "B) XY",
+        "C) YY",
+        "D) XXY"
+      ],
+      "correct_answer": "B) XY",
+      "explanation": "Human females have two X chromosomes (XX) and human males have one X and one Y chromosome (XY).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Sex determination",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of cell division that produces gametes with half the normal number of chromosomes.",
+      "question_type": "short_answer",
+      "correct_answer": "meiosis",
+      "accepted_answers": [
+        "meiosis"
+      ],
+      "explanation": "Meiosis produces four genetically different gametes, each with half the number of chromosomes (haploid). Mitosis, by contrast, produces two identical body cells.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Reproduction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "What term describes an allele that is always expressed in the phenotype, even when only one copy is present?",
+      "question_type": "short_answer",
+      "correct_answer": "dominant",
+      "accepted_answers": [
+        "dominant",
+        "dominant allele"
+      ],
+      "explanation": "A dominant allele is expressed if one or two copies are present. A recessive allele is only expressed when two copies are present (no dominant allele).",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Genetic inheritance",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Cystic fibrosis is caused by a recessive allele (f). Two parents are each carriers with the genotype Ff. Use a genetic cross to find the probability that a child will have cystic fibrosis.",
+      "question_type": "structured",
+      "correct_answer": "1/4 (25%)",
+      "model_answer": "Each parent (Ff) can pass on either F or f. Combining the gametes gives the offspring genotypes FF, Ff, Ff and ff. Only ff results in cystic fibrosis. So the probability that a child has cystic fibrosis is 1 in 4, which is 1/4 or 25%.",
+      "marking_points": [
+        {
+          "text": "Correct gametes F and f from each parent",
+          "marks": 1,
+          "accepted_variants": [
+            "F and f",
+            "gametes F f"
+          ],
+          "feedback": "Each Ff parent produces F and f gametes."
+        },
+        {
+          "text": "Offspring genotypes FF, Ff, Ff, ff",
+          "marks": 1,
+          "accepted_variants": [
+            "FF Ff Ff ff",
+            "FF, Ff, Ff, ff"
+          ],
+          "feedback": "The Punnett square gives these four combinations."
+        },
+        {
+          "text": "Probability of cystic fibrosis (ff) is 1/4 or 25%",
+          "marks": 1,
+          "accepted_variants": [
+            "1/4",
+            "25%",
+            "1 in 4",
+            "0.25"
+          ],
+          "feedback": "Only the ff genotype is affected."
+        }
+      ],
+      "explanation": "Credit correct gametes, the four offspring genotypes, and the probability of 1/4 for the ff genotype.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Genetic inheritance",
+      "variation_number": 2,
+      "diagram_kind": "punnett",
+      "diagram_spec": {
+        "type": "punnett",
+        "params": {
+          "parent1": "Ff",
+          "parent2": "Ff",
+          "blank": true
+        }
+      }
+    },
+    {
+      "question_text": "Describe how a population of bacteria can become resistant to an antibiotic through natural selection.",
+      "question_type": "structured",
+      "correct_answer": "random mutation gives some resistant bacteria, the antibiotic kills non-resistant bacteria, resistant ones survive and reproduce, resistance is passed on",
+      "model_answer": "There is variation within the population. A random mutation produces a bacterium that is resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed, but the resistant bacteria survive. The surviving resistant bacteria reproduce and pass on the allele for resistance to their offspring. Over many generations the proportion of resistant bacteria increases, so the whole population becomes resistant.",
+      "marking_points": [
+        {
+          "text": "A random mutation produces a resistant bacterium (variation)",
+          "marks": 1,
+          "accepted_variants": [
+            "mutation",
+            "variation",
+            "resistant allele"
+          ],
+          "feedback": "Resistance arises by chance mutation."
+        },
+        {
+          "text": "When the antibiotic is used, non-resistant bacteria are killed and resistant ones survive",
+          "marks": 1,
+          "accepted_variants": [
+            "non-resistant die",
+            "resistant survive",
+            "antibiotic kills"
+          ],
+          "feedback": "The antibiotic acts as a selection pressure."
+        },
+        {
+          "text": "Resistant bacteria reproduce and pass on the resistance allele",
+          "marks": 1,
+          "accepted_variants": [
+            "reproduce",
+            "pass on",
+            "inherited"
+          ],
+          "feedback": "Survivors breed and pass on resistance."
+        },
+        {
+          "text": "Over generations the proportion of resistant bacteria increases",
+          "marks": 1,
+          "accepted_variants": [
+            "over generations",
+            "proportion increases",
+            "population becomes resistant"
+          ],
+          "feedback": "The population changes over time."
+        }
+      ],
+      "explanation": "Credit mutation and variation, selection by the antibiotic, reproduction of survivors, and an increase in resistant bacteria over generations.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Evolution and natural selection",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe Darwin's theory of evolution by natural selection and explain how it can lead to changes in a species over time.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Individuals within a species show variation because of differences in their genes, which arise through mutation. Organisms produce more offspring than the environment can support, so there is competition for resources such as food. The individuals with characteristics best suited to the environment are more likely to survive this competition and to breed successfully. These survivors pass on the alleles for the advantageous characteristics to their offspring. Over many generations the beneficial alleles become more common, so the species gradually changes, or evolves. If two populations become so different that they can no longer interbreed to produce fertile offspring, a new species has formed. A good answer covers variation, survival of the best suited, inheritance and change over time.",
+      "marking_points": [
+        {
+          "text": "Variation exists within a species due to genes and mutation",
+          "marks": 2
+        },
+        {
+          "text": "Individuals best suited to the environment are more likely to survive competition and reproduce (survival of the fittest)",
+          "marks": 2
+        },
+        {
+          "text": "Advantageous alleles are passed to offspring, so over many generations the species changes (evolves)",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit variation, differential survival and reproduction of the best suited, and inheritance of advantageous alleles leading to change over time.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Evolution and natural selection",
+      "variation_number": 2
+    }
+  ]
+}

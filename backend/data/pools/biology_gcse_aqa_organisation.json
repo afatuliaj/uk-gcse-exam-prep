@@ -1,0 +1,90 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Organisation",
+  "questions": [
+    {
+      "question_text": "Which digestive enzyme breaks down starch?",
+      "question_type": "mcq",
+      "options": ["A) Lipase", "B) Protease", "C) Amylase", "D) Catalase"],
+      "correct_answer": "C) Amylase",
+      "explanation": "Amylase is a carbohydrase that breaks down starch into sugars (maltose). Lipase breaks down lipids and protease breaks down proteins.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Enzymes and digestion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of blood vessel that carries blood away from the heart.",
+      "question_type": "short_answer",
+      "correct_answer": "artery",
+      "accepted_answers": ["artery", "arteries", "an artery"],
+      "explanation": "Arteries carry blood away from the heart at high pressure. Veins carry blood back towards the heart.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The heart and blood vessels",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the pale yellow liquid part of the blood that transports dissolved substances such as glucose, urea and carbon dioxide.",
+      "question_type": "short_answer",
+      "correct_answer": "plasma",
+      "accepted_answers": ["plasma", "blood plasma"],
+      "explanation": "Plasma is the liquid component of blood. It transports dissolved substances including glucose, amino acids, urea, hormones, antibodies and carbon dioxide.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Blood",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The lock and key model describes how enzymes work. Describe how an enzyme catalyses a reaction using this model.",
+      "question_type": "structured",
+      "correct_answer": "substrate binds to the active site, which has a complementary shape, the reaction occurs and products are released",
+      "model_answer": "The substrate binds to the active site of the enzyme. The active site has a complementary shape to the substrate, so only that substrate fits, like a key in a lock. The reaction then takes place and the products are released, leaving the enzyme unchanged so it can be reused.",
+      "marking_points": [
+        {"text": "Substrate binds to the active site of the enzyme", "marks": 1, "accepted_variants": ["active site", "substrate binds", "substrate fits"], "feedback": "The reaction happens at the active site."},
+        {"text": "The active site has a complementary shape to the substrate (lock and key)", "marks": 1, "accepted_variants": ["complementary shape", "specific shape", "fits like a key"], "feedback": "Enzyme specificity comes from the shape of the active site."},
+        {"text": "Products are formed and released; the enzyme is unchanged and reused", "marks": 1, "accepted_variants": ["products released", "products formed", "enzyme reused"], "feedback": "Enzymes are biological catalysts and are not used up."}
+      ],
+      "explanation": "Credit binding at the active site, complementary shape, and formation and release of products.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Enzymes and digestion",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain how the structure of an artery is adapted to its function.",
+      "question_type": "structured",
+      "correct_answer": "thick muscular and elastic walls to withstand high pressure, elastic fibres stretch and recoil, narrow lumen to maintain pressure",
+      "model_answer": "An artery has thick walls containing muscle and elastic fibres to withstand the high pressure of blood pumped from the heart. The elastic fibres stretch and recoil to keep the blood flowing. The lumen is relatively narrow, which helps to maintain the high pressure.",
+      "marking_points": [
+        {"text": "Thick walls containing muscle and elastic tissue to withstand high pressure", "marks": 1, "accepted_variants": ["thick walls", "muscular walls", "elastic walls"], "feedback": "Arteries carry blood at high pressure."},
+        {"text": "Elastic fibres allow the wall to stretch and recoil", "marks": 1, "accepted_variants": ["stretch and recoil", "elastic fibres", "elastic recoil"], "feedback": "Recoil helps maintain a continuous flow."},
+        {"text": "Narrow lumen helps maintain the high pressure", "marks": 1, "accepted_variants": ["narrow lumen", "small lumen"], "feedback": "A narrow lumen keeps pressure high."}
+      ],
+      "explanation": "Credit thick muscular and elastic walls, stretch and recoil, and a narrow lumen, each linked to withstanding or maintaining high pressure.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "The heart and blood vessels",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Coronary heart disease is a non-communicable disease. Describe the cause of coronary heart disease and evaluate one method used to treat it.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In coronary heart disease, layers of fatty material (containing cholesterol) build up inside the coronary arteries. This narrows the arteries and reduces the flow of blood, so less oxygen and glucose reach the heart muscle, which can cause a heart attack. One treatment is a stent, a metal mesh tube that is used to keep a coronary artery open so blood can flow; it is effective for a long time, but the operation carries a small risk of infection or a blood clot. An alternative is statins, drugs that reduce blood cholesterol and slow the build up of fatty deposits; they are effective but must be taken for life and can cause side effects such as muscle pain. A good answer explains the cause and weighs benefits against drawbacks.",
+      "marking_points": [
+        {"text": "Fatty material (cholesterol) builds up in the coronary arteries, narrowing them and reducing blood and oxygen supply to the heart muscle", "marks": 2},
+        {"text": "Describes a treatment (stents or statins) and how it works", "marks": 2},
+        {"text": "Evaluates benefits against drawbacks or risks and reaches a judgement", "marks": 2}
+      ],
+      "explanation": "Credit a correct cause, a correctly described treatment, and a balanced evaluation.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Coronary heart disease",
+      "variation_number": 1
+    }
+  ]
+}

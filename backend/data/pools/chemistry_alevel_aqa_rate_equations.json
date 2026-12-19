@@ -1,0 +1,101 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Rate Equations",
+  "questions": [
+    {
+      "question_text": "The rate equation for a reaction is rate = k[A][B]. What is the overall order of the reaction?",
+      "question_type": "mcq",
+      "options": [
+        "A) Zero order",
+        "B) First order",
+        "C) Second order",
+        "D) Third order"
+      ],
+      "correct_answer": "C) Second order",
+      "explanation": "The overall order is the sum of the individual orders. The reaction is first order with respect to A and first order with respect to B, so the overall order is 1 + 1 = 2, that is second order.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Orders of reaction",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A reaction has the rate equation rate = k[A]²[B]. When [A] = 0.20 mol/dm³ and [B] = 0.10 mol/dm³, the rate is 4.0 x 10⁻³ mol dm⁻³ s⁻¹. Calculate the value of the rate constant k, giving the correct units.",
+      "question_type": "calculation",
+      "correct_answer": "1.0 dm⁶ mol⁻² s⁻¹",
+      "numeric_answer": 1.0,
+      "tolerance": 0.05,
+      "unit": "dm⁶ mol⁻² s⁻¹",
+      "explanation": "Rearrange to k = rate / ([A]² x [B]) = (4.0 x 10⁻³) / ((0.20)² x 0.10) = (4.0 x 10⁻³) / (0.04 x 0.10) = (4.0 x 10⁻³) / (4.0 x 10⁻³) = 1.0. The units are found from (mol dm⁻³ s⁻¹) / (mol dm⁻³)³ = dm⁶ mol⁻² s⁻¹.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "The rate constant",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A first order reaction has a half-life of 120 s. Calculate the rate constant k. Use k = ln2 / half-life.",
+      "question_type": "calculation",
+      "correct_answer": "5.78 x 10⁻³ s⁻¹",
+      "numeric_answer": 0.00578,
+      "tolerance": 0.00005,
+      "unit": "s⁻¹",
+      "explanation": "For a first order reaction the half-life is constant and k = ln2 / half-life = 0.693 / 120 = 5.78 x 10⁻³ s⁻¹. The unit of the rate constant for a first order reaction is s⁻¹.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "The rate constant",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The following initial rate data were obtained for the reaction A + B gives products. Experiment 1: [A] = 0.10, [B] = 0.10, rate = 2.0 x 10⁻⁴. Experiment 2: [A] = 0.20, [B] = 0.10, rate = 8.0 x 10⁻⁴. Experiment 3: [A] = 0.20, [B] = 0.20, rate = 8.0 x 10⁻⁴. Concentrations are in mol/dm³ and rate is in mol dm⁻³ s⁻¹. Deduce the order with respect to A and with respect to B, and write the rate equation.",
+      "question_type": "structured",
+      "correct_answer": "Second order with respect to A, zero order with respect to B; rate = k[A]²",
+      "model_answer": "Comparing experiments 1 and 2, [A] doubles while [B] stays the same and the rate increases by a factor of 4. Since 4 = 2², the order with respect to A is 2. Comparing experiments 2 and 3, [B] doubles while [A] stays the same and the rate does not change, so the order with respect to B is 0. The rate equation is therefore rate = k[A]².",
+      "marking_points": [
+        { "text": "Order with respect to A is 2 (doubling A multiplies rate by 4)", "marks": 1, "accepted_variants": ["second order in A", "order 2 for A", "A is 2"], "feedback": "Doubling A multiplies the rate by four, so second order." },
+        { "text": "Reasoning that a factor of 4 corresponds to 2 squared", "marks": 1, "accepted_variants": ["4 = 2 squared", "2^2", "quadruples"], "feedback": "Show that the rate factor of 4 gives order 2." },
+        { "text": "Order with respect to B is 0 (doubling B leaves rate unchanged)", "marks": 1, "accepted_variants": ["zero order in B", "order 0 for B", "B is 0"], "feedback": "Rate is unchanged when B doubles, so zero order." },
+        { "text": "Rate equation: rate = k[A]²", "marks": 1, "accepted_variants": ["rate = k[A]^2", "k[A]2", "rate equals k A squared"], "feedback": "Combine the orders into the rate equation." }
+      ],
+      "explanation": "Orders are found by comparing experiments where one concentration changes at a time. A is second order and B is zero order, so rate = k[A]².",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Determining orders",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A reaction has the rate equation rate = k[NO]²[H2]. (a) State the overall order of the reaction. (b) Explain what the rate equation suggests about the species involved in the rate-determining step.",
+      "question_type": "structured",
+      "correct_answer": "Overall order 3; the rate-determining step involves two molecules of NO and one of H2.",
+      "model_answer": "(a) The overall order is 2 + 1 = 3, so the reaction is third order overall. (b) The rate-determining step is the slowest step in the reaction mechanism. Because the rate depends on [NO]² and [H2], the rate-determining step (or the steps up to and including it) involves two molecules of NO and one molecule of H2. Species that do not appear in the rate equation are not involved in the rate-determining step.",
+      "marking_points": [
+        { "text": "Overall order is 3", "marks": 1, "accepted_variants": ["third order", "order 3", "2 + 1"], "feedback": "Add the orders: 2 + 1 = 3." },
+        { "text": "The rate-determining step is the slowest step in the mechanism", "marks": 1, "accepted_variants": ["slowest step", "slow step"], "feedback": "Define the rate-determining step as the slowest step." },
+        { "text": "It involves two molecules of NO and one molecule of H2", "marks": 1, "accepted_variants": ["two NO one H2", "2 NO and 1 H2", "matches the orders"], "feedback": "The orders show the species in the rate-determining step." }
+      ],
+      "explanation": "The overall order is the sum of the powers, and only species appearing in the rate equation take part in the rate-determining step, with their molecularity given by the orders.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Rate-determining step",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how the initial rates method can be used to determine the order of reaction with respect to each reactant and hence the overall rate equation. Explain how the value and units of the rate constant are then found.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In the initial rates method, several experiments are carried out in which the initial concentration of one reactant is changed while the concentrations of the others are kept constant. The initial rate is measured for each experiment, for example from the gradient of a concentration against time graph at time zero. By comparing experiments where only one concentration changes, the effect on the rate shows the order with respect to that reactant. For example, if doubling a concentration doubles the rate the order is one, and if it quadruples the rate the order is two. The individual orders are combined to give the overall rate equation. The value of the rate constant is then found by substituting one set of concentrations and the measured rate into the rearranged rate equation, k = rate divided by the concentration terms. The units of k are found by cancelling the units of concentration and rate in this expression, and they depend on the overall order.",
+      "marking_points": [
+        { "text": "Change one reactant concentration at a time and measure the initial rate", "marks": 2 },
+        { "text": "Compare how the rate changes to deduce the order with respect to each reactant", "marks": 2 },
+        { "text": "Combine the orders to write the overall rate equation", "marks": 1 },
+        { "text": "Find k by substitution and determine its units by cancelling", "marks": 1 }
+      ],
+      "explanation": "A full answer describes varying one concentration at a time, deducing orders from the rate response, combining them into the rate equation, and finding k and its units by substitution.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Determining orders",
+      "variation_number": 2
+    }
+  ]
+}

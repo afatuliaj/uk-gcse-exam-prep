@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Chemicals of the Natural Environment",
+  "questions": [
+    {
+      "question_text": "Which gas makes up about 78% of the Earth's atmosphere?",
+      "question_type": "mcq",
+      "options": ["A) Oxygen", "B) Carbon dioxide", "C) Nitrogen", "D) Argon"],
+      "correct_answer": "C) Nitrogen",
+      "explanation": "The atmosphere is about 78% nitrogen and about 21% oxygen, with small amounts of argon, carbon dioxide and other gases.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The atmosphere",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Limestone is mainly calcium carbonate, CaCO₃. Calculate the amount, in moles, of calcium carbonate in 50 g. (Ar: Ca = 40, C = 12, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "0.5 mol",
+      "numeric_answer": 0.5,
+      "tolerance": 0,
+      "unit": "mol",
+      "explanation": "Mr of CaCO₃ = 40 + 12 + (3 × 16) = 100. Moles = mass ÷ Mr = 50 ÷ 100 = 0.5 mol.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "The lithosphere",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Iron is extracted by reducing iron(III) oxide: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Calculate the mass of iron produced from 320 g of iron(III) oxide. (Ar: Fe = 56, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "224 g",
+      "numeric_answer": 224,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "Mr of Fe₂O₃ = (2 × 56) + (3 × 16) = 112 + 48 = 160. Moles of Fe₂O₃ = 320 ÷ 160 = 2 mol. The ratio Fe₂O₃ : Fe is 1 : 2, so moles of Fe = 4. Mass of Fe = 4 × 56 = 224 g.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Extracting metals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Seawater contains dissolved chloride ions. Describe a chemical test to show that a sample of seawater contains chloride ions, and give the result.",
+      "question_type": "structured",
+      "correct_answer": "Add dilute nitric acid then silver nitrate solution; a white precipitate forms.",
+      "model_answer": "Add a few drops of dilute nitric acid to the sample, then add silver nitrate solution. If chloride ions are present, a white precipitate of silver chloride forms.",
+      "marking_points": [
+        {"text": "Add dilute nitric acid to the sample", "marks": 1, "accepted_variants": ["nitric acid", "dilute nitric acid"], "feedback": "The acid removes carbonate ions that would interfere."},
+        {"text": "Add silver nitrate solution", "marks": 1, "accepted_variants": ["silver nitrate", "AgNO3"], "feedback": "Silver nitrate is the reagent for halide ions."},
+        {"text": "A white precipitate forms (silver chloride)", "marks": 1, "accepted_variants": ["white precipitate", "white ppt", "silver chloride"], "feedback": "A white precipitate confirms chloride ions."}
+      ],
+      "explanation": "The silver nitrate test gives a white precipitate of silver chloride with chloride ions.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "The hydrosphere",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Copper can be extracted by heating copper oxide with carbon. Explain why carbon can be used to extract copper, and describe what happens to the copper oxide and the carbon in terms of oxidation and reduction.",
+      "question_type": "structured",
+      "correct_answer": "Copper is less reactive than carbon, so carbon reduces copper oxide to copper. The copper oxide is reduced (loses oxygen) and the carbon is oxidised (gains oxygen).",
+      "model_answer": "Copper is less reactive than carbon, so carbon can take the oxygen away from the copper oxide. The copper oxide is reduced because it loses oxygen, forming copper. The carbon is oxidised because it gains oxygen, forming carbon dioxide. The word equation is copper oxide + carbon → copper + carbon dioxide.",
+      "marking_points": [
+        {"text": "Copper is less reactive than carbon", "marks": 1, "accepted_variants": ["less reactive than carbon", "carbon more reactive"], "feedback": "Carbon can only displace metals less reactive than itself."},
+        {"text": "So carbon reduces / removes oxygen from the copper oxide", "marks": 1, "accepted_variants": ["carbon removes oxygen", "carbon reduces it", "displaces copper"], "feedback": "Carbon takes the oxygen from the metal oxide."},
+        {"text": "Copper oxide is reduced (loses oxygen)", "marks": 1, "accepted_variants": ["reduced", "loses oxygen"], "feedback": "Reduction is loss of oxygen."},
+        {"text": "Carbon is oxidised (gains oxygen) to form carbon dioxide", "marks": 1, "accepted_variants": ["carbon oxidised", "gains oxygen", "carbon dioxide"], "feedback": "Oxidation is gain of oxygen."}
+      ],
+      "explanation": "Carbon reduces the oxides of metals less reactive than itself; oxygen transfers from the metal oxide to the carbon.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Extracting metals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Aluminium is more reactive than carbon and is extracted from aluminium oxide by electrolysis. Describe how aluminium is extracted by electrolysis, and explain why electrolysis is used instead of reduction with carbon. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Aluminium is more reactive than carbon, so carbon cannot remove the oxygen from aluminium oxide, which is why electrolysis is used instead. The aluminium oxide is first melted, and it is dissolved in molten cryolite to lower the melting point and save energy. An electric current is passed through the molten mixture so that the ions are free to move. The positive aluminium ions move to the negative electrode (cathode), where they gain electrons and are reduced to aluminium metal. The negative oxide ions move to the positive electrode (anode), where they lose electrons to form oxygen. The oxygen reacts with the carbon anodes, so they burn away and must be replaced.",
+      "marking_points": [
+        {"text": "Aluminium is more reactive than carbon, so carbon cannot reduce it", "marks": 1},
+        {"text": "Aluminium oxide is melted and mixed with cryolite to lower the melting point", "marks": 1},
+        {"text": "A current is passed through the molten compound so the ions are free to move", "marks": 1},
+        {"text": "Aluminium ions move to the cathode (negative) and are reduced to aluminium", "marks": 2},
+        {"text": "Oxide ions move to the anode (positive) and form oxygen, which burns the carbon anodes away", "marks": 1}
+      ],
+      "explanation": "Credit the reactivity reason, the use of cryolite, and correct electrode processes for aluminium and oxygen.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Electrolysis",
+      "variation_number": 1
+    }
+  ]
+}

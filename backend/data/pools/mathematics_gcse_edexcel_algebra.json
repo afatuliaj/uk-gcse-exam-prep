@@ -1,0 +1,1426 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Algebra",
+  "questions": [
+    {
+      "question_text": "Expand and simplify 3(x + 4) + 2(x - 1).",
+      "question_type": "mcq",
+      "options": [
+        "A) 5x + 10",
+        "B) 5x + 11",
+        "C) 5x + 2",
+        "D) 6x + 10"
+      ],
+      "correct_answer": "A) 5x + 10",
+      "explanation": "Expand each bracket: 3(x + 4) = 3x + 12 and 2(x - 1) = 2x - 2. Collect like terms: 3x + 2x = 5x and 12 - 2 = 10, giving 5x + 10.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Expanding brackets",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve 4x + 7 = 27.",
+      "question_type": "calculation",
+      "correct_answer": "x = 5",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "explanation": "Subtract 7 from both sides: 4x = 20. Divide both sides by 4: x = 5.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Solving linear equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve x² - 5x - 14 = 0. Give the positive solution.",
+      "question_type": "calculation",
+      "correct_answer": "x = 7",
+      "numeric_answer": 7,
+      "tolerance": 0,
+      "explanation": "Factorise: two numbers multiplying to -14 and adding to -5 are -7 and 2, so (x - 7)(x + 2) = 0. The solutions are x = 7 or x = -2. The positive solution is x = 7.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Solving quadratics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out the value of 3a² - 2b when a = 4 and b = 5.",
+      "question_type": "calculation",
+      "correct_answer": "38",
+      "numeric_answer": 38,
+      "tolerance": 0,
+      "explanation": "Substitute the values: 3 × 4² - 2 × 5 = 3 × 16 - 10 = 48 - 10 = 38.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Substitution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Here are the first four terms of an arithmetic sequence: 5, 8, 11, 14. (a) Find an expression, in terms of n, for the nth term. (b) Work out the 20th term.",
+      "question_type": "structured",
+      "correct_answer": "nth term = 3n + 2; 20th term = 62",
+      "model_answer": "The common difference is 3, so the nth term is 3n + something. Testing n = 1: 3 × 1 = 3, and we need 5, so add 2. The nth term is 3n + 2. The 20th term is 3 × 20 + 2 = 62.",
+      "marking_points": [
+        {
+          "text": "Identifies the common difference of 3 (uses 3n)",
+          "marks": 1,
+          "accepted_variants": [
+            "3n",
+            "difference 3",
+            "common difference 3"
+          ]
+        },
+        {
+          "text": "nth term = 3n + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "3n + 2",
+            "3n+2"
+          ]
+        },
+        {
+          "text": "20th term = 3 × 20 + 2 = 62",
+          "marks": 1,
+          "accepted_variants": [
+            "62"
+          ]
+        }
+      ],
+      "explanation": "For an arithmetic sequence the nth term is (common difference)n + (zeroth term). Difference 3 gives 3n, and 3n + 2 gives 5 when n = 1. At n = 20, 3(20) + 2 = 62.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the simultaneous equations 2x + y = 11 and 3x - y = 9.",
+      "question_type": "structured",
+      "correct_answer": "x = 4, y = 3",
+      "model_answer": "Adding the two equations eliminates y: (2x + y) + (3x - y) = 11 + 9, so 5x = 20 and x = 4. Substitute into 2x + y = 11: 8 + y = 11, so y = 3.",
+      "marking_points": [
+        {
+          "text": "Adds the equations to eliminate y: 5x = 20",
+          "marks": 1,
+          "accepted_variants": [
+            "5x = 20",
+            "add equations",
+            "eliminate y"
+          ]
+        },
+        {
+          "text": "x = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 4",
+            "x=4"
+          ]
+        },
+        {
+          "text": "y = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 3",
+            "y=3"
+          ]
+        }
+      ],
+      "explanation": "The y terms are +y and -y, so adding removes them: 5x = 20 gives x = 4. Substituting back gives y = 3. Check: 2(4) + 3 = 11 and 3(4) - 3 = 9.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Simultaneous equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve 5(x - 3) = 2x + 9.",
+      "question_type": "calculation",
+      "correct_answer": "x = 8",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "explanation": "Expand the bracket: 5x - 15 = 2x + 9. Subtract 2x from both sides: 3x - 15 = 9. Add 15 to both sides: 3x = 24. Divide by 3: x = 8. Check: 5(8 - 3) = 25 and 2(8) + 9 = 25.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Solving linear equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The perimeter of a rectangle is 50 cm. The length of the rectangle is (2x + 5) cm and the width is (x - 1) cm. (a) Show that 6x + 8 = 50. (b) Find the value of x. (c) Work out the width of the rectangle.",
+      "question_type": "structured",
+      "correct_answer": "(b) x = 7  (c) width = 6 cm",
+      "model_answer": "Perimeter = 2(2x + 5) + 2(x - 1) = 4x + 10 + 2x - 2 = 6x + 8, so 6x + 8 = 50. Subtracting 8 gives 6x = 42, so x = 7. The width is x - 1 = 7 - 1 = 6 cm.",
+      "marking_points": [
+        {
+          "text": "Writes the perimeter as 2(2x + 5) + 2(x - 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "2(2x + 5) + 2(x - 1)",
+            "2 lots of each side",
+            "adds all four sides"
+          ],
+          "feedback": "A rectangle has two lengths and two widths."
+        },
+        {
+          "text": "Simplifies to 6x + 8, so 6x + 8 = 50",
+          "marks": 1,
+          "accepted_variants": [
+            "6x + 8",
+            "4x + 10 + 2x - 2"
+          ],
+          "feedback": "Collect the x terms and the numbers separately."
+        },
+        {
+          "text": "Solves to get x = 7",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 7",
+            "6x = 42"
+          ],
+          "feedback": "Subtract 8 then divide by 6."
+        },
+        {
+          "text": "Width = 7 - 1 = 6 cm",
+          "marks": 1,
+          "accepted_variants": [
+            "6",
+            "6 cm"
+          ],
+          "feedback": "Substitute x back into (x - 1)."
+        }
+      ],
+      "explanation": "Perimeter = 2(2x + 5) + 2(x - 1) = 4x + 10 + 2x - 2 = 6x + 8. Setting this equal to 50 gives 6x = 42, so x = 7. The width is x - 1 = 6 cm and the length is 2(7) + 5 = 19 cm. Check: 2(19 + 6) = 50 cm.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Solving linear equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Expand and simplify (x + 2)(x - 1)(x + 4).",
+      "question_type": "short_answer",
+      "correct_answer": "x³ + 5x² + 2x - 8",
+      "accepted_answers": [
+        "x³ + 5x² + 2x - 8",
+        "x^3 + 5x^2 + 2x - 8",
+        "x3 + 5x2 + 2x - 8",
+        "x³+5x²+2x-8"
+      ],
+      "explanation": "Expand two brackets first: (x + 2)(x - 1) = x² - x + 2x - 2 = x² + x - 2. Multiply this by (x + 4): x²(x + 4) = x³ + 4x², x(x + 4) = x² + 4x and -2(x + 4) = -2x - 8. Adding gives x³ + 5x² + 2x - 8. Check at x = 2: (4)(1)(6) = 24 and 8 + 20 + 4 - 8 = 24.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Expanding brackets",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Factorise fully 12x²y - 18xy².",
+      "question_type": "mcq",
+      "options": [
+        "A) 6xy(2x - 3y)",
+        "B) 6xy(2x² - 3y²)",
+        "C) 2xy(6x - 9y)",
+        "D) 6x(2xy - 3y²)"
+      ],
+      "correct_answer": "A) 6xy(2x - 3y)",
+      "explanation": "The highest common factor of 12x²y and 18xy² is 6xy. Dividing gives 12x²y ÷ 6xy = 2x and 18xy² ÷ 6xy = 3y, so the answer is 6xy(2x - 3y). Options C and D are correct factorisations but are not full, because the brackets still share a factor or a y has been left inside.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Factorising",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Factorise 6x² + 11x - 10.",
+      "question_type": "short_answer",
+      "correct_answer": "(3x - 2)(2x + 5)",
+      "accepted_answers": [
+        "(3x - 2)(2x + 5)",
+        "(2x + 5)(3x - 2)",
+        "(3x-2)(2x+5)",
+        "(2x+5)(3x-2)"
+      ],
+      "explanation": "Multiply the first and last coefficients: 6 × (-10) = -60. Two numbers with product -60 and sum +11 are +15 and -4. Split the middle term: 6x² + 15x - 4x - 10 = 3x(2x + 5) - 2(2x + 5) = (3x - 2)(2x + 5). Check: (3x - 2)(2x + 5) = 6x² + 15x - 4x - 10 = 6x² + 11x - 10.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Factorising",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve x² + 6x + 4 = 0. Give your solutions correct to 3 significant figures. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "x = -0.764 or x = -5.24",
+      "model_answer": "The expression does not factorise, so use the quadratic formula with a = 1, b = 6 and c = 4. The discriminant is 6² - 4(1)(4) = 36 - 16 = 20, so x = (-6 ± √20) ÷ 2. Since √20 = 4.4721..., x = (-6 + 4.4721) ÷ 2 = -0.764 or x = (-6 - 4.4721) ÷ 2 = -5.24, both to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Substitutes a = 1, b = 6, c = 4 into the quadratic formula",
+          "marks": 1,
+          "accepted_variants": [
+            "quadratic formula",
+            "-b ± √(b² - 4ac)",
+            "a = 1",
+            "completing the square"
+          ],
+          "feedback": "It does not factorise, so use the formula or complete the square."
+        },
+        {
+          "text": "Works out the discriminant: 36 - 16 = 20",
+          "marks": 1,
+          "accepted_variants": [
+            "20",
+            "36 - 16",
+            "√20"
+          ],
+          "feedback": "b² - 4ac = 36 - 16."
+        },
+        {
+          "text": "x = -0.764 (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "-0.764",
+            "0.764"
+          ],
+          "feedback": "(-6 + 4.472) ÷ 2."
+        },
+        {
+          "text": "x = -5.24 (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "-5.24",
+            "5.24"
+          ],
+          "feedback": "(-6 - 4.472) ÷ 2."
+        }
+      ],
+      "explanation": "Using x = (-b ± √(b² - 4ac)) ÷ 2a with a = 1, b = 6, c = 4: b² - 4ac = 36 - 16 = 20, so x = (-6 ± √20) ÷ 2 = -3 ± √5. With √5 = 2.2360679, the solutions are x = -0.7639 and x = -5.2361, which are -0.764 and -5.24 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Solving quadratics",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A rectangle has an area of 40 cm². The length of the rectangle is (x + 3) cm and the width is x cm. (a) Show that x² + 3x - 40 = 0. (b) Work out the width of the rectangle. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "(b) width = 5 cm",
+      "model_answer": "Area = length × width, so x(x + 3) = 40. Expanding gives x² + 3x = 40, so x² + 3x - 40 = 0. Factorising gives (x + 8)(x - 5) = 0, so x = -8 or x = 5. A width cannot be negative, so x = 5 and the width is 5 cm.",
+      "marking_points": [
+        {
+          "text": "Writes x(x + 3) = 40",
+          "marks": 1,
+          "accepted_variants": [
+            "x(x + 3) = 40",
+            "length × width = 40"
+          ],
+          "feedback": "Area of a rectangle is length × width."
+        },
+        {
+          "text": "Expands and rearranges to x² + 3x - 40 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "x² + 3x - 40 = 0",
+            "x^2 + 3x = 40"
+          ],
+          "feedback": "Move the 40 to the left hand side."
+        },
+        {
+          "text": "Factorises to (x + 8)(x - 5) = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "(x + 8)(x - 5)",
+            "(x-5)(x+8)"
+          ],
+          "feedback": "Two numbers with product -40 and sum +3 are +8 and -5."
+        },
+        {
+          "text": "Width = 5 cm, rejecting x = -8",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "5 cm",
+            "x = 5"
+          ],
+          "feedback": "A length cannot be negative, so reject x = -8."
+        }
+      ],
+      "explanation": "x(x + 3) = 40 gives x² + 3x - 40 = 0. Factors of -40 that add to 3 are 8 and -5, so (x + 8)(x - 5) = 0 and x = -8 or x = 5. The negative root is rejected because a width must be positive, so the width is 5 cm (and the length is 8 cm, giving 5 × 8 = 40 cm²).",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Solving quadratics",
+      "variation_number": 3
+    },
+    {
+      "question_text": "3 adult tickets and 2 child tickets cost £37 in total. 5 adult tickets and 4 child tickets cost £65 in total. Work out the cost of one adult ticket and the cost of one child ticket. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "Adult ticket £9, child ticket £5",
+      "model_answer": "Let a be the cost of an adult ticket and c the cost of a child ticket. Then 3a + 2c = 37 and 5a + 4c = 65. Multiplying the first equation by 2 gives 6a + 4c = 74. Subtracting the second equation gives a = 9. Substituting into 3a + 2c = 37 gives 27 + 2c = 37, so 2c = 10 and c = 5. An adult ticket costs £9 and a child ticket costs £5.",
+      "marking_points": [
+        {
+          "text": "Forms the equations 3a + 2c = 37 and 5a + 4c = 65",
+          "marks": 1,
+          "accepted_variants": [
+            "3a + 2c = 37",
+            "5a + 4c = 65"
+          ],
+          "feedback": "Use letters for the two ticket prices."
+        },
+        {
+          "text": "Multiplies the first equation by 2 to get 6a + 4c = 74",
+          "marks": 1,
+          "accepted_variants": [
+            "6a + 4c = 74",
+            "× 2"
+          ],
+          "feedback": "Make the number of c terms match."
+        },
+        {
+          "text": "Subtracts to eliminate c and finds a = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 9",
+            "74 - 65"
+          ],
+          "feedback": "6a - 5a = a and 74 - 65 = 9."
+        },
+        {
+          "text": "Substitutes back into one of the original equations",
+          "marks": 1,
+          "accepted_variants": [
+            "27 + 2c = 37",
+            "2c = 10",
+            "substitute"
+          ],
+          "feedback": "Put a = 9 into 3a + 2c = 37."
+        },
+        {
+          "text": "Child ticket costs £5",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "£5",
+            "c = 5"
+          ],
+          "feedback": "2c = 10 so c = 5."
+        }
+      ],
+      "explanation": "With 3a + 2c = 37 and 5a + 4c = 65, doubling the first gives 6a + 4c = 74. Subtracting the second removes c: a = 9. Then 3(9) + 2c = 37 gives 2c = 10, so c = 5. Check in the second equation: 5(9) + 4(5) = 45 + 20 = 65.",
+      "marks": 5,
+      "difficulty": "higher",
+      "subcategory": "Simultaneous equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here are the first five terms of an arithmetic sequence: 3, 7, 11, 15, 19. Which of these numbers is also a term in this sequence?",
+      "question_type": "mcq",
+      "options": [
+        "A) 42",
+        "B) 51",
+        "C) 60",
+        "D) 74"
+      ],
+      "correct_answer": "B) 51",
+      "explanation": "The common difference is 4 and the sequence starts at 3, so the nth term is 4n - 1. Setting 4n - 1 = 51 gives 4n = 52 and n = 13, which is a whole number, so 51 is the 13th term. For 42, 60 and 74 the value of n is not a whole number, so they are not terms of the sequence.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here are the first four terms of a quadratic sequence: 4, 11, 22, 37. Find an expression, in terms of n, for the nth term of this sequence.",
+      "question_type": "structured",
+      "correct_answer": "2n² + n + 1",
+      "model_answer": "The first differences are 7, 11 and 15, and the second difference is 4. The coefficient of n² is half the second difference, which is 2, so start with 2n². Subtracting 2n² (which gives 2, 8, 18, 32) from the sequence leaves 2, 3, 4, 5, whose nth term is n + 1. So the nth term is 2n² + n + 1.",
+      "marking_points": [
+        {
+          "text": "Finds first differences 7, 11, 15 and second difference 4",
+          "marks": 1,
+          "accepted_variants": [
+            "7, 11, 15",
+            "second difference 4",
+            "4"
+          ],
+          "feedback": "A constant second difference means the sequence is quadratic."
+        },
+        {
+          "text": "Uses 4 ÷ 2 = 2 to get the 2n² term",
+          "marks": 1,
+          "accepted_variants": [
+            "2n²",
+            "2n^2",
+            "half of 4"
+          ],
+          "feedback": "The n² coefficient is half the second difference."
+        },
+        {
+          "text": "Subtracts 2n² to leave 2, 3, 4, 5 with nth term n + 1",
+          "marks": 1,
+          "accepted_variants": [
+            "n + 1",
+            "2, 3, 4, 5"
+          ],
+          "feedback": "Take 2, 8, 18, 32 away from the original terms."
+        },
+        {
+          "text": "nth term = 2n² + n + 1",
+          "marks": 1,
+          "accepted_variants": [
+            "2n² + n + 1",
+            "2n^2 + n + 1"
+          ],
+          "feedback": "Add the two parts together."
+        }
+      ],
+      "explanation": "First differences 7, 11, 15 give a constant second difference of 4, so the sequence is quadratic with n² coefficient 4 ÷ 2 = 2. The values of 2n² are 2, 8, 18, 32; subtracting these from 4, 11, 22, 37 leaves 2, 3, 4, 5, which has nth term n + 1. So the nth term is 2n² + n + 1. Check at n = 3: 18 + 3 + 1 = 22.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A straight line passes through the points A(1, 5) and B(5, 17). Find the gradient of the line.",
+      "question_type": "calculation",
+      "correct_answer": "3",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "explanation": "Gradient = change in y ÷ change in x = (17 - 5) ÷ (5 - 1) = 12 ÷ 4 = 3.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Straight line graphs",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 1,
+              "y": 5,
+              "label": "A"
+            },
+            {
+              "x": 5,
+              "y": 17,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                1,
+                5
+              ],
+              "to": [
+                5,
+                17
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A line has equation y = 4x - 3. Find the equation of the line that is parallel to it and passes through the point (0, 5).",
+      "question_type": "mcq",
+      "options": [
+        "A) y = 4x + 5",
+        "B) y = -4x + 5",
+        "C) y = 5x + 4",
+        "D) y = -1/4x + 5"
+      ],
+      "correct_answer": "A) y = 4x + 5",
+      "explanation": "Parallel lines have the same gradient, so the new line also has gradient 4. It passes through (0, 5), which is on the y-axis, so the y-intercept is 5 and the equation is y = 4x + 5. Option D has the perpendicular gradient and option C swaps the gradient and the intercept.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Straight line graphs",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The line L has equation 3x + 2y = 12. (a) Find the gradient of L. (b) Find an equation of the line that is perpendicular to L and passes through the point (3, 4).",
+      "question_type": "structured",
+      "correct_answer": "(a) gradient = -3/2  (b) y = (2/3)x + 2",
+      "model_answer": "Rearranging 3x + 2y = 12 gives 2y = -3x + 12, so y = (-3/2)x + 6 and the gradient of L is -3/2. Perpendicular gradients multiply to -1, so the perpendicular gradient is 2/3. Using y - 4 = (2/3)(x - 3) gives y = (2/3)x - 2 + 4, so y = (2/3)x + 2.",
+      "marking_points": [
+        {
+          "text": "Rearranges to y = (-3/2)x + 6",
+          "marks": 1,
+          "accepted_variants": [
+            "y = -3/2 x + 6",
+            "2y = -3x + 12"
+          ],
+          "feedback": "Make y the subject to read off the gradient."
+        },
+        {
+          "text": "Gradient of L = -3/2",
+          "marks": 1,
+          "accepted_variants": [
+            "-3/2",
+            "-1.5"
+          ],
+          "feedback": "The gradient is the coefficient of x."
+        },
+        {
+          "text": "Perpendicular gradient = 2/3",
+          "marks": 1,
+          "accepted_variants": [
+            "2/3",
+            "0.667"
+          ],
+          "feedback": "The negative reciprocal of -3/2 is 2/3."
+        },
+        {
+          "text": "y = (2/3)x + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 2/3 x + 2",
+            "y = (2x + 6)/3",
+            "3y = 2x + 6"
+          ],
+          "feedback": "Substitute (3, 4) to find the intercept."
+        }
+      ],
+      "explanation": "3x + 2y = 12 rearranges to y = (-3/2)x + 6, so the gradient of L is -3/2. The perpendicular gradient is the negative reciprocal, 2/3. Using y - 4 = (2/3)(x - 3) gives y = (2/3)x + 2. Check the point: at x = 3, y = 2 + 2 = 4.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Straight line graphs",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Make t the subject of the formula v = u + at.",
+      "question_type": "short_answer",
+      "correct_answer": "t = (v - u)/a",
+      "accepted_answers": [
+        "t = (v - u)/a",
+        "(v - u)/a",
+        "t=(v-u)/a",
+        "(v-u)/a",
+        "t = (v - u) ÷ a"
+      ],
+      "explanation": "Subtract u from both sides: v - u = at. Divide both sides by a: t = (v - u)/a.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Rearranging formulae",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Make x the subject of the formula y = (3x + 2)/(x - 1).",
+      "question_type": "structured",
+      "correct_answer": "x = (y + 2)/(y - 3)",
+      "model_answer": "Multiply both sides by (x - 1): y(x - 1) = 3x + 2, so yx - y = 3x + 2. Collect the x terms on one side: yx - 3x = y + 2. Factorise: x(y - 3) = y + 2. Divide by (y - 3): x = (y + 2)/(y - 3).",
+      "marking_points": [
+        {
+          "text": "Multiplies both sides by (x - 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "y(x - 1)",
+            "multiply by x - 1"
+          ],
+          "feedback": "Clear the fraction first."
+        },
+        {
+          "text": "Expands to yx - y = 3x + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "yx - y = 3x + 2",
+            "xy - y = 3x + 2"
+          ],
+          "feedback": "Expand the bracket."
+        },
+        {
+          "text": "Collects x terms and factorises: x(y - 3) = y + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "x(y - 3) = y + 2",
+            "yx - 3x"
+          ],
+          "feedback": "Get every x term on one side, then take x out as a factor."
+        },
+        {
+          "text": "x = (y + 2)/(y - 3)",
+          "marks": 1,
+          "accepted_variants": [
+            "(y + 2)/(y - 3)",
+            "(y+2)/(y-3)"
+          ],
+          "feedback": "Divide both sides by (y - 3)."
+        }
+      ],
+      "explanation": "y(x - 1) = 3x + 2 gives yx - y = 3x + 2. Gathering x terms: yx - 3x = y + 2, so x(y - 3) = y + 2 and x = (y + 2)/(y - 3). Check with x = 2: y = 8/1 = 8, and (8 + 2)/(8 - 3) = 10/5 = 2.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Rearranging formulae",
+      "variation_number": 2
+    },
+    {
+      "question_text": "s = ut + ½at². Work out the value of s when u = 6, t = 4 and a = -2.",
+      "question_type": "calculation",
+      "correct_answer": "8",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "explanation": "Substitute the values: s = 6 × 4 + ½ × (-2) × 4². Work out the index first: 4² = 16. Then ½ × (-2) × 16 = -16, and 6 × 4 = 24. So s = 24 - 16 = 8.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Substitution",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve 4x - 3 ≤ 2x + 11.",
+      "question_type": "short_answer",
+      "correct_answer": "x ≤ 7",
+      "accepted_answers": [
+        "x ≤ 7",
+        "x<=7",
+        "x <= 7",
+        "x ≤7",
+        "x is less than or equal to 7"
+      ],
+      "explanation": "Subtract 2x from both sides: 2x - 3 ≤ 11. Add 3 to both sides: 2x ≤ 14. Divide by 2: x ≤ 7. The inequality sign does not flip because we divided by a positive number.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Inequalities",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Solve the inequality x² - 7x + 10 < 0.",
+      "question_type": "structured",
+      "correct_answer": "2 < x < 5",
+      "model_answer": "Factorise: x² - 7x + 10 = (x - 2)(x - 5), so the critical values are x = 2 and x = 5. The graph of y = x² - 7x + 10 is a parabola opening upwards, so it is below the x-axis between the two roots. The solution is 2 < x < 5.",
+      "marking_points": [
+        {
+          "text": "Factorises to (x - 2)(x - 5)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 2)(x - 5)",
+            "(x-2)(x-5)"
+          ],
+          "feedback": "Two numbers with product 10 and sum -7 are -2 and -5."
+        },
+        {
+          "text": "Critical values x = 2 and x = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 2",
+            "x = 5",
+            "2 and 5"
+          ],
+          "feedback": "Set each bracket equal to zero."
+        },
+        {
+          "text": "Recognises the curve is below the x-axis between the roots",
+          "marks": 1,
+          "accepted_variants": [
+            "between",
+            "sketch",
+            "parabola opens upwards"
+          ],
+          "feedback": "A sketch shows where the curve is negative."
+        },
+        {
+          "text": "2 < x < 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2 < x < 5",
+            "2<x<5"
+          ],
+          "feedback": "Strict inequalities, because the question uses < 0."
+        }
+      ],
+      "explanation": "x² - 7x + 10 = (x - 2)(x - 5), so the curve crosses the x-axis at 2 and 5. Since the x² coefficient is positive the parabola opens upwards, so y is negative only between the roots. Therefore 2 < x < 5. Check x = 3: 9 - 21 + 10 = -2, which is less than 0.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Inequalities",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The graph of y = x² - 3x - 4 crosses the x-axis at two points and crosses the y-axis at one point. (a) Find the coordinates of the two points where the graph crosses the x-axis. (b) Write down the coordinates of the point where the graph crosses the y-axis.",
+      "question_type": "structured",
+      "correct_answer": "(a) (4, 0) and (-1, 0)  (b) (0, -4)",
+      "model_answer": "The graph crosses the x-axis where y = 0, so solve x² - 3x - 4 = 0. Factorising gives (x - 4)(x + 1) = 0, so x = 4 or x = -1 and the points are (4, 0) and (-1, 0). The graph crosses the y-axis where x = 0, giving y = -4, so the point is (0, -4).",
+      "marking_points": [
+        {
+          "text": "Factorises x² - 3x - 4 = (x - 4)(x + 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 4)(x + 1)",
+            "(x-4)(x+1)"
+          ],
+          "feedback": "Two numbers with product -4 and sum -3 are -4 and +1."
+        },
+        {
+          "text": "Crosses the x-axis at (4, 0) and (-1, 0)",
+          "marks": 1,
+          "accepted_variants": [
+            "(4, 0)",
+            "(-1, 0)",
+            "x = 4 and x = -1"
+          ],
+          "feedback": "Set y = 0 and solve."
+        },
+        {
+          "text": "Crosses the y-axis at (0, -4)",
+          "marks": 1,
+          "accepted_variants": [
+            "(0, -4)",
+            "-4"
+          ],
+          "feedback": "Substitute x = 0 into the equation."
+        }
+      ],
+      "explanation": "Setting y = 0 gives x² - 3x - 4 = 0, which factorises as (x - 4)(x + 1) = 0, so x = 4 or x = -1 and the x-axis crossings are (4, 0) and (-1, 0). Setting x = 0 gives y = -4, so the y-axis crossing is (0, -4).",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Quadratic and other graphs",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Which of these equations gives a graph that is a circle with centre the origin and radius 5?",
+      "question_type": "mcq",
+      "options": [
+        "A) x² + y² = 5",
+        "B) x² + y² = 25",
+        "C) y = x² + 25",
+        "D) x + y = 5"
+      ],
+      "correct_answer": "B) x² + y² = 25",
+      "explanation": "A circle with centre the origin and radius r has equation x² + y² = r². With r = 5 this is x² + y² = 25. Option A uses the radius instead of its square (so its radius is √5), option C is a parabola and option D is a straight line.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Quadratic and other graphs",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Simplify fully (x² - 9)/(x² + 7x + 12).",
+      "question_type": "short_answer",
+      "correct_answer": "(x - 3)/(x + 4)",
+      "accepted_answers": [
+        "(x - 3)/(x + 4)",
+        "(x-3)/(x+4)",
+        "x - 3 / x + 4",
+        "(x-3)÷(x+4)"
+      ],
+      "explanation": "The numerator is a difference of two squares: x² - 9 = (x - 3)(x + 3). The denominator factorises as x² + 7x + 12 = (x + 3)(x + 4). The common factor (x + 3) cancels, leaving (x - 3)/(x + 4).",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic fractions (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write 3/(x + 2) + 2/(x - 1) as a single fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "(5x + 1)/((x + 2)(x - 1))",
+      "model_answer": "The common denominator is (x + 2)(x - 1). Writing both fractions over it gives [3(x - 1) + 2(x + 2)] / [(x + 2)(x - 1)]. Expanding the numerator gives 3x - 3 + 2x + 4 = 5x + 1, so the answer is (5x + 1)/((x + 2)(x - 1)).",
+      "marking_points": [
+        {
+          "text": "Uses the common denominator (x + 2)(x - 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "(x + 2)(x - 1)",
+            "x² + x - 2"
+          ],
+          "feedback": "Multiply the two denominators together."
+        },
+        {
+          "text": "Numerator is 3(x - 1) + 2(x + 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "3(x - 1) + 2(x + 2)"
+          ],
+          "feedback": "Each numerator is multiplied by the other denominator."
+        },
+        {
+          "text": "Simplifies the numerator to 5x + 1",
+          "marks": 1,
+          "accepted_variants": [
+            "5x + 1",
+            "3x - 3 + 2x + 4"
+          ],
+          "feedback": "Expand and collect like terms."
+        },
+        {
+          "text": "(5x + 1)/((x + 2)(x - 1))",
+          "marks": 1,
+          "accepted_variants": [
+            "(5x + 1)/((x + 2)(x - 1))",
+            "(5x+1)/(x²+x-2)"
+          ],
+          "feedback": "Leave the denominator factorised or expanded."
+        }
+      ],
+      "explanation": "Using the common denominator (x + 2)(x - 1): 3(x - 1) + 2(x + 2) = 3x - 3 + 2x + 4 = 5x + 1, so the sum is (5x + 1)/((x + 2)(x - 1)). Check at x = 0: 3/2 + 2/(-1) = -0.5, and (1)/((2)(-1)) = -0.5.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Algebraic fractions (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "f(x) = 3x - 4 and g(x) = x² + 1. Work out the value of fg(2).",
+      "question_type": "calculation",
+      "correct_answer": "11",
+      "numeric_answer": 11,
+      "tolerance": 0,
+      "explanation": "fg(2) means apply g first, then f. g(2) = 2² + 1 = 5. Then f(5) = 3 × 5 - 4 = 11. (Applying them the other way round would give gf(2) = g(2) = 5, which is a common error.)",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Functions (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "f(x) = (2x + 5)/3. Find f⁻¹(x).",
+      "question_type": "structured",
+      "correct_answer": "f⁻¹(x) = (3x - 5)/2",
+      "model_answer": "Write y = (2x + 5)/3 and rearrange to make x the subject. Multiplying by 3 gives 3y = 2x + 5, so 2x = 3y - 5 and x = (3y - 5)/2. Replacing y with x gives f⁻¹(x) = (3x - 5)/2.",
+      "marking_points": [
+        {
+          "text": "Writes y = (2x + 5)/3 and multiplies both sides by 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3y = 2x + 5",
+            "multiply by 3"
+          ],
+          "feedback": "Clear the fraction first."
+        },
+        {
+          "text": "Rearranges to x = (3y - 5)/2",
+          "marks": 1,
+          "accepted_variants": [
+            "(3y - 5)/2",
+            "2x = 3y - 5"
+          ],
+          "feedback": "Subtract 5 then divide by 2."
+        },
+        {
+          "text": "f⁻¹(x) = (3x - 5)/2",
+          "marks": 1,
+          "accepted_variants": [
+            "(3x - 5)/2",
+            "(3x-5)/2"
+          ],
+          "feedback": "Swap y back to x at the end."
+        }
+      ],
+      "explanation": "The inverse undoes the function, so make x the subject of y = (2x + 5)/3: 3y = 2x + 5, 2x = 3y - 5, x = (3y - 5)/2. Therefore f⁻¹(x) = (3x - 5)/2. Check: f(2) = 9/3 = 3 and f⁻¹(3) = (9 - 5)/2 = 2.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Functions (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The graph of y = f(x) has a minimum point at (3, -2). Write down the coordinates of the minimum point of the graph of y = f(x) + 5.",
+      "question_type": "mcq",
+      "options": [
+        "A) (3, 3)",
+        "B) (8, -2)",
+        "C) (3, -7)",
+        "D) (-2, 3)"
+      ],
+      "correct_answer": "A) (3, 3)",
+      "explanation": "Adding 5 outside the function translates the whole graph 5 units upwards, so the x-coordinate is unchanged and the y-coordinate increases by 5: -2 + 5 = 3, giving (3, 3). Option B translates sideways instead and option C subtracts 5.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Graph transformations (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The graph of y = f(x) has a turning point at (2, -5). Write down the coordinates of the turning point of the graph of (a) y = f(x + 4), (b) y = -f(x).",
+      "question_type": "structured",
+      "correct_answer": "(a) (-2, -5)  (b) (2, 5)",
+      "model_answer": "y = f(x + 4) is a translation of 4 units in the negative x direction, so the turning point moves from (2, -5) to (-2, -5). y = -f(x) is a reflection in the x-axis, so the x-coordinate stays the same and the y-coordinate changes sign, giving (2, 5).",
+      "marking_points": [
+        {
+          "text": "y = f(x + 4) gives the turning point (-2, -5)",
+          "marks": 1,
+          "accepted_variants": [
+            "(-2, -5)",
+            "-2, -5"
+          ],
+          "feedback": "Changes inside the bracket move the graph the opposite way along the x-axis."
+        },
+        {
+          "text": "y = -f(x) gives the turning point (2, 5)",
+          "marks": 1,
+          "accepted_variants": [
+            "(2, 5)",
+            "2, 5"
+          ],
+          "feedback": "A minus outside the function reflects the graph in the x-axis."
+        }
+      ],
+      "explanation": "Inside the bracket, f(x + 4) shifts the graph 4 to the left, so (2, -5) becomes (-2, -5). Outside the function, -f(x) reflects the graph in the x-axis, so (2, -5) becomes (2, 5).",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Graph transformations (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Prove that the sum of any three consecutive integers is always a multiple of 3.",
+      "question_type": "structured",
+      "correct_answer": "n + (n + 1) + (n + 2) = 3n + 3 = 3(n + 1), a multiple of 3",
+      "model_answer": "Let the three consecutive integers be n, n + 1 and n + 2. Their sum is n + (n + 1) + (n + 2) = 3n + 3. This factorises as 3(n + 1). Since n is an integer, n + 1 is an integer, so the sum is 3 times an integer and is therefore always a multiple of 3.",
+      "marking_points": [
+        {
+          "text": "Defines the integers algebraically as n, n + 1, n + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "n, n + 1, n + 2",
+            "n-1, n, n+1"
+          ],
+          "feedback": "Start by writing the numbers in terms of one letter."
+        },
+        {
+          "text": "Adds them to get 3n + 3",
+          "marks": 1,
+          "accepted_variants": [
+            "3n + 3",
+            "3n+3"
+          ],
+          "feedback": "Collect the n terms and the numbers."
+        },
+        {
+          "text": "Factorises to 3(n + 1)",
+          "marks": 1,
+          "accepted_variants": [
+            "3(n + 1)",
+            "3(n+1)"
+          ],
+          "feedback": "Take the 3 out as a common factor."
+        },
+        {
+          "text": "States that 3(n + 1) is 3 times an integer, so a multiple of 3",
+          "marks": 1,
+          "accepted_variants": [
+            "multiple of 3",
+            "divisible by 3",
+            "3 times an integer"
+          ],
+          "feedback": "Finish with a clear conclusion."
+        }
+      ],
+      "explanation": "Writing the integers as n, n + 1 and n + 2 gives a sum of 3n + 3 = 3(n + 1). Because n + 1 is an integer whenever n is, the sum is always 3 times an integer, so it is always a multiple of 3.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Algebraic proof",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Prove that (2n + 3)² - (2n - 3)² is a multiple of 24 for all positive integer values of n.",
+      "question_type": "structured",
+      "correct_answer": "(2n + 3)² - (2n - 3)² = 24n, which is a multiple of 24",
+      "model_answer": "Expanding gives (2n + 3)² = 4n² + 12n + 9 and (2n - 3)² = 4n² - 12n + 9. Subtracting: (4n² + 12n + 9) - (4n² - 12n + 9) = 24n. Since n is a positive integer, 24n is 24 times an integer, so the expression is always a multiple of 24.",
+      "marking_points": [
+        {
+          "text": "Expands (2n + 3)² = 4n² + 12n + 9",
+          "marks": 1,
+          "accepted_variants": [
+            "4n² + 12n + 9",
+            "4n^2 + 12n + 9"
+          ],
+          "feedback": "Square the bracket carefully, do not just square each term."
+        },
+        {
+          "text": "Expands (2n - 3)² = 4n² - 12n + 9",
+          "marks": 1,
+          "accepted_variants": [
+            "4n² - 12n + 9",
+            "4n^2 - 12n + 9"
+          ],
+          "feedback": "The middle term is negative here."
+        },
+        {
+          "text": "Subtracts correctly to get 24n",
+          "marks": 1,
+          "accepted_variants": [
+            "24n"
+          ],
+          "feedback": "The 4n² and the 9 both cancel."
+        },
+        {
+          "text": "States that 24n is 24 times an integer, so a multiple of 24",
+          "marks": 1,
+          "accepted_variants": [
+            "multiple of 24",
+            "24 × n",
+            "divisible by 24"
+          ],
+          "feedback": "Finish with a clear conclusion."
+        }
+      ],
+      "explanation": "(2n + 3)² - (2n - 3)² = (4n² + 12n + 9) - (4n² - 12n + 9) = 24n. As n is an integer, 24n is a multiple of 24 for every value of n. Check at n = 2: 7² - 1² = 49 - 1 = 48 = 24 × 2.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Algebraic proof",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Write x² + 8x + 3 in the form (x + a)² + b, where a and b are integers.",
+      "question_type": "short_answer",
+      "correct_answer": "(x + 4)² - 13",
+      "accepted_answers": [
+        "(x + 4)² - 13",
+        "(x+4)^2 - 13",
+        "(x+4)²-13",
+        "(x + 4)^2 - 13"
+      ],
+      "explanation": "Halve the coefficient of x: 8 ÷ 2 = 4, so start with (x + 4)². Expanding gives x² + 8x + 16, which is 13 more than x² + 8x + 3. Subtract 13: x² + 8x + 3 = (x + 4)² - 13.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Completing the square (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "(a) Write x² - 6x + 11 in the form (x - a)² + b, where a and b are integers. (b) Hence write down the coordinates of the turning point of the graph of y = x² - 6x + 11.",
+      "question_type": "structured",
+      "correct_answer": "(a) (x - 3)² + 2  (b) (3, 2)",
+      "model_answer": "Half of -6 is -3, so start with (x - 3)², which expands to x² - 6x + 9. That is 2 less than x² - 6x + 11, so x² - 6x + 11 = (x - 3)² + 2. The squared bracket is smallest when x = 3, where it equals 0, so the minimum value of y is 2 and the turning point is (3, 2).",
+      "marking_points": [
+        {
+          "text": "Uses (x - 3)², from halving the coefficient of x",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 3)²",
+            "a = 3",
+            "half of 6"
+          ],
+          "feedback": "Halve the coefficient of x to find a."
+        },
+        {
+          "text": "(x - 3)² + 2",
+          "marks": 1,
+          "accepted_variants": [
+            "(x - 3)² + 2",
+            "(x-3)^2 + 2"
+          ],
+          "feedback": "(x - 3)² = x² - 6x + 9, so add 2."
+        },
+        {
+          "text": "Identifies the turning point x-coordinate as 3",
+          "marks": 1,
+          "accepted_variants": [
+            "x = 3",
+            "3"
+          ],
+          "feedback": "The bracket is zero when x = 3."
+        },
+        {
+          "text": "Turning point is (3, 2)",
+          "marks": 1,
+          "accepted_variants": [
+            "(3, 2)",
+            "3, 2"
+          ],
+          "feedback": "The minimum value of y is b."
+        }
+      ],
+      "explanation": "x² - 6x + 11 = (x - 3)² - 9 + 11 = (x - 3)² + 2. Since (x - 3)² is never negative, the smallest value of y is 2, reached when x = 3, so the turning point is the minimum point (3, 2).",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Completing the square (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here are the first five terms of an arithmetic sequence. 4, 11, 18, 25, 32",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Sequences and nth term",
+      "variation_number": 90,
+      "correct_answer": "(a) 39; (b) 7n - 3; (c) yes, 200 is the 29th term",
+      "explanation": "The terms go up by 7 each time, so the next term is 32 + 7 = 39. The nth term is 7n - 3, because 7 × 1 - 3 = 4 and 7 × 5 - 3 = 32. Setting 7n - 3 = 200 gives 7n = 203 and n = 29. Since 29 is a whole number, 200 is a term of the sequence, the 29th term.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the next term of the sequence.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "39",
+          "numeric_answer": 39,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "Find an expression, in terms of n, for the nth term of the sequence.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "7n - 3",
+          "accepted_answers": [
+            "7n - 3",
+            "7n-3",
+            "-3 + 7n",
+            "7 n - 3"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Is 200 a term of this sequence? You must show all your working.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "yes, because 7n - 3 = 200 gives n = 29, a whole number",
+          "marking_points": [
+            {
+              "text": "forms and solves 7n - 3 = 200 to get n = 29",
+              "marks": 1,
+              "accepted_variants": [
+                "29",
+                "7n = 203",
+                "n = 29"
+              ],
+              "feedback": "Set the nth term equal to 200 and solve for n."
+            },
+            {
+              "text": "states yes because n is a whole number",
+              "marks": 1,
+              "accepted_variants": [
+                "yes",
+                "whole number",
+                "integer",
+                "29th term"
+              ],
+              "feedback": "A term number must be a positive whole number, and 29 is."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The straight line L passes through the points A(-2, 1) and B(4, 13), as shown on the grid.",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Straight line graphs",
+      "variation_number": 91,
+      "correct_answer": "(a) 2; (b) y = 2x + 5; (c) y = 2x - 3",
+      "explanation": "Gradient = change in y ÷ change in x = (13 - 1) ÷ (4 - (-2)) = 12 ÷ 6 = 2. Using y = 2x + c with the point A(-2, 1) gives 1 = 2 × (-2) + c, so c = 5 and the line L is y = 2x + 5 (checking with B: 2 × 4 + 5 = 13). Parallel lines have equal gradients, and a line through (0, -3) has intercept -3, so the line M is y = 2x - 3.",
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": -2,
+              "y": 1,
+              "label": "A"
+            },
+            {
+              "x": 4,
+              "y": 13,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -2,
+                1
+              ],
+              "to": [
+                4,
+                13
+              ]
+            }
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the gradient of the line L.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "2",
+          "numeric_answer": 2,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "Find an equation of the line L. Give your answer in the form y = mx + c.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "y = 2x + 5",
+          "accepted_answers": [
+            "y = 2x + 5",
+            "y=2x+5",
+            "2x + 5"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "The line M is parallel to L and passes through the point (0, -3). Write down an equation of the line M.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "y = 2x - 3",
+          "accepted_answers": [
+            "y = 2x - 3",
+            "y=2x-3",
+            "2x - 3"
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "3 adult tickets and 2 child tickets cost £37 in total. 5 adult tickets and 4 child tickets cost £65 in total. The cost of an adult ticket is £a and the cost of a child ticket is £c.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Simultaneous equations",
+      "variation_number": 92,
+      "correct_answer": "(a) 3a + 2c = 37 and 5a + 4c = 65; (b) £9; (c) £51",
+      "explanation": "The two equations are 3a + 2c = 37 and 5a + 4c = 65. Doubling the first gives 6a + 4c = 74, and subtracting 5a + 4c = 65 from it leaves a = 9, so an adult ticket costs £9. Substituting back, 3 × 9 + 2c = 37, so 2c = 10 and c = 5, a child ticket costs £5 (check: 5 × 9 + 4 × 5 = 65). The cost of 4 adult and 3 child tickets is 4 × 9 + 3 × 5 = 36 + 15 = £51.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down two equations in terms of a and c.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "3a + 2c = 37 and 5a + 4c = 65",
+          "accepted_answers": [
+            "3a + 2c = 37 and 5a + 4c = 65",
+            "3a+2c=37, 5a+4c=65",
+            "3a+2c=37 and 5a+4c=65"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Solve your equations to find the cost of an adult ticket. You must show all your working.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£9",
+          "numeric_answer": 9,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "Use your answers to work out the total cost of 4 adult tickets and 3 child tickets.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£51",
+          "numeric_answer": 51,
+          "tolerance": 0,
+          "unit": "£"
+        }
+      ]
+    },
+    {
+      "question_text": "A rectangle has a length of (x + 5) cm and a width of (x + 2) cm. The area of the rectangle is 40 cm².",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Solving quadratics",
+      "variation_number": 93,
+      "correct_answer": "(a) proof; (b) x = 3 or x = -10; (c) x = -10 gives negative side lengths, so the length is 8 cm",
+      "explanation": "Area = (x + 5)(x + 2) = x² + 7x + 10, and this equals 40, so x² + 7x + 10 - 40 = 0, giving x² + 7x - 30 = 0. Factorising, (x + 10)(x - 3) = 0, so x = -10 or x = 3. If x = -10 the sides would be -5 cm and -8 cm, which is impossible, so x = 3. The length is x + 5 = 8 cm and the width is x + 2 = 5 cm, and 8 × 5 = 40 cm² as required.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Show that x² + 7x - 30 = 0.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "(x + 5)(x + 2) = x² + 7x + 10 = 40, so x² + 7x - 30 = 0",
+          "marking_points": [
+            {
+              "text": "expands (x + 5)(x + 2) to x² + 7x + 10",
+              "marks": 1,
+              "accepted_variants": [
+                "x² + 7x + 10",
+                "x^2 + 7x + 10",
+                "7x + 10"
+              ],
+              "feedback": "Multiply out the two brackets for the area."
+            },
+            {
+              "text": "sets the area equal to 40 and rearranges",
+              "marks": 1,
+              "accepted_variants": [
+                "= 40",
+                "- 30",
+                "x² + 7x - 30 = 0"
+              ],
+              "feedback": "Subtract 40 from both sides to get zero on the right."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Solve x² + 7x - 30 = 0. You must show all your working.",
+          "marks": 3,
+          "question_type": "short_answer",
+          "correct_answer": "x = 3 or x = -10",
+          "accepted_answers": [
+            "x = 3 or x = -10",
+            "3 and -10",
+            "x=3, x=-10",
+            "3, -10",
+            "-10, 3"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Explain why one of the solutions in part (b) cannot be used here, and write down the length of the rectangle.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "x = -10 gives negative side lengths, so x = 3 and the length is 8 cm",
+          "marking_points": [
+            {
+              "text": "x = -10 would give negative lengths, which is impossible",
+              "marks": 1,
+              "accepted_variants": [
+                "negative",
+                "cannot be negative",
+                "-10",
+                "impossible"
+              ],
+              "feedback": "A side of a rectangle cannot have a negative length."
+            },
+            {
+              "text": "length = 8 cm",
+              "marks": 1,
+              "accepted_variants": [
+                "8",
+                "8 cm"
+              ],
+              "feedback": "x = 3, so the length is 3 + 5 = 8 cm."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The formula F = 1.8C + 32 changes a temperature C, in degrees Celsius, into a temperature F, in degrees Fahrenheit.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Rearranging formulae",
+      "variation_number": 94,
+      "correct_answer": "(a) 77 °F; (b) C = (F - 32) ÷ 1.8; (c) -15 °C",
+      "explanation": "When C = 25, F = 1.8 × 25 + 32 = 45 + 32 = 77 °F. To make C the subject, subtract 32 from both sides to get F - 32 = 1.8C, then divide by 1.8 to get C = (F - 32) ÷ 1.8. When F = 5, C = (5 - 32) ÷ 1.8 = -27 ÷ 1.8 = -15 °C.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the value of F when C = 25.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "77 °F",
+          "numeric_answer": 77,
+          "tolerance": 0,
+          "unit": "°F"
+        },
+        {
+          "label": "(b)",
+          "text": "Make C the subject of the formula.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "C = (F - 32) ÷ 1.8",
+          "accepted_answers": [
+            "C = (F - 32) ÷ 1.8",
+            "C=(F-32)/1.8",
+            "C = (F - 32)/1.8",
+            "(F-32)/1.8",
+            "C = (5/9)(F - 32)"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Use your answer to part (b) to work out the temperature in degrees Celsius when F = 5.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "-15 °C",
+          "numeric_answer": -15,
+          "tolerance": 0,
+          "unit": "°C"
+        }
+      ]
+    }
+  ]
+}

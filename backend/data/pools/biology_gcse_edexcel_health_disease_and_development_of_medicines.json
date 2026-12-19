@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Health, Disease, and Development of Medicines",
+  "questions": [
+    {
+      "question_text": "Malaria is spread by mosquitoes acting as vectors. What type of pathogen causes malaria?",
+      "question_type": "mcq",
+      "options": ["A) A protist", "B) A bacterium", "C) A virus", "D) A fungus"],
+      "correct_answer": "A) A protist",
+      "explanation": "Malaria is caused by a protist (Plasmodium). The protist is carried by mosquitoes, which act as vectors, transferring the pathogen when they feed on blood.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Pathogens and communicable disease",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of white blood cell that produces antibodies.",
+      "question_type": "short_answer",
+      "correct_answer": "lymphocyte",
+      "accepted_answers": ["lymphocyte", "lymphocytes"],
+      "explanation": "Lymphocytes are white blood cells that produce antibodies. The antibodies are specific to the antigens on a pathogen and help to destroy it.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The immune system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Give the type of medicine that can be used to treat a bacterial infection but has no effect on viruses.",
+      "question_type": "short_answer",
+      "correct_answer": "antibiotics",
+      "accepted_answers": ["antibiotic", "antibiotics"],
+      "explanation": "Antibiotics kill bacteria or stop them growing. They do not work against viruses, because viruses reproduce inside the body's own cells, so a different approach is needed for viral infections.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Treating disease",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how vaccination protects a person from becoming ill with a disease.",
+      "question_type": "structured",
+      "correct_answer": "a vaccine contains dead or inactive pathogen; lymphocytes produce antibodies and memory cells; on reinfection antibodies are made quickly, destroying the pathogen before illness",
+      "model_answer": "A vaccine contains a dead or inactive (weakened) form of a pathogen, or its antigens. When it is injected, the white blood cells (lymphocytes) respond by producing antibodies, and memory cells are made. If the person is later infected by the live pathogen, the memory cells produce the correct antibodies very quickly and in large amounts. The pathogen is destroyed before the person becomes ill, so they are immune.",
+      "marking_points": [
+        {"text": "A vaccine contains a dead or inactive (weakened) pathogen or its antigens", "marks": 1, "accepted_variants": ["dead pathogen", "inactive pathogen", "weakened pathogen", "antigens"], "feedback": "The pathogen cannot cause the disease."},
+        {"text": "Lymphocytes produce antibodies and memory cells are made", "marks": 1, "accepted_variants": ["produce antibodies", "memory cells", "white blood cells respond"], "feedback": "This is the primary immune response."},
+        {"text": "On reinfection, antibodies are produced quickly and in large amounts, destroying the pathogen before illness", "marks": 1, "accepted_variants": ["antibodies made quickly", "faster response", "destroy pathogen before illness"], "feedback": "This is the faster secondary response."}
+      ],
+      "explanation": "One mark for the contents of the vaccine, one for the primary response and memory cells, one for the rapid secondary response.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "The immune system",
+      "variation_number": 2
+    },
+    {
+      "question_text": "New drugs must be tested before doctors can prescribe them. Describe the stages of testing a new drug, from preclinical testing through to clinical trials.",
+      "question_type": "structured",
+      "correct_answer": "preclinical testing on cells, tissues and animals; clinical trials on healthy volunteers for safety at low doses; then on patients to find the best dose and check it works; double-blind trials with a placebo",
+      "model_answer": "A new drug is first tested in preclinical trials on cells and tissues, and then on animals, to check for safety and whether it works. If it passes, it moves to clinical trials. It is first given to healthy volunteers, starting with a very low dose, to test that it is safe. Then it is tested on patients who have the illness to find the best (optimum) dose and to check that it works. Clinical trials are often double-blind, with some patients given a placebo, so that neither the doctor nor the patient knows who is receiving the real drug.",
+      "marking_points": [
+        {"text": "Preclinical testing on cells and tissues, then on animals", "marks": 1, "accepted_variants": ["cells and tissues", "tested on animals", "preclinical"], "feedback": "This checks toxicity and efficacy before human use."},
+        {"text": "Clinical trials use healthy volunteers first, at low doses, to test safety", "marks": 1, "accepted_variants": ["healthy volunteers", "low dose", "test safety"], "feedback": "Safety is checked before effectiveness."},
+        {"text": "Then tested on patients to find the optimum dose and check it works", "marks": 1, "accepted_variants": ["tested on patients", "optimum dose", "check it works"], "feedback": "This finds the best dose and confirms efficacy."},
+        {"text": "Double-blind trials use a placebo so neither doctor nor patient knows who has the drug", "marks": 1, "accepted_variants": ["double-blind", "placebo", "neither knows"], "feedback": "This reduces bias in the results."}
+      ],
+      "explanation": "One mark each for preclinical testing, healthy-volunteer safety trials, patient efficacy and dosing trials, and the use of double-blind or placebo.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Developing new medicines",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Cardiovascular disease is a non-communicable disease. Describe the risk factors for cardiovascular disease and evaluate the different ways it can be treated.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Cardiovascular disease has several risk factors, including a poor diet high in saturated fat and salt, smoking, drinking too much alcohol, a lack of exercise and obesity. It can be treated in different ways. Lifestyle changes, such as improving diet, exercising more and stopping smoking, are cheap and low risk, but rely on the patient. Medicines, such as statins to lower blood cholesterol or anticoagulants to reduce clotting, are effective but can have side effects and must be taken long term. Surgical treatments, such as fitting a stent to widen a narrowed artery, or a heart transplant, can be very effective but carry greater risks and are expensive. A good answer compares these treatments and reaches a judgement.",
+      "marking_points": [
+        {"text": "Risk factors such as poor diet (high fat or salt), smoking, alcohol, lack of exercise or obesity", "marks": 2},
+        {"text": "Lifestyle treatments: improved diet, exercise, stopping smoking (low risk, low cost, rely on the patient)", "marks": 1},
+        {"text": "Medication: statins to lower cholesterol or anticoagulants to reduce clotting", "marks": 2},
+        {"text": "Surgery such as stents or transplants, with a comparison or judgement of the treatments", "marks": 1}
+      ],
+      "explanation": "Credit at least two risk factors and an evaluation covering lifestyle, medication and surgery with a judgement.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Non-communicable disease",
+      "variation_number": 1
+    }
+  ]
+}

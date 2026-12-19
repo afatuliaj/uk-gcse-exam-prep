@@ -1,0 +1,101 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Transition Elements and Organic Nitrogen Chemistry",
+  "questions": [
+    {
+      "question_text": "What is the electron configuration of the Fe²⁺ ion? (Iron has atomic number 26.)",
+      "question_type": "mcq",
+      "options": [
+        "A) [Ar]3d⁴4s²",
+        "B) [Ar]3d⁶",
+        "C) [Ar]3d⁵4s¹",
+        "D) [Ar]3d⁸"
+      ],
+      "correct_answer": "B) [Ar]3d⁶",
+      "explanation": "A neutral iron atom is [Ar]3d⁶4s². When transition metal atoms form ions, the 4s electrons are removed before the 3d electrons. Removing the two 4s electrons to form Fe²⁺ leaves [Ar]3d⁶.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Electron configuration of ions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a titration, 25.0 cm³ of a solution of iron(II) ions required 24.0 cm³ of 0.0200 mol/dm³ potassium manganate(VII) for complete reaction in acidic conditions. The equation is MnO4⁻ + 5Fe²⁺ + 8H⁺ gives Mn²⁺ + 5Fe³⁺ + 4H2O. Calculate the concentration of the iron(II) ions.",
+      "question_type": "calculation",
+      "correct_answer": "0.0960 mol/dm³",
+      "numeric_answer": 0.096,
+      "tolerance": 0.001,
+      "unit": "mol/dm³",
+      "explanation": "Moles of MnO4⁻ = 0.0200 x (24.0 / 1000) = 0.000480 mol. The ratio MnO4⁻ : Fe²⁺ is 1 : 5, so moles of Fe²⁺ = 5 x 0.000480 = 0.00240 mol. Concentration of Fe²⁺ = 0.00240 / (25.0 / 1000) = 0.00240 / 0.0250 = 0.0960 mol/dm³.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Redox titrations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The amino acid glycine has the formula C2H5NO2 and a relative molecular mass of 75.0. Calculate the percentage by mass of nitrogen in glycine. (Ar: N = 14.0)",
+      "question_type": "calculation",
+      "correct_answer": "18.7 %",
+      "numeric_answer": 18.7,
+      "tolerance": 0.3,
+      "unit": "%",
+      "explanation": "Glycine contains one nitrogen atom, so the mass of nitrogen in one mole is 14.0. Percentage by mass of nitrogen = (mass of nitrogen / Mr) x 100 = (14.0 / 75.0) x 100 = 18.7 %.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Amino acids",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why aqueous solutions of transition metal ions are usually coloured, and state what is meant by the terms ligand and coordination number.",
+      "question_type": "structured",
+      "correct_answer": "In a complex the d orbitals split; an electron absorbs visible light and is promoted; the colour seen is the complement. A ligand donates a lone pair in a coordinate bond; coordination number is the number of such bonds.",
+      "model_answer": "In a complex ion the d orbitals of the transition metal are split into two slightly different energy levels by the ligands. An electron in the lower level can absorb a particular wavelength of visible light and be promoted to the higher level. The light that is not absorbed passes through, so the colour seen is the complementary colour of the light that was absorbed. A ligand is an ion or molecule that has a lone pair of electrons which it donates to the metal ion to form a coordinate (dative) bond. The coordination number is the number of coordinate bonds formed between the ligands and the central metal ion.",
+      "marking_points": [
+        { "text": "In a complex the d orbitals split into two energy levels", "marks": 1, "accepted_variants": ["d orbitals split", "two d energy levels", "d subshell splits"], "feedback": "Ligands cause the d orbitals to split." },
+        { "text": "An electron absorbs visible light and is promoted; the colour seen is the complement of the light absorbed", "marks": 1, "accepted_variants": ["electron promoted", "absorbs light", "complementary colour"], "feedback": "Colour arises from d to d electron promotion." },
+        { "text": "A ligand donates a lone pair to form a coordinate (dative) bond to the metal", "marks": 1, "accepted_variants": ["lone pair donor", "dative bond", "coordinate bond"], "feedback": "Define a ligand as a lone-pair donor." },
+        { "text": "Coordination number is the number of coordinate bonds to the central metal ion", "marks": 1, "accepted_variants": ["number of coordinate bonds", "number of dative bonds"], "feedback": "Coordination number counts the coordinate bonds." }
+      ],
+      "explanation": "Colour comes from d to d electron transitions absorbing visible light; a ligand is a lone-pair donor and the coordination number counts the coordinate bonds.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Complex ions and colour",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Ethylamine, CH3CH2NH2, acts as a base. Explain why it is basic and write an equation for its reaction with hydrochloric acid.",
+      "question_type": "structured",
+      "correct_answer": "The nitrogen lone pair can accept a proton; CH3CH2NH2 + HCl gives CH3CH2NH3⁺Cl⁻.",
+      "model_answer": "The nitrogen atom in ethylamine has a lone pair of electrons. This lone pair can accept a proton, an H⁺ ion, by forming a coordinate bond to it, so ethylamine acts as a base. When it reacts with hydrochloric acid it forms the salt ethylammonium chloride: CH3CH2NH2 + HCl gives CH3CH2NH3⁺Cl⁻.",
+      "marking_points": [
+        { "text": "The nitrogen atom has a lone pair of electrons", "marks": 1, "accepted_variants": ["lone pair on nitrogen", "N has a lone pair"], "feedback": "Basicity comes from the nitrogen lone pair." },
+        { "text": "The lone pair accepts a proton (H⁺), so it acts as a base", "marks": 1, "accepted_variants": ["accepts a proton", "proton acceptor", "accepts H+"], "feedback": "A base is a proton acceptor." },
+        { "text": "Equation: CH3CH2NH2 + HCl gives CH3CH2NH3⁺Cl⁻", "marks": 1, "accepted_variants": ["forms ethylammonium chloride", "CH3CH2NH3Cl", "salt formed"], "feedback": "The amine and acid form an ammonium salt." }
+      ],
+      "explanation": "The nitrogen lone pair accepts a proton, so ethylamine is a base and forms ethylammonium chloride with hydrochloric acid.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Amines",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Transition metals and their compounds are widely used as catalysts. Explain, using examples, how transition metals act as homogeneous and heterogeneous catalysts, and why their ability to have variable oxidation states is important.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Transition metals show variable oxidation states because the 4s and 3d sub-shells are very close in energy, so different numbers of electrons can be lost or gained and the metal can change oxidation state during a reaction. As a homogeneous catalyst, the metal is in the same phase as the reactants and provides an alternative route of lower activation energy by forming intermediates. For example, Fe²⁺ and Fe³⁺ ions catalyse the reaction between iodide ions and peroxodisulfate ions, S2O8²⁻, because Fe³⁺ oxidises I⁻ and is reduced to Fe²⁺, which is then re-oxidised back to Fe³⁺ by S2O8²⁻. As a heterogeneous catalyst, the metal is in a different phase from the reactants; the reactants adsorb onto active sites on the metal surface, which weakens their bonds so the reaction can occur, and the products then desorb. Examples include iron in the Haber process and vanadium(V) oxide in the Contact process. In both types of catalysis the ability to change oxidation state lets the metal accept and donate electrons during the catalytic cycle.",
+      "marking_points": [
+        { "text": "Variable oxidation states arise because the 4s and 3d sub-shells are close in energy, so the metal can change oxidation state", "marks": 2 },
+        { "text": "Homogeneous catalyst (same phase) forms intermediates giving a lower activation energy, e.g. Fe²⁺/Fe³⁺ with I⁻ and S2O8²⁻", "marks": 2 },
+        { "text": "Heterogeneous catalyst (different phase): reactants adsorb onto active sites, bonds weaken, then products desorb", "marks": 2 },
+        { "text": "Named examples such as iron in the Haber process or vanadium(V) oxide in the Contact process; changing oxidation state lets the metal accept and donate electrons", "marks": 2 }
+      ],
+      "explanation": "A full answer links close 4s/3d energies to variable oxidation states, and explains homogeneous catalysis by intermediates and heterogeneous catalysis by adsorption, with named examples.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Transition metals as catalysts",
+      "variation_number": 2
+    }
+  ]
+}

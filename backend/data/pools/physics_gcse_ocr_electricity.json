@@ -1,0 +1,201 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Electricity",
+  "questions": [
+    {
+      "question_text": "Which statement correctly describes electric current?",
+      "question_type": "mcq",
+      "options": [
+        "A) The rate of flow of electric charge",
+        "B) The energy transferred per unit charge",
+        "C) The opposition to the flow of charge",
+        "D) The force acting on a charge"
+      ],
+      "correct_answer": "A) The rate of flow of electric charge",
+      "explanation": "Electric current is the rate of flow of electric charge, measured in amperes. The energy per unit charge is the potential difference, the opposition to flow is the resistance, and the force on a charge is a separate quantity.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Current",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A current of 0.5 A flows through a resistor of resistance 12 Ω. Calculate the potential difference across the resistor.",
+      "question_type": "calculation",
+      "correct_answer": "6 V",
+      "numeric_answer": 6,
+      "tolerance": 0,
+      "unit": "V",
+      "explanation": "potential difference = current × resistance = 0.5 × 12 = 6 V.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Ohm's law",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "components": [
+            {
+              "type": "ammeter",
+              "label": "0.5 A"
+            },
+            {
+              "type": "resistor",
+              "label": "12 Ω"
+            },
+            {
+              "type": "voltmeter"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A current of 0.2 A flows through a lamp for 50 s. Calculate the charge that flows through the lamp.",
+      "question_type": "calculation",
+      "correct_answer": "10 C",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "unit": "C",
+      "explanation": "charge = current × time = 0.2 × 50 = 10 C.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Charge",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A current of 4 A flows through a resistor of resistance 5 Ω. Calculate the power dissipated in the resistor.",
+      "question_type": "calculation",
+      "correct_answer": "80 W",
+      "numeric_answer": 80,
+      "tolerance": 0,
+      "unit": "W",
+      "explanation": "power = current squared × resistance = 4² × 5 = 16 × 5 = 80 W.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Electrical power",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "components": [
+            {
+              "type": "ammeter",
+              "label": "4 A"
+            },
+            {
+              "type": "resistor",
+              "label": "5 Ω"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Two resistors are connected in series with a cell. (a) State how the current in a series circuit compares at different points around the circuit. (b) The resistors have values of 4 Ω and 6 Ω. Calculate the total resistance of the circuit. (c) The cell provides a potential difference of 5 V. Calculate the current in the circuit.",
+      "question_type": "structured",
+      "correct_answer": "(a) The current is the same at every point. (b) Total resistance = 4 + 6 = 10 Ω. (c) Current = 5 ÷ 10 = 0.5 A.",
+      "model_answer": "In a series circuit there is only one path, so the current is the same at every point in the circuit. The resistors add in series, so the total resistance is 4 + 6 = 10 Ω. Using potential difference = current × resistance, the current is potential difference divided by resistance = 5 ÷ 10 = 0.5 A.",
+      "marking_points": [
+        {
+          "text": "The current is the same at every point in a series circuit",
+          "marks": 1,
+          "accepted_variants": [
+            "same",
+            "same everywhere",
+            "same at all points",
+            "constant"
+          ],
+          "feedback": "Series circuits have a single path, so current is constant."
+        },
+        {
+          "text": "Total resistance = 4 + 6 = 10 Ω",
+          "marks": 1,
+          "accepted_variants": [
+            "10",
+            "10 ohms",
+            "10 Ω",
+            "add them"
+          ],
+          "feedback": "Resistances add in series."
+        },
+        {
+          "text": "Uses current = potential difference ÷ resistance",
+          "marks": 1,
+          "accepted_variants": [
+            "V/R",
+            "5/10",
+            "voltage over resistance",
+            "5 divided by 10"
+          ],
+          "feedback": "Rearrange V = I × R for current."
+        },
+        {
+          "text": "Current = 0.5 A",
+          "marks": 1,
+          "accepted_variants": [
+            "0.5",
+            "0.5 a",
+            "0.5 amps",
+            "half an amp"
+          ],
+          "feedback": "5 ÷ 10 = 0.5 A."
+        }
+      ],
+      "explanation": "One mark for the series current rule, one for the total resistance, and two for correctly calculating the current.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Series circuits",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "emf": "5 V",
+          "components": [
+            {
+              "type": "resistor",
+              "label": "4 Ω"
+            },
+            {
+              "type": "resistor",
+              "label": "6 Ω"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Explain why the resistance of a filament lamp increases as the current through it increases. Refer to the movement of the particles in the metal filament in your answer.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "As the current through the filament increases, more energy is transferred to the filament each second, so its temperature rises. The higher temperature makes the metal ions in the filament vibrate more strongly. The flowing electrons collide more often with these vibrating ions, which makes it harder for the electrons to move through the metal. This greater opposition to the flow of charge means the resistance of the filament increases. This is why the current through a filament lamp is not directly proportional to the potential difference.",
+      "marking_points": [
+        {
+          "text": "A larger current heats the filament so its temperature rises",
+          "marks": 2
+        },
+        {
+          "text": "The metal ions vibrate more, so the electrons collide with them more often",
+          "marks": 2
+        },
+        {
+          "text": "The increased number of collisions opposes the flow of charge, so the resistance increases",
+          "marks": 2
+        }
+      ],
+      "explanation": "Credit the link between larger current, higher temperature, more vibration and collisions, and increased resistance.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Resistance",
+      "variation_number": 1
+    }
+  ]
+}

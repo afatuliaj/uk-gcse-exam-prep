@@ -1,0 +1,1034 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Number",
+  "questions": [
+    {
+      "question_text": "Round 3.7482 to 2 decimal places.",
+      "question_type": "mcq",
+      "options": [
+        "A) 3.74",
+        "B) 3.75",
+        "C) 3.70",
+        "D) 3.748"
+      ],
+      "correct_answer": "B) 3.75",
+      "explanation": "The third decimal digit is 8, so the second decimal place rounds up: 3.75.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Place value and rounding",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A coat costs £80. In a sale it is reduced by 15%. Work out the sale price.",
+      "question_type": "calculation",
+      "correct_answer": "£68",
+      "numeric_answer": 68,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "15% of 80 = 12, so 80 − 12 = £68.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Money problems",
+      "variation_number": 1
+    },
+    {
+      "question_text": "After a 20% increase, a season ticket costs £54. Work out the original price.",
+      "question_type": "calculation",
+      "correct_answer": "£45",
+      "numeric_answer": 45,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "£54 is 120% of the original, so original = 54 ÷ 1.2 = £45.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Money problems",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 2/3 + 1/4. Give your answer as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "11/12",
+      "accepted_answers": [
+        "11/12"
+      ],
+      "explanation": "Using a common denominator of 12: 8/12 + 3/12 = 11/12.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Fractions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write 0.00042 in standard form.",
+      "question_type": "short_answer",
+      "correct_answer": "4.2 × 10⁻⁴",
+      "accepted_answers": [
+        "4.2 x 10^-4",
+        "4.2×10^-4",
+        "4.2*10^-4",
+        "4.2e-4",
+        "4.2 x 10^(-4)"
+      ],
+      "explanation": "Move the decimal point 4 places right to get 4.2, so 4.2 × 10⁻⁴.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out the value of 2^5.",
+      "question_type": "calculation",
+      "correct_answer": "32",
+      "numeric_answer": 32,
+      "tolerance": 0,
+      "explanation": "2 × 2 × 2 × 2 × 2 = 32.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Powers and roots",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out the highest common factor (HCF) of 24 and 36.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "24 = 2²×3 and 36 = 2²×3², so the HCF = 2²×3 = 12.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out the lowest common multiple (LCM) of 4 and 6.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "Multiples of 4: 4, 8, 12; multiples of 6: 6, 12. The lowest common one is 12.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Estimate the value of 29.8 × 4.1 by rounding each number to 1 significant figure. Show your working.",
+      "question_type": "structured",
+      "correct_answer": "120",
+      "model_answer": "29.8 ≈ 30 and 4.1 ≈ 4, so 30 × 4 = 120.",
+      "marking_points": [
+        {
+          "text": "Rounds each number to 1 s.f. (30 and 4)",
+          "marks": 1,
+          "accepted_variants": [
+            "30"
+          ]
+        },
+        {
+          "text": "30 × 4 = 120",
+          "marks": 1,
+          "accepted_variants": [
+            "120"
+          ]
+        }
+      ],
+      "explanation": "Round to 1 s.f. then multiply: 30 × 4 = 120.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Estimation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out −5 + 8.",
+      "question_type": "mcq",
+      "options": [
+        "A) −3",
+        "B) 3",
+        "C) 13",
+        "D) −13"
+      ],
+      "correct_answer": "B) 3",
+      "explanation": "Starting at −5 and adding 8 gives 3.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Negative numbers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write 0.04617 correct to 2 significant figures. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.04",
+        "B) 0.046",
+        "C) 0.05",
+        "D) 0.0462"
+      ],
+      "correct_answer": "B) 0.046",
+      "explanation": "The first significant figure is the 4 and the second is the 6. The next digit is 1, which is less than 5, so the 6 stays as it is. The answer is 0.046.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Place value and rounding",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Here is a number.\n3 472 918\nWrite down the value of the digit 7 in this number.",
+      "question_type": "short_answer",
+      "correct_answer": "70 000",
+      "accepted_answers": [
+        "70 000",
+        "70000",
+        "70,000",
+        "seventy thousand",
+        "70 thousand",
+        "7 ten thousands"
+      ],
+      "explanation": "Working from the right the columns are units, tens, hundreds, thousands, ten thousands. The 7 sits in the ten thousands column, so its value is 70 000.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Place value and rounding",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A school orders 837 exercise books. The books are packed into boxes with 27 books in each box. Work out how many boxes the school needs.",
+      "question_type": "calculation",
+      "correct_answer": "31",
+      "numeric_answer": 31,
+      "tolerance": 0,
+      "explanation": "27 × 30 = 810 and 837 − 810 = 27, which fills exactly one more box. So 837 ÷ 27 = 31 boxes.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Four operations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out 4.2 × 0.3. Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.126",
+        "B) 1.26",
+        "C) 12.6",
+        "D) 4.5"
+      ],
+      "correct_answer": "B) 1.26",
+      "explanation": "42 × 3 = 126. There is one decimal place in 4.2 and one in 0.3, so the answer has two decimal places: 1.26.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Four operations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "At midnight the temperature in a city is −7 °C. By noon the temperature has risen by 12 °C. Work out the temperature at noon.",
+      "question_type": "calculation",
+      "correct_answer": "5 °C",
+      "numeric_answer": 5,
+      "tolerance": 0,
+      "unit": "°C",
+      "explanation": "A rise of 12 °C from −7 °C gives −7 + 12 = 5 °C.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Negative numbers",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 5 + 3 × 4². Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 53",
+        "B) 128",
+        "C) 149",
+        "D) 289"
+      ],
+      "correct_answer": "A) 53",
+      "explanation": "Indices first: 4² = 16. Then multiply: 3 × 16 = 48. Then add: 5 + 48 = 53.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Order of operations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Work out 6² − 4 × (7 − 3).",
+      "question_type": "calculation",
+      "correct_answer": "20",
+      "numeric_answer": 20,
+      "tolerance": 0,
+      "explanation": "Brackets first: 7 − 3 = 4. Then indices: 6² = 36. Then multiply: 4 × 4 = 16. Finally subtract: 36 − 16 = 20.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Order of operations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 2 1/2 × 1 3/5. Give your answer as a whole number.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "Write both as improper fractions: 2 1/2 = 5/2 and 1 3/5 = 8/5. Multiply: (5 × 8)/(2 × 5) = 40/10 = 4.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Fractions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 3/4 ÷ 2/5. Give your answer as a mixed number in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "1 7/8",
+      "accepted_answers": [
+        "1 7/8",
+        "1 and 7/8",
+        "15/8",
+        "1.875"
+      ],
+      "explanation": "Dividing by a fraction means multiplying by its reciprocal: 3/4 × 5/2 = 15/8. As a mixed number, 15/8 = 1 7/8.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Fractions",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Work out 3/8 of 240.",
+      "question_type": "calculation",
+      "correct_answer": "90",
+      "numeric_answer": 90,
+      "tolerance": 0,
+      "explanation": "Divide by the denominator then multiply by the numerator: 240 ÷ 8 = 30 and 30 × 3 = 90.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 1
+    },
+    {
+      "question_text": "There are 32 students in a class. 5/8 of the students are girls. 3/4 of the girls walk to school. Work out how many girls do not walk to school. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "5",
+      "model_answer": "5/8 of 32 = 20, so there are 20 girls. 3/4 of 20 = 15, so 15 girls walk to school. The number of girls who do not walk is 20 − 15 = 5.",
+      "marking_points": [
+        {
+          "text": "Works out 5/8 of 32 = 20 girls",
+          "marks": 2,
+          "accepted_variants": [
+            "20",
+            "20 girls"
+          ],
+          "feedback": "Divide 32 by 8 to get 4, then multiply by 5."
+        },
+        {
+          "text": "Works out 3/4 of 20 = 15 girls who walk",
+          "marks": 1,
+          "accepted_variants": [
+            "15",
+            "15 girls"
+          ],
+          "feedback": "Divide 20 by 4 to get 5, then multiply by 3."
+        },
+        {
+          "text": "Subtracts to give 20 − 15 = 5 girls",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "5 girls"
+          ],
+          "feedback": "Take the number who walk away from the total number of girls."
+        }
+      ],
+      "explanation": "5/8 of 32 = 20 girls. 3/4 of 20 = 15 girls walk to school. So 20 − 15 = 5 girls do not walk to school.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Fractions of an amount",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Which of these numbers is the largest? Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.62",
+        "B) 5/8",
+        "C) 63%",
+        "D) 3/5"
+      ],
+      "correct_answer": "C) 63%",
+      "explanation": "Write each one as a decimal: 0.62, 5/8 = 0.625, 63% = 0.63 and 3/5 = 0.6. The largest decimal is 0.63, so 63% is the largest.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write 0.35 as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "7/20",
+      "accepted_answers": [
+        "7/20"
+      ],
+      "explanation": "0.35 means 35 hundredths, so 0.35 = 35/100. Divide the numerator and the denominator by 5 to get 7/20.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out the value of (2³)². Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 32",
+        "B) 64",
+        "C) 128",
+        "D) 216"
+      ],
+      "correct_answer": "B) 64",
+      "explanation": "When a power is raised to a power the indices multiply: (2³)² = 2⁶ = 64. Checking directly, 2³ = 8 and 8² = 64.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Powers and roots",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out the value of 27^(2/3).",
+      "question_type": "calculation",
+      "correct_answer": "9",
+      "numeric_answer": 9,
+      "tolerance": 0,
+      "explanation": "The denominator 3 tells you to take the cube root and the numerator 2 tells you to square the result. The cube root of 27 is 3, and 3² = 9.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Powers and roots",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Work out (3 × 10⁵) × (4 × 10⁻²). Give your answer in standard form.",
+      "question_type": "short_answer",
+      "correct_answer": "1.2 × 10⁴",
+      "accepted_answers": [
+        "1.2 × 10⁴",
+        "1.2 x 10^4",
+        "1.2×10^4",
+        "1.2*10^4",
+        "1.2e4",
+        "12000"
+      ],
+      "explanation": "Multiply the numbers and add the indices: 3 × 4 = 12 and 10⁵ × 10⁻² = 10³. That gives 12 × 10³, which is not in standard form, so write it as 1.2 × 10⁴.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Estimate the value of (38.7 × 5.2) ÷ 0.19 by rounding each number to 1 significant figure.",
+      "question_type": "calculation",
+      "correct_answer": "1000",
+      "numeric_answer": 1000,
+      "tolerance": 0,
+      "explanation": "To 1 significant figure 38.7 ≈ 40, 5.2 ≈ 5 and 0.19 ≈ 0.2. Then (40 × 5) ÷ 0.2 = 200 ÷ 0.2 = 1000.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Estimation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The length of a table is 145 cm, correct to the nearest centimetre. Write down the error interval for the length, L cm.",
+      "question_type": "short_answer",
+      "correct_answer": "144.5 ≤ L < 145.5",
+      "accepted_answers": [
+        "144.5 ≤ L < 145.5",
+        "144.5 <= L < 145.5",
+        "144.5≤L<145.5",
+        "144.5<=L<145.5"
+      ],
+      "explanation": "Rounding to the nearest centimetre means the true length is within 0.5 cm of 145 cm. The smallest possible value is 144.5 cm, and 145.5 cm would round up to 146 cm, so 144.5 ≤ L < 145.5.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A rectangle has length 8.4 cm and width 5.2 cm. Each measurement is correct to the nearest 0.1 cm. Work out the upper bound for the area of the rectangle.",
+      "question_type": "calculation",
+      "correct_answer": "44.3625 cm²",
+      "numeric_answer": 44.3625,
+      "tolerance": 0.001,
+      "unit": "cm²",
+      "explanation": "The upper bound of the length is 8.45 cm and the upper bound of the width is 5.25 cm. The area is largest when both are largest: 8.45 × 5.25 = 44.3625 cm².",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Bounds and error intervals",
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 8.4,
+          "height": 5.2,
+          "unit": "cm"
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "Simplify √75. Give your answer in the form a√3, where a is an integer.",
+      "question_type": "short_answer",
+      "correct_answer": "5√3",
+      "accepted_answers": [
+        "5√3",
+        "5 √3",
+        "5 root 3",
+        "5root3",
+        "5sqrt3",
+        "5 sqrt 3",
+        "5*sqrt(3)"
+      ],
+      "explanation": "Look for a square factor of 75. Since 75 = 25 × 3, √75 = √25 × √3 = 5√3.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Surds (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Rationalise the denominator of 12/√6. Give your answer in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "2√6",
+      "model_answer": "Multiply the numerator and the denominator by √6. This gives (12 × √6)/(√6 × √6) = 12√6/6 = 2√6.",
+      "marking_points": [
+        {
+          "text": "Multiplies the numerator and denominator by √6",
+          "marks": 1,
+          "accepted_variants": [
+            "√6/√6",
+            "multiply by root 6",
+            "×√6"
+          ],
+          "feedback": "Multiplying top and bottom by √6 clears the surd from the denominator."
+        },
+        {
+          "text": "Obtains 12√6/6",
+          "marks": 1,
+          "accepted_variants": [
+            "12√6/6",
+            "12root6/6",
+            "12√6 / 6"
+          ],
+          "feedback": "√6 × √6 = 6."
+        },
+        {
+          "text": "Simplifies to 2√6",
+          "marks": 1,
+          "accepted_variants": [
+            "2√6",
+            "2root6",
+            "2 sqrt 6"
+          ],
+          "feedback": "12 ÷ 6 = 2."
+        }
+      ],
+      "explanation": "12/√6 × √6/√6 = 12√6/6 = 2√6. As a check, 2√6 ≈ 4.899 and 12 ÷ 2.449 ≈ 4.899.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Surds (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Prove algebraically that the recurring decimal 0.454545... can be written as 5/11. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "5/11",
+      "model_answer": "Let x = 0.454545... Then 100x = 45.454545... Subtracting the first equation from the second gives 99x = 45, so x = 45/99 = 5/11.",
+      "marking_points": [
+        {
+          "text": "Lets x = 0.454545... and forms 100x = 45.454545...",
+          "marks": 1,
+          "accepted_variants": [
+            "100x",
+            "x = 0.454545",
+            "100x = 45.4545"
+          ],
+          "feedback": "Two digits recur, so multiply by 100."
+        },
+        {
+          "text": "Subtracts to obtain 99x = 45",
+          "marks": 1,
+          "accepted_variants": [
+            "99x = 45",
+            "99x=45"
+          ],
+          "feedback": "Subtracting removes the recurring tail."
+        },
+        {
+          "text": "Concludes x = 45/99 = 5/11",
+          "marks": 1,
+          "accepted_variants": [
+            "45/99",
+            "5/11"
+          ],
+          "feedback": "Divide the numerator and denominator by 9."
+        }
+      ],
+      "explanation": "Let x = 0.454545... Multiplying by 100 gives 100x = 45.454545... Subtracting gives 99x = 45, so x = 45/99. Dividing numerator and denominator by 9 gives 5/11.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Recurring decimals (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Write the recurring decimal 0.16666..., where only the 6 recurs, as a fraction in its simplest form. You must show your working.",
+      "question_type": "short_answer",
+      "correct_answer": "1/6",
+      "accepted_answers": [
+        "1/6",
+        "15/90"
+      ],
+      "explanation": "Let x = 0.16666... Then 10x = 1.6666... and 100x = 16.6666... Subtracting gives 90x = 15, so x = 15/90 = 1/6.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Recurring decimals (H)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Jamie needs 20 litres of paint for a job. A 5 litre tin of the paint costs £18.50. A 2.5 litre tin of the same paint costs £10.20. Jamie wants to buy exactly 20 litres for the lowest possible cost. Work out the lowest cost. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "£74",
+      "model_answer": "Four 5 litre tins give 20 litres and cost 4 × 18.50 = £74.00. Eight 2.5 litre tins give 20 litres and cost 8 × 10.20 = £81.60. Two 2.5 litre tins cost £20.40, which is more than one 5 litre tin at £18.50, so every mixture costs more than £74.00. The lowest cost is £74.00.",
+      "marking_points": [
+        {
+          "text": "Cost of four 5 litre tins = 4 × 18.50 = £74.00",
+          "marks": 2,
+          "accepted_variants": [
+            "74",
+            "£74",
+            "74.00",
+            "£74.00"
+          ],
+          "feedback": "20 ÷ 5 = 4 tins are needed."
+        },
+        {
+          "text": "Cost of eight 2.5 litre tins = 8 × 10.20 = £81.60",
+          "marks": 1,
+          "accepted_variants": [
+            "81.60",
+            "£81.60",
+            "81.6"
+          ],
+          "feedback": "20 ÷ 2.5 = 8 tins are needed."
+        },
+        {
+          "text": "States that the lowest cost is £74.00",
+          "marks": 1,
+          "accepted_variants": [
+            "£74",
+            "74",
+            "74.00",
+            "£74.00"
+          ],
+          "feedback": "Compare the totals and choose the smaller."
+        }
+      ],
+      "explanation": "Four 5 litre tins cost 4 × 18.50 = £74.00. Eight 2.5 litre tins cost 8 × 10.20 = £81.60. Any mixture swaps one 5 litre tin (£18.50) for two 2.5 litre tins (£20.40), which costs more, so the lowest cost is £74.00.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Money problems",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Which of these numbers is a prime number? Circle your answer.",
+      "question_type": "mcq",
+      "options": [
+        "A) 51",
+        "B) 57",
+        "C) 61",
+        "D) 91"
+      ],
+      "correct_answer": "C) 61",
+      "explanation": "51 = 3 × 17, 57 = 3 × 19 and 91 = 7 × 13, so each of those has a factor other than 1 and itself. 61 has no factors apart from 1 and 61, so 61 is prime.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Properties of number",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Here is a list of numbers.\n16, 21, 27, 33, 49, 64\nWrite down the number in the list that is both a square number and a cube number.",
+      "question_type": "short_answer",
+      "correct_answer": "64",
+      "accepted_answers": [
+        "64"
+      ],
+      "explanation": "64 = 8 × 8, so it is a square number, and 64 = 4 × 4 × 4, so it is also a cube number. In the list 16 and 49 are square numbers only and 27 is a cube number only.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Properties of number",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Write 360 as a product of its prime factors. Give your answer in index form.",
+      "question_type": "structured",
+      "correct_answer": "2³ × 3² × 5",
+      "model_answer": "Divide repeatedly by primes: 360 = 2 × 180, 180 = 2 × 90, 90 = 2 × 45, 45 = 3 × 15 and 15 = 3 × 5. So 360 = 2 × 2 × 2 × 3 × 3 × 5 = 2³ × 3² × 5.",
+      "marking_points": [
+        {
+          "text": "Starts a correct factor tree or repeated division by primes",
+          "marks": 1,
+          "accepted_variants": [
+            "180",
+            "90",
+            "45"
+          ],
+          "feedback": "Keep dividing by the smallest prime that goes in."
+        },
+        {
+          "text": "Obtains the prime factors 2, 2, 2, 3, 3 and 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2 × 2 × 2 × 3 × 3 × 5",
+            "2x2x2x3x3x5"
+          ],
+          "feedback": "Every branch must end on a prime."
+        },
+        {
+          "text": "Writes the answer in index form as 2³ × 3² × 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2³ × 3² × 5",
+            "2^3 x 3^2 x 5",
+            "2^3 × 3^2 × 5"
+          ],
+          "feedback": "Group repeated primes using indices."
+        }
+      ],
+      "explanation": "360 = 2 × 180 = 2 × 2 × 90 = 2 × 2 × 2 × 45 = 2 × 2 × 2 × 3 × 15 = 2 × 2 × 2 × 3 × 3 × 5, which is 2³ × 3² × 5. Check: 8 × 9 × 5 = 360.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The distance from the Earth to the Sun is 1.5 × 10⁸ km, correct to 2 significant figures. Light travels at a speed of 3 × 10⁵ km per second.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Standard form",
+      "variation_number": 101,
+      "correct_answer": "(a) 150 000 000; (b) 500 seconds; (c) the distance is rounded, so the true time is not exactly 500 seconds",
+      "explanation": "(a) 1.5 × 10⁸ means 1.5 × 100 000 000 = 150 000 000. (b) time = distance ÷ speed = (1.5 × 10⁸) ÷ (3 × 10⁵). Divide the numbers: 1.5 ÷ 3 = 0.5. Subtract the powers: 10⁸ ÷ 10⁵ = 10³. So the time = 0.5 × 10³ = 500 seconds. (c) 1.5 × 10⁸ km is rounded to 2 significant figures, so the true distance lies between 1.45 × 10⁸ km and 1.55 × 10⁸ km, giving a time between about 483 and 517 seconds.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down 1.5 × 10⁸ as an ordinary number.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "150 000 000",
+          "accepted_answers": [
+            "150 000 000",
+            "150000000",
+            "150,000,000"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the time it takes light to travel from the Sun to the Earth.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "500 seconds",
+          "numeric_answer": 500,
+          "tolerance": 0,
+          "unit": "seconds"
+        },
+        {
+          "label": "(c)",
+          "text": "Explain why your answer to part (b) is only an estimate of the true time.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the distance is rounded to 2 significant figures, so the true distance lies in a range and the true time could be more or less than 500 seconds",
+          "marking_points": [
+            {
+              "text": "the distance has been rounded to 2 significant figures",
+              "marks": 1,
+              "accepted_variants": [
+                "rounded",
+                "2 significant figures",
+                "not exact"
+              ],
+              "feedback": "1.5 × 10⁸ km is a rounded value, not the exact distance."
+            },
+            {
+              "text": "the true distance lies in a range, so the true time also lies in a range",
+              "marks": 1,
+              "accepted_variants": [
+                "range",
+                "bounds",
+                "between",
+                "could be more or less"
+              ],
+              "feedback": "The true distance is between 1.45 × 10⁸ km and 1.55 × 10⁸ km."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A rectangular garden is measured as 12.4 m long and 8.6 m wide. Each measurement is correct to the nearest 0.1 m. Not drawn accurately.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Bounds and error intervals",
+      "variation_number": 102,
+      "correct_answer": "(a) lower bound 12.35 m, upper bound 12.45 m; (b) 107.6925 m²; (c) the measurements are rounded, so the exact area is not known",
+      "explanation": "(a) A length of 12.4 m to the nearest 0.1 m has a half interval of 0.05 m, so the bounds are 12.4 − 0.05 = 12.35 m and 12.4 + 0.05 = 12.45 m. (b) The width has bounds 8.55 m and 8.65 m. The upper bound of the area uses both upper bounds: 12.45 × 8.65 = 107.6925 m². (c) Both measurements are rounded, so the true lengths lie in an interval and only bounds for the area can be given.",
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 12.4,
+          "height": 8.6,
+          "unit": "m"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the lower bound and the upper bound of the length of the garden.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "lower bound 12.35 m, upper bound 12.45 m",
+          "accepted_answers": [
+            "12.35 m and 12.45 m",
+            "12.35 and 12.45",
+            "lower bound 12.35 m, upper bound 12.45 m",
+            "12.35, 12.45"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the upper bound of the area of the garden.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "107.6925 m²",
+          "numeric_answer": 107.6925,
+          "tolerance": 0.001,
+          "unit": "m²"
+        },
+        {
+          "label": "(c)",
+          "text": "Explain why the exact area of the garden cannot be worked out from these measurements.",
+          "marks": 1,
+          "question_type": "structured",
+          "correct_answer": "the measurements are rounded, so the exact lengths are not known",
+          "marking_points": [
+            {
+              "text": "the measurements are rounded, so the exact lengths are not known",
+              "marks": 1,
+              "accepted_variants": [
+                "rounded",
+                "not exact",
+                "bounds",
+                "interval"
+              ],
+              "feedback": "Each side lies in an interval of width 0.1 m, so only bounds for the area can be given."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "Two lighthouses flash at regular intervals. Lighthouse A flashes every 36 seconds. Lighthouse B flashes every 48 seconds. They flash together at 8 pm.",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Factors, multiples, HCF and LCM",
+      "variation_number": 103,
+      "correct_answer": "(a) 2⁴ × 3; (b) 144 seconds; (c) 8:02:24 pm",
+      "explanation": "(a) 48 = 2 × 24 = 2 × 2 × 12 = 2 × 2 × 2 × 6 = 2 × 2 × 2 × 2 × 3, so 48 = 2⁴ × 3. (b) 36 = 2² × 3². The LCM takes the highest power of each prime: 2⁴ × 3² = 16 × 9 = 144 seconds. (c) 144 seconds = 2 minutes 24 seconds, so the next flash together is at 8:02:24 pm.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write 48 as a product of its prime factors. Give your answer in index form.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "2⁴ × 3",
+          "accepted_answers": [
+            "2⁴ × 3",
+            "2^4 × 3",
+            "2^4 x 3",
+            "2x2x2x2x3",
+            "2 × 2 × 2 × 2 × 3"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the number of seconds until the two lighthouses next flash together.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "144 seconds",
+          "numeric_answer": 144,
+          "tolerance": 0,
+          "unit": "seconds"
+        },
+        {
+          "label": "(c)",
+          "text": "Hence write down the time at which they next flash together.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "8:02:24 pm",
+          "accepted_answers": [
+            "8:02:24 pm",
+            "20:02:24",
+            "8.02.24 pm",
+            "2 minutes 24 seconds after 8 pm"
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "The table shows the ticket prices for a theatre show. A group of 3 adults and 5 children buy tickets. The group also pays one booking fee of £4.50 for the whole booking.",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "foundation",
+      "subcategory": "Money problems",
+      "variation_number": 104,
+      "correct_answer": "(a) £11.25; (b)(i) £55.50; (b)(ii) £116.25; (c) the fee adds 4.03%, which is less than 5%",
+      "explanation": "(a) The child row of the table gives £11.25. (b)(i) 3 adult tickets cost 3 × £18.50 = £55.50. (b)(ii) 5 child tickets cost 5 × £11.25 = £56.25, so the tickets cost £55.50 + £56.25 = £111.75, and with the booking fee the total is £111.75 + £4.50 = £116.25. (c) The fee as a percentage of the ticket cost is 4.50 ÷ 111.75 × 100 = 4.026...%, which rounds to 4.03%. This is less than 5%, so the theatre is correct.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Ticket",
+          "col_headers": [
+            "Price (£)"
+          ],
+          "row_headers": [
+            "Adult",
+            "Child"
+          ],
+          "cells": [
+            [
+              "18.50"
+            ],
+            [
+              "11.25"
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the price of one child ticket.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "£11.25",
+          "accepted_answers": [
+            "£11.25",
+            "11.25",
+            "11.25 pounds"
+          ]
+        },
+        {
+          "label": "(b)(i)",
+          "text": "Work out the cost of 3 adult tickets.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£55.50",
+          "numeric_answer": 55.5,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(b)(ii)",
+          "text": "Work out the total amount the group pays, including the booking fee.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£116.25",
+          "numeric_answer": 116.25,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "The theatre says the booking fee adds less than 5% to the cost of the tickets. Show that the theatre is correct.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "4.50 ÷ 111.75 × 100 = 4.03%, which is less than 5%",
+          "marking_points": [
+            {
+              "text": "works out 4.50 ÷ 111.75 × 100 = 4.03% (accept 4.0%)",
+              "marks": 1,
+              "accepted_variants": [
+                "4.50 ÷ 111.75",
+                "4.03",
+                "4.0%",
+                "4%"
+              ],
+              "feedback": "Compare the fee with the ticket cost of £111.75, not with the total of £116.25."
+            },
+            {
+              "text": "states that 4.03% is less than 5%, so the theatre is correct",
+              "marks": 1,
+              "accepted_variants": [
+                "less than 5",
+                "under 5",
+                "correct",
+                "yes"
+              ],
+              "feedback": "Finish by comparing your percentage with 5%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A cinema has 720 seats. On Friday 5/8 of the seats were sold. On Saturday 85% of the seats were sold. On Sunday 0.6 of the seats were sold.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Fractions, decimals and percentages",
+      "variation_number": 105,
+      "correct_answer": "(a) 0.625; (b) 162 seats; (c) Saturday, because 0.85 is the largest of 0.625, 0.85 and 0.6",
+      "explanation": "(a) 5/8 = 5 ÷ 8 = 0.625. (b) Friday: 720 × 5/8 = 720 ÷ 8 × 5 = 90 × 5 = 450 seats. Saturday: 720 × 0.85 = 612 seats. The difference is 612 − 450 = 162 seats. (c) Writing all three as decimals gives Friday 0.625, Saturday 0.85 and Sunday 0.6. The largest is 0.85, so Saturday sold the most seats (612, compared with 450 on Friday and 720 × 0.6 = 432 on Sunday).",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down 5/8 as a decimal.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "0.625",
+          "numeric_answer": 0.625,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "Work out how many more seats were sold on Saturday than on Friday.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "162 seats",
+          "numeric_answer": 162,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "Write down the day on which the greatest number of seats was sold. You must show your working.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "Saturday, because 0.85 is greater than 0.625 and 0.6",
+          "marking_points": [
+            {
+              "text": "compares the three amounts, for example 0.625, 0.85 and 0.6 (or 450, 612 and 432 seats)",
+              "marks": 1,
+              "accepted_variants": [
+                "0.625",
+                "0.85",
+                "612",
+                "432",
+                "450"
+              ],
+              "feedback": "Convert all three to the same form before comparing."
+            },
+            {
+              "text": "states Saturday",
+              "marks": 1,
+              "accepted_variants": [
+                "Saturday",
+                "Sat"
+              ],
+              "feedback": "Saturday sold 612 seats, the largest of the three."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

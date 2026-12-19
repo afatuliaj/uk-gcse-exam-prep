@@ -1,0 +1,210 @@
+[
+  {
+    "file": "physics_alevel_aqa_electricity.json",
+    "index": 4,
+    "subcategory": "EMF and internal resistance",
+    "marks": 3,
+    "question_text": "A battery of emf 6.0 V and internal resistance 0.50 Ω is connected to an external resistor of 2.5 Ω. Calculate the current in the circuit and the terminal potential difference across the battery.",
+    "hint": "line_graph:linear"
+  },
+  {
+    "file": "physics_alevel_aqa_fields_and_their_consequences.json",
+    "index": 3,
+    "subcategory": "Electromagnetic induction",
+    "marks": 3,
+    "question_text": "A coil of 200 turns has a cross-sectional area of 0.010 m². A uniform magnetic field of flux density 0.050 T passes perpendicularly through it. The field is reduced to zero in 0.20 s. Calculate the average emf induced in the coil.",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_alevel_aqa_nuclear_physics.json",
+    "index": 1,
+    "subcategory": "Half-life",
+    "marks": 3,
+    "question_text": "A radioactive source has a half-life of 6.0 hours. Its initial activity is 800 Bq. Calculate its activity after 18 hours.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_alevel_aqa_nuclear_physics.json",
+    "index": 3,
+    "subcategory": "Decay constant",
+    "marks": 3,
+    "question_text": "A radioactive isotope has a half-life of 5.0 minutes. Calculate its decay constant in s⁻¹.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_alevel_edexcel_electric_circuits.json",
+    "index": 0,
+    "subcategory": "Series and parallel circuits",
+    "marks": 1,
+    "question_text": "Two 6 ohm resistors are connected in parallel. What is their combined resistance?",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_alevel_edexcel_electric_circuits.json",
+    "index": 2,
+    "subcategory": "EMF and internal resistance",
+    "marks": 3,
+    "question_text": "A battery of emf 12 V has an internal resistance of 0.50 ohm. It is connected to an external resistor of resistance 5.5 ohm. Calculate the terminal potential difference across the external resistor.",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_alevel_edexcel_electric_circuits.json",
+    "index": 4,
+    "subcategory": "I-V characteristics",
+    "marks": 3,
+    "question_text": "Describe and explain the shape of the current against potential difference (I-V) characteristic graph for a filament lamp.",
+    "hint": "line_graph:linear"
+  },
+  {
+    "file": "physics_alevel_edexcel_electric_circuits.json",
+    "index": 5,
+    "subcategory": "Potential dividers",
+    "marks": 6,
+    "question_text": "Explain how a potential divider circuit that contains a light-dependent resistor (LDR) can be used to switch on a lamp automatically when it becomes dark. In your answer refer to how the output voltage of the divider changes.",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_alevel_edexcel_materials.json",
+    "index": 1,
+    "subcategory": "Hooke's law",
+    "marks": 2,
+    "question_text": "A spring extends by 4.0 cm when a force of 8.0 N is applied to it, and obeys Hooke's law. Calculate the spring constant in N/m.",
+    "hint": "line_graph:linear"
+  },
+  {
+    "file": "physics_alevel_edexcel_radioactivity_and_nuclear_physics.json",
+    "index": 1,
+    "subcategory": "Half-life",
+    "marks": 2,
+    "question_text": "A radioactive source has an initial activity of 800 Bq and a half-life of 6.0 hours. Calculate its activity after 18 hours.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_alevel_edexcel_radioactivity_and_nuclear_physics.json",
+    "index": 2,
+    "subcategory": "Decay constant",
+    "marks": 3,
+    "question_text": "A radioactive isotope has a half-life of 15 hours. Calculate its decay constant, giving your answer in s^-1.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_alevel_ocr_development_of_practical_skills_in_physics.json",
+    "index": 2,
+    "subcategory": "Combining uncertainties",
+    "marks": 3,
+    "question_text": "In an experiment the potential difference across a resistor is measured as V = 6.00 plus or minus 0.10 V and the current through it as I = 2.50 plus or minus 0.05 A. Calculate the resistance of the resistor.",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_alevel_ocr_electrons_waves_and_photons.json",
+    "index": 3,
+    "subcategory": "Internal resistance",
+    "marks": 3,
+    "question_text": "A battery of electromotive force 6.0 V and internal resistance 0.50 Ω is connected to an external resistor of resistance 2.5 Ω. Calculate the current in the circuit.",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_alevel_ocr_particles_and_medical_physics.json",
+    "index": 1,
+    "subcategory": "Half-life",
+    "marks": 3,
+    "question_text": "The activity of a radioactive source falls from 800 Bq to 100 Bq in a time of 24 hours. Calculate the half-life of the source.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_gcse_aqa_atomic_structure.json",
+    "index": 1,
+    "subcategory": "Half-life",
+    "marks": 3,
+    "question_text": "A radioactive isotope has a half-life of 5 years. A sample has an initial count rate of 800 counts per minute. Calculate the count rate after 15 years.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_gcse_aqa_atomic_structure.json",
+    "index": 3,
+    "subcategory": "Half-life",
+    "marks": 3,
+    "question_text": "A radioactive isotope has a half-life of 6 days. Calculate the time taken for the activity of a sample to fall to one eighth of its original value.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_gcse_aqa_electricity.json",
+    "index": 0,
+    "subcategory": "Series circuits",
+    "marks": 1,
+    "question_text": "In a series circuit, how does the current compare at different points around the circuit?",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_gcse_aqa_electricity.json",
+    "index": 1,
+    "subcategory": "Ohm's law",
+    "marks": 2,
+    "question_text": "A current of 3 A flows through a resistor of resistance 4 Ω. Calculate the potential difference across the resistor.",
+    "hint": "line_graph:linear"
+  },
+  {
+    "file": "physics_gcse_aqa_particle_model_of_matter.json",
+    "index": 5,
+    "subcategory": "Gas pressure",
+    "marks": 6,
+    "question_text": "A fixed mass of gas is sealed in a rigid container of constant volume. Explain, in terms of the particle model, why the pressure of the gas increases when the gas is heated.",
+    "hint": "line_graph:rise"
+  },
+  {
+    "file": "physics_gcse_edexcel_radioactivity.json",
+    "index": 1,
+    "subcategory": "Half-life",
+    "marks": 2,
+    "question_text": "A radioactive source has an activity of 800 Bq. Its half-life is 2 days. Calculate the activity of the source after 4 days.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_gcse_edexcel_radioactivity.json",
+    "index": 2,
+    "subcategory": "Half-life",
+    "marks": 3,
+    "question_text": "A sample initially contains 6400 undecayed nuclei. After 12 hours, only 400 undecayed nuclei remain. Calculate the half-life of the sample.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_gcse_edexcel_radioactivity.json",
+    "index": 3,
+    "subcategory": "Half-life",
+    "marks": 3,
+    "question_text": "The half-life of a radioactive isotope is 5 years. Calculate the fraction of the original isotope remaining after 20 years.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "physics_gcse_ocr_electricity.json",
+    "index": 1,
+    "subcategory": "Ohm's law",
+    "marks": 2,
+    "question_text": "A current of 0.5 A flows through a resistor of resistance 12 Ω. Calculate the potential difference across the resistor.",
+    "hint": "line_graph:linear"
+  },
+  {
+    "file": "physics_gcse_ocr_electricity.json",
+    "index": 3,
+    "subcategory": "Electrical power",
+    "marks": 3,
+    "question_text": "A current of 4 A flows through a resistor of resistance 5 Ω. Calculate the power dissipated in the resistor.",
+    "hint": "circuit"
+  },
+  {
+    "file": "physics_gcse_ocr_electricity.json",
+    "index": 4,
+    "subcategory": "Series circuits",
+    "marks": 4,
+    "question_text": "Two resistors are connected in series with a cell. (a) State how the current in a series circuit compares at different points around the circuit. (b) The resistors have values of 4 Ω and 6 Ω. Calculate the total resistance of the circuit. (c) The cell provides a potential difference of 5 V. Calculate the current in the circuit.",
+    "hint": "line_graph:linear"
+  },
+  {
+    "file": "physics_gcse_ocr_forces.json",
+    "index": 4,
+    "subcategory": "Hooke's law",
+    "marks": 4,
+    "question_text": "A student stretches a spring by hanging masses from it. (a) State Hooke's law. (b) State what is meant by the limit of proportionality. (c) The student plots a force-extension graph. Describe how they could use the graph to find the spring constant of the spring.",
+    "hint": "line_graph:linear"
+  }
+]

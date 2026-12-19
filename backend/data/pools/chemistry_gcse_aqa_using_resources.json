@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Using Resources",
+  "questions": [
+    {
+      "question_text": "Which two substances are both needed for iron to rust?",
+      "question_type": "mcq",
+      "options": ["A) Oxygen and nitrogen", "B) Water and carbon dioxide", "C) Oxygen and water", "D) Water and salt"],
+      "correct_answer": "C) Oxygen and water",
+      "explanation": "Rusting is the corrosion of iron and needs both oxygen and water to be present. Salt speeds up rusting but is not required for it to happen.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Corrosion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A low-grade ore contains 2% copper by mass. Calculate the mass of copper that could be extracted from 500 kg of this ore.",
+      "question_type": "calculation",
+      "correct_answer": "10 kg",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "unit": "kg",
+      "explanation": "Mass of copper = 2% of 500 kg = (2 ÷ 100) × 500 = 0.02 × 500 = 10 kg.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Extracting Metals",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In the Haber process nitrogen and hydrogen react in a 1:3 ratio by volume. If 20 dm³ of nitrogen is used, what volume of hydrogen is needed?",
+      "question_type": "calculation",
+      "correct_answer": "60 dm³",
+      "numeric_answer": 60,
+      "tolerance": 0,
+      "unit": "dm³",
+      "explanation": "The ratio of nitrogen to hydrogen is 1:3, so the volume of hydrogen = 3 × volume of nitrogen = 3 × 20 = 60 dm³.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "The Haber Process",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how fresh water from a river or reservoir is treated to make it potable (safe to drink).",
+      "question_type": "structured",
+      "correct_answer": "Pass the water through a filter to remove insoluble solids, then sterilise it to kill microbes using chlorine, ozone or ultraviolet light.",
+      "model_answer": "First, choose a suitable source of fresh water such as a river or reservoir. Pass the water through filter beds to remove insoluble solids and any particles. Then sterilise the water to kill microbes (bacteria and other microorganisms). Sterilising can be done using chlorine, or by bubbling ozone through it, or by passing ultraviolet light through it.",
+      "marking_points": [
+        {"text": "Filter the water to remove insoluble solids and particles", "marks": 1, "accepted_variants": ["filtration", "filter beds", "remove solids"], "feedback": "Filtration removes suspended solids."},
+        {"text": "Sterilise the water to kill microbes (bacteria)", "marks": 1, "accepted_variants": ["sterilise", "kill microbes", "kill bacteria"], "feedback": "Sterilising kills harmful microorganisms."},
+        {"text": "using chlorine, ozone or ultraviolet light", "marks": 1, "accepted_variants": ["chlorine", "ozone", "ultraviolet", "UV"], "feedback": "Chlorine, ozone or UV can be used to sterilise."}
+      ],
+      "explanation": "Credit filtration to remove solids, sterilisation to kill microbes, and a valid sterilising agent.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Potable Water",
+      "variation_number": 1
+    },
+    {
+      "question_text": "As high-grade copper ores run out, copper is extracted from low-grade ores by new methods. Describe how (a) phytomining and (b) bioleaching are used to obtain copper.",
+      "question_type": "structured",
+      "correct_answer": "(a) Phytomining: plants are grown on land containing copper and absorb it; the plants are burned and the ash contains copper compounds. (b) Bioleaching: bacteria are used to produce a solution (leachate) containing copper compounds, from which copper is extracted.",
+      "model_answer": "(a) In phytomining, plants are grown on soil or land that contains copper. The plants absorb copper compounds through their roots and build up copper in their tissues. The plants are then harvested and burned, and the ash produced contains a high concentration of copper compounds, from which copper can be obtained. (b) In bioleaching, bacteria are grown on a low-grade ore. The bacteria produce a solution called a leachate that contains copper compounds. The copper is then extracted from the leachate, for example by displacement using scrap iron or by electrolysis.",
+      "marking_points": [
+        {"text": "Phytomining: plants are grown on land containing copper and absorb the copper", "marks": 1, "accepted_variants": ["plants absorb copper", "grow plants on copper soil", "plants take up copper"], "feedback": "Plants concentrate copper from the soil."},
+        {"text": "The plants are burned and the ash contains copper compounds", "marks": 1, "accepted_variants": ["burn plants", "ash contains copper", "burn to get ash"], "feedback": "Burning gives copper-rich ash."},
+        {"text": "Bioleaching: bacteria produce a solution (leachate) containing copper compounds", "marks": 1, "accepted_variants": ["bacteria produce leachate", "bacteria make solution", "leachate contains copper"], "feedback": "Bacteria produce a copper-containing solution."},
+        {"text": "Copper is extracted from the solution (e.g. by displacement with scrap iron or by electrolysis)", "marks": 1, "accepted_variants": ["displacement with iron", "electrolysis", "extract copper from leachate"], "feedback": "Copper is recovered from the leachate."}
+      ],
+      "explanation": "Credit two correct points for each method: absorbing then burning plants for phytomining, and bacteria producing a leachate then extracting copper for bioleaching.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Extracting Metals",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain what a life cycle assessment (LCA) is and describe the four main stages it considers when working out the environmental impact of a product. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A life cycle assessment is carried out to work out the total environmental impact of a product over its whole lifetime. It considers four main stages. The first is extracting and processing the raw materials, which uses up finite resources and energy and can cause pollution. The second is manufacturing and packaging the product, which uses energy and may produce waste. The third is using the product during its lifetime, including any energy used and pollution caused while it is in use. The fourth is disposing of the product at the end of its life, for example sending it to landfill or recycling it. Transport and distribution at each stage are also included. Some impacts, such as the effect of a particular pollutant, are hard to measure and rely on judgement, so an LCA is not completely objective.",
+      "marking_points": [
+        {"text": "An LCA works out the total environmental impact of a product over its whole life", "marks": 1},
+        {"text": "Stage 1: extracting and processing the raw materials", "marks": 1},
+        {"text": "Stage 2: manufacturing and packaging the product", "marks": 1},
+        {"text": "Stage 3: using the product during its lifetime", "marks": 1},
+        {"text": "Stage 4: disposal at the end of its life (landfill or recycling), including transport at each stage", "marks": 2}
+      ],
+      "explanation": "Credit the purpose of an LCA plus the four stages: raw materials, manufacture, use, and disposal.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Life Cycle Assessment",
+      "variation_number": 1
+    }
+  ]
+}

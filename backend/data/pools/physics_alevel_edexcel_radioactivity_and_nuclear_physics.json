@@ -1,0 +1,146 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Radioactivity and Nuclear Physics",
+  "questions": [
+    {
+      "question_text": "Which type of nuclear radiation is the most strongly ionising and the least penetrating?",
+      "question_type": "mcq",
+      "options": [
+        "A) alpha",
+        "B) beta-minus",
+        "C) gamma",
+        "D) neutron"
+      ],
+      "correct_answer": "A) alpha",
+      "explanation": "Alpha particles are the most strongly ionising because of their large charge and mass, and are the least penetrating, being stopped by a sheet of paper or a few centimetres of air.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Properties of nuclear radiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radioactive source has an initial activity of 800 Bq and a half-life of 6.0 hours. Calculate its activity after 18 hours.",
+      "question_type": "calculation",
+      "correct_answer": "100 Bq",
+      "numeric_answer": 100.0,
+      "tolerance": 0.0,
+      "unit": "Bq",
+      "explanation": "In 18 hours the number of half-lives is 18 / 6.0 = 3. The activity halves each half-life: 800 -> 400 -> 200 -> 100. So the activity after 18 hours is 800 / 2^3 = 100 Bq.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Half-life",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (hours)",
+          "y_label": "Activity (Bq)"
+        }
+      }
+    },
+    {
+      "question_text": "A radioactive isotope has a half-life of 15 hours. Calculate its decay constant, giving your answer in s^-1.",
+      "question_type": "calculation",
+      "correct_answer": "1.28 x 10^-5 s^-1",
+      "numeric_answer": 1.2836e-05,
+      "tolerance": 3e-07,
+      "unit": "s^-1",
+      "explanation": "The half-life in seconds is t = 15 x 3600 = 54000 s. The decay constant is lambda = ln(2) / t = 0.693 / 54000 = 1.28 x 10^-5 s^-1.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Decay constant",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a nuclear reaction the total mass decreases by 4.5 x 10^-29 kg. Calculate the energy released. (Take c = 3.0 x 10^8 m/s.)",
+      "question_type": "calculation",
+      "correct_answer": "4.05 x 10^-12 J",
+      "numeric_answer": 4.05e-12,
+      "tolerance": 5e-14,
+      "unit": "J",
+      "explanation": "Using E = mc^2 = 4.5 x 10^-29 x (3.0 x 10^8)^2 = 4.5 x 10^-29 x 9.0 x 10^16 = 4.05 x 10^-12 J.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Mass-energy equivalence",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A nucleus of thorium-234 undergoes beta-minus decay to form an isotope of protactinium. Describe what happens inside the nucleus during beta-minus decay, and state the change to the proton number and to the nucleon number.",
+      "question_type": "structured",
+      "correct_answer": "During beta-minus decay a neutron in the nucleus changes into a proton, emitting a fast-moving electron (the beta-minus particle) and an antineutrino. This increases the proton number by 1 while the nucleon number stays the same.",
+      "model_answer": "In beta-minus decay one of the neutrons in the nucleus is converted into a proton. At the same time a fast electron, which is the beta-minus particle, and an antineutrino are created and emitted from the nucleus. Because a neutron becomes a proton, the proton (atomic) number increases by one, from 90 to 91, so the thorium becomes protactinium. The total number of nucleons is unchanged, because the total number of protons and neutrons together stays the same, so the nucleon number remains 234.",
+      "marking_points": [
+        {
+          "text": "A neutron changes into a proton (electron and antineutrino emitted)",
+          "marks": 1,
+          "accepted_variants": [
+            "neutron to proton",
+            "neutron becomes proton",
+            "electron emitted",
+            "antineutrino"
+          ],
+          "feedback": "A neutron turns into a proton, releasing an electron."
+        },
+        {
+          "text": "Proton number increases by 1",
+          "marks": 1,
+          "accepted_variants": [
+            "proton number increases",
+            "atomic number up 1",
+            "Z increases"
+          ],
+          "feedback": "The proton number rises by one."
+        },
+        {
+          "text": "Nucleon (mass) number unchanged",
+          "marks": 1,
+          "accepted_variants": [
+            "nucleon number unchanged",
+            "mass number same",
+            "A constant"
+          ],
+          "feedback": "The nucleon number stays the same."
+        }
+      ],
+      "explanation": "One mark for the neutron-to-proton change, one for the proton number increasing by 1, one for the nucleon number staying the same.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Nuclear decay equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by the binding energy per nucleon of a nucleus, describe how the binding energy per nucleon varies with nucleon number, and use these ideas to explain why energy is released in both nuclear fusion of light nuclei and nuclear fission of heavy nuclei.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The binding energy of a nucleus is the energy needed to separate it completely into its individual protons and neutrons; equivalently, it is the energy released when the nucleus is assembled from those nucleons. It arises because the mass of the nucleus is less than the total mass of its separate nucleons (the mass defect), and E = mc^2 links this missing mass to the binding energy. The binding energy per nucleon is the binding energy divided by the number of nucleons, and it measures how tightly bound, and therefore how stable, the nucleus is. As nucleon number increases the binding energy per nucleon rises steeply for light nuclei, reaches a maximum at around iron (nucleon number about 56), and then decreases slowly for heavier nuclei. When two light nuclei fuse, the product has a higher binding energy per nucleon than the reactants, so it is more tightly bound and energy is released. When a heavy nucleus splits by fission, the two lighter products lie closer to the peak of the curve and so also have a higher binding energy per nucleon than the original, again releasing energy. In both cases the products are more tightly bound, mass is lost, and energy is released in line with E = mc^2.",
+      "marking_points": [
+        {
+          "text": "Binding energy per nucleon = energy to separate nucleus into nucleons, divided by nucleon number; linked to mass defect via E = mc^2",
+          "marks": 2
+        },
+        {
+          "text": "Curve rises steeply for light nuclei, peaks near iron (A about 56), then falls slowly",
+          "marks": 2
+        },
+        {
+          "text": "Fusion: light nuclei combine to give higher binding energy per nucleon, so energy released",
+          "marks": 2
+        },
+        {
+          "text": "Fission: heavy nucleus splits into products nearer the peak with higher binding energy per nucleon, so energy released",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards a correct definition (with mass defect and E = mc^2), the shape of the binding-energy-per-nucleon curve, and using it to explain energy release in both fusion and fission.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Binding energy, fission and fusion",
+      "variation_number": 1
+    }
+  ]
+}

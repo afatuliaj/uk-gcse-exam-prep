@@ -1,0 +1,210 @@
+[
+  {
+    "file": "chemistry_alevel_aqa_chemical_equilibria_and_le_chateliers_principle.json",
+    "index": 0,
+    "subcategory": "Le Chatelier's principle",
+    "marks": 1,
+    "question_text": "For the exothermic reaction N2(g) + 3H2(g) ⇌ 2NH3(g), what is the effect of increasing the temperature on the equilibrium yield of ammonia?",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_chemical_equilibria_and_le_chateliers_principle.json",
+    "index": 3,
+    "subcategory": "Le Chatelier's principle",
+    "marks": 4,
+    "question_text": "In the Contact process, sulfur dioxide reacts with oxygen: 2SO2(g) + O2(g) ⇌ 2SO3(g), with an enthalpy change of -197 kJ/mol. Explain the effect on the equilibrium yield of SO3 of (a) increasing the pressure and (b) increasing the temperature.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_chemical_equilibria_and_le_chateliers_principle.json",
+    "index": 5,
+    "subcategory": "Dynamic equilibrium",
+    "marks": 6,
+    "question_text": "Explain what is meant by a dynamic equilibrium, and use Le Chatelier's principle to explain how changes in concentration, pressure and temperature affect the position of the equilibrium N2(g) + 3H2(g) ⇌ 2NH3(g), which has an enthalpy change of -92 kJ/mol.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_energetics.json",
+    "index": 0,
+    "subcategory": "Exothermic and endothermic reactions",
+    "marks": 1,
+    "question_text": "Which statement correctly describes an exothermic reaction?",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_energetics.json",
+    "index": 2,
+    "subcategory": "Mean bond enthalpies",
+    "marks": 3,
+    "question_text": "Use the mean bond enthalpies to calculate the enthalpy change for the reaction H2(g) + Cl2(g) gives 2HCl(g). Bond enthalpies in kJ/mol: H-H = 436, Cl-Cl = 242, H-Cl = 431.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_energetics.json",
+    "index": 5,
+    "subcategory": "Calorimetry",
+    "marks": 6,
+    "question_text": "A student determined the enthalpy of combustion of ethanol using a spirit burner beneath a metal beaker of water. Their result was less exothermic than the data book value. Describe how the experiment is carried out and suggest reasons why the value obtained differed from the true value.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_equilibrium_constant.json",
+    "index": 4,
+    "subcategory": "Effect of temperature on K",
+    "marks": 3,
+    "question_text": "For a reaction whose forward direction is exothermic, explain the effect of increasing the temperature on the value of the equilibrium constant Kc and on the equilibrium yield of product.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_kinetics.json",
+    "index": 4,
+    "subcategory": "Catalysts",
+    "marks": 3,
+    "question_text": "Explain, in terms of activation energy and the Maxwell-Boltzmann distribution, how a catalyst increases the rate of a reaction.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_rate_equations.json",
+    "index": 2,
+    "subcategory": "The rate constant",
+    "marks": 2,
+    "question_text": "A first order reaction has a half-life of 120 s. Calculate the rate constant k. Use k = ln2 / half-life.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "chemistry_alevel_aqa_thermodynamics.json",
+    "index": 1,
+    "subcategory": "Gibbs free energy",
+    "marks": 3,
+    "question_text": "A reaction has an enthalpy change of -92.0 kJ/mol and an entropy change of -198 J K⁻¹ mol⁻¹. Calculate the Gibbs free energy change at 298 K, in kJ/mol.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_thermodynamics.json",
+    "index": 3,
+    "subcategory": "Feasibility",
+    "marks": 4,
+    "question_text": "The decomposition of calcium carbonate, CaCO3(s) gives CaO(s) + CO2(g), has an enthalpy change of +178 kJ/mol and an entropy change of +161 J K⁻¹ mol⁻¹. (a) Calculate the temperature, in K, above which this reaction becomes feasible. (b) Explain why the reaction is not feasible at room temperature.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_aqa_thermodynamics.json",
+    "index": 4,
+    "subcategory": "Lattice enthalpy",
+    "marks": 3,
+    "question_text": "Explain why the lattice enthalpy of formation of magnesium oxide, MgO, is more exothermic than that of sodium chloride, NaCl.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_alevel_edexcel_inorganic_chemistry_and_the_periodic_table.json",
+    "index": 3,
+    "subcategory": "Group 2 trends",
+    "marks": 3,
+    "question_text": "Explain the trend in reactivity of the Group 2 elements with water as the group is descended from magnesium to barium.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "chemistry_alevel_edexcel_organic_chemistry_i.json",
+    "index": 1,
+    "subcategory": "Combustion of alkanes",
+    "marks": 2,
+    "question_text": "Propane undergoes complete combustion: C3H8 + 5O2 gives 3CO2 + 4H2O. Calculate the volume of carbon dioxide produced at room temperature and pressure when 0.10 mol of propane is completely burned. (Molar gas volume at RTP = 24.0 dm³/mol)",
+    "hint": "line_graph:rise"
+  },
+  {
+    "file": "chemistry_alevel_ocr_atoms_bonds_and_groups.json",
+    "index": 3,
+    "subcategory": "Group 2 elements",
+    "marks": 3,
+    "question_text": "Describe and explain the trend in reactivity of the Group 2 elements with water on going down the group from magnesium to barium.",
+    "hint": "line_graph:decay"
+  },
+  {
+    "file": "chemistry_alevel_ocr_chains_energy_and_resources.json",
+    "index": 1,
+    "subcategory": "Enthalpy of combustion",
+    "marks": 3,
+    "question_text": "In an experiment, burning 0.0200 mol of ethanol raised the temperature of 250 g of water by 25.0 °C. Calculate the enthalpy change of combustion of ethanol. (Specific heat capacity of water = 4.18 J g⁻¹ K⁻¹)",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_gcse_aqa_chemical_changes.json",
+    "index": 4,
+    "subcategory": "Electrolysis",
+    "marks": 4,
+    "question_text": "Molten lead bromide (PbBr₂) is electrolysed. Name the product formed at each electrode and explain, in terms of ions and electrons, why each product forms where it does.",
+    "hint": "line_graph:rise"
+  },
+  {
+    "file": "chemistry_gcse_aqa_energy_changes.json",
+    "index": 0,
+    "subcategory": "Exothermic and Endothermic Reactions",
+    "marks": 1,
+    "question_text": "Which of the following is an example of an endothermic reaction?",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_gcse_aqa_energy_changes.json",
+    "index": 3,
+    "subcategory": "Reaction Profiles",
+    "marks": 3,
+    "question_text": "For an exothermic reaction, describe the shape of the reaction profile and explain what is meant by the activation energy. State why the reaction is described as exothermic.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_gcse_aqa_energy_changes.json",
+    "index": 4,
+    "subcategory": "Energy Changes in Bonds",
+    "marks": 4,
+    "question_text": "Chemical reactions involve breaking bonds and making bonds. Explain, in terms of the energy involved in breaking and making bonds, why some reactions are exothermic and others are endothermic.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_gcse_aqa_energy_changes.json",
+    "index": 5,
+    "subcategory": "Exothermic and Endothermic Reactions",
+    "marks": 6,
+    "question_text": "Compare exothermic and endothermic reactions. Define each type, give one example of each, state what happens to the temperature of the surroundings in each, and describe one everyday use of each. (6 marks)",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_gcse_aqa_organic_chemistry.json",
+    "index": 4,
+    "subcategory": "Cracking",
+    "marks": 4,
+    "question_text": "Explain what cracking is, why the oil industry carries it out, and name the two types of product formed.",
+    "hint": "line_graph:rise"
+  },
+  {
+    "file": "chemistry_gcse_aqa_rate_and_extent_of_chemical_change.json",
+    "index": 4,
+    "subcategory": "Equilibrium",
+    "marks": 4,
+    "question_text": "The reaction N₂ + 3H₂ ⇌ 2NH₃ is exothermic in the forward direction and is at equilibrium in a sealed container. Predict and explain the effect on the amount of ammonia of (a) increasing the pressure and (b) increasing the temperature.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_gcse_edexcel_chemical_reactions.json",
+    "index": 4,
+    "subcategory": "Energy Changes in Reactions",
+    "marks": 4,
+    "question_text": "Explain the difference between an exothermic reaction and an endothermic reaction in terms of energy, and give one example of each.",
+    "hint": "reaction_profile"
+  },
+  {
+    "file": "chemistry_gcse_edexcel_chemical_reactions.json",
+    "index": 5,
+    "subcategory": "Conservation of Mass",
+    "marks": 6,
+    "question_text": "A student heats a coil of magnesium ribbon strongly in air until it burns. Describe what the student would observe, name the product formed, and explain how the law of conservation of mass applies to this reaction. Explain why the mass of the solid product is greater than the mass of the magnesium at the start. (6 marks)",
+    "hint": "line_graph:rise"
+  },
+  {
+    "file": "chemistry_gcse_ocr_chemical_patterns.json",
+    "index": 5,
+    "subcategory": "Group 7 reactions",
+    "marks": 6,
+    "question_text": "Describe and explain the trend in reactivity of the Group 7 elements (the halogens) going down the group, and describe how displacement reactions show this trend. (6 marks)",
+    "hint": "line_graph:decay"
+  }
+]

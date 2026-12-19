@@ -1,0 +1,188 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Electric Circuits",
+  "questions": [
+    {
+      "question_text": "Two 6 ohm resistors are connected in parallel. What is their combined resistance?",
+      "question_type": "mcq",
+      "options": [
+        "A) 12 ohm",
+        "B) 6 ohm",
+        "C) 3 ohm",
+        "D) 1.5 ohm"
+      ],
+      "correct_answer": "C) 3 ohm",
+      "explanation": "For two equal resistors in parallel the combined resistance is half of one resistor: 1/R = 1/6 + 1/6 = 2/6, so R = 3 ohm.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Series and parallel circuits",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "parallel",
+          "components": [
+            {
+              "type": "resistor",
+              "label": "6 Ω"
+            },
+            {
+              "type": "resistor",
+              "label": "6 Ω"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A wire of length 1.5 m and uniform cross-sectional area 2.0 x 10^-7 m^2 has a resistance of 8.5 ohm. Calculate the resistivity of the metal.",
+      "question_type": "calculation",
+      "correct_answer": "1.13 x 10^-6 ohm m",
+      "numeric_answer": 1.1333e-06,
+      "tolerance": 5e-08,
+      "unit": "ohm m",
+      "explanation": "Rearranging R = (rho x L) / A gives rho = RA / L = (8.5 x 2.0 x 10^-7) / 1.5 = (1.7 x 10^-6) / 1.5 = 1.13 x 10^-6 ohm m.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Resistivity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A battery of emf 12 V has an internal resistance of 0.50 ohm. It is connected to an external resistor of resistance 5.5 ohm. Calculate the terminal potential difference across the external resistor.",
+      "question_type": "calculation",
+      "correct_answer": "11 V",
+      "numeric_answer": 11.0,
+      "tolerance": 0.0,
+      "unit": "V",
+      "explanation": "The current is I = emf / (R + r) = 12 / (5.5 + 0.50) = 12 / 6.0 = 2.0 A. Terminal pd = IR = 2.0 x 5.5 = 11 V (equivalently emf - Ir = 12 - 2.0 x 0.50 = 11 V).",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "EMF and internal resistance",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "emf": "12 V",
+          "components": [
+            {
+              "type": "resistor",
+              "label": "r = 0.50 Ω"
+            },
+            {
+              "type": "resistor",
+              "label": "R = 5.5 Ω"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A filament lamp is rated 60 W and operates at a potential difference of 230 V. Calculate the current in the lamp at normal operating conditions.",
+      "question_type": "calculation",
+      "correct_answer": "0.26 A",
+      "numeric_answer": 0.26,
+      "tolerance": 0.01,
+      "unit": "A",
+      "explanation": "Using P = VI, the current is I = P / V = 60 / 230 = 0.26 A.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Electrical power",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe and explain the shape of the current against potential difference (I-V) characteristic graph for a filament lamp.",
+      "question_type": "structured",
+      "correct_answer": "The graph is a curve, not a straight line, and its gradient decreases as the potential difference increases, showing that the resistance increases. As the current increases the filament gets hotter, so the metal ions vibrate more, there are more collisions with the conduction electrons, and the resistance rises.",
+      "model_answer": "For a filament lamp the I-V graph is an S-shaped curve that is steep near the origin and becomes less steep as the pd increases, so equal increases in pd give smaller increases in current. This means the resistance increases as the pd increases. The reason is that a larger current heats the filament to a higher temperature, the positive metal ions in the lattice vibrate with greater amplitude, the conduction electrons collide with them more often, and so the resistance of the filament increases.",
+      "marking_points": [
+        {
+          "text": "Curve (not linear); resistance increases as pd/current increases",
+          "marks": 1,
+          "accepted_variants": [
+            "curve",
+            "not straight",
+            "resistance increases",
+            "gradient decreases"
+          ],
+          "feedback": "The line curves because resistance is not constant."
+        },
+        {
+          "text": "Larger current raises the temperature of the filament",
+          "marks": 1,
+          "accepted_variants": [
+            "temperature increases",
+            "gets hotter",
+            "heats up"
+          ],
+          "feedback": "More current means a hotter filament."
+        },
+        {
+          "text": "Hotter ions vibrate more, more collisions with electrons, higher resistance",
+          "marks": 1,
+          "accepted_variants": [
+            "ions vibrate",
+            "more collisions",
+            "lattice vibration"
+          ],
+          "feedback": "Increased ion vibration impedes the electrons."
+        }
+      ],
+      "explanation": "One mark for describing the curved shape and increasing resistance, one for the temperature rise, one for the collision explanation.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "I-V characteristics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how a potential divider circuit that contains a light-dependent resistor (LDR) can be used to switch on a lamp automatically when it becomes dark. In your answer refer to how the output voltage of the divider changes.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A potential divider is two resistors connected in series across the supply, with the output voltage taken across one of them; the supply voltage is shared between them in proportion to their resistances. In this circuit an LDR is connected in series with a fixed resistor, and the output is taken across the fixed resistor. In bright light the LDR has a low resistance, so most of the supply voltage is dropped across it and the output voltage across the fixed resistor is small. As it gets dark the resistance of the LDR increases, so it takes a larger share of the supply voltage and the output voltage across the fixed resistor falls (if instead the output is taken across the LDR, the output rises as it gets darker). This changing output voltage is used to control a switching component, such as a transistor or a comparator, which turns the lamp on once the output passes a set value.",
+      "marking_points": [
+        {
+          "text": "Potential divider: two resistors in series across the supply, output across one; voltage shared by resistance",
+          "marks": 2
+        },
+        {
+          "text": "In the dark the LDR resistance increases (low resistance in bright light)",
+          "marks": 2
+        },
+        {
+          "text": "Explains how the output voltage changes as the LDR resistance changes",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards a correct description of the potential divider, the behaviour of the LDR with light level, and how the output voltage changes to trigger the switch.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Potential dividers",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "components": [
+            {
+              "type": "resistor",
+              "label": "LDR"
+            },
+            {
+              "type": "resistor",
+              "label": "R"
+            },
+            {
+              "type": "voltmeter"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

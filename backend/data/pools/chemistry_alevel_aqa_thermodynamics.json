@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Thermodynamics",
+  "questions": [
+    {
+      "question_text": "For a reaction to be feasible at a given temperature, which condition must be met?",
+      "question_type": "mcq",
+      "options": [
+        "A) The enthalpy change must be negative",
+        "B) The entropy change must be positive",
+        "C) The Gibbs free energy change must be negative or zero",
+        "D) The Gibbs free energy change must be positive"
+      ],
+      "correct_answer": "C) The Gibbs free energy change must be negative or zero",
+      "explanation": "A reaction is feasible when the Gibbs free energy change is less than or equal to zero. Even a reaction with a positive enthalpy change can be feasible if the entropy term makes the free energy change negative.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Feasibility and Gibbs free energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A reaction has an enthalpy change of -92.0 kJ/mol and an entropy change of -198 J K⁻¹ mol⁻¹. Calculate the Gibbs free energy change at 298 K, in kJ/mol.",
+      "question_type": "calculation",
+      "correct_answer": "-33.0 kJ/mol",
+      "numeric_answer": -33.0,
+      "tolerance": 0.5,
+      "unit": "kJ/mol",
+      "explanation": "Gibbs free energy change = enthalpy change - (T x entropy change). Convert entropy to kJ: -198 J K⁻¹ mol⁻¹ = -0.198 kJ K⁻¹ mol⁻¹. T x entropy change = 298 x (-0.198) = -59.0 kJ/mol. Free energy change = -92.0 - (-59.0) = -33.0 kJ/mol.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Gibbs free energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Use the following data to calculate the lattice enthalpy of formation of sodium chloride, NaCl, in kJ/mol. Enthalpy of formation of NaCl = -411; enthalpy of atomisation of Na = +109; enthalpy of atomisation of Cl = +121; first ionisation energy of Na = +496; first electron affinity of Cl = -349 (all in kJ/mol).",
+      "question_type": "calculation",
+      "correct_answer": "-788 kJ/mol",
+      "numeric_answer": -788,
+      "tolerance": 1,
+      "unit": "kJ/mol",
+      "explanation": "Using the Born-Haber cycle, enthalpy of formation = atomisation of Na + atomisation of Cl + ionisation energy + electron affinity + lattice enthalpy. Rearranging: lattice enthalpy = -411 - (109 + 121 + 496 + (-349)) = -411 - (377) = -788 kJ/mol.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Born-Haber cycles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The decomposition of calcium carbonate, CaCO3(s) gives CaO(s) + CO2(g), has an enthalpy change of +178 kJ/mol and an entropy change of +161 J K⁻¹ mol⁻¹. (a) Calculate the temperature, in K, above which this reaction becomes feasible. (b) Explain why the reaction is not feasible at room temperature.",
+      "question_type": "structured",
+      "correct_answer": "About 1106 K; at room temperature the free energy change is positive.",
+      "model_answer": "At the point where the reaction just becomes feasible, the Gibbs free energy change is zero, so T = enthalpy change / entropy change. Converting entropy to kJ gives 0.161 kJ K⁻¹ mol⁻¹. T = 178 / 0.161 = 1106 K. Above this temperature the reaction is feasible. At room temperature (298 K) the term T x entropy change is small compared with the large positive enthalpy change, so the Gibbs free energy change is positive and the reaction is not feasible.",
+      "marking_points": [
+        { "text": "Set free energy change to zero, so T = enthalpy change / entropy change", "marks": 1, "accepted_variants": ["delta G = 0", "T = enthalpy / entropy", "T = H over S"], "feedback": "At feasibility the free energy change is zero." },
+        { "text": "T = 178 / 0.161 = 1106 K (accept 1100 to 1106)", "marks": 1, "accepted_variants": ["1106", "1105", "1100 K", "1106 K"], "feedback": "Divide the enthalpy change by the entropy change in kJ." },
+        { "text": "At 298 K the T x entropy term is too small, so the free energy change is positive", "marks": 2, "accepted_variants": ["positive free energy", "T delta S small", "not feasible at room temperature"], "feedback": "Explain that the entropy term is too small at low temperature." }
+      ],
+      "explanation": "Setting the free energy change to zero gives the feasibility temperature of about 1106 K. Below this the positive enthalpy term dominates, so the reaction is not feasible.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Feasibility",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain why the lattice enthalpy of formation of magnesium oxide, MgO, is more exothermic than that of sodium chloride, NaCl.",
+      "question_type": "structured",
+      "correct_answer": "The MgO ions have greater charges and are smaller, giving stronger attraction.",
+      "model_answer": "In magnesium oxide the ions Mg²⁺ and O²⁻ carry charges of 2+ and 2-, which are greater than the 1+ and 1- charges of Na⁺ and Cl⁻. The magnesium and oxide ions are also smaller than the sodium and chloride ions. Both a greater ionic charge and a smaller ionic radius increase the electrostatic attraction between the ions, so the lattice enthalpy of MgO is more exothermic (more negative).",
+      "marking_points": [
+        { "text": "Mg²⁺ and O²⁻ have greater charges than Na⁺ and Cl⁻", "marks": 1, "accepted_variants": ["greater charge", "2+ and 2-", "higher ionic charge"], "feedback": "The MgO ions carry double charges." },
+        { "text": "The ions in MgO are smaller", "marks": 1, "accepted_variants": ["smaller ions", "smaller radius", "smaller ionic radius"], "feedback": "Mg²⁺ and O²⁻ are smaller than Na⁺ and Cl⁻." },
+        { "text": "Greater charge and smaller size give stronger attraction and a more exothermic lattice enthalpy", "marks": 1, "accepted_variants": ["stronger attraction", "more exothermic", "greater charge density", "more negative"], "feedback": "Stronger electrostatic attraction gives a more exothermic value." }
+      ],
+      "explanation": "Lattice enthalpy depends on ionic charge and ionic radius. Higher charges and smaller ions in MgO give stronger attraction and a more exothermic lattice enthalpy.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Lattice enthalpy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how a Born-Haber cycle is used to determine the lattice enthalpy of an ionic compound such as sodium chloride, and explain what the size of the lattice enthalpy tells you about the strength of the ionic bonding.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A Born-Haber cycle is an enthalpy cycle based on Hess's law. It links the enthalpy of formation of the ionic compound with the individual steps needed to form gaseous ions and then the solid lattice. The steps include the enthalpy of atomisation of each element, the ionisation energy of the metal to form the positive ion, the electron affinity of the non-metal to form the negative ion, and finally the lattice enthalpy of formation as the gaseous ions come together to form the solid. Because enthalpy changes are independent of route, the sum of the steps around the cycle equals the direct enthalpy of formation, so the lattice enthalpy can be found by rearranging. A more exothermic (more negative) lattice enthalpy indicates stronger electrostatic attraction between the ions and therefore stronger ionic bonding, which is favoured by higher ionic charges and smaller ionic radii.",
+      "marking_points": [
+        { "text": "Born-Haber cycle applies Hess's law to enthalpy changes", "marks": 1 },
+        { "text": "Includes atomisation, ionisation energy, electron affinity and lattice enthalpy steps", "marks": 2 },
+        { "text": "Sum around the cycle equals the enthalpy of formation, allowing lattice enthalpy to be found", "marks": 2 },
+        { "text": "A more exothermic lattice enthalpy means stronger ionic bonding", "marks": 1 }
+      ],
+      "explanation": "A full answer describes the cycle as an application of Hess's law, lists the enthalpy steps, and links the magnitude of the lattice enthalpy to the strength of ionic bonding.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Born-Haber cycles",
+      "variation_number": 2
+    }
+  ]
+}

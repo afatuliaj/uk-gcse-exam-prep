@@ -1,0 +1,93 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Waves",
+  "questions": [
+    {
+      "question_text": "Which of the following is a longitudinal wave?",
+      "question_type": "mcq",
+      "options": ["A) Water waves", "B) Sound waves in air", "C) Light waves", "D) Waves on a vibrating string"],
+      "correct_answer": "B) Sound waves in air",
+      "explanation": "In a longitudinal wave the oscillations are parallel to the direction of energy transfer, producing compressions and rarefactions. Sound is longitudinal, whereas water waves, light and waves on a string are transverse.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Types of Wave",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wave has a frequency of 5 Hz and a wavelength of 3 m. Calculate the speed of the wave.",
+      "question_type": "calculation",
+      "correct_answer": "15 m/s",
+      "numeric_answer": 15,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "Wave speed = frequency × wavelength, v = fλ = 5 × 3 = 15 m/s.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Wave Equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sound wave travels through air at a speed of 340 m/s and has a frequency of 170 Hz. Calculate its wavelength.",
+      "question_type": "calculation",
+      "correct_answer": "2 m",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "m",
+      "explanation": "Rearrange v = fλ to give wavelength = speed ÷ frequency, λ = 340 ÷ 170 = 2 m.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Wave Equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Water waves in a ripple tank have a period of 0.4 s and a wavelength of 0.6 m. Calculate the speed of the waves.",
+      "question_type": "calculation",
+      "correct_answer": "1.5 m/s",
+      "numeric_answer": 1.5,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "First find the frequency: f = 1 ÷ T = 1 ÷ 0.4 = 2.5 Hz. Then wave speed = frequency × wavelength, v = fλ = 2.5 × 0.6 = 1.5 m/s.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Wave Equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student stands 165 m from a large wall, claps their hands once, and hears the echo 1.0 s later. (a) Calculate the total distance travelled by the sound. (b) Calculate the speed of sound in air. (c) Give one reason why the measured value may not be accurate.",
+      "question_type": "structured",
+      "correct_answer": "distance = 330 m, speed = 330 m/s",
+      "model_answer": "The sound travels to the wall and back, so the total distance = 2 × 165 = 330 m. Speed = distance ÷ time = 330 ÷ 1.0 = 330 m/s. The value may be inaccurate because the student's reaction time when starting and stopping the stopwatch introduces a timing error.",
+      "marking_points": [
+        {"text": "Total distance = 2 × 165 = 330 m", "marks": 1, "accepted_variants": ["330 m", "2 x 165", "330"], "feedback": "The sound travels to the wall and back, so double the distance."},
+        {"text": "Use speed = distance ÷ time", "marks": 1, "accepted_variants": ["distance/time", "330/1"], "feedback": "Speed = distance divided by time."},
+        {"text": "Speed = 330 m/s", "marks": 1, "accepted_variants": ["330 m/s", "330"], "feedback": "330 ÷ 1.0 = 330 m/s."},
+        {"text": "A valid source of error, e.g. reaction time", "marks": 1, "accepted_variants": ["reaction time", "human timing", "stopwatch error"], "feedback": "Timing a short interval by hand is limited by reaction time."}
+      ],
+      "explanation": "Double the distance to the wall (330 m), then speed = 330 ÷ 1.0 = 330 m/s. The main error is human reaction time.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Speed of Sound",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Compare transverse and longitudinal waves, and explain how you could use measurements of frequency and wavelength to find the speed of a wave. Include an example of each type of wave. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In a transverse wave the oscillations are at right angles to the direction of energy transfer, for example light waves or water waves. In a longitudinal wave the oscillations are parallel to the direction of energy transfer, producing compressions and rarefactions, for example sound waves. In both types the wave transfers energy without transferring matter. The speed of a wave can be found using the wave equation, wave speed = frequency × wavelength. The frequency can be measured, for example by counting how many complete waves pass a point each second, and the wavelength can be measured as the distance between two neighbouring peaks. Multiplying the measured frequency by the measured wavelength gives the wave speed.",
+      "marking_points": [
+        {"text": "Transverse: oscillations perpendicular to the direction of energy transfer, with a valid example", "marks": 2},
+        {"text": "Longitudinal: oscillations parallel to energy transfer with compressions and rarefactions, with a valid example", "marks": 2},
+        {"text": "State the wave equation, wave speed = frequency × wavelength", "marks": 1},
+        {"text": "Describe measuring the frequency and the wavelength and multiplying them together", "marks": 1}
+      ],
+      "explanation": "Credit clear definitions with an example of each wave type, the wave equation, and a valid method to measure frequency and wavelength.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Types of Wave",
+      "variation_number": 1
+    }
+  ]
+}

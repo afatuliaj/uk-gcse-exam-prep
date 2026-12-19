@@ -1,0 +1,96 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Chemical Analysis",
+  "questions": [
+    {
+      "question_text": "Which gas relights a glowing splint?",
+      "question_type": "mcq",
+      "options": ["A) Hydrogen", "B) Oxygen", "C) Carbon dioxide", "D) Chlorine"],
+      "correct_answer": "B) Oxygen",
+      "explanation": "Oxygen relights a glowing splint. Hydrogen gives a squeaky pop with a lit splint, carbon dioxide turns limewater cloudy, and chlorine bleaches damp litmus paper.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Testing for Gases",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a chromatography experiment a spot of dye moved 4.5 cm and the solvent front moved 9.0 cm. Calculate the Rf value of the dye.",
+      "question_type": "calculation",
+      "correct_answer": "0.5",
+      "numeric_answer": 0.5,
+      "tolerance": 0.01,
+      "explanation": "Rf = distance moved by the substance ÷ distance moved by the solvent = 4.5 ÷ 9.0 = 0.5. Rf values are always between 0 and 1 and have no unit.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Chromatography",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A substance has an Rf value of 0.4. On the same chromatogram the solvent front moved 10 cm. How far did the substance move, in cm?",
+      "question_type": "calculation",
+      "correct_answer": "4 cm",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "unit": "cm",
+      "explanation": "Rearranging Rf = distance moved by substance ÷ distance moved by solvent gives: distance moved by substance = Rf × distance moved by solvent = 0.4 × 10 = 4 cm.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Chromatography",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A student has a solution of an unknown salt. Describe the test and the positive result for (a) carbonate ions and (b) chloride ions.",
+      "question_type": "structured",
+      "correct_answer": "(a) Add dilute acid; carbonate ions produce carbon dioxide gas that turns limewater cloudy. (b) Add dilute nitric acid then silver nitrate solution; chloride ions give a white precipitate.",
+      "model_answer": "(a) To test for carbonate ions, add a dilute acid to the solution. If carbonate ions are present, bubbles of carbon dioxide gas are produced. Bubbling this gas through limewater turns the limewater cloudy (milky), confirming carbon dioxide. (b) To test for chloride ions, add a little dilute nitric acid and then silver nitrate solution. If chloride ions are present, a white precipitate of silver chloride forms.",
+      "marking_points": [
+        {"text": "Carbonate test: add dilute acid and carbon dioxide gas is produced", "marks": 1, "accepted_variants": ["add acid", "carbon dioxide produced", "effervescence with acid"], "feedback": "Carbonates fizz with dilute acid, giving off CO₂."},
+        {"text": "The gas turns limewater cloudy (milky)", "marks": 1, "accepted_variants": ["limewater cloudy", "limewater milky", "turns limewater white"], "feedback": "CO₂ turns limewater cloudy."},
+        {"text": "Chloride test: add dilute nitric acid then silver nitrate solution", "marks": 1, "accepted_variants": ["nitric acid and silver nitrate", "silver nitrate", "acidified silver nitrate"], "feedback": "Acidify with nitric acid, then add silver nitrate."},
+        {"text": "A white precipitate forms", "marks": 1, "accepted_variants": ["white precipitate", "white ppt", "silver chloride precipitate"], "feedback": "Chloride gives a white precipitate of silver chloride."}
+      ],
+      "explanation": "Credit the reagent and the positive observation for each ion.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Testing for Ions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how to carry out a flame test, and give the flame colours produced by lithium, sodium, potassium and copper ions.",
+      "question_type": "structured",
+      "correct_answer": "Dip a clean wire in the sample and hold it in a blue Bunsen flame. Lithium gives crimson, sodium gives yellow, potassium gives lilac, and copper gives green.",
+      "model_answer": "Dip a clean wire (nichrome or platinum) into the sample and hold it at the edge of a roaring blue Bunsen flame. Observe the colour given to the flame. Lithium ions give a crimson (red) flame, sodium ions give a yellow flame, potassium ions give a lilac flame, and copper ions give a green flame.",
+      "marking_points": [
+        {"text": "Use a clean wire dipped in the sample and held in a blue Bunsen flame", "marks": 1, "accepted_variants": ["clean wire in blue flame", "nichrome wire", "hold sample in flame"], "feedback": "The wire must be clean and the flame blue."},
+        {"text": "Lithium gives a crimson (red) flame", "marks": 1, "accepted_variants": ["lithium crimson", "lithium red"], "feedback": "Lithium burns crimson."},
+        {"text": "Sodium gives a yellow flame and potassium gives a lilac flame", "marks": 1, "accepted_variants": ["sodium yellow", "potassium lilac", "sodium yellow potassium lilac"], "feedback": "Sodium is yellow, potassium is lilac."},
+        {"text": "Copper gives a green flame", "marks": 1, "accepted_variants": ["copper green"], "feedback": "Copper burns green."}
+      ],
+      "explanation": "Credit the method plus the four correct flame colours (lithium crimson, sodium yellow, potassium lilac, copper green).",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Flame Tests",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An unknown white ionic solid needs to be identified. Describe how chemical tests could be used to identify both the positive (metal) ion and the negative ion present, giving examples of tests and the results you would look for. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "To identify the metal ion, carry out a flame test by holding a clean wire dipped in the sample in a blue Bunsen flame and matching the colour, for example lithium crimson, sodium yellow, potassium lilac or copper green. Adding sodium hydroxide solution can also identify some metal ions from the colour of the metal hydroxide precipitate formed. To identify the negative ion: test for a carbonate by adding dilute acid and seeing whether a gas is produced that turns limewater cloudy; test for a halide by adding dilute nitric acid and silver nitrate solution and looking for a white (chloride), cream (bromide) or yellow (iodide) precipitate; test for a sulfate by adding dilute hydrochloric acid and barium chloride solution and looking for a white precipitate. Matching the results to known values identifies the compound.",
+      "marking_points": [
+        {"text": "Flame test with a clean wire in a blue flame to identify the metal ion by its colour", "marks": 2},
+        {"text": "Add sodium hydroxide solution and use the colour of any metal hydroxide precipitate", "marks": 1},
+        {"text": "Test for a carbonate with dilute acid, giving CO₂ that turns limewater cloudy", "marks": 1},
+        {"text": "Test for a halide with nitric acid and silver nitrate, or a sulfate with barium chloride, and identify by the precipitate colour", "marks": 2}
+      ],
+      "explanation": "Credit a valid test and result for the metal ion and for the negative ion, covering positive and negative ion identification.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Identifying Compounds",
+      "variation_number": 1
+    }
+  ]
+}

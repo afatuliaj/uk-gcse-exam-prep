@@ -1,0 +1,97 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Foundations of Physics",
+  "questions": [
+    {
+      "question_text": "Which of the following is a vector quantity?",
+      "question_type": "mcq",
+      "options": [
+        "A) Speed",
+        "B) Temperature",
+        "C) Momentum",
+        "D) Mass"
+      ],
+      "correct_answer": "C) Momentum",
+      "explanation": "A vector has both magnitude and direction. Momentum is mass multiplied by velocity, and because velocity has direction, momentum is a vector. Speed, temperature and mass have magnitude only, so they are scalars.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Scalars and vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A force of 20 N acts at an angle of 30 degrees above the horizontal. Calculate the vertical component of this force.",
+      "question_type": "calculation",
+      "correct_answer": "10 N",
+      "numeric_answer": 10,
+      "tolerance": 0.1,
+      "unit": "N",
+      "explanation": "The vertical component = F sin θ = 20 x sin 30 = 20 x 0.500 = 10 N. The horizontal component would be F cos θ = 20 x cos 30 = 17.3 N.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Resolving vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Two forces act at a point. A force of 3.0 N acts due east and a force of 4.0 N acts due north. Calculate the magnitude of their resultant.",
+      "question_type": "calculation",
+      "correct_answer": "5.0 N",
+      "numeric_answer": 5.0,
+      "tolerance": 0.1,
+      "unit": "N",
+      "explanation": "The forces are perpendicular, so the magnitude of the resultant = sqrt(3.0^2 + 4.0^2) = sqrt(9.0 + 16.0) = sqrt(25.0) = 5.0 N. Its direction is tan^-1(4.0 / 3.0) = 53 degrees north of east.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Adding vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A block of weight 50 N rests on a slope inclined at 20 degrees to the horizontal. Calculate the component of the block's weight acting down the slope.",
+      "question_type": "calculation",
+      "correct_answer": "17 N",
+      "numeric_answer": 17.1,
+      "tolerance": 0.3,
+      "unit": "N",
+      "explanation": "The component of the weight directed along the slope = W sin θ = 50 x sin 20 = 50 x 0.342 = 17.1 N. The component pressing into the slope would be W cos θ = 47 N.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Resolving vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The drag force F on a small sphere of radius r moving at speed v through a fluid is given by F = 6 π η r v, where η is a constant. Show that the SI base units of η are kg m^-1 s^-1.",
+      "question_type": "structured",
+      "correct_answer": "kg m^-1 s^-1",
+      "model_answer": "Force has SI base units of kg m s^-2, since F = ma has units of kg multiplied by m s^-2. The factor 6 π has no units. Rearranging gives η = F / (6 π r v), so the units of η = (kg m s^-2) / (m x m s^-1) = (kg m s^-2) / (m^2 s^-1). Dividing gives kg m^(1-2) s^(-2+1) = kg m^-1 s^-1.",
+      "marking_points": [
+        { "text": "Express the newton in base units as kg m s^-2", "marks": 1, "accepted_variants": ["kg m s^-2", "kg m/s^2", "kg m s-2"], "feedback": "F = ma gives the newton as kg m s^-2." },
+        { "text": "Rearrange to η = F / (6 π r v) with r in m and v in m s^-1", "marks": 1, "accepted_variants": ["F/(6 pi r v)", "divide by r and v", "m x m s^-1"], "feedback": "Divide force by the units of r (m) and v (m s^-1)." },
+        { "text": "Simplify the units to kg m^-1 s^-1", "marks": 1, "accepted_variants": ["kg m^-1 s^-1", "kg/(m s)", "kg m-1 s-1"], "feedback": "Combining the powers of each base unit gives kg m^-1 s^-1." }
+      ],
+      "explanation": "One mark for the base units of force, one for the correct rearrangement using the units of r and v, and one for simplifying to kg m^-1 s^-1.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Units and homogeneity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by a vector quantity. Describe how two vectors can be added to find their resultant, and how a single vector can be resolved into two perpendicular components.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A vector quantity has both magnitude and direction, for example velocity or force, whereas a scalar has magnitude only. Two vectors can be added by a scale drawing, placing them tip to tail so that the resultant is the vector drawn from the tail of the first to the tip of the second. When the two vectors are perpendicular, the magnitude of the resultant can be found using Pythagoras, R = sqrt(A^2 + B^2), and its direction from tan θ = B / A. A single vector V acting at an angle θ to a chosen axis can be resolved into two perpendicular components: the component along the axis is V cos θ and the component perpendicular to it is V sin θ. These two components are independent, and if recombined they give back the original vector.",
+      "marking_points": [
+        { "text": "A vector has both magnitude and direction (a scalar has magnitude only)", "marks": 1 },
+        { "text": "Two vectors are added tip to tail, the resultant running from the start of the first to the end of the second", "marks": 2 },
+        { "text": "For perpendicular vectors the resultant magnitude is found from Pythagoras and its direction from tan θ", "marks": 1 },
+        { "text": "A vector is resolved into components V cos θ and V sin θ along two perpendicular axes", "marks": 2 }
+      ],
+      "explanation": "A full answer defines a vector, describes tip-to-tail addition and the Pythagoras method for a resultant, and explains resolving into perpendicular components using cos and sin.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Scalars and vectors",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "subject": "Chemistry",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Bonding",
+  "questions": [
+    {
+      "question_text": "What is the shape and bond angle of a molecule of ammonia, NH3?",
+      "question_type": "mcq",
+      "options": [
+        "A) Trigonal planar, 120°",
+        "B) Trigonal pyramidal, 107°",
+        "C) Tetrahedral, 109.5°",
+        "D) Bent, 104.5°"
+      ],
+      "correct_answer": "B) Trigonal pyramidal, 107°",
+      "explanation": "Nitrogen in NH3 has three bonding pairs and one lone pair. The lone pair repels slightly more than bonding pairs, giving a trigonal pyramidal shape with a bond angle of about 107°.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Shapes of molecules",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A molecule of beryllium chloride, BeCl2, has two bonding pairs and no lone pairs around the central beryllium atom. Deduce the Cl-Be-Cl bond angle in degrees.",
+      "question_type": "calculation",
+      "correct_answer": "180°",
+      "numeric_answer": 180,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "Two bonding pairs and no lone pairs arrange themselves as far apart as possible. This gives a linear shape with a bond angle of 180°.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Bond angles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a molecule of water, the oxygen atom has two bonding pairs and two lone pairs of electrons. Deduce the H-O-H bond angle in degrees.",
+      "question_type": "calculation",
+      "correct_answer": "104.5°",
+      "numeric_answer": 104.5,
+      "tolerance": 0,
+      "unit": "°",
+      "explanation": "Four electron pairs would give a tetrahedral angle of 109.5°, but the two lone pairs repel more strongly than bonding pairs. Each lone pair reduces the angle by about 2.5°, giving a bent shape with a bond angle of 104.5°.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Bond angles",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Magnesium oxide has a very high melting point and only conducts electricity when molten, not when solid. Explain these two properties in terms of its structure and bonding.",
+      "question_type": "structured",
+      "correct_answer": "It has a giant ionic lattice with strong electrostatic forces; ions can move only when molten.",
+      "model_answer": "Magnesium oxide has a giant ionic lattice with strong electrostatic forces of attraction between the oppositely charged Mg2+ and O2- ions. A large amount of energy is needed to overcome these strong forces, so it has a very high melting point. When solid, the ions are held in fixed positions and cannot move, so it does not conduct. When molten, the ions are free to move and carry charge, so it conducts electricity.",
+      "marking_points": [
+        { "text": "Giant ionic lattice with strong electrostatic forces between oppositely charged ions", "marks": 1, "accepted_variants": ["giant ionic lattice", "electrostatic forces", "strong forces between ions"], "feedback": "Describe the giant ionic lattice and the strong electrostatic attraction." },
+        { "text": "A large amount of energy is needed to overcome the forces, giving a high melting point", "marks": 1, "accepted_variants": ["lots of energy", "energy to break forces", "high melting point"], "feedback": "Link the strong forces to the energy needed to melt." },
+        { "text": "Ions are free to move when molten but fixed when solid", "marks": 1, "accepted_variants": ["ions free to move", "mobile ions", "fixed when solid", "carry charge when molten"], "feedback": "Conduction requires mobile charged particles, only present when molten." }
+      ],
+      "explanation": "Properties of ionic compounds follow from a giant lattice of strongly attracted ions that can only move and conduct once melted.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Ionic bonding and properties",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Water, H2O, has a higher boiling point than hydrogen sulfide, H2S, even though sulfur is in the same group as oxygen. Explain this difference in terms of intermolecular forces.",
+      "question_type": "structured",
+      "correct_answer": "Water forms hydrogen bonds, which are stronger than the dipole-dipole forces in H2S.",
+      "model_answer": "Water molecules form hydrogen bonds because hydrogen is bonded to the very electronegative oxygen atom, which also has lone pairs. Hydrogen sulfide has weaker permanent dipole-dipole forces and van der Waals forces because sulfur is less electronegative. Hydrogen bonds are stronger than these forces, so more energy is needed to separate the water molecules, giving water a higher boiling point.",
+      "marking_points": [
+        { "text": "Water molecules form hydrogen bonds", "marks": 1, "accepted_variants": ["hydrogen bonds", "hydrogen bonding", "H bonds"], "feedback": "Identify hydrogen bonding in water." },
+        { "text": "H2S has weaker dipole-dipole or van der Waals forces only", "marks": 1, "accepted_variants": ["dipole-dipole", "weaker forces", "van der Waals", "no hydrogen bonds"], "feedback": "H2S has only weaker permanent dipole and van der Waals forces." },
+        { "text": "Hydrogen bonds are stronger, so more energy is needed to boil water", "marks": 1, "accepted_variants": ["stronger", "more energy", "higher boiling point"], "feedback": "Stronger intermolecular forces mean a higher boiling point." }
+      ],
+      "explanation": "Boiling point depends on the strength of intermolecular forces. Hydrogen bonding in water is stronger than the dipole-dipole forces in hydrogen sulfide.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Intermolecular forces",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Compare the structure and bonding in diamond, graphite and magnesium, and use these to explain their differences in electrical conductivity and melting point.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Diamond is a giant covalent structure in which each carbon atom forms four strong covalent bonds in a tetrahedral arrangement. All four outer electrons are used in bonding, so there are no free electrons and diamond does not conduct electricity. The many strong covalent bonds give a very high melting point. Graphite is also giant covalent, but each carbon forms only three covalent bonds in layers, leaving one delocalised electron per atom. These delocalised electrons move along the layers, so graphite conducts electricity, and the strong covalent bonds within layers give a high melting point. Magnesium is a giant metallic structure of positive ions in a sea of delocalised electrons. The delocalised electrons move and carry charge, so magnesium conducts, and the strong metallic bonding gives a high melting point.",
+      "marking_points": [
+        { "text": "Diamond is giant covalent with four bonds per carbon and no free electrons, so it does not conduct", "marks": 2 },
+        { "text": "Graphite is giant covalent with three bonds per carbon and one delocalised electron, so it conducts", "marks": 2 },
+        { "text": "Magnesium is metallic with delocalised electrons in a lattice of positive ions, so it conducts", "marks": 1 },
+        { "text": "All three have high melting points due to strong covalent or metallic bonding", "marks": 1 }
+      ],
+      "explanation": "Conductivity depends on the presence of mobile electrons, and melting point depends on the strength of the bonding. Diamond lacks free electrons, while graphite and magnesium have delocalised electrons.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Structure and bonding",
+      "variation_number": 1
+    }
+  ]
+}

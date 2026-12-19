@@ -1,0 +1,139 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Mechanics",
+  "questions": [
+    {
+      "question_text": "The area under a velocity-time graph represents which quantity?",
+      "question_type": "mcq",
+      "options": [
+        "A) acceleration",
+        "B) displacement",
+        "C) force",
+        "D) power"
+      ],
+      "correct_answer": "B) displacement",
+      "explanation": "On a velocity-time graph the area under the line equals velocity multiplied by time, which gives displacement. The gradient of the same graph gives acceleration.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Motion graphs",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A stone is thrown vertically upwards with an initial speed of 20 m/s. Calculate the maximum height it reaches. (Take g = 9.81 m/s^2.)",
+      "question_type": "calculation",
+      "correct_answer": "20.4 m",
+      "numeric_answer": 20.4,
+      "tolerance": 0.3,
+      "unit": "m",
+      "explanation": "At maximum height the velocity is zero. Using v^2 = u^2 - 2gs with v = 0: 0 = 20^2 - 2 x 9.81 x s, so s = 400 / 19.62 = 20.4 m.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Kinematics (suvat)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ball of mass 0.15 kg travelling at 12 m/s is struck and rebounds straight back along its path at 18 m/s. The ball is in contact with the bat for 0.020 s. Calculate the magnitude of the average force exerted on the ball.",
+      "question_type": "calculation",
+      "correct_answer": "225 N",
+      "numeric_answer": 225.0,
+      "tolerance": 0.0,
+      "unit": "N",
+      "explanation": "Taking the initial direction as positive, the change in momentum = m(v - u) = 0.15 x (-18 - 12) = -4.5 kg m/s, so the magnitude is 4.5 kg m/s. Average force = change in momentum / time = 4.5 / 0.020 = 225 N.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Momentum and impulse",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A crane lifts a load of mass 500 kg at a constant speed of 0.40 m/s. Calculate the useful output power of the crane. (Take g = 9.81 m/s^2.)",
+      "question_type": "calculation",
+      "correct_answer": "1962 W",
+      "numeric_answer": 1962.0,
+      "tolerance": 20.0,
+      "unit": "W",
+      "explanation": "At constant speed the lifting force equals the weight: F = mg = 500 x 9.81 = 4905 N. Useful power = Fv = 4905 x 0.40 = 1962 W (about 2.0 kW).",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Work, energy and power",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A skydiver falls from a stationary balloon and, before opening the parachute, reaches a constant maximum speed known as the terminal velocity. In terms of the forces acting, explain why the skydiver reaches a terminal velocity.",
+      "question_type": "structured",
+      "correct_answer": "At first the weight is greater than the air resistance, so there is a resultant downward force and the skydiver accelerates. As the speed increases the air resistance increases, until the air resistance equals the weight. The resultant force is then zero, so by Newton's first law the acceleration is zero and the skydiver falls at a constant terminal velocity.",
+      "model_answer": "Just after release the only large upward force is small, so the weight is much greater than the air resistance and there is a resultant downward force, giving acceleration. As the skydiver speeds up, the air resistance (drag) increases because it depends on speed. Eventually the air resistance grows until it is equal in size to the weight. The resultant force is then zero, so the acceleration is zero and the skydiver continues at a constant terminal velocity.",
+      "marking_points": [
+        {
+          "text": "Initially weight greater than drag, so resultant force downward and acceleration",
+          "marks": 1,
+          "accepted_variants": [
+            "weight greater",
+            "resultant force",
+            "accelerates",
+            "weight more than drag"
+          ],
+          "feedback": "At the start weight exceeds air resistance."
+        },
+        {
+          "text": "As speed increases, air resistance (drag) increases",
+          "marks": 1,
+          "accepted_variants": [
+            "drag increases",
+            "air resistance increases",
+            "resistance rises with speed"
+          ],
+          "feedback": "Drag grows as the skydiver speeds up."
+        },
+        {
+          "text": "When drag = weight, resultant force zero, constant (terminal) velocity",
+          "marks": 1,
+          "accepted_variants": [
+            "balanced",
+            "equal",
+            "resultant zero",
+            "constant velocity",
+            "terminal velocity"
+          ],
+          "feedback": "Balanced forces give zero acceleration."
+        }
+      ],
+      "explanation": "One mark for the initial unbalanced force, one for drag increasing with speed, and one for balanced forces at terminal velocity.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Newton's laws and terminal velocity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car of mass 1200 kg accelerates from rest to 25 m/s in 8.0 s along a straight, level road. Using ideas about work, energy and power, discuss the energy transfers taking place, calculate the average useful power needed to give the car its kinetic energy, and explain why the actual power output of the engine must be greater than this value.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The kinetic energy gained is KE = (1/2)mv^2 = 0.5 x 1200 x 25^2 = 3.75 x 10^5 J. The average useful power to supply this in 8.0 s is P = work / time = 3.75 x 10^5 / 8.0 = 4.7 x 10^4 W (about 47 kW). The chemical energy stored in the fuel is transferred, some usefully to kinetic energy of the car and some wasted as thermal (heat) energy through friction, air resistance and the drivetrain. The actual engine power must be greater than 47 kW because the engine must also do work against resistive forces (friction and air resistance) and because no engine is perfectly efficient. The power is also not constant: more power is needed at higher speeds where air resistance is greatest.",
+      "marking_points": [
+        {
+          "text": "Kinetic energy = (1/2)mv^2 = 3.75 x 10^5 J",
+          "marks": 2
+        },
+        {
+          "text": "Average useful power = work/time = 4.7 x 10^4 W (about 47 kW)",
+          "marks": 2
+        },
+        {
+          "text": "Energy transfer: chemical (fuel) to kinetic plus wasted thermal energy",
+          "marks": 2
+        },
+        {
+          "text": "Engine power greater: work against resistive forces and less than 100% efficiency; power varies with speed",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards the correct kinetic energy, the average power, a clear account of the energy transfers, and a valid reason why the real engine power is larger.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Work, energy and power",
+      "variation_number": 1
+    }
+  ]
+}

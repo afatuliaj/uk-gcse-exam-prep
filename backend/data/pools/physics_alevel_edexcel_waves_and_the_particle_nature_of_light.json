@@ -1,0 +1,136 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Waves and the Particle Nature of Light",
+  "questions": [
+    {
+      "question_text": "Which of the following is a longitudinal wave?",
+      "question_type": "mcq",
+      "options": [
+        "A) light in a vacuum",
+        "B) radio waves",
+        "C) sound in air",
+        "D) ripples on a water surface"
+      ],
+      "correct_answer": "C) sound in air",
+      "explanation": "In a longitudinal wave the oscillations are parallel to the direction of energy transfer. Sound in air is longitudinal (compressions and rarefactions). Light, radio waves and water ripples are transverse.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Transverse and longitudinal waves",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wave has a frequency of 50 Hz and a wavelength of 6.0 m. Calculate its speed.",
+      "question_type": "calculation",
+      "correct_answer": "300 m/s",
+      "numeric_answer": 300.0,
+      "tolerance": 0.0,
+      "unit": "m/s",
+      "explanation": "Using the wave equation v = f x wavelength = 50 x 6.0 = 300 m/s.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "The wave equation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Light of frequency 8.0 x 10^14 Hz is incident on a metal surface whose work function is 3.2 x 10^-19 J. Calculate the maximum kinetic energy of the emitted photoelectrons. (Take h = 6.63 x 10^-34 J s.)",
+      "question_type": "calculation",
+      "correct_answer": "2.1 x 10^-19 J",
+      "numeric_answer": 2.104e-19,
+      "tolerance": 5e-21,
+      "unit": "J",
+      "explanation": "The photon energy is E = hf = 6.63 x 10^-34 x 8.0 x 10^14 = 5.30 x 10^-19 J. Einstein's photoelectric equation gives KEmax = hf - work function = 5.30 x 10^-19 - 3.2 x 10^-19 = 2.1 x 10^-19 J.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Photoelectric effect",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Monochromatic light of wavelength 5.9 x 10^-7 m is incident normally on a diffraction grating that has 300 lines per millimetre. Calculate the angle of the first-order maximum.",
+      "question_type": "calculation",
+      "correct_answer": "10.2 degrees",
+      "numeric_answer": 10.2,
+      "tolerance": 0.3,
+      "unit": "degrees",
+      "explanation": "The grating spacing is d = 1 / (300 per mm) = (1 x 10^-3) / 300 = 3.33 x 10^-6 m. Using d sin(theta) = n x wavelength with n = 1: sin(theta) = (1 x 5.9 x 10^-7) / (3.33 x 10^-6) = 0.177, so theta = 10.2 degrees.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Diffraction gratings",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain what is meant by total internal reflection, and state the two conditions that must be satisfied for it to occur.",
+      "question_type": "structured",
+      "correct_answer": "Total internal reflection is when a ray of light travelling inside a medium is completely reflected back into that medium at a boundary, with none of it refracted out. It occurs only when the light is passing from an optically denser medium to a less dense one (from higher to lower refractive index) and the angle of incidence is greater than the critical angle for the boundary.",
+      "model_answer": "Total internal reflection occurs when light meets the boundary with a less dense medium and, instead of being refracted out, is entirely reflected back into the original, denser medium. The first condition is that the light must be travelling from a more optically dense medium (higher refractive index) towards a less dense one (lower refractive index). The second condition is that the angle of incidence at the boundary must be greater than the critical angle, the angle of incidence for which the refracted ray would travel along the boundary.",
+      "marking_points": [
+        {
+          "text": "All the light is reflected back into the denser medium, none refracted out",
+          "marks": 1,
+          "accepted_variants": [
+            "all reflected",
+            "no refraction",
+            "completely reflected"
+          ],
+          "feedback": "No light escapes; it is all reflected."
+        },
+        {
+          "text": "Light travels from a denser (higher n) to a less dense (lower n) medium",
+          "marks": 1,
+          "accepted_variants": [
+            "denser to less dense",
+            "higher to lower refractive index",
+            "optically denser"
+          ],
+          "feedback": "It must go from high to low refractive index."
+        },
+        {
+          "text": "Angle of incidence greater than the critical angle",
+          "marks": 1,
+          "accepted_variants": [
+            "greater than critical angle",
+            "exceeds critical angle",
+            "above critical angle"
+          ],
+          "feedback": "The incidence angle must exceed the critical angle."
+        }
+      ],
+      "explanation": "One mark for the definition and one for each of the two conditions.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Total internal reflection",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how the photoelectric effect provides evidence that electromagnetic radiation can behave as a stream of particles (photons) rather than only as a wave. In your answer refer to the threshold frequency, the effect of the intensity of the light, and why the wave model of light cannot explain the observations.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "In the photon model, electromagnetic radiation is delivered in discrete quanta called photons, each of energy E = hf, and one photon interacts with one electron in a one-to-one collision. This explains the threshold frequency: below a certain frequency no electrons are emitted, however bright the light, because each photon carries less energy than the work function and cannot free an electron. Above the threshold, increasing the intensity increases the number of photons per second, so more electrons are emitted per second, but the maximum kinetic energy of each electron is unchanged because it depends only on the frequency (KEmax = hf minus the work function). The wave model cannot explain these results, because it predicts that the energy of a wave depends on its intensity and would spread continuously over all the electrons, so a bright enough beam of any frequency should eventually free electrons after a delay. This is not observed. Emission is instant above the threshold and impossible below it, which supports the particle (photon) model.",
+      "marking_points": [
+        {
+          "text": "Photon model: radiation in quanta of energy E = hf; one photon frees one electron",
+          "marks": 2
+        },
+        {
+          "text": "Threshold frequency: below it no emission at any intensity because hf less than work function",
+          "marks": 2
+        },
+        {
+          "text": "Increasing intensity gives more electrons per second but no change to maximum kinetic energy (which depends on frequency)",
+          "marks": 2
+        },
+        {
+          "text": "Wave model fails: predicts energy build-up and emission at any frequency; not observed",
+          "marks": 2
+        }
+      ],
+      "explanation": "Rewards the photon idea, the threshold-frequency argument, the intensity/kinetic-energy observations, and why the wave model cannot account for them.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Wave-particle nature of light",
+      "variation_number": 1
+    }
+  ]
+}

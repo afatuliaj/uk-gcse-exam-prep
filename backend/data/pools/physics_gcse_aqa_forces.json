@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Forces",
+  "questions": [
+    {
+      "question_text": "Which of the following is a vector quantity?",
+      "question_type": "mcq",
+      "options": ["A) Mass", "B) Temperature", "C) Velocity", "D) Energy"],
+      "correct_answer": "C) Velocity",
+      "explanation": "A vector has both magnitude and direction. Velocity has a size and a direction, so it is a vector. Mass, temperature and energy are scalars because they have magnitude only.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Scalars and vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the weight of an object of mass 6 kg. Gravitational field strength g = 9.8 N/kg.",
+      "question_type": "calculation",
+      "correct_answer": "58.8 N",
+      "numeric_answer": 58.8,
+      "tolerance": 0.1,
+      "unit": "N",
+      "explanation": "weight = mass × gravitational field strength, W = m × g = 6 × 9.8 = 58.8 N.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Weight",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A force of 20 N moves a box a distance of 5 m in the direction of the force. Calculate the work done.",
+      "question_type": "calculation",
+      "correct_answer": "100 J",
+      "numeric_answer": 100,
+      "tolerance": 0,
+      "unit": "J",
+      "explanation": "work done = force × distance moved along the line of action, W = F × s = 20 × 5 = 100 J.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Work done",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A resultant force of 3000 N acts on a car of mass 1500 kg. Calculate the acceleration of the car.",
+      "question_type": "calculation",
+      "correct_answer": "2 m/s²",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "m/s²",
+      "explanation": "Newton's second law: resultant force = mass × acceleration, F = m × a. Rearranged, a = F ÷ m = 3000 ÷ 1500 = 2 m/s².",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Newton's second law",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The stopping distance of a car is the sum of the thinking distance and the braking distance. (a) State two factors that increase a driver's thinking distance. (b) State two factors that increase the braking distance of a car.",
+      "question_type": "structured",
+      "correct_answer": "Thinking distance: higher speed, tiredness, alcohol or drugs, distractions. Braking distance: higher speed, wet or icy road, worn brakes or tyres.",
+      "model_answer": "Thinking distance is increased by a higher speed and by anything that increases reaction time, such as tiredness, alcohol, drugs or distractions. Braking distance is increased by a higher speed, a wet or icy road, and worn brakes or tyres.",
+      "marking_points": [
+        {"text": "Thinking distance factor: higher speed or slower reaction time", "marks": 1, "accepted_variants": ["speed", "reaction time", "tiredness", "alcohol", "drugs", "distraction"], "feedback": "Anything that lengthens reaction time increases thinking distance."},
+        {"text": "Thinking distance factor: alcohol, drugs, tiredness or distraction", "marks": 1, "accepted_variants": ["alcohol", "drugs", "tiredness", "tired", "distraction", "phone"], "feedback": "A second valid thinking distance factor."},
+        {"text": "Braking distance factor: higher speed or greater mass", "marks": 1, "accepted_variants": ["speed", "mass", "heavier", "load"], "feedback": "Faster or heavier vehicles need a greater braking distance."},
+        {"text": "Braking distance factor: wet or icy road, or worn brakes or tyres", "marks": 1, "accepted_variants": ["wet", "icy", "ice", "worn brakes", "worn tyres", "road conditions"], "feedback": "Reduced friction lengthens the braking distance."}
+      ],
+      "explanation": "Two valid thinking distance factors and two valid braking distance factors, one mark each.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Stopping distance",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A skydiver jumps from a plane. Explain, in terms of the forces acting, how the skydiver reaches terminal velocity, and describe what happens to their velocity when they open their parachute.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "At first the skydiver's weight acts downwards and is much greater than the air resistance, so there is a large resultant force downwards and the skydiver accelerates. As the speed increases, the air resistance increases. When the air resistance grows equal to the weight, the resultant force is zero, so the skydiver falls at a constant speed called the terminal velocity. When the parachute opens, the air resistance increases sharply and becomes greater than the weight, so there is a resultant force upwards and the skydiver decelerates. As they slow down the air resistance falls again until it once more equals the weight, and the skydiver reaches a new, lower terminal velocity.",
+      "marking_points": [
+        {"text": "Weight acts downwards and is greater than air resistance at the start, so the resultant force makes the skydiver accelerate", "marks": 2},
+        {"text": "As speed increases air resistance increases until it equals the weight, giving zero resultant force and a constant terminal velocity", "marks": 2},
+        {"text": "Opening the parachute increases air resistance above the weight, so the skydiver decelerates to a new lower terminal velocity", "marks": 2}
+      ],
+      "explanation": "Credit correct use of weight, air resistance, resultant force and terminal velocity, and the effect of opening the parachute.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Terminal velocity",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,1218 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Trigonometry",
+  "questions": [
+    {
+      "question_text": "State the exact value of sin 60 degrees.",
+      "question_type": "mcq",
+      "options": [
+        "A) (square root of 3) / 2",
+        "B) 1/2",
+        "C) (square root of 2) / 2",
+        "D) 1"
+      ],
+      "correct_answer": "A) (square root of 3) / 2",
+      "explanation": "From the standard exact values, sin 60 degrees = (square root of 3) / 2, which is approximately 0.866.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Trigonometric identities",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In triangle ABC, AB = 7 cm, AC = 9 cm and the angle at A is 60 degrees. Find the length of BC to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "8.19 cm",
+      "numeric_answer": 8.185,
+      "tolerance": 0.05,
+      "unit": "cm",
+      "explanation": "By the cosine rule, BC^2 = AB^2 + AC^2 - 2(AB)(AC) cos A = 7^2 + 9^2 - 2(7)(9) cos 60 degrees = 49 + 81 - 126(0.5) = 130 - 63 = 67. So BC = square root of 67 = 8.185, which is 8.19 cm to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Cosine rule",
+      "variation_number": 1,
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "unit": "cm",
+          "labels": {
+            "ab": 7,
+            "ac": 9,
+            "bc": "?"
+          },
+          "angle": 60
+        }
+      }
+    },
+    {
+      "question_text": "A sector of a circle has radius 8 cm and is subtended by an angle of 1.5 radians at the centre. Find the length of the arc.",
+      "question_type": "calculation",
+      "correct_answer": "12 cm",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "unit": "cm",
+      "explanation": "Arc length = r theta, where theta is in radians. Here arc = 8 x 1.5 = 12 cm.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Radians, arc and sector",
+      "variation_number": 1,
+      "diagram_kind": "sector",
+      "diagram_spec": {
+        "type": "sector",
+        "params": {
+          "radius": 8,
+          "angle": 86,
+          "unit": "cm"
+        }
+      }
+    },
+    {
+      "question_text": "A triangle has two sides of length 10 cm and 12 cm with an included angle of 30 degrees. Find the area of the triangle.",
+      "question_type": "calculation",
+      "correct_answer": "30 cm²",
+      "numeric_answer": 30,
+      "tolerance": 0.1,
+      "unit": "cm²",
+      "explanation": "Area = 1/2 a b sin C = 1/2 x 10 x 12 x sin 30 degrees = 60 x 0.5 = 30 cm².",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Area of a triangle",
+      "variation_number": 1,
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "unit": "cm",
+          "labels": {
+            "ab": 10,
+            "ac": 12,
+            "bc": "?"
+          },
+          "angle": 30
+        }
+      }
+    },
+    {
+      "question_text": "Solve the equation 2 sin x = 1 for values of x in the interval 0 degrees to 360 degrees inclusive.",
+      "question_type": "structured",
+      "correct_answer": "x = 30 degrees and x = 150 degrees",
+      "model_answer": "Rearranging gives sin x = 1/2. The principal value is x = 30 degrees. Since sine is also positive in the second quadrant, the other solution in range is x = 180 - 30 = 150 degrees. So x = 30 degrees or x = 150 degrees.",
+      "marking_points": [
+        {
+          "text": "sin x = 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "sin x = 0.5",
+            "sin x = 1/2"
+          ],
+          "feedback": "Divide both sides by 2."
+        },
+        {
+          "text": "x = 30 degrees",
+          "marks": 1,
+          "accepted_variants": [
+            "30",
+            "30 degrees"
+          ],
+          "feedback": "The principal solution of sin x = 0.5."
+        },
+        {
+          "text": "x = 150 degrees",
+          "marks": 1,
+          "accepted_variants": [
+            "150",
+            "150 degrees"
+          ],
+          "feedback": "Use 180 - 30 for the second-quadrant solution."
+        }
+      ],
+      "explanation": "sin x = 0.5 has solutions 30 degrees and 150 degrees in the interval 0 to 360 degrees, using the symmetry of the sine graph.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Solving trigonometric equations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sector of a circle has radius 6 cm and angle 2 radians at the centre. Find (a) the arc length, (b) the perimeter of the sector, and (c) the area of the sector.",
+      "question_type": "structured",
+      "correct_answer": "arc 12 cm, perimeter 24 cm, area 36 cm²",
+      "model_answer": "Arc length = r theta = 6 x 2 = 12 cm. The perimeter of the sector is the arc plus the two radii: 12 + 6 + 6 = 24 cm. The area of the sector = 1/2 r^2 theta = 1/2 x 6^2 x 2 = 1/2 x 36 x 2 = 36 cm².",
+      "marking_points": [
+        {
+          "text": "Arc length = 12 cm",
+          "marks": 1,
+          "accepted_variants": [
+            "12",
+            "12 cm",
+            "r theta"
+          ],
+          "feedback": "Arc length = r theta = 6 x 2."
+        },
+        {
+          "text": "Perimeter = 24 cm",
+          "marks": 1,
+          "accepted_variants": [
+            "24",
+            "24 cm"
+          ],
+          "feedback": "Add the arc to two radii: 12 + 6 + 6."
+        },
+        {
+          "text": "Area = 36 cm²",
+          "marks": 1,
+          "accepted_variants": [
+            "36",
+            "36 cm²",
+            "36 cm2"
+          ],
+          "feedback": "Use area = 1/2 r^2 theta."
+        }
+      ],
+      "explanation": "Using the radian formulae, the arc is 12 cm, the perimeter (arc plus two radii) is 24 cm, and the sector area (1/2 r^2 theta) is 36 cm².",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Radians, arc and sector",
+      "variation_number": 2,
+      "diagram_kind": "sector",
+      "diagram_spec": {
+        "type": "sector",
+        "params": {
+          "radius": 6,
+          "angle": 115,
+          "unit": "cm"
+        }
+      }
+    },
+    {
+      "question_text": "In triangle ABC, angle A = 42°, angle B = 73° and side a = 8.4 cm. Find the length of side b, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "12.0 cm",
+      "numeric_answer": 12.0,
+      "tolerance": 0.1,
+      "unit": "cm",
+      "explanation": "By the sine rule, a / sin A = b / sin B, so b = a sin B ÷ sin A = 8.4 × sin 73° ÷ sin 42° = 8.4 × 0.95630 ÷ 0.66913 = 8.0330 ÷ 0.66913 = 12.005, which is 12.0 cm to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Sine rule",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In triangle PQR, PQ = 9.2 cm, QR = 6.5 cm and angle QPR = 35°. Find the two possible values of angle PRQ, giving each to 1 decimal place.",
+      "question_type": "structured",
+      "correct_answer": "54.3° and 125.7°",
+      "model_answer": "Side QR is opposite angle P and side PQ is opposite angle R, so the sine rule gives QR / sin P = PQ / sin R. Rearranging, sin R = PQ × sin P ÷ QR = 9.2 × sin 35° ÷ 6.5 = 5.2769 ÷ 6.5 = 0.81183. The calculator value is R = 54.3°. Since sin(180° - R) = sin R, the second possible value is 180° - 54.3° = 125.7°. Both are valid because 35° + 125.7° is still less than 180°.",
+      "marking_points": [
+        {
+          "text": "Uses the sine rule to obtain sin R = 9.2 sin 35° ÷ 6.5",
+          "marks": 1,
+          "accepted_variants": [
+            "sin R = 9.2 sin 35 / 6.5",
+            "sine rule"
+          ],
+          "feedback": "Pair each side with the angle opposite it."
+        },
+        {
+          "text": "sin R = 0.812 (3 s.f.)",
+          "marks": 1,
+          "accepted_variants": [
+            "0.812",
+            "0.81183",
+            "0.8118"
+          ],
+          "feedback": "Evaluate the expression before taking the inverse sine."
+        },
+        {
+          "text": "Angle PRQ = 54.3°",
+          "marks": 1,
+          "accepted_variants": [
+            "54.3",
+            "54.3°",
+            "54.3 degrees"
+          ],
+          "feedback": "Take the inverse sine to get the acute value."
+        },
+        {
+          "text": "Angle PRQ = 125.7°",
+          "marks": 1,
+          "accepted_variants": [
+            "125.7",
+            "125.7°",
+            "180 - 54.3"
+          ],
+          "feedback": "The obtuse solution is 180° minus the acute one."
+        }
+      ],
+      "explanation": "sin R = 9.2 sin 35° ÷ 6.5 = 0.81183, so R = 54.3° or R = 180° - 54.3° = 125.7°. This is the ambiguous case of the sine rule, and both triangles are possible here.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Sine rule",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In triangle ABC, angle A = 30°, a = 5 cm and b = 8 cm. Circle the value of sin B.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.8",
+        "B) 0.3125",
+        "C) 0.625",
+        "D) 1.25"
+      ],
+      "correct_answer": "A) 0.8",
+      "explanation": "By the sine rule, a / sin A = b / sin B, so sin B = b sin A ÷ a = 8 × sin 30° ÷ 5 = 8 × 0.5 ÷ 5 = 4 ÷ 5 = 0.8. Option B comes from dividing by 8 instead of 5.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Sine rule",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In triangle ABC, AB = 11 cm, AC = 6 cm and BC = 8 cm. Find the size of angle BAC, giving your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "45.2°",
+      "numeric_answer": 45.2,
+      "tolerance": 0.15,
+      "unit": "°",
+      "explanation": "Angle BAC is opposite BC, so rearranging the cosine rule gives cos A = (AB² + AC² - BC²) ÷ (2 × AB × AC) = (121 + 36 - 64) ÷ (2 × 11 × 6) = 93 ÷ 132 = 0.70455. Taking the inverse cosine, A = 45.21°, which is 45.2° to 1 decimal place.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Cosine rule",
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "unit": "cm",
+          "labels": {
+            "ab": 11,
+            "ac": 6,
+            "bc": 8
+          },
+          "angle": "?"
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "The area of triangle ABC is 36 cm². AB = 12 cm, AC = 9 cm and angle BAC is acute. Find the size of angle BAC, giving your answer to 1 decimal place.",
+      "question_type": "calculation",
+      "correct_answer": "41.8°",
+      "numeric_answer": 41.8,
+      "tolerance": 0.15,
+      "unit": "°",
+      "explanation": "Area = 1/2 × AB × AC × sin A, so 36 = 1/2 × 12 × 9 × sin A = 54 sin A. Therefore sin A = 36 ÷ 54 = 2/3 = 0.66667. Since angle BAC is acute, A = 41.81°, which is 41.8° to 1 decimal place.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Area of a triangle",
+      "diagram_kind": "triangle",
+      "diagram_spec": {
+        "type": "triangle",
+        "params": {
+          "unit": "cm",
+          "labels": {
+            "ab": 12,
+            "ac": 9
+          },
+          "angle": "?"
+        }
+      },
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the equation 3 tan θ + 4 = 0 for 0° ≤ θ ≤ 360°, giving your answers to 1 decimal place.",
+      "question_type": "structured",
+      "correct_answer": "θ = 126.9° and θ = 306.9°",
+      "model_answer": "Rearranging gives tan θ = -4/3. The calculator gives the principal value -53.1°, which is outside the required interval. Tangent has period 180°, so adding 180° gives θ = 180° - 53.1° = 126.9°, and adding a further 180° gives θ = 306.9°. Both lie in the interval, so θ = 126.9° or θ = 306.9°.",
+      "marking_points": [
+        {
+          "text": "tan θ = -4/3",
+          "marks": 1,
+          "accepted_variants": [
+            "tan θ = -4/3",
+            "tan = -1.333",
+            "-4/3"
+          ],
+          "feedback": "Subtract 4 then divide by 3."
+        },
+        {
+          "text": "θ = 126.9°",
+          "marks": 1,
+          "accepted_variants": [
+            "126.9",
+            "126.9°"
+          ],
+          "feedback": "Add 180° to the principal value of -53.1°."
+        },
+        {
+          "text": "θ = 306.9°",
+          "marks": 1,
+          "accepted_variants": [
+            "306.9",
+            "306.9°"
+          ],
+          "feedback": "Tangent repeats every 180°."
+        }
+      ],
+      "explanation": "tan θ = -4/3 has principal value -53.1°. Adding multiples of the 180° period gives the in-range solutions 126.9° and 306.9°.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Solving trigonometric equations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the equation 2 cos²x - cos x - 1 = 0 for 0° ≤ x ≤ 360°.",
+      "question_type": "structured",
+      "correct_answer": "x = 0°, 120°, 240° and 360°",
+      "model_answer": "This is a quadratic in cos x. Factorising, (2 cos x + 1)(cos x - 1) = 0, so cos x = -1/2 or cos x = 1. From cos x = -1/2 the solutions in range are x = 120° and x = 240°. From cos x = 1 the solutions in range are x = 0° and x = 360°.",
+      "marking_points": [
+        {
+          "text": "Factorises to (2 cos x + 1)(cos x - 1) = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "(2cos x + 1)(cos x - 1)",
+            "quadratic in cos x"
+          ],
+          "feedback": "Treat cos x as the variable of a quadratic."
+        },
+        {
+          "text": "cos x = -1/2 gives x = 120° and x = 240°",
+          "marks": 2,
+          "accepted_variants": [
+            "120",
+            "240",
+            "cos x = -0.5"
+          ],
+          "feedback": "Cosine is negative in the second and third quadrants."
+        },
+        {
+          "text": "cos x = 1 gives x = 0° and x = 360°",
+          "marks": 1,
+          "accepted_variants": [
+            "0",
+            "360",
+            "cos x = 1"
+          ],
+          "feedback": "Do not forget the end points of the interval."
+        }
+      ],
+      "explanation": "The quadratic factorises to (2 cos x + 1)(cos x - 1) = 0, giving cos x = -1/2 (x = 120°, 240°) and cos x = 1 (x = 0°, 360°).",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Solving trigonometric equations",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Show that (1 - cos²θ) / (sin θ cos θ) = tan θ, for all values of θ for which both sides are defined.",
+      "question_type": "structured",
+      "correct_answer": "1 - cos²θ = sin²θ, so the fraction becomes sin θ / cos θ = tan θ",
+      "model_answer": "Start with the Pythagorean identity sin²θ + cos²θ = 1, which rearranges to 1 - cos²θ = sin²θ. Substituting into the numerator gives sin²θ / (sin θ cos θ). Cancelling one factor of sin θ leaves sin θ / cos θ, which is tan θ by definition. Hence the identity holds.",
+      "marking_points": [
+        {
+          "text": "Uses 1 - cos²θ = sin²θ",
+          "marks": 1,
+          "accepted_variants": [
+            "1 - cos²θ = sin²θ",
+            "sin²θ + cos²θ = 1",
+            "Pythagorean identity"
+          ],
+          "feedback": "Rearrange the Pythagorean identity."
+        },
+        {
+          "text": "Cancels to obtain sin θ / cos θ",
+          "marks": 1,
+          "accepted_variants": [
+            "sin θ / cos θ",
+            "cancel sin θ"
+          ],
+          "feedback": "Divide the numerator and denominator by sin θ."
+        },
+        {
+          "text": "States that sin θ / cos θ = tan θ",
+          "marks": 1,
+          "accepted_variants": [
+            "tan θ",
+            "= tan θ"
+          ],
+          "feedback": "Use the definition of the tangent function."
+        }
+      ],
+      "explanation": "Replacing 1 - cos²θ by sin²θ gives sin²θ / (sin θ cos θ) = sin θ / cos θ = tan θ.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Trigonometric identities",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Prove that sin θ / (1 + cos θ) + (1 + cos θ) / sin θ = 2 / sin θ, for all values of θ for which both sides are defined. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "Combining over a common denominator gives 2(1 + cos θ) / [sin θ (1 + cos θ)] = 2 / sin θ",
+      "model_answer": "Write the left-hand side over the common denominator sin θ (1 + cos θ): [sin²θ + (1 + cos θ)²] / [sin θ (1 + cos θ)]. Expanding the numerator gives sin²θ + 1 + 2 cos θ + cos²θ. Since sin²θ + cos²θ = 1, this simplifies to 1 + 1 + 2 cos θ = 2 + 2 cos θ = 2(1 + cos θ). So the expression is 2(1 + cos θ) / [sin θ (1 + cos θ)]. Cancelling the factor (1 + cos θ) leaves 2 / sin θ, as required.",
+      "marking_points": [
+        {
+          "text": "Uses the common denominator sin θ (1 + cos θ)",
+          "marks": 1,
+          "accepted_variants": [
+            "common denominator",
+            "sin θ(1 + cos θ)"
+          ],
+          "feedback": "Add the two fractions over one denominator."
+        },
+        {
+          "text": "Expands the numerator to sin²θ + 1 + 2 cos θ + cos²θ",
+          "marks": 1,
+          "accepted_variants": [
+            "sin²θ + 1 + 2cos θ + cos²θ",
+            "expand"
+          ],
+          "feedback": "Square the bracket carefully."
+        },
+        {
+          "text": "Uses sin²θ + cos²θ = 1 to reach 2(1 + cos θ)",
+          "marks": 1,
+          "accepted_variants": [
+            "2 + 2cos θ",
+            "2(1 + cos θ)",
+            "Pythagorean identity"
+          ],
+          "feedback": "Apply the Pythagorean identity to the numerator."
+        },
+        {
+          "text": "Cancels (1 + cos θ) to give 2 / sin θ",
+          "marks": 1,
+          "accepted_variants": [
+            "2/sin θ",
+            "2 cosec θ",
+            "cancel"
+          ],
+          "feedback": "The factor (1 + cos θ) appears in both the numerator and the denominator."
+        }
+      ],
+      "explanation": "Over the common denominator the numerator is sin²θ + (1 + cos θ)² = 2 + 2 cos θ = 2(1 + cos θ). Cancelling (1 + cos θ) gives 2 / sin θ.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Trigonometric identities",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Circle the period, in degrees, of the graph of y = tan 2x.",
+      "question_type": "mcq",
+      "options": [
+        "A) 90°",
+        "B) 180°",
+        "C) 360°",
+        "D) 45°"
+      ],
+      "correct_answer": "A) 90°",
+      "explanation": "The graph of y = tan x repeats every 180°. Replacing x by 2x compresses the graph by a factor of 2 parallel to the x-axis, so the period is 180° ÷ 2 = 90°.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Trigonometric graphs",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The curve with equation y = a sin x + b, where a > 0, has a maximum value of 7 and a minimum value of -1. Find the value of a and the value of b.",
+      "question_type": "structured",
+      "correct_answer": "a = 4 and b = 3",
+      "model_answer": "The sine function ranges from -1 to 1, so a sin x + b has maximum a + b and minimum b - a (using a > 0). Therefore a + b = 7 and b - a = -1. Adding the two equations gives 2b = 6, so b = 3. Substituting back, a + 3 = 7, so a = 4.",
+      "marking_points": [
+        {
+          "text": "Forms a + b = 7 and b - a = -1",
+          "marks": 1,
+          "accepted_variants": [
+            "a + b = 7",
+            "b - a = -1"
+          ],
+          "feedback": "The maximum and minimum of sin x are 1 and -1."
+        },
+        {
+          "text": "b = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "b = 3",
+            "3"
+          ],
+          "feedback": "b is the mean of the maximum and minimum."
+        },
+        {
+          "text": "a = 4",
+          "marks": 1,
+          "accepted_variants": [
+            "a = 4",
+            "4"
+          ],
+          "feedback": "a is half the difference between the maximum and minimum."
+        }
+      ],
+      "explanation": "Maximum a + b = 7 and minimum b - a = -1. Adding gives 2b = 6 so b = 3, and then a = 4. The curve oscillates between -1 and 7 about the line y = 3.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Trigonometric graphs",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A sector of a circle has radius r cm, perimeter 28 cm and area 40 cm². Show that r² - 14r + 40 = 0, and hence find the two possible values of r. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "r = 4 cm or r = 10 cm",
+      "model_answer": "Let the angle at the centre be θ radians. The perimeter is the arc plus two radii, so 2r + rθ = 28 and therefore rθ = 28 - 2r. The area is 1/2 r²θ = 40, so r²θ = 80, which can be written as r(rθ) = 80. Substituting rθ = 28 - 2r gives r(28 - 2r) = 80, that is 28r - 2r² = 80. Dividing by 2 gives 14r - r² = 40, so r² - 14r + 40 = 0 as required. Factorising, (r - 4)(r - 10) = 0, so r = 4 or r = 10. Both are valid: r = 4 gives θ = 5 radians and r = 10 gives θ = 0.8 radians, and each is less than 2π.",
+      "marking_points": [
+        {
+          "text": "Uses the perimeter to write rθ = 28 - 2r",
+          "marks": 1,
+          "accepted_variants": [
+            "2r + rθ = 28",
+            "rθ = 28 - 2r"
+          ],
+          "feedback": "The perimeter is the arc length plus the two straight edges."
+        },
+        {
+          "text": "Uses the area to write r²θ = 80",
+          "marks": 1,
+          "accepted_variants": [
+            "1/2 r²θ = 40",
+            "r²θ = 80"
+          ],
+          "feedback": "The sector area formula is 1/2 r²θ with θ in radians."
+        },
+        {
+          "text": "Combines to obtain r(28 - 2r) = 80",
+          "marks": 1,
+          "accepted_variants": [
+            "r(28 - 2r) = 80",
+            "28r - 2r² = 80"
+          ],
+          "feedback": "Write r²θ as r × (rθ) and substitute."
+        },
+        {
+          "text": "Reaches r² - 14r + 40 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "r² - 14r + 40 = 0",
+            "r^2 - 14r + 40 = 0"
+          ],
+          "feedback": "Divide through by 2 and rearrange."
+        },
+        {
+          "text": "r = 4 and r = 10",
+          "marks": 1,
+          "accepted_variants": [
+            "r = 4",
+            "r = 10",
+            "(r - 4)(r - 10)"
+          ],
+          "feedback": "Factorise the quadratic."
+        }
+      ],
+      "explanation": "From the perimeter, rθ = 28 - 2r. From the area, r²θ = 80, so r(28 - 2r) = 80 and hence r² - 14r + 40 = 0. Factorising gives r = 4 cm or r = 10 cm, corresponding to θ = 5 and θ = 0.8 radians.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Radians, arc and sector",
+      "variation_number": 3
+    },
+    {
+      "question_text": "θ is small and measured in radians. Show that (cos 3θ - 1) / (θ sin 2θ) ≈ -9/4. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "Using cos 3θ ≈ 1 - 9θ²/2 and sin 2θ ≈ 2θ gives (-9θ²/2) ÷ (2θ²) = -9/4",
+      "model_answer": "For small θ in radians, cos x ≈ 1 - x²/2, so cos 3θ ≈ 1 - (3θ)²/2 = 1 - 9θ²/2. Therefore cos 3θ - 1 ≈ -9θ²/2. Also sin x ≈ x, so sin 2θ ≈ 2θ and the denominator θ sin 2θ ≈ 2θ². Dividing gives (-9θ²/2) ÷ (2θ²) = -9/4, as required.",
+      "marking_points": [
+        {
+          "text": "Uses cos 3θ ≈ 1 - 9θ²/2",
+          "marks": 1,
+          "accepted_variants": [
+            "1 - 9θ²/2",
+            "cos x ≈ 1 - x²/2"
+          ],
+          "feedback": "Apply the small angle approximation for cosine with x = 3θ."
+        },
+        {
+          "text": "Numerator becomes -9θ²/2",
+          "marks": 1,
+          "accepted_variants": [
+            "-9θ²/2",
+            "-4.5θ²"
+          ],
+          "feedback": "Subtract 1 from the approximation."
+        },
+        {
+          "text": "Uses sin 2θ ≈ 2θ so the denominator is 2θ²",
+          "marks": 1,
+          "accepted_variants": [
+            "sin 2θ ≈ 2θ",
+            "2θ²"
+          ],
+          "feedback": "Apply the small angle approximation for sine."
+        },
+        {
+          "text": "Simplifies to -9/4",
+          "marks": 1,
+          "accepted_variants": [
+            "-9/4",
+            "-2.25"
+          ],
+          "feedback": "Cancel θ² from the numerator and denominator."
+        }
+      ],
+      "explanation": "cos 3θ - 1 ≈ -9θ²/2 and θ sin 2θ ≈ 2θ². The ratio is (-9θ²/2) ÷ (2θ²) = -9/4. The θ² terms cancel, which is why the limit is a constant.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Small angle approximations",
+      "variation_number": 1
+    },
+    {
+      "question_text": "θ is small and measured in radians. Circle the approximate value of (1 - cos 4θ) / (θ tan θ).",
+      "question_type": "mcq",
+      "options": [
+        "A) 8",
+        "B) 4",
+        "C) 16",
+        "D) 2"
+      ],
+      "correct_answer": "A) 8",
+      "explanation": "For small θ, cos 4θ ≈ 1 - (4θ)²/2 = 1 - 8θ², so 1 - cos 4θ ≈ 8θ². Also tan θ ≈ θ, so θ tan θ ≈ θ². The ratio is 8θ² ÷ θ² = 8.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Small angle approximations",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the equation 2 sec²x + tan x = 5 for 0° ≤ x ≤ 180°, giving your answers to 1 decimal place where appropriate.",
+      "question_type": "structured",
+      "correct_answer": "x = 45° and x = 123.7°",
+      "model_answer": "Use the identity sec²x = 1 + tan²x. The equation becomes 2(1 + tan²x) + tan x = 5, that is 2 + 2tan²x + tan x - 5 = 0, so 2tan²x + tan x - 3 = 0. Factorising gives (2 tan x + 3)(tan x - 1) = 0, so tan x = 1 or tan x = -3/2. From tan x = 1, x = 45°. From tan x = -3/2 the calculator gives -56.3°, and adding 180° gives x = 123.7°, which is in range.",
+      "marking_points": [
+        {
+          "text": "Uses sec²x = 1 + tan²x",
+          "marks": 1,
+          "accepted_variants": [
+            "sec²x = 1 + tan²x",
+            "1 + tan²x"
+          ],
+          "feedback": "This identity turns the equation into a quadratic in tan x."
+        },
+        {
+          "text": "Forms 2tan²x + tan x - 3 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "2tan²x + tan x - 3 = 0",
+            "2t² + t - 3 = 0"
+          ],
+          "feedback": "Collect all terms on one side."
+        },
+        {
+          "text": "x = 45°",
+          "marks": 1,
+          "accepted_variants": [
+            "45",
+            "45°"
+          ],
+          "feedback": "tan x = 1 in the first quadrant."
+        },
+        {
+          "text": "x = 123.7°",
+          "marks": 1,
+          "accepted_variants": [
+            "123.7",
+            "123.7°"
+          ],
+          "feedback": "For tan x = -1.5, add 180° to the principal value -56.3°."
+        }
+      ],
+      "explanation": "Replacing sec²x by 1 + tan²x gives 2tan²x + tan x - 3 = 0, which factorises to (2 tan x + 3)(tan x - 1) = 0. So tan x = 1 giving x = 45°, and tan x = -1.5 giving x = 123.7° in the interval.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Reciprocal trigonometric functions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Show that cosec²θ - cot²θ = 1 for all values of θ for which both functions are defined.",
+      "question_type": "structured",
+      "correct_answer": "Dividing sin²θ + cos²θ = 1 by sin²θ gives 1 + cot²θ = cosec²θ, so cosec²θ - cot²θ = 1",
+      "model_answer": "Start from the Pythagorean identity sin²θ + cos²θ = 1 and divide every term by sin²θ (which is non-zero wherever cosec θ is defined). This gives 1 + cos²θ/sin²θ = 1/sin²θ. Since cos θ / sin θ = cot θ and 1 / sin θ = cosec θ, the identity becomes 1 + cot²θ = cosec²θ. Subtracting cot²θ from both sides gives cosec²θ - cot²θ = 1.",
+      "marking_points": [
+        {
+          "text": "Starts from sin²θ + cos²θ = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "sin²θ + cos²θ = 1",
+            "Pythagorean identity"
+          ],
+          "feedback": "Begin from the standard identity."
+        },
+        {
+          "text": "Divides through by sin²θ",
+          "marks": 1,
+          "accepted_variants": [
+            "divide by sin²θ",
+            "1 + cos²θ/sin²θ"
+          ],
+          "feedback": "Dividing by sin²θ produces cot and cosec."
+        },
+        {
+          "text": "Reaches 1 + cot²θ = cosec²θ, so cosec²θ - cot²θ = 1",
+          "marks": 1,
+          "accepted_variants": [
+            "1 + cot²θ = cosec²θ",
+            "cosec²θ - cot²θ = 1"
+          ],
+          "feedback": "Rewrite each term using the reciprocal definitions."
+        }
+      ],
+      "explanation": "Dividing sin²θ + cos²θ = 1 through by sin²θ gives 1 + cot²θ = cosec²θ, which rearranges directly to cosec²θ - cot²θ = 1.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Reciprocal trigonometric functions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Show that sin 75° = (√6 + √2) / 4. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "sin 75° = sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4",
+      "model_answer": "Write 75° as 45° + 30° and use sin(A + B) = sin A cos B + cos A sin B. This gives sin 75° = sin 45° cos 30° + cos 45° sin 30°. Substituting the exact values sin 45° = cos 45° = √2/2, cos 30° = √3/2 and sin 30° = 1/2 gives (√2/2)(√3/2) + (√2/2)(1/2) = √6/4 + √2/4 = (√6 + √2)/4 as required.",
+      "marking_points": [
+        {
+          "text": "Writes 75° as 45° + 30° and applies the compound angle formula",
+          "marks": 1,
+          "accepted_variants": [
+            "sin(45 + 30)",
+            "sin A cos B + cos A sin B"
+          ],
+          "feedback": "Split 75° into two angles with known exact values."
+        },
+        {
+          "text": "Substitutes the correct exact values",
+          "marks": 1,
+          "accepted_variants": [
+            "√2/2",
+            "√3/2",
+            "1/2"
+          ],
+          "feedback": "Use the exact values for 45° and 30°."
+        },
+        {
+          "text": "Simplifies to (√6 + √2)/4",
+          "marks": 1,
+          "accepted_variants": [
+            "(√6 + √2)/4",
+            "√6/4 + √2/4"
+          ],
+          "feedback": "Multiply the surds and add the two fractions."
+        }
+      ],
+      "explanation": "sin 75° = sin 45° cos 30° + cos 45° sin 30° = (√2/2)(√3/2) + (√2/2)(1/2) = √6/4 + √2/4 = (√6 + √2)/4, which is about 0.9659.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Compound angle formulae",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given that tan A = 3/4 and tan B = 5/12, where A and B are both acute angles, find the exact value of tan(A + B). Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "56/33",
+      "model_answer": "Using tan(A + B) = (tan A + tan B) / (1 - tan A tan B): the numerator is 3/4 + 5/12 = 9/12 + 5/12 = 14/12 = 7/6. The denominator is 1 - (3/4)(5/12) = 1 - 15/48 = 1 - 5/16 = 11/16. So tan(A + B) = (7/6) ÷ (11/16) = (7/6) × (16/11) = 112/66 = 56/33.",
+      "marking_points": [
+        {
+          "text": "Quotes tan(A + B) = (tan A + tan B) / (1 - tan A tan B)",
+          "marks": 1,
+          "accepted_variants": [
+            "(tan A + tan B)/(1 - tan A tan B)",
+            "compound angle formula"
+          ],
+          "feedback": "Use the compound angle formula for tangent."
+        },
+        {
+          "text": "Numerator 7/6",
+          "marks": 1,
+          "accepted_variants": [
+            "7/6",
+            "14/12"
+          ],
+          "feedback": "Add the two fractions using a common denominator."
+        },
+        {
+          "text": "Denominator 11/16",
+          "marks": 1,
+          "accepted_variants": [
+            "11/16",
+            "1 - 5/16"
+          ],
+          "feedback": "Multiply the tangents then subtract from 1."
+        },
+        {
+          "text": "tan(A + B) = 56/33",
+          "marks": 1,
+          "accepted_variants": [
+            "56/33",
+            "112/66",
+            "1.697"
+          ],
+          "feedback": "Divide the fractions by multiplying by the reciprocal."
+        }
+      ],
+      "explanation": "tan(A + B) = (3/4 + 5/12) ÷ (1 - 15/48) = (7/6) ÷ (11/16) = 112/66 = 56/33, which is approximately 1.697.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Compound angle formulae",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Solve the equation sin(x + 30°) = 2 cos x for 0° ≤ x ≤ 360°.",
+      "question_type": "structured",
+      "correct_answer": "x = 60° and x = 240°",
+      "model_answer": "Expanding the left-hand side, sin x cos 30° + cos x sin 30° = 2 cos x, that is (√3/2) sin x + (1/2) cos x = 2 cos x. Subtracting (1/2) cos x from both sides gives (√3/2) sin x = (3/2) cos x. Dividing both sides by (√3/2) cos x gives tan x = (3/2) ÷ (√3/2) = 3/√3 = √3. So x = 60°, and since tangent has period 180°, x = 240° is the other solution in range.",
+      "marking_points": [
+        {
+          "text": "Expands to (√3/2) sin x + (1/2) cos x = 2 cos x",
+          "marks": 1,
+          "accepted_variants": [
+            "sin x cos 30 + cos x sin 30",
+            "(√3/2)sin x + (1/2)cos x"
+          ],
+          "feedback": "Use sin(A + B) = sin A cos B + cos A sin B."
+        },
+        {
+          "text": "Rearranges to tan x = √3",
+          "marks": 2,
+          "accepted_variants": [
+            "tan x = √3",
+            "tan x = 1.732"
+          ],
+          "feedback": "Collect the cos x terms then divide through by cos x."
+        },
+        {
+          "text": "x = 60° and x = 240°",
+          "marks": 1,
+          "accepted_variants": [
+            "60",
+            "240",
+            "60° and 240°"
+          ],
+          "feedback": "Tangent repeats every 180°."
+        }
+      ],
+      "explanation": "Expanding gives (√3/2) sin x = (3/2) cos x, so tan x = √3 and x = 60° or 240° in the interval.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Compound angle formulae",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Solve the equation sin 2x = sin x for 0 ≤ x ≤ 2π, giving your answers in terms of π. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "x = 0, π/3, π, 5π/3 and 2π",
+      "model_answer": "Using sin 2x = 2 sin x cos x, the equation becomes 2 sin x cos x = sin x. Bringing everything to one side gives 2 sin x cos x - sin x = 0, so sin x (2 cos x - 1) = 0. Do not divide by sin x, as that would lose solutions. From sin x = 0 the solutions in range are x = 0, π and 2π. From cos x = 1/2 the solutions in range are x = π/3 and x = 5π/3.",
+      "marking_points": [
+        {
+          "text": "Uses sin 2x = 2 sin x cos x",
+          "marks": 1,
+          "accepted_variants": [
+            "2 sin x cos x",
+            "double angle"
+          ],
+          "feedback": "Apply the double angle formula for sine."
+        },
+        {
+          "text": "Factorises to sin x (2 cos x - 1) = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "sin x(2cos x - 1) = 0",
+            "factorise"
+          ],
+          "feedback": "Take sin x out as a common factor rather than dividing by it."
+        },
+        {
+          "text": "sin x = 0 gives x = 0, π and 2π",
+          "marks": 2,
+          "accepted_variants": [
+            "0",
+            "π",
+            "2π"
+          ],
+          "feedback": "Include both end points of the interval."
+        },
+        {
+          "text": "cos x = 1/2 gives x = π/3 and 5π/3",
+          "marks": 1,
+          "accepted_variants": [
+            "π/3",
+            "5π/3"
+          ],
+          "feedback": "Cosine is positive in the first and fourth quadrants."
+        }
+      ],
+      "explanation": "sin x (2 cos x - 1) = 0 gives sin x = 0 (x = 0, π, 2π) and cos x = 1/2 (x = π/3, 5π/3), five solutions in total.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Double angle formulae",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Show that (1 - cos 2θ) / sin 2θ = tan θ, for all values of θ for which both sides are defined.",
+      "question_type": "structured",
+      "correct_answer": "1 - cos 2θ = 2sin²θ and sin 2θ = 2 sin θ cos θ, so the fraction is tan θ",
+      "model_answer": "Use the double angle form cos 2θ = 1 - 2sin²θ, so 1 - cos 2θ = 1 - (1 - 2sin²θ) = 2sin²θ. Also sin 2θ = 2 sin θ cos θ. The fraction becomes 2sin²θ / (2 sin θ cos θ). Cancelling the 2 and one factor of sin θ leaves sin θ / cos θ = tan θ.",
+      "marking_points": [
+        {
+          "text": "Uses cos 2θ = 1 - 2sin²θ to get numerator 2sin²θ",
+          "marks": 1,
+          "accepted_variants": [
+            "2sin²θ",
+            "cos 2θ = 1 - 2sin²θ"
+          ],
+          "feedback": "Choose the version of cos 2θ that leaves only sines."
+        },
+        {
+          "text": "Uses sin 2θ = 2 sin θ cos θ",
+          "marks": 1,
+          "accepted_variants": [
+            "2 sin θ cos θ",
+            "double angle for sine"
+          ],
+          "feedback": "Apply the double angle formula for sine."
+        },
+        {
+          "text": "Cancels to reach tan θ",
+          "marks": 1,
+          "accepted_variants": [
+            "tan θ",
+            "sin θ/cos θ"
+          ],
+          "feedback": "Cancel the common factors of 2 and sin θ."
+        }
+      ],
+      "explanation": "1 - cos 2θ = 2sin²θ and sin 2θ = 2 sin θ cos θ, so the ratio is 2sin²θ ÷ (2 sin θ cos θ) = sin θ / cos θ = tan θ.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Double angle formulae",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Circle the expression that is equal to cos 2θ for all values of θ.",
+      "question_type": "mcq",
+      "options": [
+        "A) 1 - 2sin²θ",
+        "B) 2sin²θ - 1",
+        "C) 2cos²θ + 1",
+        "D) 1 - 2cos²θ"
+      ],
+      "correct_answer": "A) 1 - 2sin²θ",
+      "explanation": "The three standard forms are cos 2θ = cos²θ - sin²θ = 2cos²θ - 1 = 1 - 2sin²θ. Options B and D are both equal to -cos 2θ, and option C is not an identity.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Double angle formulae",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Express 5 sin θ + 12 cos θ in the form R sin(θ + α), where R > 0 and 0° < α < 90°. Give the value of α to 1 decimal place.",
+      "question_type": "structured",
+      "correct_answer": "13 sin(θ + 67.4°)",
+      "model_answer": "Expanding R sin(θ + α) = R sin θ cos α + R cos θ sin α and comparing coefficients gives R cos α = 5 and R sin α = 12. Squaring and adding, R² = 5² + 12² = 169, so R = 13. Dividing the equations, tan α = 12/5 = 2.4, so α = 67.38° = 67.4° to 1 decimal place. Therefore 5 sin θ + 12 cos θ = 13 sin(θ + 67.4°).",
+      "marking_points": [
+        {
+          "text": "Compares coefficients: R cos α = 5 and R sin α = 12",
+          "marks": 1,
+          "accepted_variants": [
+            "R cos α = 5",
+            "R sin α = 12"
+          ],
+          "feedback": "Expand R sin(θ + α) and match the sin θ and cos θ terms."
+        },
+        {
+          "text": "R = 13",
+          "marks": 1,
+          "accepted_variants": [
+            "R = 13",
+            "13",
+            "√169"
+          ],
+          "feedback": "R is the square root of 5² + 12²."
+        },
+        {
+          "text": "tan α = 12/5",
+          "marks": 1,
+          "accepted_variants": [
+            "tan α = 12/5",
+            "tan α = 2.4"
+          ],
+          "feedback": "Divide the sine equation by the cosine equation."
+        },
+        {
+          "text": "α = 67.4°, giving 13 sin(θ + 67.4°)",
+          "marks": 1,
+          "accepted_variants": [
+            "67.4",
+            "13 sin(θ + 67.4°)"
+          ],
+          "feedback": "Take the inverse tangent of 2.4."
+        }
+      ],
+      "explanation": "R = √(25 + 144) = 13 and tan α = 12/5, so α = 67.4°. Hence 5 sin θ + 12 cos θ = 13 sin(θ + 67.4°).",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Harmonic form R cos(θ ± α)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The function f is defined by f(θ) = 3 cos θ + 4 sin θ. (a) Express f(θ) in the form R cos(θ - α), where R > 0 and 0° < α < 90°, giving α to 1 decimal place. (b) Write down the maximum value of f(θ) and the smallest positive value of θ at which it occurs.",
+      "question_type": "structured",
+      "correct_answer": "f(θ) = 5 cos(θ - 53.1°); maximum 5 at θ = 53.1°",
+      "model_answer": "Expanding R cos(θ - α) = R cos θ cos α + R sin θ sin α and comparing coefficients gives R cos α = 3 and R sin α = 4. Squaring and adding, R² = 9 + 16 = 25, so R = 5. Dividing, tan α = 4/3, so α = 53.13° = 53.1° to 1 decimal place, and f(θ) = 5 cos(θ - 53.1°). The cosine function has maximum value 1 when its argument is 0, so the maximum of f is 5 and it occurs when θ - 53.1° = 0, that is θ = 53.1°.",
+      "marking_points": [
+        {
+          "text": "R = 5",
+          "marks": 1,
+          "accepted_variants": [
+            "R = 5",
+            "5",
+            "√25"
+          ],
+          "feedback": "R is the square root of 3² + 4²."
+        },
+        {
+          "text": "α = 53.1° from tan α = 4/3",
+          "marks": 1,
+          "accepted_variants": [
+            "53.1",
+            "tan α = 4/3"
+          ],
+          "feedback": "Divide the sine equation by the cosine equation."
+        },
+        {
+          "text": "Maximum value is 5",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "maximum 5"
+          ],
+          "feedback": "The largest value of cosine is 1, so the maximum is R."
+        },
+        {
+          "text": "Occurs at θ = 53.1°",
+          "marks": 1,
+          "accepted_variants": [
+            "53.1",
+            "θ = 53.1°"
+          ],
+          "feedback": "The maximum occurs when the bracket equals zero."
+        }
+      ],
+      "explanation": "R = 5 and tan α = 4/3 give f(θ) = 5 cos(θ - 53.1°). Since cos has maximum 1, f has maximum 5, reached when θ = 53.1°.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Harmonic form R cos(θ ± α)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The depth of water d metres in a harbour t hours after midnight is modelled by d = 6 + 2.5 sin(30t)°, where the angle is measured in degrees. (a) Find the depth of water at 05:00. (b) Find the maximum depth predicted by the model and the first time after midnight at which it occurs.",
+      "question_type": "structured",
+      "correct_answer": "7.25 m at 05:00; maximum depth 8.5 m at 03:00",
+      "model_answer": "At 05:00, t = 5, so the angle is 30 × 5 = 150° and sin 150° = 0.5. The depth is d = 6 + 2.5(0.5) = 6 + 1.25 = 7.25 m. The greatest value of the sine function is 1, so the maximum depth is 6 + 2.5 = 8.5 m. This first occurs when 30t = 90, that is t = 3, so at 03:00.",
+      "marking_points": [
+        {
+          "text": "Uses t = 5 to obtain sin 150° = 0.5",
+          "marks": 1,
+          "accepted_variants": [
+            "sin 150",
+            "0.5",
+            "30 × 5 = 150"
+          ],
+          "feedback": "Substitute t = 5 into the model."
+        },
+        {
+          "text": "Depth at 05:00 is 7.25 m",
+          "marks": 1,
+          "accepted_variants": [
+            "7.25",
+            "7.25 m"
+          ],
+          "feedback": "Add 2.5 × 0.5 to 6."
+        },
+        {
+          "text": "Maximum depth is 8.5 m",
+          "marks": 1,
+          "accepted_variants": [
+            "8.5",
+            "8.5 m"
+          ],
+          "feedback": "The maximum of sine is 1, so the maximum depth is 6 + 2.5."
+        },
+        {
+          "text": "First occurs at 03:00 (t = 3)",
+          "marks": 1,
+          "accepted_variants": [
+            "03:00",
+            "t = 3",
+            "3 am",
+            "3 hours"
+          ],
+          "feedback": "Solve 30t = 90."
+        }
+      ],
+      "explanation": "At t = 5 the angle is 150°, so d = 6 + 2.5(0.5) = 7.25 m. The maximum is 6 + 2.5 = 8.5 m, first reached when 30t = 90, that is t = 3, so 03:00.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Trigonometric modelling",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The depth of water d metres in a harbour t hours after midnight is modelled by d = 6 + 2.5 sin(30t)°. State one limitation of this model.",
+      "question_type": "short_answer",
+      "correct_answer": "The model assumes the tide is identical every day, whereas the tidal range actually varies between spring and neap tides",
+      "accepted_answers": [
+        "it assumes the tide is exactly the same every day",
+        "the tidal range varies between spring and neap tides",
+        "it ignores the effect of weather or atmospheric pressure",
+        "it ignores storm surges and wind",
+        "the real tidal period is about 12 hours 25 minutes, not exactly 12 hours",
+        "real tides are not exactly sinusoidal"
+      ],
+      "explanation": "The model repeats exactly every 12 hours with a fixed range of 2.5 m either side of 6 m. In reality the tidal period is nearer 12 hours 25 minutes, the range changes between spring and neap tides, and weather such as wind and low pressure alters the depth.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Trigonometric modelling",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The function f is defined by f(x) = arcsin x. State the domain of f and state the range of f, giving the range in radians.",
+      "question_type": "structured",
+      "correct_answer": "Domain -1 ≤ x ≤ 1; range -π/2 ≤ f(x) ≤ π/2",
+      "model_answer": "The sine function only takes values between -1 and 1, so the inverse function can only accept inputs in that interval: the domain is -1 ≤ x ≤ 1. To make sine one to one it is restricted to -π/2 ≤ x ≤ π/2 before inverting, so the range of arcsin is -π/2 ≤ f(x) ≤ π/2.",
+      "marking_points": [
+        {
+          "text": "Domain is -1 ≤ x ≤ 1",
+          "marks": 1,
+          "accepted_variants": [
+            "-1 ≤ x ≤ 1",
+            "[-1, 1]",
+            "|x| ≤ 1"
+          ],
+          "feedback": "The domain of the inverse is the range of sine."
+        },
+        {
+          "text": "Range is -π/2 ≤ f(x) ≤ π/2",
+          "marks": 1,
+          "accepted_variants": [
+            "-π/2 ≤ f(x) ≤ π/2",
+            "[-π/2, π/2]",
+            "-90 to 90 degrees"
+          ],
+          "feedback": "The range of the inverse is the restricted domain of sine."
+        }
+      ],
+      "explanation": "arcsin is the inverse of sine restricted to -π/2 ≤ x ≤ π/2, so its domain is -1 ≤ x ≤ 1 and its range is -π/2 ≤ f(x) ≤ π/2.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Inverse trigonometric functions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The value of arctan(√3) + arcsin(1/2) can be written as kπ radians. Find the value of k. Fully justify your answer.",
+      "question_type": "calculation",
+      "correct_answer": "0.5",
+      "numeric_answer": 0.5,
+      "tolerance": 0,
+      "explanation": "arctan(√3) is the angle in the range -π/2 to π/2 whose tangent is √3, which is π/3. arcsin(1/2) is the angle in the same range whose sine is 1/2, which is π/6. Adding gives π/3 + π/6 = 2π/6 + π/6 = 3π/6 = π/2. So kπ = π/2 and k = 1/2 = 0.5.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Inverse trigonometric functions",
+      "variation_number": 2
+    }
+  ]
+}

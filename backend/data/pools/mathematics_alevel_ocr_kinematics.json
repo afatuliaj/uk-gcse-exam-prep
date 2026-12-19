@@ -1,0 +1,899 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Kinematics",
+  "questions": [
+    {
+      "question_text": "A car accelerates uniformly from rest at 3 m/s² for 5 s. Find its final velocity.",
+      "question_type": "calculation",
+      "correct_answer": "15 m/s",
+      "explanation": "Using v = u + at with u = 0, a = 3 and t = 5: v = 0 + 3 × 5 = 15 m/s.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Constant acceleration (suvat)",
+      "variation_number": 1,
+      "numeric_answer": 15.0,
+      "tolerance": 0.015
+    },
+    {
+      "question_text": "A body moves in a straight line with initial velocity 4 m/s and constant acceleration 2 m/s² for 6 s. Find the distance travelled.",
+      "question_type": "calculation",
+      "correct_answer": "60 m",
+      "numeric_answer": 60,
+      "tolerance": 0,
+      "unit": "m",
+      "explanation": "Using s = ut + ½at² = 4 × 6 + ½ × 2 × 6² = 24 + ½ × 2 × 36 = 24 + 36 = 60 m.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Constant acceleration (suvat)",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A car decelerates uniformly from 20 m/s to 8 m/s over a distance of 56 m. Find the magnitude of its deceleration.",
+      "question_type": "calculation",
+      "correct_answer": "3 m/s²",
+      "numeric_answer": 3,
+      "tolerance": 0.1,
+      "unit": "m/s²",
+      "explanation": "Using v² = u² + 2as: 8² = 20² + 2a(56), so 64 = 400 + 112a, giving 112a = −336 and a = −3 m/s². The magnitude of the deceleration is 3 m/s².",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Constant acceleration (suvat)",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A particle moves in a straight line so that its displacement from the origin is s = t³ − 4t² + 3t metres at time t seconds. Find its velocity at t = 2 s.",
+      "question_type": "calculation",
+      "correct_answer": "−1 m/s",
+      "numeric_answer": -1,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "Velocity is the derivative of displacement: v = ds/dt = 3t² − 8t + 3. At t = 2, v = 3(4) − 8(2) + 3 = 12 − 16 + 3 = −1 m/s.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Variable acceleration by differentiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ball is thrown vertically upwards with a speed of 21 m/s. Take g = 9.8 m/s². (a) Find the maximum height reached. (b) Find the total time until the ball returns to its starting point.",
+      "question_type": "structured",
+      "correct_answer": "(a) 22.5 m  (b) 4.29 s",
+      "model_answer": "(a) At the maximum height v = 0. Using v² = u² − 2gs: 0 = 21² − 2(9.8)s, so s = 441/19.6 = 22.5 m. (b) The ball returns when the displacement is 0. Using s = ut − ½gt² = 0: t(21 − 4.9t) = 0, so t = 21/4.9 = 4.29 s (3 s.f.).",
+      "marking_points": [
+        {
+          "text": "Uses v² = u² − 2gs with v = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "v² = u² − 2gs",
+            "v = 0 at top",
+            "0 = 21² - 2gs"
+          ]
+        },
+        {
+          "text": "Maximum height = 22.5 m",
+          "marks": 1,
+          "accepted_variants": [
+            "22.5",
+            "22.5 m"
+          ]
+        },
+        {
+          "text": "Uses s = 0 (or doubles the time to the top)",
+          "marks": 1,
+          "accepted_variants": [
+            "s = 0",
+            "doubles time up",
+            "21 - 4.9t"
+          ]
+        },
+        {
+          "text": "Total time = 4.29 s (accept 4.3 s)",
+          "marks": 1,
+          "accepted_variants": [
+            "4.29",
+            "4.3",
+            "4.29 s"
+          ]
+        }
+      ],
+      "explanation": "Maximum height is 441/19.6 = 22.5 m, and the total flight time is 21/4.9 = 4.29 s.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Vertical motion under gravity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A particle moves in a straight line with velocity v = 3t² − 6t (in m/s) at time t seconds. (a) Find its acceleration at t = 3 s. (b) Find the displacement of the particle from t = 0 to t = 3 s.",
+      "question_type": "structured",
+      "correct_answer": "(a) 12 m/s²  (b) 0 m",
+      "model_answer": "(a) Acceleration is the derivative of velocity: a = dv/dt = 6t − 6. At t = 3, a = 6(3) − 6 = 12 m/s². (b) Displacement is the integral of velocity: s = ∫ from 0 to 3 of (3t² − 6t) dt = [t³ − 3t²] from 0 to 3 = (27 − 27) − 0 = 0 m.",
+      "marking_points": [
+        {
+          "text": "a = dv/dt = 6t − 6",
+          "marks": 1,
+          "accepted_variants": [
+            "6t − 6",
+            "6t-6",
+            "dv/dt"
+          ]
+        },
+        {
+          "text": "At t = 3, a = 12 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "12",
+            "12 m/s²"
+          ]
+        },
+        {
+          "text": "s = ∫(3t² − 6t) dt = t³ − 3t²",
+          "marks": 1,
+          "accepted_variants": [
+            "t³ − 3t²",
+            "t^3-3t^2",
+            "integrates velocity"
+          ]
+        },
+        {
+          "text": "Displacement = 0 m",
+          "marks": 1,
+          "accepted_variants": [
+            "0",
+            "0 m"
+          ]
+        }
+      ],
+      "explanation": "Differentiating gives a = 12 m/s² at t = 3; integrating the velocity from 0 to 3 gives a displacement of 0 m.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Variable acceleration by integration",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A train moves in a straight line with constant acceleration. It speeds up from 12 m/s to 30 m/s while covering 400 m. Find the time taken, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "19.0 s",
+      "numeric_answer": 19.0,
+      "tolerance": 0.05,
+      "unit": "s",
+      "explanation": "Use s = ½(u + v)t with u = 12, v = 30 and s = 400. So 400 = ½(12 + 30)t = 21t, giving t = 400 ÷ 21 = 19.0476..., which is 19.0 s to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Constant acceleration (suvat)",
+      "variation_number": 4
+    },
+    {
+      "question_text": "A stone is dropped from rest from the top of a vertical cliff and hits the sea 2.6 s later. The stone is modelled as a particle moving freely under gravity, and g = 9.8 m/s². Find the height of the cliff above the sea, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "33.1 m",
+      "numeric_answer": 33.1,
+      "tolerance": 0.05,
+      "unit": "m",
+      "explanation": "Taking downwards as positive with u = 0, s = ut + ½gt² = 0 + ½ × 9.8 × 2.6² = 4.9 × 6.76 = 33.124 m, which is 33.1 m to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Vertical motion under gravity",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A ball is projected vertically upwards from a point 1.5 m above horizontal ground with speed 14 m/s. The ball is modelled as a particle moving freely under gravity, and g = 9.8 m/s². (a) Find the greatest height of the ball above the ground. (b) Find the speed with which the ball strikes the ground. Give each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 11.5 m  (b) 15.0 m/s",
+      "model_answer": "(a) At the greatest height v = 0. Taking upwards as positive from the point of projection, v² = u² − 2gs gives 0 = 14² − 2(9.8)s, so s = 196 ÷ 19.6 = 10 m above the point of projection. The greatest height above the ground is 10 + 1.5 = 11.5 m. (b) The ground is 1.5 m below the point of projection, so s = −1.5. Then v² = u² − 2gs = 196 − 2(9.8)(−1.5) = 196 + 29.4 = 225.4, so v = 15.0133..., which is 15.0 m/s to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Uses v² = u² − 2gs with v = 0 at the greatest height",
+          "marks": 1,
+          "accepted_variants": [
+            "v = 0 at the top",
+            "v² = u² − 2gs",
+            "0 = 14² - 2gs"
+          ],
+          "feedback": "At the highest point the vertical velocity is zero."
+        },
+        {
+          "text": "Rise above the point of projection = 10 m",
+          "marks": 1,
+          "accepted_variants": [
+            "10",
+            "10 m",
+            "196/19.6"
+          ],
+          "feedback": "196 ÷ 19.6 = 10 m."
+        },
+        {
+          "text": "Greatest height above the ground = 11.5 m",
+          "marks": 1,
+          "accepted_variants": [
+            "11.5",
+            "11.5 m"
+          ],
+          "feedback": "Remember to add the initial 1.5 m."
+        },
+        {
+          "text": "Uses s = −1.5 to reach the ground, giving v² = 225.4",
+          "marks": 1,
+          "accepted_variants": [
+            "225.4",
+            "196 + 29.4",
+            "s = -1.5"
+          ],
+          "feedback": "The ball finishes 1.5 m below where it started."
+        },
+        {
+          "text": "Speed on striking the ground = 15.0 m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "15.0",
+            "15 m/s",
+            "15.0 m/s"
+          ],
+          "feedback": "√225.4 = 15.0 m/s to 3 s.f."
+        }
+      ],
+      "explanation": "The ball rises 196 ÷ 19.6 = 10 m above the point of projection, so the greatest height above the ground is 11.5 m. Falling to the ground gives v² = 196 + 2(9.8)(1.5) = 225.4, so v = 15.0 m/s to 3 significant figures.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Vertical motion under gravity",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A car starts from rest and accelerates uniformly in a straight line, reaching a speed of 24 m/s after 15 s. The velocity-time graph for this motion is a straight line through the origin. Find the distance travelled by the car during these 15 s.",
+      "question_type": "calculation",
+      "correct_answer": "180 m",
+      "numeric_answer": 180,
+      "tolerance": 0,
+      "unit": "m",
+      "explanation": "The distance travelled is the area under the velocity-time graph. This is a triangle of base 15 s and height 24 m/s, so the distance is ½ × 15 × 24 = 180 m.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Velocity-time graphs",
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "linear",
+          "x_label": "Time (s)",
+          "y_label": "Velocity (m/s)"
+        }
+      },
+      "variation_number": 1
+    },
+    {
+      "question_text": "A cyclist travels along a straight road. She accelerates uniformly from rest to 8 m/s in 10 s, then travels at a constant 8 m/s for T seconds, and then decelerates uniformly to rest in a further 6 s. The total distance travelled is 344 m. (a) Find the distance travelled during the first 10 s. (b) Find the value of T.",
+      "question_type": "structured",
+      "correct_answer": "(a) 40 m  (b) T = 35",
+      "model_answer": "(a) The first stage is a triangle on the velocity-time graph, of area ½ × 10 × 8 = 40 m. (b) The final stage is a triangle of area ½ × 6 × 8 = 24 m. The constant-speed stage therefore covers 344 − 40 − 24 = 280 m, and at 8 m/s this takes T = 280 ÷ 8 = 35 s.",
+      "marking_points": [
+        {
+          "text": "Distance in the first stage = ½ × 10 × 8 = 40 m",
+          "marks": 1,
+          "accepted_variants": [
+            "40",
+            "40 m",
+            "½ × 10 × 8"
+          ],
+          "feedback": "Area of the first triangle under the graph."
+        },
+        {
+          "text": "Distance in the final stage = ½ × 6 × 8 = 24 m",
+          "marks": 1,
+          "accepted_variants": [
+            "24",
+            "24 m",
+            "½ × 6 × 8"
+          ],
+          "feedback": "Area of the final triangle."
+        },
+        {
+          "text": "Distance at constant speed = 344 − 40 − 24 = 280 m",
+          "marks": 1,
+          "accepted_variants": [
+            "280",
+            "280 m",
+            "344 - 64"
+          ],
+          "feedback": "Subtract both triangles from the total."
+        },
+        {
+          "text": "T = 280 ÷ 8 = 35",
+          "marks": 1,
+          "accepted_variants": [
+            "35",
+            "T = 35",
+            "35 s"
+          ],
+          "feedback": "Divide the middle distance by the constant speed."
+        }
+      ],
+      "explanation": "The two triangles cover 40 m and 24 m, so the constant-speed stage covers 344 − 64 = 280 m. At 8 m/s this takes 280 ÷ 8 = 35 s.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Velocity-time graphs",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A particle moves in a straight line. Its velocity-time graph consists of three straight-line segments joining the points (0, 0), (4, 20), (10, 20) and (16, 0), where the time is in seconds and the velocity is in m/s. (a) Find the acceleration during the first 4 s. (b) Find the total distance travelled in the 16 s. (c) State what the gradient of the final segment represents, and find its value to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 5 m/s²  (b) 220 m  (c) a deceleration of 3.33 m/s²",
+      "model_answer": "(a) The gradient of the first segment is (20 − 0) ÷ (4 − 0) = 5, so the acceleration is 5 m/s². (b) The area under the graph is a triangle, a rectangle and a triangle: ½ × 4 × 20 + 6 × 20 + ½ × 6 × 20 = 40 + 120 + 60 = 220 m. (c) The gradient of the final segment is (0 − 20) ÷ (16 − 10) = −3.333..., so it represents an acceleration of −3.33 m/s², that is a deceleration of 3.33 m/s² to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Acceleration in the first 4 s = 20 ÷ 4 = 5 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "5 m/s²",
+            "20/4"
+          ],
+          "feedback": "Acceleration is the gradient of a velocity-time graph."
+        },
+        {
+          "text": "Splits the area into a triangle, a rectangle and a triangle",
+          "marks": 1,
+          "accepted_variants": [
+            "40 + 120 + 60",
+            "trapezium",
+            "area under the graph"
+          ],
+          "feedback": "The distance is the area under the graph."
+        },
+        {
+          "text": "Total distance = 220 m",
+          "marks": 1,
+          "accepted_variants": [
+            "220",
+            "220 m"
+          ],
+          "feedback": "40 + 120 + 60 = 220 m."
+        },
+        {
+          "text": "The gradient represents the acceleration, which is negative here (a deceleration)",
+          "marks": 1,
+          "accepted_variants": [
+            "acceleration",
+            "deceleration",
+            "negative acceleration",
+            "rate of change of velocity"
+          ],
+          "feedback": "Gradient of a velocity-time graph is acceleration."
+        },
+        {
+          "text": "Value = −20 ÷ 6 = −3.33 m/s², a deceleration of 3.33 m/s²",
+          "marks": 1,
+          "accepted_variants": [
+            "3.33",
+            "-3.33",
+            "3.33 m/s²"
+          ],
+          "feedback": "20 ÷ 6 = 3.333..."
+        }
+      ],
+      "explanation": "The first gradient is 20 ÷ 4 = 5 m/s². The area is ½ × 4 × 20 + 6 × 20 + ½ × 6 × 20 = 220 m. The final gradient is −20 ÷ 6 = −3.33 m/s², a deceleration of 3.33 m/s².",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Velocity-time graphs",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A particle P moves in a straight line so that its displacement from a fixed point O at time t seconds is x = 2t³ − 15t² + 24t + 5 metres, for t ≥ 0. Find the value of t at which P is instantaneously at rest for the second time.",
+      "question_type": "calculation",
+      "correct_answer": "4 s",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "unit": "s",
+      "explanation": "Velocity is v = dx/dt = 6t² − 30t + 24 = 6(t² − 5t + 4) = 6(t − 1)(t − 4). So v = 0 when t = 1 and when t = 4. The second time the particle is at rest is t = 4 s.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Variable acceleration by differentiation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A particle moves in a straight line so that its displacement from the origin at time t seconds is x = t³ − 6t² + 5 metres, for t ≥ 0. (a) Find an expression for the acceleration of the particle at time t. (b) Find the time at which the acceleration is zero. (c) Find the velocity of the particle at that time.",
+      "question_type": "structured",
+      "correct_answer": "(a) a = 6t − 12  (b) t = 2 s  (c) −12 m/s",
+      "model_answer": "(a) v = dx/dt = 3t² − 12t, so a = dv/dt = 6t − 12. (b) a = 0 gives 6t − 12 = 0, so t = 2 s. (c) At t = 2, v = 3(2)² − 12(2) = 12 − 24 = −12 m/s, so the particle is moving in the negative direction at 12 m/s.",
+      "marking_points": [
+        {
+          "text": "v = dx/dt = 3t² − 12t",
+          "marks": 1,
+          "accepted_variants": [
+            "3t² − 12t",
+            "3t^2-12t",
+            "differentiates x"
+          ],
+          "feedback": "Differentiate the displacement to get the velocity."
+        },
+        {
+          "text": "a = dv/dt = 6t − 12",
+          "marks": 1,
+          "accepted_variants": [
+            "6t − 12",
+            "6t-12"
+          ],
+          "feedback": "Differentiate again for the acceleration."
+        },
+        {
+          "text": "Sets 6t − 12 = 0 to give t = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "t = 2",
+            "2",
+            "2 s"
+          ],
+          "feedback": "Solve a = 0."
+        },
+        {
+          "text": "v = −12 m/s at t = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "−12",
+            "-12 m/s",
+            "12 m/s in the negative direction"
+          ],
+          "feedback": "Substitute t = 2 into v = 3t² − 12t."
+        }
+      ],
+      "explanation": "Differentiating twice gives v = 3t² − 12t and a = 6t − 12. Then a = 0 at t = 2 s, and v = 12 − 24 = −12 m/s there.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Variable acceleration by differentiation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A particle moves in a straight line with acceleration a = (6t − 4) m/s² at time t seconds. When t = 0 the particle has velocity 5 m/s. Find the velocity of the particle when t = 3 s.",
+      "question_type": "calculation",
+      "correct_answer": "20 m/s",
+      "numeric_answer": 20,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "Integrating, v = ∫(6t − 4) dt = 3t² − 4t + c. When t = 0, v = 5, so c = 5 and v = 3t² − 4t + 5. At t = 3, v = 27 − 12 + 5 = 20 m/s.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Variable acceleration by integration",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show detailed reasoning. A particle moves in a straight line with velocity v = (3t² − 12t + 9) m/s at time t seconds, for t ≥ 0. The particle is at the origin when t = 0. Find the total distance travelled by the particle in the first 4 seconds.",
+      "question_type": "structured",
+      "correct_answer": "12 m",
+      "model_answer": "v = 3(t² − 4t + 3) = 3(t − 1)(t − 3), so v = 0 at t = 1 and t = 3, and the particle changes direction at these times. Integrating, x = ∫(3t² − 12t + 9) dt = t³ − 6t² + 9t, taking x = 0 at t = 0. Then x(0) = 0, x(1) = 1 − 6 + 9 = 4, x(3) = 27 − 54 + 27 = 0 and x(4) = 64 − 96 + 36 = 4. The distances covered in the three stages are |4 − 0| = 4, |0 − 4| = 4 and |4 − 0| = 4, so the total distance travelled is 4 + 4 + 4 = 12 m.",
+      "marking_points": [
+        {
+          "text": "Solves v = 0 to find that the particle changes direction at t = 1 and t = 3",
+          "marks": 2,
+          "accepted_variants": [
+            "t = 1 and t = 3",
+            "3(t-1)(t-3)",
+            "changes direction at 1 and 3"
+          ],
+          "feedback": "Factorise the velocity to find where it changes sign."
+        },
+        {
+          "text": "Integrates to give x = t³ − 6t² + 9t",
+          "marks": 1,
+          "accepted_variants": [
+            "t³ − 6t² + 9t",
+            "t^3-6t^2+9t"
+          ],
+          "feedback": "Integrate the velocity, with x = 0 at t = 0."
+        },
+        {
+          "text": "Evaluates x(1) = 4, x(3) = 0 and x(4) = 4",
+          "marks": 2,
+          "accepted_variants": [
+            "4, 0, 4",
+            "x(1) = 4",
+            "x(3) = 0"
+          ],
+          "feedback": "Evaluate the displacement at each change of direction."
+        },
+        {
+          "text": "Total distance = 4 + 4 + 4 = 12 m",
+          "marks": 1,
+          "accepted_variants": [
+            "12",
+            "12 m"
+          ],
+          "feedback": "Add the magnitudes of the three separate displacements."
+        }
+      ],
+      "explanation": "v = 3(t − 1)(t − 3) is zero at t = 1 and t = 3. With x = t³ − 6t² + 9t, the displacements are x(1) = 4, x(3) = 0 and x(4) = 4, so the distances covered are 4 m, 4 m and 4 m, giving a total of 12 m.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Variable acceleration by integration",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A particle moves in a horizontal plane with constant acceleration. At time t = 0 it has velocity (3i − 2j) m/s, and 5 s later its velocity is (13i + 8j) m/s, where i and j are perpendicular horizontal unit vectors. Find the magnitude of the acceleration of the particle, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "2.83 m/s²",
+      "numeric_answer": 2.83,
+      "tolerance": 0.005,
+      "unit": "m/s²",
+      "explanation": "Using v = u + at, the acceleration is a = (v − u) ÷ t = ((13 − 3)i + (8 − (−2))j) ÷ 5 = (10i + 10j) ÷ 5 = (2i + 2j) m/s². Its magnitude is √(2² + 2²) = √8 = 2.8284..., which is 2.83 m/s² to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Vector kinematics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A boat is modelled as a particle moving in a horizontal plane with constant acceleration. The unit vectors i and j are directed due east and due north respectively. At time t = 0 the boat has velocity (2i + 5j) m/s and its acceleration is (0.6i − 0.2j) m/s². (a) Find the velocity of the boat when t = 10 s. (b) Show that when t = 10 the bearing on which the boat is moving is approximately 069°.",
+      "question_type": "structured",
+      "correct_answer": "(a) (8i + 3j) m/s  (b) bearing 069°",
+      "model_answer": "(a) Using v = u + at, v = (2i + 5j) + 10(0.6i − 0.2j) = (2 + 6)i + (5 − 2)j = (8i + 3j) m/s. (b) The boat is moving 8 m/s east and 3 m/s north. A bearing is measured clockwise from due north, so tan θ = 8 ÷ 3, giving θ = 69.44°. To the nearest degree the bearing is 069°, as required.",
+      "marking_points": [
+        {
+          "text": "Uses v = u + at",
+          "marks": 1,
+          "accepted_variants": [
+            "v = u + at",
+            "u + 10a"
+          ],
+          "feedback": "Constant acceleration, so use v = u + at with vectors."
+        },
+        {
+          "text": "v = (8i + 3j) m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "8i + 3j",
+            "(8, 3)"
+          ],
+          "feedback": "Add 10 lots of the acceleration to the initial velocity."
+        },
+        {
+          "text": "Bearings are measured clockwise from north, so tan θ = 8 ÷ 3",
+          "marks": 1,
+          "accepted_variants": [
+            "tan θ = 8/3",
+            "east over north",
+            "measured from north"
+          ],
+          "feedback": "For a bearing, take the east component over the north component."
+        },
+        {
+          "text": "θ = 69.44°",
+          "marks": 1,
+          "accepted_variants": [
+            "69.4",
+            "69.44",
+            "69"
+          ],
+          "feedback": "arctan(8 ÷ 3) = 69.44°."
+        },
+        {
+          "text": "Bearing is approximately 069°",
+          "marks": 1,
+          "accepted_variants": [
+            "069",
+            "069°",
+            "69 degrees"
+          ],
+          "feedback": "Bearings are written with three figures."
+        }
+      ],
+      "explanation": "v = (2i + 5j) + 10(0.6i − 0.2j) = 8i + 3j. The bearing satisfies tan θ = 8 ÷ 3, so θ = 69.44° and the bearing is 069° to the nearest degree.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Vector kinematics",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Two particles A and B move in a horizontal plane. At time t seconds their position vectors relative to a fixed origin O are r_A = (2 + 3t)i + (5 − t)j metres and r_B = (14 − t)i + (2t − 4)j metres, where i and j are perpendicular horizontal unit vectors. Show that the particles collide, and find the value of t when this happens.",
+      "question_type": "calculation",
+      "correct_answer": "3 s",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "unit": "s",
+      "explanation": "Equating the i components: 2 + 3t = 14 − t gives 4t = 12, so t = 3. Checking the j components at t = 3: for A, 5 − 3 = 2, and for B, 2(3) − 4 = 2. Both components agree at the same time, so the particles collide when t = 3 s, at the point with position vector (11i + 2j) m.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Vector kinematics",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A particle moves in a plane so that its position vector at time t seconds is r = (t³ − 3t)i + (2t² + 1)j metres, where i and j are perpendicular unit vectors. Find the magnitude of the velocity of the particle when t = 2 s, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "12.0 m/s",
+      "numeric_answer": 12.0,
+      "tolerance": 0.05,
+      "unit": "m/s",
+      "explanation": "Differentiating, v = dr/dt = (3t² − 3)i + 4tj. At t = 2, v = (12 − 3)i + 8j = (9i + 8j) m/s. Its magnitude is √(9² + 8²) = √145 = 12.0416..., which is 12.0 m/s to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Vector calculus kinematics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A particle moves in a horizontal plane with acceleration a = (6ti − 4j) m/s² at time t seconds, where i and j are perpendicular horizontal unit vectors. When t = 0 the particle has velocity (2i + 12j) m/s and is at the origin. (a) Find the velocity of the particle at time t. (b) Find the position vector of the particle when t = 3 s.",
+      "question_type": "structured",
+      "correct_answer": "(a) v = (3t² + 2)i + (12 − 4t)j  (b) (33i + 18j) m",
+      "model_answer": "(a) Integrating the acceleration, v = 3t²i − 4tj + c. When t = 0, v = 2i + 12j, so c = 2i + 12j and v = (3t² + 2)i + (12 − 4t)j. (b) Integrating the velocity, r = (t³ + 2t)i + (12t − 2t²)j + d. The particle is at the origin when t = 0, so d = 0. At t = 3, r = (27 + 6)i + (36 − 18)j = (33i + 18j) m.",
+      "marking_points": [
+        {
+          "text": "Integrates the acceleration to get 3t²i − 4tj",
+          "marks": 1,
+          "accepted_variants": [
+            "3t²i − 4tj",
+            "3t^2 i - 4t j"
+          ],
+          "feedback": "Integrate each component separately."
+        },
+        {
+          "text": "Uses v = 2i + 12j at t = 0 to give v = (3t² + 2)i + (12 − 4t)j",
+          "marks": 1,
+          "accepted_variants": [
+            "(3t² + 2)i + (12 − 4t)j",
+            "constant of integration 2i + 12j"
+          ],
+          "feedback": "The initial velocity fixes the constant of integration."
+        },
+        {
+          "text": "Integrates the velocity to get (t³ + 2t)i + (12t − 2t²)j",
+          "marks": 1,
+          "accepted_variants": [
+            "(t³ + 2t)i + (12t − 2t²)j",
+            "t^3+2t"
+          ],
+          "feedback": "Integrate the velocity to get the position vector."
+        },
+        {
+          "text": "Uses r = 0 at t = 0, so the constant of integration is zero",
+          "marks": 1,
+          "accepted_variants": [
+            "constant is 0",
+            "starts at the origin",
+            "d = 0"
+          ],
+          "feedback": "Starting at the origin makes the constant zero."
+        },
+        {
+          "text": "r = (33i + 18j) m",
+          "marks": 1,
+          "accepted_variants": [
+            "33i + 18j",
+            "(33, 18)"
+          ],
+          "feedback": "Substitute t = 3 into the position vector."
+        }
+      ],
+      "explanation": "Integrating twice with the given initial conditions gives v = (3t² + 2)i + (12 − 4t)j and r = (t³ + 2t)i + (12t − 2t²)j. At t = 3 this is (33i + 18j) m.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Vector calculus kinematics",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A particle moves in a horizontal plane with velocity v = 4ti + (3t² − 6t)j m/s at time t seconds, where i and j are directed due east and due north respectively. Find the value of t greater than zero at which the particle is moving due east.",
+      "question_type": "calculation",
+      "correct_answer": "2 s",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "s",
+      "explanation": "The particle moves due east when the j component of the velocity is zero and the i component is positive. Setting 3t² − 6t = 0 gives 3t(t − 2) = 0, so t = 0 or t = 2. At t = 2 the i component is 4 × 2 = 8, which is positive, so the particle is moving due east when t = 2 s.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Vector calculus kinematics",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A ball is projected from a point on horizontal ground with speed 24 m/s at an angle of 35° above the horizontal, and lands on the same horizontal level. The ball is modelled as a particle moving freely under gravity, and g = 9.8 m/s². (a) Find the time of flight. (b) Find the horizontal range. Give each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 2.81 s  (b) 55.2 m",
+      "model_answer": "The initial velocity has components 24 cos 35° = 19.66 m/s horizontally and 24 sin 35° = 13.77 m/s vertically. (a) Vertically, taking upwards as positive with s = 0 on landing: 0 = 13.77t − 4.9t², so t(13.77 − 4.9t) = 0 and t = 13.77 ÷ 4.9 = 2.8094, which is 2.81 s to 3 significant figures. (b) Horizontally the velocity is constant, so the range is 19.66 × 2.8094 = 55.23, which is 55.2 m to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Vertical component of the initial velocity = 24 sin 35° = 13.8 m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "24 sin 35",
+            "13.8",
+            "13.77"
+          ],
+          "feedback": "Resolve the initial velocity vertically."
+        },
+        {
+          "text": "Uses s = 0 vertically (or doubles the time to the highest point)",
+          "marks": 1,
+          "accepted_variants": [
+            "s = 0",
+            "0 = ut - 4.9t²",
+            "doubles the time to the top"
+          ],
+          "feedback": "The ball lands at the same height it started."
+        },
+        {
+          "text": "Time of flight = 2.81 s",
+          "marks": 1,
+          "accepted_variants": [
+            "2.81",
+            "2.81 s",
+            "2.809"
+          ],
+          "feedback": "13.77 ÷ 4.9 = 2.81 s."
+        },
+        {
+          "text": "Horizontal component of the initial velocity = 24 cos 35° = 19.7 m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "24 cos 35",
+            "19.7",
+            "19.66"
+          ],
+          "feedback": "Resolve the initial velocity horizontally."
+        },
+        {
+          "text": "Uses range = horizontal velocity × time of flight",
+          "marks": 1,
+          "accepted_variants": [
+            "range = ux × T",
+            "19.66 × 2.81"
+          ],
+          "feedback": "There is no horizontal acceleration."
+        },
+        {
+          "text": "Range = 55.2 m",
+          "marks": 1,
+          "accepted_variants": [
+            "55.2",
+            "55.2 m",
+            "55.23"
+          ],
+          "feedback": "19.66 × 2.809 = 55.2 m to 3 s.f."
+        }
+      ],
+      "explanation": "The components are 19.66 m/s horizontally and 13.77 m/s vertically. The time of flight is 2 × 13.77 ÷ 9.8 = 2.81 s and the range is 19.66 × 2.809 = 55.2 m, both to 3 significant figures.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Projectiles from ground level",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A stone is thrown from a point on horizontal ground with speed 18 m/s at an angle of 40° above the horizontal, and lands on the same horizontal level. The stone is modelled as a particle moving freely under gravity, and g = 9.8 m/s². Find the greatest height reached by the stone, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "6.83 m",
+      "numeric_answer": 6.83,
+      "tolerance": 0.05,
+      "unit": "m",
+      "explanation": "The vertical component of the initial velocity is 18 sin 40° = 11.5702 m/s. At the greatest height the vertical velocity is zero, so v² = u² − 2gs gives s = 11.5702² ÷ (2 × 9.8) = 133.869 ÷ 19.6 = 6.8301, which is 6.83 m to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Projectiles from ground level",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A football is kicked from horizontal ground with speed 20 m/s at 30° to the horizontal. In modelling the flight of the ball, the football is treated as a particle moving freely under gravity and air resistance is ignored. How appropriate is this model for predicting the path of the ball? [1]",
+      "question_type": "short_answer",
+      "correct_answer": "Not very appropriate, because a football is light and travels quickly, so air resistance is significant and the real ball falls short of the predicted range.",
+      "accepted_answers": [
+        "not very appropriate",
+        "not appropriate because air resistance is significant on a light fast ball",
+        "poor model, air resistance matters for a football",
+        "the model overestimates the range",
+        "air resistance cannot be ignored at 20 m/s",
+        "the real path is not a symmetrical parabola",
+        "spin on the ball also changes the path"
+      ],
+      "explanation": "A football has a large surface area and a small mass and is moving at about 20 m/s, so the resistive force is not negligible. The model therefore overestimates the range and predicts a symmetrical parabola, whereas the real descent is steeper than the ascent. Generic answers such as 'it is not accurate' score nothing.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Projectiles from ground level",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A stone is projected from a point O at the top of a vertical cliff, 40 m above horizontal ground, with speed 21 m/s at an angle of 25° above the horizontal. The stone is modelled as a particle moving freely under gravity, and g = 9.8 m/s². Find the horizontal distance from the foot of the cliff to the point where the stone lands, and find the speed of the stone at the instant it lands. Give each answer to 3 significant figures. [8]",
+      "question_type": "structured",
+      "correct_answer": "74.3 m from the foot of the cliff; speed 35.0 m/s",
+      "model_answer": "The initial velocity has components 21 cos 25° = 19.032 m/s horizontally and 21 sin 25° = 8.875 m/s vertically. Taking upwards as positive, the stone lands when s = −40, so −40 = 8.875t − 4.9t², that is 4.9t² − 8.875t − 40 = 0. Solving, t = (8.875 + √(78.765 + 784)) ÷ 9.8 = (8.875 + 29.373) ÷ 9.8 = 3.9028 s. The horizontal distance is 19.032 × 3.9028 = 74.28, which is 74.3 m to 3 significant figures. For the speed on landing, the vertical drop is 40 m, so v² = 21² + 2 × 9.8 × 40 = 441 + 784 = 1225 and v = 35.0 m/s.",
+      "marking_points": [
+        {
+          "text": "Horizontal component = 21 cos 25° = 19.0 m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "21 cos 25",
+            "19.0",
+            "19.03"
+          ],
+          "feedback": "Resolve the initial velocity horizontally."
+        },
+        {
+          "text": "Vertical component = 21 sin 25° = 8.87 m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "21 sin 25",
+            "8.87",
+            "8.875"
+          ],
+          "feedback": "Resolve the initial velocity vertically."
+        },
+        {
+          "text": "Forms the vertical equation with s = −40: 4.9t² − 8.875t − 40 = 0",
+          "marks": 1,
+          "accepted_variants": [
+            "s = -40",
+            "4.9t² - 8.875t - 40 = 0",
+            "-40 = 8.875t - 4.9t²"
+          ],
+          "feedback": "The stone finishes 40 m below its starting point."
+        },
+        {
+          "text": "Solves the quadratic to give t = 3.90 s",
+          "marks": 2,
+          "accepted_variants": [
+            "3.90",
+            "3.9028",
+            "t = 3.90 s"
+          ],
+          "feedback": "Take the positive root of the quadratic."
+        },
+        {
+          "text": "Horizontal distance = 19.03 × 3.9028 = 74.3 m",
+          "marks": 1,
+          "accepted_variants": [
+            "74.3",
+            "74.28",
+            "74.3 m"
+          ],
+          "feedback": "The horizontal velocity is constant."
+        },
+        {
+          "text": "Uses v² = u² + 2g × 40 (or combines the final velocity components)",
+          "marks": 1,
+          "accepted_variants": [
+            "v² = 441 + 784",
+            "1225",
+            "combines components"
+          ],
+          "feedback": "The speed on landing depends only on the initial speed and the drop."
+        },
+        {
+          "text": "Speed on landing = 35.0 m/s",
+          "marks": 1,
+          "accepted_variants": [
+            "35",
+            "35.0",
+            "35.0 m/s"
+          ],
+          "feedback": "√1225 = 35 m/s."
+        }
+      ],
+      "explanation": "With components 19.032 m/s and 8.875 m/s, the vertical equation 4.9t² − 8.875t − 40 = 0 gives t = 3.9028 s, so the horizontal distance is 19.032 × 3.9028 = 74.3 m. The landing speed follows from v² = 441 + 2(9.8)(40) = 1225, so v = 35.0 m/s.",
+      "marks": 8,
+      "difficulty": "A2",
+      "subcategory": "Projectiles from a height",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ball is thrown horizontally with speed 12 m/s from a window 6 m above horizontal ground. The ball is modelled as a particle moving freely under gravity, and g = 9.8 m/s². Find the horizontal distance travelled by the ball before it hits the ground, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "13.3 m",
+      "numeric_answer": 13.3,
+      "tolerance": 0.05,
+      "unit": "m",
+      "explanation": "Vertically the initial velocity is zero, so 6 = ½ × 9.8 × t², giving t² = 6 ÷ 4.9 = 1.22449 and t = 1.10657 s. Horizontally the velocity is constant at 12 m/s, so the distance is 12 × 1.10657 = 13.2788, which is 13.3 m to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Projectiles from a height",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A ball is thrown horizontally from a window 6 m above the ground and is modelled as a particle moving freely under gravity, with air resistance ignored. Suggest one improvement that might be made to this model. [1]",
+      "question_type": "short_answer",
+      "correct_answer": "Include a resistive force to represent air resistance, since it acts on the ball throughout the fall and reduces the horizontal distance travelled.",
+      "accepted_answers": [
+        "include air resistance",
+        "add a resistance force opposing the motion",
+        "model the ball as a sphere of finite size rather than a particle",
+        "include the effect of spin on the ball",
+        "allow for wind",
+        "take account of the ball being thrown from a hand of finite size"
+      ],
+      "explanation": "The obvious weakness of this model is that it ignores air resistance, which acts on the ball throughout the flight and would reduce the horizontal distance travelled. Other acceptable refinements are modelling the ball as a sphere of finite size rather than a particle, or allowing for spin or wind. Simply saying 'make it more accurate' scores nothing.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Projectiles from a height",
+      "variation_number": 3
+    }
+  ]
+}

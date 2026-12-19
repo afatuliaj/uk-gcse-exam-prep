@@ -1,0 +1,1095 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Hypothesis Testing",
+  "questions": [
+    {
+      "question_text": "A hypothesis test is carried out to see whether a coin is biased. Which of the following is the correct null hypothesis?",
+      "question_type": "mcq",
+      "options": [
+        "A) H0: p = 0.5",
+        "B) H0: p > 0.5",
+        "C) H0: p is not equal to 0.5",
+        "D) H0: p < 0.5"
+      ],
+      "correct_answer": "A) H0: p = 0.5",
+      "explanation": "The null hypothesis always states a specific value of the parameter, using equality. For a fair coin the probability of heads is 0.5, so H0: p = 0.5. Inequalities belong in the alternative hypothesis.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Stating hypotheses",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A coin is tossed 20 times and lands on heads 15 times. Under the null hypothesis that the coin is fair, X follows B(20, 0.5). Find P(X is greater than or equal to 15), to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.0207",
+      "numeric_answer": 0.0207,
+      "tolerance": 0.001,
+      "explanation": "Using the binomial cumulative distribution for B(20, 0.5), P(X less than or equal to 14) = 0.9793, so P(X greater than or equal to 15) = 1 - 0.9793 = 0.0207 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial hypothesis test one-tailed",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A test uses X following B(10, 0.5) to test H0: p = 0.5 against H1: p greater than 0.5. The observed value is x = 9. Find P(X is greater than or equal to 9), giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.0107",
+      "numeric_answer": 0.0107,
+      "tolerance": 0.0005,
+      "explanation": "P(X greater than or equal to 9) = [C(10, 9) + C(10, 10)] x (0.5)^10 = (10 + 1) / 1024 = 11 / 1024 = 0.010742, which is 0.0107 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial hypothesis test one-tailed",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A spinner is tested for bias. In 8 spins it lands on a particular colour 7 times. The test is H0: p = 0.5 against H1: p is not equal to 0.5. Using X following B(8, 0.5), find P(X is greater than or equal to 7), to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.0352",
+      "numeric_answer": 0.0352,
+      "tolerance": 0.001,
+      "explanation": "P(X greater than or equal to 7) = [C(8, 7) + C(8, 8)] x (0.5)^8 = (8 + 1) / 256 = 9 / 256 = 0.035156, which is 0.0352 to 3 significant figures. For a two-tailed test at 5%, this tail probability is compared with 0.025.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial hypothesis test two-tailed",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A manufacturer claims that 20% of its chocolates are dark. A shopkeeper takes a random sample of 20 chocolates, finds 8 dark ones, and believes the true proportion is higher. For X following B(20, 0.2), P(X is greater than or equal to 8) = 0.0321. (a) State suitable null and alternative hypotheses. (b) Test at the 5% significance level and state the conclusion in context.",
+      "question_type": "structured",
+      "correct_answer": "H0: p = 0.2, H1: p greater than 0.2; 0.0321 < 0.05 so reject H0, evidence the proportion is higher",
+      "model_answer": "Let p be the proportion of dark chocolates. H0: p = 0.2 and H1: p greater than 0.2 (a one-tailed test). The p-value P(X greater than or equal to 8) = 0.0321. Since 0.0321 is less than 0.05, the result is significant, so reject H0. There is evidence at the 5% level that more than 20% of the chocolates are dark.",
+      "marking_points": [
+        {
+          "text": "H0: p = 0.2",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: p = 0.2",
+            "p = 0.2"
+          ],
+          "feedback": "The null hypothesis uses the claimed value with equality."
+        },
+        {
+          "text": "H1: p greater than 0.2",
+          "marks": 1,
+          "accepted_variants": [
+            "H1: p > 0.2",
+            "p greater than 0.2"
+          ],
+          "feedback": "The shopkeeper suspects a higher proportion, so the test is one-tailed upper."
+        },
+        {
+          "text": "Compare 0.0321 with 0.05 and reject H0",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0321 < 0.05",
+            "reject H0",
+            "significant"
+          ],
+          "feedback": "The p-value is below the significance level."
+        },
+        {
+          "text": "Conclusion in context",
+          "marks": 1,
+          "accepted_variants": [
+            "evidence proportion higher",
+            "more than 20% dark"
+          ],
+          "feedback": "State the conclusion in terms of the chocolates."
+        }
+      ],
+      "explanation": "With H0: p = 0.2 and H1: p greater than 0.2, the p-value 0.0321 is less than 0.05, so H0 is rejected and there is evidence the proportion of dark chocolates exceeds 20%.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Binomial hypothesis test one-tailed",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A student calculates a product moment correlation coefficient of r = 0.72 from a sample of 10 paired observations. She tests H0: rho = 0 against H1: rho greater than 0 at the 5% significance level, where the critical value is 0.5494. (a) State what rho represents. (b) Carry out the test and state the conclusion.",
+      "question_type": "structured",
+      "correct_answer": "rho is the population correlation coefficient; 0.72 > 0.5494 so reject H0, evidence of positive correlation",
+      "model_answer": "rho is the product moment correlation coefficient for the whole population. Comparing the sample value with the critical value: 0.72 is greater than 0.5494, so the result lies in the critical region. Therefore reject H0. There is evidence at the 5% significance level of positive correlation in the population.",
+      "marking_points": [
+        {
+          "text": "rho is the population correlation coefficient",
+          "marks": 1,
+          "accepted_variants": [
+            "population correlation coefficient",
+            "population PMCC"
+          ],
+          "feedback": "rho refers to the whole population, not the sample."
+        },
+        {
+          "text": "Compare 0.72 with 0.5494",
+          "marks": 1,
+          "accepted_variants": [
+            "0.72 > 0.5494",
+            "greater than critical value"
+          ],
+          "feedback": "Compare the sample r with the critical value."
+        },
+        {
+          "text": "Reject H0, positive correlation in context",
+          "marks": 1,
+          "accepted_variants": [
+            "reject H0",
+            "evidence of positive correlation"
+          ],
+          "feedback": "Because r exceeds the critical value, reject H0 and state the conclusion."
+        }
+      ],
+      "explanation": "rho is the population correlation coefficient. Since 0.72 is greater than the critical value 0.5494, H0 is rejected, giving evidence of positive correlation.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Correlation hypothesis test",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A seed company claims that 75% of its sunflower seeds germinate. A gardener plants a random sample of 20 of the seeds and finds that only 11 of them germinate. She believes the germination rate is lower than the company claims. Test the gardener's belief at the 5% significance level. You are given that for X following B(20, 0.75), P(X ≤ 11) = 0.0409 and P(X ≤ 10) = 0.0139.",
+      "question_type": "structured",
+      "correct_answer": "H₀: p = 0.75, H₁: p < 0.75; 0.0409 < 0.05 so reject H₀; there is evidence at the 5% level that fewer than 75% of the seeds germinate",
+      "model_answer": "Let p be the proportion of the company's seeds that germinate. H₀: p = 0.75 and H₁: p < 0.75, so this is a one-tailed test at the 5% significance level. Under H₀, X follows B(20, 0.75). The p-value is P(X ≤ 11) = 0.0409. Since 0.0409 < 0.05, the result is significant, so reject H₀. There is evidence at the 5% significance level that fewer than 75% of the company's sunflower seeds germinate.",
+      "marking_points": [
+        {
+          "text": "H₀: p = 0.75, with p defined as the proportion of seeds that germinate",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: p = 0.75",
+            "p = 0.75"
+          ],
+          "feedback": "The null hypothesis uses the claimed value with equality."
+        },
+        {
+          "text": "H₁: p < 0.75 and a one-tailed test at the 5% level",
+          "marks": 1,
+          "accepted_variants": [
+            "H1: p < 0.75",
+            "p less than 0.75",
+            "one-tailed"
+          ],
+          "feedback": "The gardener suspects a lower rate, so the test is one-tailed lower."
+        },
+        {
+          "text": "Uses P(X ≤ 11) = 0.0409 as the test statistic",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0409",
+            "P(X <= 11)"
+          ],
+          "feedback": "The p-value is the probability of 11 or fewer germinating."
+        },
+        {
+          "text": "0.0409 < 0.05, so reject H₀",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0409 < 0.05",
+            "reject H0",
+            "significant"
+          ],
+          "feedback": "Compare the p-value with the significance level."
+        },
+        {
+          "text": "There is evidence that fewer than 75% of the seeds germinate",
+          "marks": 1,
+          "accepted_variants": [
+            "evidence germination rate is lower",
+            "fewer than 75% germinate"
+          ],
+          "feedback": "The conclusion must be non-assertive and refer to the seeds."
+        }
+      ],
+      "explanation": "With H₀: p = 0.75 against H₁: p < 0.75, the p-value is P(X ≤ 11) = 0.0409. Because 0.0409 is less than 0.05, H₀ is rejected, so there is evidence at the 5% significance level that fewer than 75% of the seeds germinate.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Binomial hypothesis test one-tailed",
+      "variation_number": 4,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "x",
+          "col_headers": [
+            "10",
+            "11"
+          ],
+          "row_headers": [
+            "P(X ≤ x)"
+          ],
+          "cells": [
+            [
+              "0.0139",
+              "0.0409"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A six-sided dice is rolled 60 times and lands on a six 16 times. A student wishes to test whether the dice is biased. Carry out a test at the 10% significance level. You are given that for X following B(60, 1/6), P(X ≥ 16) = 0.0338 and P(X ≥ 15) = 0.0648.",
+      "question_type": "structured",
+      "correct_answer": "H₀: p = 1/6, H₁: p ≠ 1/6; 0.0338 < 0.05 so reject H₀; there is evidence at the 10% level that the dice is biased",
+      "model_answer": "Let p be the probability that the dice lands on a six. H₀: p = 1/6 and H₁: p ≠ 1/6, so this is a two-tailed test at the 10% significance level and each tail carries 5%. Under H₀, X follows B(60, 1/6), which has mean 10, so 16 sixes lies in the upper tail. The upper tail probability is P(X ≥ 16) = 0.0338. Since 0.0338 < 0.05, the result is significant, so reject H₀. There is evidence at the 10% significance level that the dice is biased.",
+      "marking_points": [
+        {
+          "text": "H₀: p = 1/6 with p defined as the probability of a six",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: p = 1/6",
+            "p = 1/6",
+            "p = 0.1667"
+          ],
+          "feedback": "An unbiased dice gives p = 1/6."
+        },
+        {
+          "text": "H₁: p ≠ 1/6, a two-tailed test",
+          "marks": 1,
+          "accepted_variants": [
+            "H1: p is not equal to 1/6",
+            "two-tailed",
+            "p ≠ 1/6"
+          ],
+          "feedback": "'Biased' does not say in which direction, so the test is two-tailed."
+        },
+        {
+          "text": "Halves the significance level to 5% in the upper tail",
+          "marks": 1,
+          "accepted_variants": [
+            "0.05 in each tail",
+            "5% each tail",
+            "10/2"
+          ],
+          "feedback": "A two-tailed test at 10% puts 5% in each tail."
+        },
+        {
+          "text": "P(X ≥ 16) = 0.0338 compared with 0.05, so reject H₀",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0338 < 0.05",
+            "reject H0"
+          ],
+          "feedback": "Compare the tail probability with 0.05, not 0.10."
+        },
+        {
+          "text": "There is evidence that the dice is biased",
+          "marks": 1,
+          "accepted_variants": [
+            "evidence the dice is biased",
+            "the dice is not fair"
+          ],
+          "feedback": "Give a non-assertive conclusion about the dice."
+        }
+      ],
+      "explanation": "Under H₀ the mean number of sixes is 60 × 1/6 = 10, so 16 lies in the upper tail. For a two-tailed test at the 10% level each tail carries 5%, and P(X ≥ 16) = 0.0338 < 0.05, so H₀ is rejected and there is evidence the dice is biased.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Binomial hypothesis test two-tailed",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "x",
+          "col_headers": [
+            "15",
+            "16"
+          ],
+          "row_headers": [
+            "P(X ≥ x)"
+          ],
+          "cells": [
+            [
+              "0.0648",
+              "0.0338"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A two-tailed hypothesis test is carried out at the 5% significance level. Circle the probability that each tail probability should be compared with.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.05",
+        "B) 0.025",
+        "C) 0.10",
+        "D) 0.005"
+      ],
+      "correct_answer": "B) 0.025",
+      "explanation": "In a two-tailed test the significance level is shared equally between the two tails, so each tail carries 5% ÷ 2 = 2.5%, that is 0.025. Comparing with 0.05 would make the test twice as likely to reject a true null hypothesis.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Binomial hypothesis test two-tailed",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The random variable X follows B(20, 0.3) under the null hypothesis. A one-tailed test of H₀: p = 0.3 against H₁: p > 0.3 is carried out at the 5% significance level. Find the critical region for this test. You are given that P(X ≥ 9) = 0.1133, P(X ≥ 10) = 0.0480 and P(X ≥ 11) = 0.0171.",
+      "question_type": "structured",
+      "correct_answer": "The critical region is X ≥ 10",
+      "model_answer": "The alternative hypothesis is p > 0.3, so the critical region is in the upper tail. The critical region is the smallest set of values X ≥ c for which P(X ≥ c) ≤ 0.05. Since P(X ≥ 9) = 0.1133 is greater than 0.05, the value 9 is not in the critical region. Since P(X ≥ 10) = 0.0480 is less than 0.05, the critical region is X ≥ 10.",
+      "marking_points": [
+        {
+          "text": "Recognises the critical region lies in the upper tail",
+          "marks": 1,
+          "accepted_variants": [
+            "upper tail",
+            "P(X ≥ c) ≤ 0.05",
+            "right tail"
+          ],
+          "feedback": "H₁: p > 0.3 puts the critical region at the top end."
+        },
+        {
+          "text": "P(X ≥ 9) = 0.1133 > 0.05, so 9 is not included",
+          "marks": 1,
+          "accepted_variants": [
+            "0.1133 > 0.05",
+            "9 not in region"
+          ],
+          "feedback": "Test the next value down to show it is too likely."
+        },
+        {
+          "text": "P(X ≥ 10) = 0.0480 ≤ 0.05",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0480 < 0.05",
+            "0.048"
+          ],
+          "feedback": "The first value whose tail probability drops below 0.05 starts the region."
+        },
+        {
+          "text": "Critical region is X ≥ 10",
+          "marks": 1,
+          "accepted_variants": [
+            "X ≥ 10",
+            "X >= 10",
+            "10 or more"
+          ],
+          "feedback": "State the region as an inequality."
+        }
+      ],
+      "explanation": "The critical region is the smallest upper tail with probability at most 0.05. P(X ≥ 9) = 0.1133 is too large, while P(X ≥ 10) = 0.0480 is at most 0.05, so the critical region is X ≥ 10.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Critical regions",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "x",
+          "col_headers": [
+            "9",
+            "10",
+            "11"
+          ],
+          "row_headers": [
+            "P(X ≥ x)"
+          ],
+          "cells": [
+            [
+              "0.1133",
+              "0.0480",
+              "0.0171"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The random variable X follows B(25, 0.4) under the null hypothesis. A one-tailed test of H₀: p = 0.4 against H₁: p < 0.4 is carried out at the 5% significance level. Find the critical region for this test. You are given that P(X ≤ 4) = 0.0095, P(X ≤ 5) = 0.0294 and P(X ≤ 6) = 0.0736.",
+      "question_type": "structured",
+      "correct_answer": "The critical region is X ≤ 5",
+      "model_answer": "The alternative hypothesis is p < 0.4, so the critical region is in the lower tail. It is the largest set of values X ≤ c for which P(X ≤ c) ≤ 0.05. Since P(X ≤ 6) = 0.0736 is greater than 0.05, the value 6 is not in the critical region. Since P(X ≤ 5) = 0.0294 is less than 0.05, the critical region is X ≤ 5.",
+      "marking_points": [
+        {
+          "text": "Recognises the critical region lies in the lower tail",
+          "marks": 1,
+          "accepted_variants": [
+            "lower tail",
+            "P(X ≤ c) ≤ 0.05",
+            "left tail"
+          ],
+          "feedback": "H₁: p < 0.4 puts the critical region at the bottom end."
+        },
+        {
+          "text": "P(X ≤ 6) = 0.0736 > 0.05, so 6 is not included",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0736 > 0.05",
+            "6 not in region"
+          ],
+          "feedback": "Test the next value up to show it is too likely."
+        },
+        {
+          "text": "P(X ≤ 5) = 0.0294 ≤ 0.05",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0294 < 0.05",
+            "0.0294"
+          ],
+          "feedback": "The largest value whose cumulative probability stays below 0.05 ends the region."
+        },
+        {
+          "text": "Critical region is X ≤ 5",
+          "marks": 1,
+          "accepted_variants": [
+            "X ≤ 5",
+            "X <= 5",
+            "5 or fewer"
+          ],
+          "feedback": "State the region as an inequality."
+        }
+      ],
+      "explanation": "The critical region is the largest lower tail with probability at most 0.05. P(X ≤ 6) = 0.0736 is too large, while P(X ≤ 5) = 0.0294 is at most 0.05, so the critical region is X ≤ 5.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Critical regions",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "x",
+          "col_headers": [
+            "4",
+            "5",
+            "6"
+          ],
+          "row_headers": [
+            "P(X ≤ x)"
+          ],
+          "cells": [
+            [
+              "0.0095",
+              "0.0294",
+              "0.0736"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A coin is tossed 10 times and the number of heads, X, is recorded. A two-tailed test of H₀: p = 0.5 against H₁: p ≠ 0.5 is carried out at the 5% significance level. Find the critical region for this test. You are given that for X following B(10, 0.5), P(X ≤ 0) = 0.0010, P(X ≤ 1) = 0.0107 and P(X ≤ 2) = 0.0547.",
+      "question_type": "structured",
+      "correct_answer": "The critical region is X ≤ 1 or X ≥ 9",
+      "model_answer": "The test is two-tailed at the 5% level, so each tail may carry at most 0.025. In the lower tail, P(X ≤ 2) = 0.0547 is greater than 0.025, while P(X ≤ 1) = 0.0107 is less than 0.025, so the lower part of the critical region is X ≤ 1. Because B(10, 0.5) is symmetrical about 5, the upper part is X ≥ 9. The critical region is X ≤ 1 or X ≥ 9.",
+      "marking_points": [
+        {
+          "text": "Uses 0.025 in each tail",
+          "marks": 1,
+          "accepted_variants": [
+            "0.025",
+            "5% split into two tails"
+          ],
+          "feedback": "A two-tailed test at 5% allows 2.5% in each tail."
+        },
+        {
+          "text": "P(X ≤ 2) = 0.0547 > 0.025, so 2 is not included",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0547 > 0.025",
+            "2 not in region"
+          ],
+          "feedback": "Check the next value up in the lower tail."
+        },
+        {
+          "text": "Lower critical region X ≤ 1",
+          "marks": 1,
+          "accepted_variants": [
+            "X ≤ 1",
+            "X <= 1"
+          ],
+          "feedback": "P(X ≤ 1) = 0.0107 is at most 0.025."
+        },
+        {
+          "text": "Upper critical region X ≥ 9 by symmetry",
+          "marks": 1,
+          "accepted_variants": [
+            "X ≥ 9",
+            "X >= 9",
+            "symmetry"
+          ],
+          "feedback": "B(10, 0.5) is symmetrical about 5."
+        }
+      ],
+      "explanation": "Each tail may carry at most 0.025. P(X ≤ 1) = 0.0107 is acceptable but P(X ≤ 2) = 0.0547 is not, so the lower region is X ≤ 1. Symmetry of B(10, 0.5) gives the upper region X ≥ 9.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Critical regions",
+      "variation_number": 3,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "x",
+          "col_headers": [
+            "0",
+            "1",
+            "2"
+          ],
+          "row_headers": [
+            "P(X ≤ x)"
+          ],
+          "cells": [
+            [
+              "0.0010",
+              "0.0107",
+              "0.0547"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "For a two-tailed test using X following B(10, 0.5), the critical region is X ≤ 1 or X ≥ 9. Given that P(X ≤ 1) = 0.010742, find the actual significance level of this test, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.0215",
+      "numeric_answer": 0.0215,
+      "tolerance": 0.0003,
+      "explanation": "The actual significance level is the total probability of landing in the critical region when H₀ is true. By symmetry P(X ≥ 9) = P(X ≤ 1) = 0.010742, so the actual significance level is 2 × 0.010742 = 0.021484, which is 0.0215 to 3 significant figures, or about 2.15%.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Actual significance level",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A one-tailed test uses X following B(20, 0.3) with critical region X ≥ 10. Find the actual significance level of this test, giving your answer as a percentage to 3 significant figures. You are given that P(X ≤ 9) = 0.95204.",
+      "question_type": "calculation",
+      "correct_answer": "4.80%",
+      "numeric_answer": 4.8,
+      "tolerance": 0.05,
+      "explanation": "The actual significance level is P(X ≥ 10) when H₀ is true, which is 1 - P(X ≤ 9) = 1 - 0.95204 = 0.04796. As a percentage this is 4.80% to 3 significant figures, which is below the nominal 5% because X is discrete.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Actual significance level",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A test uses X following B(8, 0.5) with H₁: p > 0.5 at the 10% significance level, and the critical region is X ≥ 7. Circle the actual significance level of this test.",
+      "question_type": "mcq",
+      "options": [
+        "A) 10%",
+        "B) 3.52%",
+        "C) 14.5%",
+        "D) 0.39%"
+      ],
+      "correct_answer": "B) 3.52%",
+      "explanation": "The actual significance level is P(X ≥ 7) when H₀ is true. That is [C(8,7) + C(8,8)] × (0.5)⁸ = (8 + 1) ÷ 256 = 9 ÷ 256 = 0.03516, which is 3.52%. Option C is P(X ≥ 6) and option D is P(X = 8).",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Actual significance level",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A machine is set to fill packets with a mean mass of 250 grams. The masses are normally distributed. A quality inspector takes a random sample of packets to test whether the mean mass has changed. State suitable null and alternative hypotheses for this test, defining any parameter you use.",
+      "question_type": "structured",
+      "correct_answer": "H₀: μ = 250 and H₁: μ ≠ 250, where μ is the population mean mass, in grams, of packets filled by the machine",
+      "model_answer": "Let μ be the population mean mass, in grams, of the packets filled by the machine. H₀: μ = 250. Since the inspector is testing whether the mean has changed, without saying in which direction, the alternative hypothesis is two-tailed: H₁: μ ≠ 250.",
+      "marking_points": [
+        {
+          "text": "H₀: μ = 250, with μ defined as the population mean mass of the packets",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: mu = 250",
+            "μ = 250"
+          ],
+          "feedback": "The null hypothesis states the set value, and μ must be defined as a population mean."
+        },
+        {
+          "text": "H₁: μ ≠ 250 (two-tailed)",
+          "marks": 1,
+          "accepted_variants": [
+            "H1: mu is not equal to 250",
+            "μ ≠ 250",
+            "two-tailed"
+          ],
+          "feedback": "'Changed' gives no direction, so the alternative is two-tailed."
+        }
+      ],
+      "explanation": "The parameter under test is the population mean mass μ, so H₀: μ = 250. The word 'changed' does not specify a direction, so the alternative hypothesis is the two-tailed H₁: μ ≠ 250.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Stating hypotheses",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A manufacturer claims that 10% of its light bulbs are faulty. A consumer group suspects the true proportion is higher and tests a random sample of bulbs. Circle the correct pair of hypotheses.",
+      "question_type": "mcq",
+      "options": [
+        "A) H₀: p = 0.1, H₁: p > 0.1",
+        "B) H₀: p > 0.1, H₁: p = 0.1",
+        "C) H₀: p = 0.1, H₁: p ≠ 0.1",
+        "D) H₀: p = 0.1, H₁: p < 0.1"
+      ],
+      "correct_answer": "A) H₀: p = 0.1, H₁: p > 0.1",
+      "explanation": "The null hypothesis always states a single value of the population parameter, so H₀: p = 0.1. The consumer group suspects a higher proportion, so the test is one-tailed upper and H₁: p > 0.1. Option C would be used only if the direction of change were unknown.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Stating hypotheses",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A café owner tests H₀: p = 0.4 against H₁: p < 0.4 at the 5% significance level, where p is the proportion of customers who buy a hot drink. The p-value obtained from the sample is 0.0721. Complete the test by comparing the p-value with the significance level and writing a conclusion in context.",
+      "question_type": "structured",
+      "correct_answer": "0.0721 > 0.05, so do not reject H₀; there is insufficient evidence at the 5% level that the proportion of customers who buy a hot drink is less than 0.4",
+      "model_answer": "The p-value 0.0721 is greater than the significance level 0.05, so the result is not significant and H₀ is not rejected. There is insufficient evidence at the 5% significance level that the proportion of customers who buy a hot drink is less than 0.4.",
+      "marking_points": [
+        {
+          "text": "Compares 0.0721 with 0.05",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0721 > 0.05",
+            "greater than 0.05"
+          ],
+          "feedback": "State the comparison explicitly."
+        },
+        {
+          "text": "Do not reject H₀ (the result is not significant)",
+          "marks": 1,
+          "accepted_variants": [
+            "do not reject H0",
+            "not significant",
+            "insufficient evidence to reject"
+          ],
+          "feedback": "A p-value above the significance level means H₀ stands."
+        },
+        {
+          "text": "Non-assertive conclusion in context about customers buying a hot drink",
+          "marks": 1,
+          "accepted_variants": [
+            "insufficient evidence the proportion is less than 0.4",
+            "no evidence fewer customers buy a hot drink"
+          ],
+          "feedback": "Refer to the customers, and say 'insufficient evidence' rather than 'H₀ is true'."
+        }
+      ],
+      "explanation": "Since 0.0721 is greater than 0.05, the result is not significant, so H₀ is not rejected. The conclusion must be non-assertive and in context: there is insufficient evidence at the 5% level that fewer than 40% of customers buy a hot drink.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Contextual conclusions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "After rejecting the null hypothesis in a test for the bias of a coin, a student writes 'This proves that the coin is biased.' Explain why this conclusion is not acceptable.",
+      "question_type": "short_answer",
+      "correct_answer": "A hypothesis test only provides evidence, it never proves anything, because a fair coin could still produce this result by chance, so the conclusion should say there is evidence that the coin is biased",
+      "accepted_answers": [
+        "a hypothesis test does not prove anything, it only gives evidence",
+        "the result could still happen by chance with a fair coin",
+        "there is evidence the coin is biased, not proof",
+        "the conclusion should be non-assertive",
+        "rejecting H0 can happen even when H0 is true"
+      ],
+      "explanation": "A significant result only means the observed outcome is unlikely if H₀ is true. A fair coin could still give this result by chance, so the test provides evidence rather than proof and the conclusion must be non-assertive: there is evidence that the coin is biased.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Contextual conclusions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In a hypothesis test the p-value is 0.083 and the significance level is 5%. Circle the correct conclusion.",
+      "question_type": "mcq",
+      "options": [
+        "A) Reject H₀; there is evidence to support H₁",
+        "B) Do not reject H₀; there is insufficient evidence to support H₁",
+        "C) Accept H₀; H₀ has been proved to be true",
+        "D) Reject H₀; H₁ has been proved to be true"
+      ],
+      "correct_answer": "B) Do not reject H₀; there is insufficient evidence to support H₁",
+      "explanation": "Since 0.083 is greater than 0.05, the result is not significant, so H₀ is not rejected. Options C and D are wrong because a test never proves a hypothesis, and 'accept H₀' is not acceptable wording.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Contextual conclusions",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The mass of cereal in a box is normally distributed with standard deviation 6 g. The manufacturer states that the mean mass is 500 g. A consumer group takes a random sample of 25 boxes and finds a sample mean of 497.5 g. Test, at the 5% significance level, whether the mean mass is less than 500 g.",
+      "question_type": "structured",
+      "correct_answer": "H₀: μ = 500, H₁: μ < 500; z = -2.08 which is beyond -1.645, so reject H₀; there is evidence at the 5% level that the mean mass is less than 500 g",
+      "model_answer": "Let μ be the population mean mass of cereal in a box. H₀: μ = 500 and H₁: μ < 500, a one-tailed test at the 5% significance level. Under H₀ the sample mean follows N(500, 6² ÷ 25), so its standard error is 6 ÷ 5 = 1.2. The test statistic is z = (497.5 - 500) ÷ 1.2 = -2.083. The critical value for a one-tailed test at the 5% level is -1.645. Since -2.083 < -1.645 the result is significant, so reject H₀. There is evidence at the 5% significance level that the mean mass of cereal in a box is less than 500 g.",
+      "marking_points": [
+        {
+          "text": "H₀: μ = 500 and H₁: μ < 500, with μ the population mean mass",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: mu = 500",
+            "H1: mu < 500"
+          ],
+          "feedback": "Both hypotheses must be about the population mean."
+        },
+        {
+          "text": "Standard error = 6 ÷ √25 = 1.2",
+          "marks": 1,
+          "accepted_variants": [
+            "1.2",
+            "6/5",
+            "6/sqrt(25)"
+          ],
+          "feedback": "The sample mean has standard deviation σ ÷ √n."
+        },
+        {
+          "text": "z = (497.5 - 500) ÷ 1.2 = -2.08",
+          "marks": 1,
+          "accepted_variants": [
+            "-2.08",
+            "-2.083",
+            "z = -2.0833"
+          ],
+          "feedback": "Standardise the sample mean."
+        },
+        {
+          "text": "Compares with the critical value -1.645 and rejects H₀",
+          "marks": 1,
+          "accepted_variants": [
+            "-1.645",
+            "reject H0",
+            "-2.08 < -1.645"
+          ],
+          "feedback": "The 5% one-tailed critical value is -1.645."
+        },
+        {
+          "text": "There is evidence that the mean mass is less than 500 g",
+          "marks": 1,
+          "accepted_variants": [
+            "evidence mean mass is lower",
+            "mean less than 500 g"
+          ],
+          "feedback": "Give a non-assertive conclusion about the cereal boxes."
+        }
+      ],
+      "explanation": "The standard error is 6 ÷ √25 = 1.2, so z = (497.5 - 500) ÷ 1.2 = -2.083. The one-tailed 5% critical value is -1.645, and -2.083 lies beyond it, so H₀ is rejected. Equivalently the p-value is 0.0186, which is less than 0.05.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Hypothesis test for a normal mean",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A random variable X follows N(μ, 4²). A random sample of 16 observations has mean 52.4. In a test of H₀: μ = 50 against H₁: μ > 50, calculate the value of the test statistic z.",
+      "question_type": "calculation",
+      "correct_answer": "z = 2.4",
+      "numeric_answer": 2.4,
+      "tolerance": 0.01,
+      "explanation": "Under H₀ the sample mean follows N(50, 4² ÷ 16), so the standard error is 4 ÷ √16 = 1. The test statistic is z = (52.4 - 50) ÷ 1 = 2.4.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Hypothesis test for a normal mean",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A machine fills bottles with a volume of liquid that is normally distributed with standard deviation 2.5 ml. The machine is set so that the mean volume is 330 ml. After the machine is serviced, a random sample of 20 bottles has a mean volume of 331.8 ml. Test, at the 1% significance level, whether the mean volume has increased.",
+      "question_type": "structured",
+      "correct_answer": "H₀: μ = 330, H₁: μ > 330; z = 3.22 which is beyond 2.326, so reject H₀; there is evidence at the 1% level that the mean volume has increased",
+      "model_answer": "Let μ be the population mean volume of liquid in a bottle. H₀: μ = 330 and H₁: μ > 330, a one-tailed test at the 1% significance level. The standard error is 2.5 ÷ √20 = 0.5590. The test statistic is z = (331.8 - 330) ÷ 0.5590 = 3.220. The critical value for a one-tailed test at the 1% level is 2.326. Since 3.220 > 2.326 the result is significant, so reject H₀. There is evidence at the 1% significance level that the mean volume of liquid in a bottle has increased.",
+      "marking_points": [
+        {
+          "text": "H₀: μ = 330 and H₁: μ > 330",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: mu = 330",
+            "H1: mu > 330"
+          ],
+          "feedback": "State both hypotheses in terms of the population mean."
+        },
+        {
+          "text": "Standard error = 2.5 ÷ √20 = 0.559",
+          "marks": 1,
+          "accepted_variants": [
+            "0.559",
+            "2.5/sqrt(20)",
+            "0.5590"
+          ],
+          "feedback": "Divide the population standard deviation by √n."
+        },
+        {
+          "text": "z = 3.22",
+          "marks": 1,
+          "accepted_variants": [
+            "3.22",
+            "3.220",
+            "3.2199"
+          ],
+          "feedback": "Standardise the sample mean."
+        },
+        {
+          "text": "Compares with the critical value 2.326 and rejects H₀",
+          "marks": 1,
+          "accepted_variants": [
+            "2.326",
+            "2.33",
+            "reject H0"
+          ],
+          "feedback": "The 1% one-tailed critical value is 2.326."
+        },
+        {
+          "text": "There is evidence that the mean volume has increased",
+          "marks": 1,
+          "accepted_variants": [
+            "evidence mean volume increased",
+            "mean volume is greater than 330"
+          ],
+          "feedback": "Give a non-assertive conclusion about the bottles."
+        }
+      ],
+      "explanation": "The standard error is 2.5 ÷ √20 = 0.5590, so z = 1.8 ÷ 0.5590 = 3.220. This exceeds the 1% one-tailed critical value of 2.326 (the p-value is 0.000641), so H₀ is rejected and there is evidence the mean volume has increased.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Hypothesis test for a normal mean",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The times taken by athletes to complete a training drill are normally distributed with standard deviation 3.2 seconds. A coach claims the mean time is 45 seconds. A random sample of 40 athletes has a mean time of 43.9 seconds. Test, at the 5% significance level, whether the mean time differs from 45 seconds.",
+      "question_type": "structured",
+      "correct_answer": "H₀: μ = 45, H₁: μ ≠ 45; z = -2.17 which is beyond -1.96, so reject H₀; there is evidence at the 5% level that the mean time differs from 45 seconds",
+      "model_answer": "Let μ be the population mean time, in seconds, to complete the drill. H₀: μ = 45 and H₁: μ ≠ 45, a two-tailed test at the 5% significance level. The standard error is 3.2 ÷ √40 = 0.5060. The test statistic is z = (43.9 - 45) ÷ 0.5060 = -2.174. The critical values for a two-tailed test at the 5% level are -1.96 and 1.96. Since -2.174 < -1.96 the result is significant, so reject H₀. There is evidence at the 5% significance level that the mean time to complete the drill differs from 45 seconds.",
+      "marking_points": [
+        {
+          "text": "H₀: μ = 45 and H₁: μ ≠ 45",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: mu = 45",
+            "H1: mu is not equal to 45"
+          ],
+          "feedback": "'Differs from' means a two-tailed alternative."
+        },
+        {
+          "text": "Standard error = 3.2 ÷ √40 = 0.506",
+          "marks": 1,
+          "accepted_variants": [
+            "0.506",
+            "3.2/sqrt(40)",
+            "0.5060"
+          ],
+          "feedback": "Divide the population standard deviation by √n."
+        },
+        {
+          "text": "z = -2.17",
+          "marks": 1,
+          "accepted_variants": [
+            "-2.17",
+            "-2.174",
+            "2.174"
+          ],
+          "feedback": "Standardise the sample mean."
+        },
+        {
+          "text": "Compares with the critical values of -1.96 and 1.96 and rejects H₀",
+          "marks": 1,
+          "accepted_variants": [
+            "1.96",
+            "-1.96",
+            "reject H0"
+          ],
+          "feedback": "A two-tailed 5% test uses 2.5% in each tail, giving 1.96."
+        },
+        {
+          "text": "There is evidence that the mean time differs from 45 seconds",
+          "marks": 1,
+          "accepted_variants": [
+            "evidence the mean time has changed",
+            "mean time is not 45 seconds"
+          ],
+          "feedback": "Give a non-assertive conclusion about the athletes' times."
+        }
+      ],
+      "explanation": "The standard error is 3.2 ÷ √40 = 0.5060, so z = -1.1 ÷ 0.5060 = -2.174. The two-tailed 5% critical values are -1.96 and 1.96, and -2.174 lies beyond -1.96 (the two-tailed p-value is 0.0297), so H₀ is rejected.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Two-tailed test for a normal mean",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A two-tailed test for the mean of a normal population is carried out at the 1% significance level. Circle the pair of critical values for the test statistic z.",
+      "question_type": "mcq",
+      "options": [
+        "A) -1.96 and 1.96",
+        "B) -2.58 and 2.58",
+        "C) -2.33 and 2.33",
+        "D) -1.64 and 1.64"
+      ],
+      "correct_answer": "B) -2.58 and 2.58",
+      "explanation": "A two-tailed test at the 1% level places 0.5% in each tail, so the critical values satisfy P(Z < z) = 0.005 and P(Z > z) = 0.005, giving z = -2.576 and 2.576, that is -2.58 and 2.58. Option C gives the one-tailed 1% value and option A the two-tailed 5% value.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Two-tailed test for a normal mean",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A sample of 12 pairs of observations gives a product moment correlation coefficient of r = -0.63. A researcher tests, at the 5% significance level, whether there is negative correlation in the population. The critical value for a one-tailed test at the 5% level with n = 12 is 0.4973. Carry out the test.",
+      "question_type": "structured",
+      "correct_answer": "H₀: ρ = 0, H₁: ρ < 0; -0.63 < -0.4973 so reject H₀; there is evidence at the 5% level of negative correlation in the population",
+      "model_answer": "Let ρ be the product moment correlation coefficient for the whole population. H₀: ρ = 0 and H₁: ρ < 0, a one-tailed test at the 5% significance level. The critical value for the lower tail is -0.4973. The sample value is r = -0.63, and -0.63 < -0.4973, so the result lies in the critical region. Reject H₀. There is evidence at the 5% significance level of negative correlation between the two variables in the population.",
+      "marking_points": [
+        {
+          "text": "H₀: ρ = 0 and H₁: ρ < 0, with ρ the population correlation coefficient",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: rho = 0",
+            "H1: rho < 0"
+          ],
+          "feedback": "The hypotheses must be about the population coefficient ρ, not r."
+        },
+        {
+          "text": "Uses the critical value -0.4973 for the lower tail",
+          "marks": 1,
+          "accepted_variants": [
+            "-0.4973",
+            "0.4973"
+          ],
+          "feedback": "A test for negative correlation uses the negative of the tabulated value."
+        },
+        {
+          "text": "-0.63 < -0.4973, so reject H₀",
+          "marks": 1,
+          "accepted_variants": [
+            "reject H0",
+            "-0.63 < -0.4973",
+            "in the critical region"
+          ],
+          "feedback": "Compare the sample value with the critical value."
+        },
+        {
+          "text": "There is evidence of negative correlation in the population",
+          "marks": 1,
+          "accepted_variants": [
+            "evidence of negative correlation",
+            "negative correlation in the population"
+          ],
+          "feedback": "Give a non-assertive conclusion referring to the population."
+        }
+      ],
+      "explanation": "With H₀: ρ = 0 against H₁: ρ < 0, the one-tailed 5% critical value is -0.4973. The sample value -0.63 is more extreme, so H₀ is rejected and there is evidence of negative correlation in the population.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Correlation hypothesis test",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A sample of 20 pairs of observations gives a product moment correlation coefficient of r = 0.41. A student tests, at the 5% significance level, whether there is any correlation in the population. The critical value for a two-tailed test at the 5% level with n = 20 is 0.4438. Carry out the test.",
+      "question_type": "structured",
+      "correct_answer": "H₀: ρ = 0, H₁: ρ ≠ 0; 0.41 < 0.4438 so do not reject H₀; there is insufficient evidence at the 5% level of correlation in the population",
+      "model_answer": "Let ρ be the product moment correlation coefficient for the whole population. H₀: ρ = 0 and H₁: ρ ≠ 0, a two-tailed test at the 5% significance level. The critical values are -0.4438 and 0.4438. The sample value is r = 0.41, and 0.41 < 0.4438, so the result does not lie in the critical region. Do not reject H₀. There is insufficient evidence at the 5% significance level of correlation between the two variables in the population.",
+      "marking_points": [
+        {
+          "text": "H₀: ρ = 0 and H₁: ρ ≠ 0, with ρ the population correlation coefficient",
+          "marks": 1,
+          "accepted_variants": [
+            "H0: rho = 0",
+            "H1: rho is not equal to 0"
+          ],
+          "feedback": "'Any correlation' means a two-tailed alternative."
+        },
+        {
+          "text": "Uses the critical value 0.4438",
+          "marks": 1,
+          "accepted_variants": [
+            "0.4438",
+            "-0.4438 and 0.4438"
+          ],
+          "feedback": "The two-tailed value is already given for the 5% level."
+        },
+        {
+          "text": "0.41 < 0.4438, so do not reject H₀",
+          "marks": 1,
+          "accepted_variants": [
+            "do not reject H0",
+            "0.41 < 0.4438",
+            "not in the critical region"
+          ],
+          "feedback": "Compare the sample value with the critical value."
+        },
+        {
+          "text": "There is insufficient evidence of correlation in the population",
+          "marks": 1,
+          "accepted_variants": [
+            "insufficient evidence of correlation",
+            "no evidence of correlation"
+          ],
+          "feedback": "Give a non-assertive conclusion referring to the population."
+        }
+      ],
+      "explanation": "With H₀: ρ = 0 against H₁: ρ ≠ 0, the two-tailed 5% critical value is 0.4438. The sample value 0.41 is smaller, so it does not fall in the critical region, H₀ is not rejected and there is insufficient evidence of correlation.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Correlation hypothesis test",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A researcher tests a claim about the proportion of adults in a town who cycle to work. She uses the first 30 adults who volunteer to take part in her study. State one reason why the conclusion of her test may not be valid.",
+      "question_type": "short_answer",
+      "correct_answer": "The 30 adults are volunteers rather than a random sample, so people who cycle may be more likely to volunteer and the sample is not representative of the adults in the town",
+      "accepted_answers": [
+        "the sample is not random",
+        "volunteers are self-selected so the sample is biased",
+        "cyclists may be more likely to volunteer",
+        "the sample may not be representative of the town",
+        "a binomial test requires a random sample"
+      ],
+      "explanation": "A binomial hypothesis test assumes a random sample from the population. Volunteers select themselves, and adults who cycle to work are more likely to take part in a study about cycling, so the sample is biased and the conclusion may not apply to the town's adults.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Validity of a test",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A test of H₀: μ = 20 uses a random sample of 10 observations from a normal population with standard deviation 4.\n(a) State the distribution of the sample mean under H₀.\n(b) Explain why the conclusion of the test would be more reliable if a sample of 100 observations were used.",
+      "question_type": "structured",
+      "correct_answer": "(a) the sample mean follows N(20, 1.6); (b) a larger sample gives a smaller standard error, so the sample mean is a more precise estimate of μ and the test is more likely to detect a real change",
+      "model_answer": "(a) Under H₀ the sample mean follows a normal distribution with mean 20 and variance 4² ÷ 10 = 1.6, that is N(20, 1.6). (b) With n = 100 the variance of the sample mean falls to 16 ÷ 100 = 0.16, so the standard error drops from 1.265 to 0.4. The sample mean then varies far less from sample to sample, so it estimates μ more precisely and the test is much more likely to detect a genuine change in the mean.",
+      "marking_points": [
+        {
+          "text": "The sample mean follows N(20, 1.6)",
+          "marks": 1,
+          "accepted_variants": [
+            "N(20, 1.6)",
+            "mean 20 variance 1.6",
+            "16/10"
+          ],
+          "feedback": "The variance of the sample mean is σ² ÷ n."
+        },
+        {
+          "text": "A larger sample gives a smaller standard error (variance falls to 0.16)",
+          "marks": 1,
+          "accepted_variants": [
+            "smaller standard error",
+            "less variation in the sample mean",
+            "0.16"
+          ],
+          "feedback": "Increasing n divides the variance of the sample mean."
+        },
+        {
+          "text": "So the sample mean estimates μ more precisely and the test is more likely to detect a real change",
+          "marks": 1,
+          "accepted_variants": [
+            "more precise estimate",
+            "more likely to detect a change",
+            "more reliable conclusion"
+          ],
+          "feedback": "Link the smaller standard error to the reliability of the conclusion."
+        }
+      ],
+      "explanation": "Under H₀ the sample mean follows N(20, 16 ÷ 10) = N(20, 1.6). Raising n to 100 reduces the variance to 0.16 and the standard error from 1.265 to 0.4, so the sample mean is a more precise estimate of μ and a genuine change is far more likely to be detected.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Validity of a test",
+      "variation_number": 2
+    },
+    {
+      "question_text": "To test the proportion of defective items produced by a factory, an inspector takes all 40 items from a single production batch. Give one reason why the binomial model used in the test may be invalid here.",
+      "question_type": "short_answer",
+      "correct_answer": "Items from one batch are not independent, because a fault in the settings or materials for that batch affects all 40 items, so the probability of a defect is not the same as for the factory's output as a whole",
+      "accepted_answers": [
+        "the items are not independent",
+        "a fault in the batch affects all the items",
+        "items from the same batch are likely to be alike",
+        "the probability of a defect is not constant across the factory's output",
+        "one batch is not a random sample of the factory's output"
+      ],
+      "explanation": "A binomial model needs independent trials with a constant probability of success. Items made in one batch share the same machine settings and materials, so a single fault makes all 40 items defective together, and the outcomes are not independent of one another.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Validity of a test",
+      "variation_number": 3
+    }
+  ]
+}

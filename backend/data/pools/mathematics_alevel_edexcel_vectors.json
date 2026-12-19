@@ -1,0 +1,1207 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Vectors",
+  "questions": [
+    {
+      "question_text": "What is the magnitude of the vector 3i + 4j?",
+      "question_type": "calculation",
+      "correct_answer": "5",
+      "explanation": "Magnitude = sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Magnitude of a vector",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "size": 6,
+          "points": [
+            {
+              "x": 3,
+              "y": 4,
+              "label": "(3,4)"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                3,
+                4
+              ]
+            }
+          ]
+        }
+      },
+      "numeric_answer": 5.0,
+      "tolerance": 0.005
+    },
+    {
+      "question_text": "Find the magnitude of the vector 5i - 12j.",
+      "question_type": "calculation",
+      "correct_answer": "13",
+      "numeric_answer": 13,
+      "tolerance": 0,
+      "explanation": "Magnitude = sqrt(5^2 + (-12)^2) = sqrt(25 + 144) = sqrt(169) = 13.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Magnitude of a vector",
+      "variation_number": 2,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 5,
+              "y": -12,
+              "label": "v"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                5,
+                -12
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Find the magnitude of the vector 2i + 3j + 6k.",
+      "question_type": "calculation",
+      "correct_answer": "7",
+      "numeric_answer": 7,
+      "tolerance": 0,
+      "explanation": "Magnitude = sqrt(2^2 + 3^2 + 6^2) = sqrt(4 + 9 + 36) = sqrt(49) = 7.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "3D vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The vectors 6i + tj and 3i + 4j are parallel. Find the value of t.",
+      "question_type": "calculation",
+      "correct_answer": "8",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "explanation": "Parallel vectors are scalar multiples, so 6i + tj = k(3i + 4j). Comparing i components, 6 = 3k gives k = 2. Then t = 4k = 8.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Parallel vectors and collinearity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Given a = 4i + 3j and b = 2i - j, find (a) a + 2b, and (b) the magnitude of a + 2b to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "a + 2b = 8i + j; magnitude = 8.06",
+      "model_answer": "First 2b = 2(2i - j) = 4i - 2j. Then a + 2b = (4i + 3j) + (4i - 2j) = 8i + j. Its magnitude is sqrt(8^2 + 1^2) = sqrt(65) = 8.062, which is 8.06 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Finds 2b = 4i - 2j",
+          "marks": 1,
+          "accepted_variants": [
+            "4i - 2j",
+            "2b = 4i - 2j"
+          ],
+          "feedback": "Multiply each component of b by 2."
+        },
+        {
+          "text": "Finds a + 2b = 8i + j",
+          "marks": 1,
+          "accepted_variants": [
+            "8i + j",
+            "8i+j"
+          ],
+          "feedback": "Add the i and j components separately."
+        },
+        {
+          "text": "Magnitude = sqrt(65) = 8.06",
+          "marks": 1,
+          "accepted_variants": [
+            "sqrt(65)",
+            "8.06",
+            "8.062"
+          ],
+          "feedback": "Use the square root of the sum of squares."
+        }
+      ],
+      "explanation": "2b = 4i - 2j, so a + 2b = 8i + j, with magnitude sqrt(65) = 8.06.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Vector arithmetic",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "size": 8,
+          "points": [
+            {
+              "x": 8,
+              "y": 1,
+              "label": "(8,1)"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                8,
+                1
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Points A and B have position vectors a = 2i + 5j and b = 7i - 3j. Find (a) the vector AB, and (b) the distance AB to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "AB = 5i - 8j; distance = 9.43",
+      "model_answer": "The vector AB = b - a = (7i - 3j) - (2i + 5j) = 5i - 8j. The distance AB is its magnitude: sqrt(5^2 + (-8)^2) = sqrt(25 + 64) = sqrt(89) = 9.434, which is 9.43 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Finds AB = b - a = 5i - 8j",
+          "marks": 1,
+          "accepted_variants": [
+            "5i - 8j",
+            "b - a"
+          ],
+          "feedback": "AB is the position vector of B minus that of A."
+        },
+        {
+          "text": "Sets up magnitude sqrt(5^2 + (-8)^2)",
+          "marks": 1,
+          "accepted_variants": [
+            "sqrt(25 + 64)",
+            "sqrt(89)"
+          ],
+          "feedback": "Use the square root of the sum of squares of the components."
+        },
+        {
+          "text": "Distance AB = 9.43",
+          "marks": 1,
+          "accepted_variants": [
+            "9.43",
+            "9.434",
+            "sqrt(89)"
+          ],
+          "feedback": "Evaluate and round to 3 significant figures."
+        }
+      ],
+      "explanation": "AB = b - a = 5i - 8j, distance = sqrt(89) = 9.43.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Position vectors",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 2,
+              "y": 5,
+              "label": "A"
+            },
+            {
+              "x": 7,
+              "y": -3,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                2,
+                5
+              ],
+              "to": [
+                7,
+                -3
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The vector p = 6i - 8j. (a) Find |p|. (b) Find the size of the acute angle that p makes with the positive x-axis, giving your answer in degrees to 1 decimal place.",
+      "question_type": "structured",
+      "correct_answer": "(a) 10   (b) 53.1°",
+      "model_answer": "(a) |p| = √(6² + (-8)²) = √(36 + 64) = √100 = 10. (b) The vector goes 6 units in the positive x direction and 8 units in the negative y direction. Drawing the right-angled triangle with these two sides, the acute angle θ at the origin satisfies tan θ = 8/6, so θ = tan⁻¹(1.3333) = 53.13°, which is 53.1° to 1 decimal place.",
+      "marking_points": [
+        {
+          "text": "Uses |p| = √(6² + (-8)²)",
+          "marks": 1,
+          "accepted_variants": [
+            "√(36 + 64)",
+            "√(6² + 8²)"
+          ],
+          "feedback": "The magnitude is the square root of the sum of the squares of the components."
+        },
+        {
+          "text": "States |p| = 10",
+          "marks": 1,
+          "accepted_variants": [
+            "10",
+            "√100"
+          ],
+          "feedback": "Evaluate the square root."
+        },
+        {
+          "text": "Forms a right-angled triangle with sides 6 and 8",
+          "marks": 1,
+          "accepted_variants": [
+            "right-angled triangle",
+            "sides 6 and 8"
+          ],
+          "feedback": "The components give the two shorter sides of a right-angled triangle."
+        },
+        {
+          "text": "Uses tan θ = 8/6",
+          "marks": 1,
+          "accepted_variants": [
+            "tan θ = 8/6",
+            "tan θ = 4/3"
+          ],
+          "feedback": "Use tangent with the opposite over the adjacent side."
+        },
+        {
+          "text": "States 53.1°",
+          "marks": 1,
+          "accepted_variants": [
+            "53.1",
+            "53.13",
+            "53.1°"
+          ],
+          "feedback": "Take the inverse tangent and round to 1 decimal place."
+        }
+      ],
+      "explanation": "|p| = √(36 + 64) = 10. The right-angled triangle formed by the components has opposite side 8 and adjacent side 6, so tan θ = 8/6 and θ = 53.130°, which is 53.1° to 1 decimal place.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Magnitude of a vector",
+      "variation_number": 3,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 6,
+              "y": -8,
+              "label": "p"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                6,
+                -8
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Given that a = 5i - 2j, b = -3i + 4j and c = 2i + j, (a) find 2a - 3b + c in the form pi + qj, and (b) find |2a - 3b + c|, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 21i - 15j   (b) 25.8",
+      "model_answer": "(a) 2a = 10i - 4j and 3b = -9i + 12j, so 2a - 3b = 10i - 4j + 9i - 12j = 19i - 16j. Adding c gives 19i - 16j + 2i + j = 21i - 15j. (b) |21i - 15j| = √(21² + (-15)²) = √(441 + 225) = √666 = 25.807, which is 25.8 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Finds 2a = 10i - 4j",
+          "marks": 1,
+          "accepted_variants": [
+            "10i - 4j"
+          ],
+          "feedback": "Multiply each component of a by 2."
+        },
+        {
+          "text": "Finds 3b = -9i + 12j and subtracts it correctly",
+          "marks": 1,
+          "accepted_variants": [
+            "-9i + 12j",
+            "19i - 16j"
+          ],
+          "feedback": "Subtracting -9i adds 9i, so take care with the signs."
+        },
+        {
+          "text": "Adds c to obtain 21i - 15j",
+          "marks": 1,
+          "accepted_variants": [
+            "21i - 15j",
+            "21i-15j"
+          ],
+          "feedback": "Add the i components and the j components separately."
+        },
+        {
+          "text": "Sets up √(441 + 225)",
+          "marks": 1,
+          "accepted_variants": [
+            "√(441 + 225)",
+            "√666"
+          ],
+          "feedback": "Square each component and add."
+        },
+        {
+          "text": "States 25.8",
+          "marks": 1,
+          "accepted_variants": [
+            "25.8",
+            "25.807",
+            "√666"
+          ],
+          "feedback": "Evaluate and round to 3 significant figures."
+        }
+      ],
+      "explanation": "2a - 3b = (10i - 4j) - (-9i + 12j) = 19i - 16j, and adding c gives 21i - 15j. Its magnitude is √(441 + 225) = √666 = 25.807 = 25.8 to 3 significant figures.",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Vector arithmetic",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Given that a = 4i + 7j and b = 2i - 5j, find 3a - 2b, giving your answer in the form pi + qj.",
+      "question_type": "short_answer",
+      "correct_answer": "8i + 31j",
+      "accepted_answers": [
+        "8i + 31j",
+        "8i+31j",
+        "8 i + 31 j",
+        "(8, 31)"
+      ],
+      "explanation": "3a = 12i + 21j and 2b = 4i - 10j. Subtracting, 3a - 2b = (12 - 4)i + (21 - (-10))j = 8i + 31j.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Vector arithmetic",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In this question you must show all stages of your working. Solutions relying entirely on calculator technology are not acceptable. Relative to a fixed origin O, the points A, B and C have position vectors a = 3i + j, b = 7i + 9j and c = 7i + 3j respectively. (a) Find the vector AB. (b) Find the vector AC. (c) Show that |AB| = 2|AC|.",
+      "question_type": "structured",
+      "correct_answer": "(a) AB = 4i + 8j   (b) AC = 4i + 2j   (c) |AB| = 4√5 and |AC| = 2√5, so |AB| = 2|AC|",
+      "model_answer": "(a) AB = b - a = (7i + 9j) - (3i + j) = 4i + 8j. (b) AC = c - a = (7i + 3j) - (3i + j) = 4i + 2j. (c) |AB| = √(16 + 64) = √80 = 4√5 and |AC| = √(16 + 4) = √20 = 2√5. Since 4√5 = 2 × 2√5, it follows that |AB| = 2|AC|.",
+      "marking_points": [
+        {
+          "text": "Uses AB = b - a",
+          "marks": 1,
+          "accepted_variants": [
+            "b - a",
+            "AB = b - a"
+          ],
+          "feedback": "The vector from A to B is the position vector of B minus that of A."
+        },
+        {
+          "text": "States AB = 4i + 8j",
+          "marks": 1,
+          "accepted_variants": [
+            "4i + 8j"
+          ],
+          "feedback": "Subtract the components."
+        },
+        {
+          "text": "States AC = 4i + 2j",
+          "marks": 1,
+          "accepted_variants": [
+            "4i + 2j"
+          ],
+          "feedback": "Use AC = c - a."
+        },
+        {
+          "text": "Finds |AB| = √80 = 4√5",
+          "marks": 1,
+          "accepted_variants": [
+            "√80",
+            "4√5"
+          ],
+          "feedback": "Simplify the surd by taking out the largest square factor."
+        },
+        {
+          "text": "Finds |AC| = √20 = 2√5",
+          "marks": 1,
+          "accepted_variants": [
+            "√20",
+            "2√5"
+          ],
+          "feedback": "√20 = √4 × √5."
+        },
+        {
+          "text": "Concludes |AB| = 2|AC|",
+          "marks": 1,
+          "accepted_variants": [
+            "4√5 = 2 × 2√5",
+            "|AB| = 2|AC|"
+          ],
+          "feedback": "Compare the two exact magnitudes."
+        }
+      ],
+      "explanation": "AB = b - a = 4i + 8j and AC = c - a = 4i + 2j. Then |AB| = √80 = 4√5 and |AC| = √20 = 2√5, so |AB| = 2|AC|.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Position vectors",
+      "variation_number": 2,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 3,
+              "y": 1,
+              "label": "A"
+            },
+            {
+              "x": 7,
+              "y": 9,
+              "label": "B"
+            },
+            {
+              "x": 7,
+              "y": 3,
+              "label": "C"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                3,
+                1
+              ],
+              "to": [
+                7,
+                9
+              ]
+            },
+            {
+              "from": [
+                3,
+                1
+              ],
+              "to": [
+                7,
+                3
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Relative to a fixed origin O, the point P has position vector 2i + 9j and the point Q has position vector 10i - 3j. The point M is the midpoint of PQ. (a) Find the position vector of M. (b) Find |OM|, giving your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 6i + 3j   (b) 6.71",
+      "model_answer": "(a) The midpoint has position vector (1/2)(p + q) = (1/2)[(2i + 9j) + (10i - 3j)] = (1/2)(12i + 6j) = 6i + 3j. (b) |OM| = √(6² + 3²) = √(36 + 9) = √45 = 6.7082, which is 6.71 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Uses the midpoint rule (1/2)(p + q)",
+          "marks": 1,
+          "accepted_variants": [
+            "(1/2)(p + q)",
+            "average of the position vectors"
+          ],
+          "feedback": "The midpoint is the mean of the two position vectors."
+        },
+        {
+          "text": "States the position vector of M as 6i + 3j",
+          "marks": 1,
+          "accepted_variants": [
+            "6i + 3j",
+            "(6, 3)"
+          ],
+          "feedback": "Add the vectors then halve each component."
+        },
+        {
+          "text": "Sets up |OM| = √(36 + 9)",
+          "marks": 1,
+          "accepted_variants": [
+            "√(36 + 9)",
+            "√45"
+          ],
+          "feedback": "Use the magnitude formula on the position vector of M."
+        },
+        {
+          "text": "States 6.71",
+          "marks": 1,
+          "accepted_variants": [
+            "6.71",
+            "6.708",
+            "3√5"
+          ],
+          "feedback": "Evaluate √45 and round to 3 significant figures."
+        }
+      ],
+      "explanation": "M has position vector (1/2)[(2i + 9j) + (10i - 3j)] = 6i + 3j. Then |OM| = √(36 + 9) = √45 = 3√5 = 6.7082 = 6.71 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Position vectors",
+      "variation_number": 3,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 2,
+              "y": 9,
+              "label": "P"
+            },
+            {
+              "x": 10,
+              "y": -3,
+              "label": "Q"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                2,
+                9
+              ],
+              "to": [
+                10,
+                -3
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Two ships leave a harbour at the point O. Relative to O, ship A has position vector (12i + 5j) km and ship B has position vector (-3i + 9j) km. Find the distance between the two ships, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "15.5 km",
+      "numeric_answer": 15.5,
+      "tolerance": 0.05,
+      "unit": "km",
+      "explanation": "The vector from A to B is b - a = (-3i + 9j) - (12i + 5j) = -15i + 4j. The distance is its magnitude, √((-15)² + 4²) = √(225 + 16) = √241 = 15.524, which is 15.5 km to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Distance between two points",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 12,
+              "y": 5,
+              "label": "A"
+            },
+            {
+              "x": -3,
+              "y": 9,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                12,
+                5
+              ],
+              "to": [
+                -3,
+                9
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The points A and B have coordinates (-4, 7) and (5, -5) respectively. (a) Write down the vector AB in the form pi + qj. (b) Find the exact distance AB.",
+      "question_type": "structured",
+      "correct_answer": "(a) 9i - 12j   (b) 15",
+      "model_answer": "(a) AB = (5 - (-4))i + (-5 - 7)j = 9i - 12j. (b) The distance is |AB| = √(9² + (-12)²) = √(81 + 144) = √225 = 15 exactly.",
+      "marking_points": [
+        {
+          "text": "Subtracts the coordinates of A from those of B",
+          "marks": 1,
+          "accepted_variants": [
+            "5 - (-4)",
+            "-5 - 7",
+            "b - a"
+          ],
+          "feedback": "AB goes from A to B, so subtract A from B."
+        },
+        {
+          "text": "States AB = 9i - 12j",
+          "marks": 1,
+          "accepted_variants": [
+            "9i - 12j",
+            "(9, -12)"
+          ],
+          "feedback": "Take care with the double negative in the i component."
+        },
+        {
+          "text": "Sets up √(81 + 144)",
+          "marks": 1,
+          "accepted_variants": [
+            "√(81 + 144)",
+            "√225"
+          ],
+          "feedback": "Square each component and add."
+        },
+        {
+          "text": "States the exact distance 15",
+          "marks": 1,
+          "accepted_variants": [
+            "15",
+            "√225"
+          ],
+          "feedback": "225 is a perfect square, so the distance is exactly 15."
+        }
+      ],
+      "explanation": "AB = 9i - 12j, so |AB| = √(81 + 144) = √225 = 15.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Distance between two points",
+      "variation_number": 2,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": -4,
+              "y": 7,
+              "label": "A"
+            },
+            {
+              "x": 5,
+              "y": -5,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                -4,
+                7
+              ],
+              "to": [
+                5,
+                -5
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The vector v = -9i + 12j. (a) Find |v|. (b) Find the unit vector in the direction of v.",
+      "question_type": "structured",
+      "correct_answer": "(a) 15   (b) -0.6i + 0.8j",
+      "model_answer": "(a) |v| = √((-9)² + 12²) = √(81 + 144) = √225 = 15. (b) A unit vector in the direction of v is v divided by its magnitude, so it is (1/15)(-9i + 12j) = -(9/15)i + (12/15)j = -0.6i + 0.8j.",
+      "marking_points": [
+        {
+          "text": "Sets up √(81 + 144)",
+          "marks": 1,
+          "accepted_variants": [
+            "√(81 + 144)",
+            "√225"
+          ],
+          "feedback": "Square each component and add."
+        },
+        {
+          "text": "States |v| = 15",
+          "marks": 1,
+          "accepted_variants": [
+            "15"
+          ],
+          "feedback": "225 is a perfect square."
+        },
+        {
+          "text": "Divides v by its magnitude",
+          "marks": 1,
+          "accepted_variants": [
+            "v/|v|",
+            "(1/15)(-9i + 12j)"
+          ],
+          "feedback": "A unit vector has magnitude 1, so divide by the magnitude."
+        },
+        {
+          "text": "States -0.6i + 0.8j",
+          "marks": 1,
+          "accepted_variants": [
+            "-0.6i + 0.8j",
+            "-(3/5)i + (4/5)j"
+          ],
+          "feedback": "Simplify each fraction."
+        }
+      ],
+      "explanation": "|v| = √(81 + 144) = 15, so the unit vector is (1/15)(-9i + 12j) = -0.6i + 0.8j. A quick check: 0.6² + 0.8² = 0.36 + 0.64 = 1.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Unit vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The vector w has magnitude 26 and acts in the same direction as the vector 5i - 12j. Find w in the form pi + qj.",
+      "question_type": "structured",
+      "correct_answer": "w = 10i - 24j",
+      "model_answer": "First find the magnitude of 5i - 12j, which is √(25 + 144) = √169 = 13. The unit vector in this direction is (1/13)(5i - 12j) = (5/13)i - (12/13)j. Multiplying by the required magnitude 26 gives w = 26 × (1/13)(5i - 12j) = 2(5i - 12j) = 10i - 24j.",
+      "marking_points": [
+        {
+          "text": "Finds |5i - 12j| = 13",
+          "marks": 1,
+          "accepted_variants": [
+            "13",
+            "√169"
+          ],
+          "feedback": "Use the magnitude formula on the given vector."
+        },
+        {
+          "text": "Forms the unit vector (1/13)(5i - 12j)",
+          "marks": 1,
+          "accepted_variants": [
+            "(5/13)i - (12/13)j",
+            "unit vector"
+          ],
+          "feedback": "Divide the vector by its magnitude."
+        },
+        {
+          "text": "Multiplies the unit vector by 26",
+          "marks": 1,
+          "accepted_variants": [
+            "26 × unit vector",
+            "scale factor 2"
+          ],
+          "feedback": "26 divided by 13 is 2, so w is twice the given vector."
+        },
+        {
+          "text": "States w = 10i - 24j",
+          "marks": 1,
+          "accepted_variants": [
+            "10i - 24j",
+            "(10, -24)"
+          ],
+          "feedback": "Multiply each component by 2."
+        }
+      ],
+      "explanation": "|5i - 12j| = √(25 + 144) = 13, so the unit vector is (1/13)(5i - 12j). Multiplying by 26 gives w = 2(5i - 12j) = 10i - 24j, and |w| = √(100 + 576) = √676 = 26 as required.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Unit vectors",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Relative to a fixed origin O, the points A, B and C have position vectors i + 2j, 4i + 8j and 10i + 20j respectively. (a) Find the vectors AB and BC. (b) Show that A, B and C are collinear, and state the ratio AB : BC.",
+      "question_type": "structured",
+      "correct_answer": "(a) AB = 3i + 6j and BC = 6i + 12j   (b) BC = 2AB, so the points are collinear, and AB : BC = 1 : 2",
+      "model_answer": "(a) AB = (4i + 8j) - (i + 2j) = 3i + 6j and BC = (10i + 20j) - (4i + 8j) = 6i + 12j. (b) BC = 6i + 12j = 2(3i + 6j) = 2AB, so AB and BC are parallel. They share the point B, so A, B and C all lie on the same straight line and are collinear. Since BC is twice AB, the ratio AB : BC is 1 : 2.",
+      "marking_points": [
+        {
+          "text": "Finds AB = 3i + 6j",
+          "marks": 1,
+          "accepted_variants": [
+            "3i + 6j"
+          ],
+          "feedback": "AB is the position vector of B minus that of A."
+        },
+        {
+          "text": "Finds BC = 6i + 12j",
+          "marks": 1,
+          "accepted_variants": [
+            "6i + 12j"
+          ],
+          "feedback": "BC is the position vector of C minus that of B."
+        },
+        {
+          "text": "Shows BC = 2AB, so the vectors are parallel",
+          "marks": 1,
+          "accepted_variants": [
+            "BC = 2AB",
+            "scalar multiple",
+            "parallel"
+          ],
+          "feedback": "Parallel vectors are scalar multiples of each other."
+        },
+        {
+          "text": "States that they share the common point B, so A, B and C are collinear",
+          "marks": 1,
+          "accepted_variants": [
+            "common point B",
+            "collinear",
+            "same straight line"
+          ],
+          "feedback": "Parallel alone is not enough, the shared point is what forces collinearity."
+        },
+        {
+          "text": "States the ratio AB : BC = 1 : 2",
+          "marks": 1,
+          "accepted_variants": [
+            "1 : 2",
+            "1:2"
+          ],
+          "feedback": "BC is twice as long as AB."
+        },
+        {
+          "text": "Presents a clear conclusion",
+          "marks": 1,
+          "accepted_variants": [
+            "therefore collinear",
+            "conclusion"
+          ],
+          "feedback": "Finish with an explicit statement of the result."
+        }
+      ],
+      "explanation": "AB = 3i + 6j, BC = 6i + 12j = 2AB. Since AB and BC are parallel and share the point B, the points A, B and C lie on one straight line. As BC is twice AB, the ratio AB : BC = 1 : 2.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Parallel vectors and collinearity",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In triangle OAB, the vector OA = a and the vector OB = b. The point M is the midpoint of OA and the point N is the midpoint of OB. (a) Find MN in terms of a and b. (b) Find AB in terms of a and b. (c) Hence prove that MN is parallel to AB and that |AB| = 2|MN|.",
+      "question_type": "structured",
+      "correct_answer": "(a) MN = (1/2)(b - a)   (b) AB = b - a   (c) AB = 2MN, so the vectors are parallel and |AB| = 2|MN|",
+      "model_answer": "(a) Since M is the midpoint of OA, OM = (1/2)a, and since N is the midpoint of OB, ON = (1/2)b. So MN = ON - OM = (1/2)b - (1/2)a = (1/2)(b - a). (b) AB = OB - OA = b - a. (c) Comparing the two results, AB = 2 × (1/2)(b - a) = 2MN. Since AB is a scalar multiple of MN, the two vectors are parallel, and taking magnitudes gives |AB| = 2|MN|.",
+      "marking_points": [
+        {
+          "text": "States OM = (1/2)a and ON = (1/2)b",
+          "marks": 1,
+          "accepted_variants": [
+            "OM = (1/2)a",
+            "ON = (1/2)b",
+            "midpoints"
+          ],
+          "feedback": "A midpoint halves the vector from the origin."
+        },
+        {
+          "text": "Finds MN = (1/2)(b - a)",
+          "marks": 1,
+          "accepted_variants": [
+            "(1/2)(b - a)",
+            "(1/2)b - (1/2)a"
+          ],
+          "feedback": "MN = ON - OM."
+        },
+        {
+          "text": "Finds AB = b - a",
+          "marks": 1,
+          "accepted_variants": [
+            "b - a"
+          ],
+          "feedback": "AB = OB - OA."
+        },
+        {
+          "text": "States AB = 2MN",
+          "marks": 1,
+          "accepted_variants": [
+            "AB = 2MN",
+            "2 × MN"
+          ],
+          "feedback": "Compare the two expressions."
+        },
+        {
+          "text": "Concludes the vectors are parallel because one is a scalar multiple of the other",
+          "marks": 1,
+          "accepted_variants": [
+            "scalar multiple",
+            "parallel"
+          ],
+          "feedback": "Parallel means one vector is a multiple of the other."
+        },
+        {
+          "text": "Concludes |AB| = 2|MN|",
+          "marks": 1,
+          "accepted_variants": [
+            "|AB| = 2|MN|",
+            "twice the length"
+          ],
+          "feedback": "Take magnitudes of both sides."
+        }
+      ],
+      "explanation": "OM = (1/2)a and ON = (1/2)b, so MN = (1/2)b - (1/2)a = (1/2)(b - a). Also AB = b - a, so AB = 2MN. One vector is a scalar multiple of the other, so MN is parallel to AB, and taking magnitudes gives |AB| = 2|MN|.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Geometric vector proof",
+      "variation_number": 1
+    },
+    {
+      "question_text": "OACB is a parallelogram in which the vector OA = a and the vector OB = b. The point P lies on the diagonal OC such that OP = (2/3)OC. (a) Write down OC in terms of a and b. (b) Show that AP = (1/3)(2b - a).",
+      "question_type": "structured",
+      "correct_answer": "(a) OC = a + b   (b) AP = (1/3)(2b - a), as shown",
+      "model_answer": "(a) In the parallelogram OACB, moving from O to C can be done by going along OA then along AC, and AC is equal to OB. So OC = a + b. (b) OP = (2/3)OC = (2/3)(a + b). Then AP = OP - OA = (2/3)(a + b) - a = (2/3)a + (2/3)b - a = -(1/3)a + (2/3)b = (1/3)(2b - a).",
+      "marking_points": [
+        {
+          "text": "States OC = a + b",
+          "marks": 1,
+          "accepted_variants": [
+            "a + b",
+            "OC = a + b"
+          ],
+          "feedback": "In a parallelogram the diagonal from O is the sum of the two sides."
+        },
+        {
+          "text": "Justifies this using AC = OB",
+          "marks": 1,
+          "accepted_variants": [
+            "AC = OB",
+            "opposite sides are equal"
+          ],
+          "feedback": "Opposite sides of a parallelogram are equal and parallel."
+        },
+        {
+          "text": "States OP = (2/3)(a + b)",
+          "marks": 1,
+          "accepted_variants": [
+            "(2/3)(a + b)",
+            "(2/3)OC"
+          ],
+          "feedback": "Use the given fraction of OC."
+        },
+        {
+          "text": "Uses AP = OP - OA",
+          "marks": 1,
+          "accepted_variants": [
+            "AP = OP - OA",
+            "OP - a"
+          ],
+          "feedback": "The vector from A to P is OP minus OA."
+        },
+        {
+          "text": "Simplifies to (1/3)(2b - a)",
+          "marks": 1,
+          "accepted_variants": [
+            "(1/3)(2b - a)",
+            "-(1/3)a + (2/3)b"
+          ],
+          "feedback": "Collect the a terms: (2/3)a - a = -(1/3)a."
+        }
+      ],
+      "explanation": "OC = a + b, so OP = (2/3)(a + b). Then AP = OP - OA = (2/3)a + (2/3)b - a = -(1/3)a + (2/3)b = (1/3)(2b - a).",
+      "marks": 5,
+      "difficulty": "AS",
+      "subcategory": "Geometric vector proof",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In this question you must show all stages of your working. Solutions relying entirely on calculator technology are not acceptable. Relative to a fixed origin O, the points P and Q have position vectors p = 2i - j + 4k and q = 6i + 3j - 2k. (a) Find the vector PQ. (b) Find the exact value of |PQ|, giving your answer in the form a√b where a and b are integers and b is as small as possible.",
+      "question_type": "structured",
+      "correct_answer": "(a) PQ = 4i + 4j - 6k   (b) 2√17",
+      "model_answer": "(a) PQ = q - p = (6i + 3j - 2k) - (2i - j + 4k) = 4i + 4j - 6k. (b) |PQ| = √(4² + 4² + (-6)²) = √(16 + 16 + 36) = √68. Since 68 = 4 × 17, this simplifies to √4 × √17 = 2√17.",
+      "marking_points": [
+        {
+          "text": "Uses PQ = q - p",
+          "marks": 1,
+          "accepted_variants": [
+            "q - p",
+            "PQ = q - p"
+          ],
+          "feedback": "The vector from P to Q is the position vector of Q minus that of P."
+        },
+        {
+          "text": "States PQ = 4i + 4j - 6k",
+          "marks": 1,
+          "accepted_variants": [
+            "4i + 4j - 6k"
+          ],
+          "feedback": "Take care with the k component: -2 - 4 = -6."
+        },
+        {
+          "text": "Sets up √(16 + 16 + 36)",
+          "marks": 1,
+          "accepted_variants": [
+            "√(16 + 16 + 36)",
+            "√68"
+          ],
+          "feedback": "In three dimensions the magnitude uses all three squared components."
+        },
+        {
+          "text": "Uses 68 = 4 × 17",
+          "marks": 1,
+          "accepted_variants": [
+            "4 × 17",
+            "√4 √17"
+          ],
+          "feedback": "Take out the largest square factor."
+        },
+        {
+          "text": "States 2√17",
+          "marks": 1,
+          "accepted_variants": [
+            "2√17",
+            "2 root 17"
+          ],
+          "feedback": "√4 = 2, leaving √17."
+        }
+      ],
+      "explanation": "PQ = q - p = 4i + 4j - 6k, so |PQ| = √(16 + 16 + 36) = √68 = √(4 × 17) = 2√17, which is about 8.25.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "3D vectors",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Relative to a fixed origin O, the points A and B have position vectors a = 2i + 3j and b = 12i - 7j. The point P lies on the line segment AB such that AP : PB = 3 : 2. Find the position vector of P.",
+      "question_type": "structured",
+      "correct_answer": "OP = 8i - 3j",
+      "model_answer": "First AB = b - a = (12i - 7j) - (2i + 3j) = 10i - 10j. Since AP : PB = 3 : 2, the point P is 3/5 of the way from A to B, so AP = (3/5)AB = (3/5)(10i - 10j) = 6i - 6j. Then OP = OA + AP = (2i + 3j) + (6i - 6j) = 8i - 3j.",
+      "marking_points": [
+        {
+          "text": "Finds AB = 10i - 10j",
+          "marks": 1,
+          "accepted_variants": [
+            "10i - 10j",
+            "b - a"
+          ],
+          "feedback": "AB = b - a."
+        },
+        {
+          "text": "Recognises that AP is 3/5 of AB",
+          "marks": 1,
+          "accepted_variants": [
+            "3/5",
+            "3 out of 5 parts"
+          ],
+          "feedback": "The ratio 3 : 2 splits AB into 5 equal parts, and AP is 3 of them."
+        },
+        {
+          "text": "Finds AP = 6i - 6j",
+          "marks": 1,
+          "accepted_variants": [
+            "6i - 6j",
+            "(3/5)(10i - 10j)"
+          ],
+          "feedback": "Multiply AB by 3/5."
+        },
+        {
+          "text": "Uses OP = OA + AP",
+          "marks": 1,
+          "accepted_variants": [
+            "OP = a + AP",
+            "OA + AP"
+          ],
+          "feedback": "Travel from O to A, then from A to P."
+        },
+        {
+          "text": "States OP = 8i - 3j",
+          "marks": 1,
+          "accepted_variants": [
+            "8i - 3j",
+            "(8, -3)"
+          ],
+          "feedback": "Add the components."
+        }
+      ],
+      "explanation": "AB = 10i - 10j, so AP = (3/5)AB = 6i - 6j and OP = a + AP = (2 + 6)i + (3 - 6)j = 8i - 3j. Check: PB = b - OP = 4i - 4j, and 6i - 6j is 3/2 times 4i - 4j, so AP : PB = 3 : 2.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Dividing a line in a ratio",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 2,
+              "y": 3,
+              "label": "A"
+            },
+            {
+              "x": 12,
+              "y": -7,
+              "label": "B"
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                2,
+                3
+              ],
+              "to": [
+                12,
+                -7
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Relative to a fixed origin O, the points A and B have position vectors a = i + 2j - 3k and b = 7i - 4j + 9k. The point C lies on the line segment AB such that AC : CB = 2 : 1. Find the position vector of C.",
+      "question_type": "structured",
+      "correct_answer": "OC = 5i - 2j + 5k",
+      "model_answer": "First AB = b - a = (7i - 4j + 9k) - (i + 2j - 3k) = 6i - 6j + 12k. Since AC : CB = 2 : 1, the point C is 2/3 of the way from A to B, so AC = (2/3)AB = 4i - 4j + 8k. Then OC = OA + AC = (i + 2j - 3k) + (4i - 4j + 8k) = 5i - 2j + 5k.",
+      "marking_points": [
+        {
+          "text": "Finds AB = 6i - 6j + 12k",
+          "marks": 1,
+          "accepted_variants": [
+            "6i - 6j + 12k",
+            "b - a"
+          ],
+          "feedback": "Subtract the position vectors component by component."
+        },
+        {
+          "text": "Recognises that AC is 2/3 of AB",
+          "marks": 1,
+          "accepted_variants": [
+            "2/3",
+            "2 out of 3 parts"
+          ],
+          "feedback": "The ratio 2 : 1 splits AB into 3 equal parts."
+        },
+        {
+          "text": "Finds AC = 4i - 4j + 8k",
+          "marks": 1,
+          "accepted_variants": [
+            "4i - 4j + 8k"
+          ],
+          "feedback": "Multiply AB by 2/3."
+        },
+        {
+          "text": "Uses OC = OA + AC",
+          "marks": 1,
+          "accepted_variants": [
+            "OC = a + AC",
+            "OA + AC"
+          ],
+          "feedback": "Travel from O to A, then from A to C."
+        },
+        {
+          "text": "States OC = 5i - 2j + 5k",
+          "marks": 1,
+          "accepted_variants": [
+            "5i - 2j + 5k",
+            "(5, -2, 5)"
+          ],
+          "feedback": "Add the three components."
+        }
+      ],
+      "explanation": "AB = 6i - 6j + 12k, so AC = (2/3)AB = 4i - 4j + 8k and OC = a + AC = (1 + 4)i + (2 - 4)j + (-3 + 8)k = 5i - 2j + 5k.",
+      "marks": 5,
+      "difficulty": "A2",
+      "subcategory": "Dividing a line in a ratio",
+      "variation_number": 2
+    }
+  ]
+}

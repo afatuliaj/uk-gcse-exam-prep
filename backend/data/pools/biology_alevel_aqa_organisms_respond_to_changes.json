@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Organisms Respond to Changes",
+  "questions": [
+    {
+      "question_text": "During the depolarisation phase of an action potential, the inside of the axon membrane becomes positively charged. This is caused mainly by the movement of which ions?",
+      "question_type": "mcq",
+      "options": ["A) Sodium ions moving out of the axon", "B) Sodium ions moving into the axon", "C) Potassium ions moving into the axon", "D) Chloride ions moving into the axon"],
+      "correct_answer": "B) Sodium ions moving into the axon",
+      "explanation": "When a neurone is stimulated, voltage-gated sodium ion channels open and sodium ions diffuse rapidly into the axon down their electrochemical gradient. This makes the inside of the membrane positively charged, which is depolarisation. Potassium ions moving out later cause repolarisation.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Nerve impulses",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the hormone, secreted by the pancreas, that reduces blood glucose concentration when it is too high.",
+      "question_type": "short_answer",
+      "correct_answer": "Insulin",
+      "accepted_answers": ["insulin"],
+      "explanation": "Insulin is secreted by the beta cells of the islets of Langerhans in the pancreas. It lowers blood glucose concentration by increasing the uptake of glucose by cells and stimulating the conversion of glucose to glycogen (glycogenesis) in the liver.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Control of blood glucose",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the process in a myelinated neurone in which the action potential appears to jump from one node of Ranvier to the next, speeding up transmission.",
+      "question_type": "short_answer",
+      "correct_answer": "Saltatory conduction",
+      "accepted_answers": ["saltatory conduction", "saltatory", "saltatory transmission"],
+      "explanation": "In a myelinated axon the myelin sheath acts as an electrical insulator, so depolarisation can only occur at the gaps called nodes of Ranvier. The action potential therefore jumps from node to node, which is called saltatory conduction and greatly increases the speed of transmission.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Nerve impulses",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe how a resting potential is established and maintained across the membrane of a neurone.",
+      "question_type": "structured",
+      "correct_answer": "The sodium-potassium pump moves 3 sodium ions out for every 2 potassium ions in; the membrane is more permeable to potassium, which diffuses out, leaving the inside negative at about -70 mV.",
+      "model_answer": "The sodium-potassium pump actively transports three sodium ions out of the axon for every two potassium ions it moves in, using ATP. This sets up concentration gradients. The membrane is more permeable to potassium ions than to sodium ions, so potassium ions diffuse back out of the axon while sodium ions cannot easily diffuse back in. The overall result is that the inside of the axon is negatively charged relative to the outside, giving a resting potential of about -70 mV.",
+      "marking_points": [
+        { "text": "Sodium-potassium pump moves 3 sodium ions out and 2 potassium ions in, using ATP", "marks": 1, "accepted_variants": ["sodium-potassium pump", "3 sodium out 2 potassium in", "active transport of ions"], "feedback": "The pump uses ATP to move ions against their gradients." },
+        { "text": "Membrane is more permeable to potassium ions, which diffuse out; sodium cannot easily return", "marks": 1, "accepted_variants": ["more permeable to potassium", "potassium diffuses out", "less permeable to sodium"], "feedback": "Potassium leaks out more than sodium leaks in." },
+        { "text": "Inside of the axon is negative relative to the outside (about -70 mV)", "marks": 1, "accepted_variants": ["inside negative", "negatively charged inside", "about -70 mV"], "feedback": "The resting potential is around -70 mV." }
+      ],
+      "explanation": "Three marks: the sodium-potassium pump, the differential permeability to potassium, and the resulting negative resting potential.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Nerve impulses",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe how a nerve impulse is transmitted across a cholinergic synapse from the presynaptic neurone to the postsynaptic neurone.",
+      "question_type": "structured",
+      "correct_answer": "An action potential causes calcium ions to enter the presynaptic neurone; vesicles release acetylcholine by exocytosis; it diffuses across the cleft and binds to receptors, opening sodium channels and depolarising the postsynaptic membrane.",
+      "model_answer": "An action potential arriving at the presynaptic neurone causes voltage-gated calcium ion channels to open, so calcium ions diffuse into the presynaptic knob. This causes synaptic vesicles containing acetylcholine to fuse with the presynaptic membrane and release the acetylcholine into the synaptic cleft by exocytosis. The acetylcholine diffuses across the cleft and binds to specific receptors on the postsynaptic membrane. This opens sodium ion channels, so sodium ions enter and depolarise the postsynaptic membrane, generating a new action potential if the threshold is reached.",
+      "marking_points": [
+        { "text": "Action potential causes calcium ion channels to open and calcium ions enter the presynaptic neurone", "marks": 1, "accepted_variants": ["calcium ions enter", "calcium channels open", "Ca2+ influx"], "feedback": "Calcium entry triggers vesicle movement." },
+        { "text": "Vesicles of acetylcholine fuse with the membrane and release it by exocytosis", "marks": 1, "accepted_variants": ["vesicles release acetylcholine", "exocytosis", "acetylcholine released"], "feedback": "Acetylcholine is the neurotransmitter released." },
+        { "text": "Acetylcholine diffuses across the cleft and binds to receptors on the postsynaptic membrane", "marks": 1, "accepted_variants": ["diffuses across cleft", "binds to receptors", "binds postsynaptic receptors"], "feedback": "The neurotransmitter crosses the synaptic cleft." },
+        { "text": "Sodium ion channels open, sodium enters and depolarises the postsynaptic membrane", "marks": 1, "accepted_variants": ["sodium channels open", "depolarises postsynaptic membrane", "new action potential"], "feedback": "Depolarisation can trigger a new action potential." }
+      ],
+      "explanation": "Four marks: calcium entry, acetylcholine release by exocytosis, binding to receptors, and depolarisation of the postsynaptic membrane.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Synaptic transmission",
+      "variation_number": 5
+    },
+    {
+      "question_text": "After heavy sweating the water potential of the blood falls. Describe how the body responds to restore the water potential of the blood to normal.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The fall in water potential of the blood is detected by osmoreceptors in the hypothalamus. In response, the posterior pituitary gland releases more antidiuretic hormone (ADH) into the blood. ADH travels to the kidneys and increases the permeability of the collecting duct and distal convoluted tubule to water, by causing more aquaporins (water channels) to be inserted into the cell membranes. As a result, more water is reabsorbed from the tubule back into the blood by osmosis, so a smaller volume of more concentrated urine is produced. This raises the water potential of the blood back to normal, which is an example of negative feedback.",
+      "marking_points": [
+        { "text": "Osmoreceptors in the hypothalamus detect the fall in water potential of the blood", "marks": 2 },
+        { "text": "The posterior pituitary gland releases more antidiuretic hormone (ADH)", "marks": 1 },
+        { "text": "ADH increases the permeability of the collecting duct to water by inserting aquaporins", "marks": 2 },
+        { "text": "More water is reabsorbed by osmosis, producing a small volume of concentrated urine and restoring water potential (negative feedback)", "marks": 2 }
+      ],
+      "explanation": "Credit detection by osmoreceptors, release of ADH, the effect of ADH on the collecting duct, and increased water reabsorption restoring the blood water potential.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Homeostasis and osmoregulation",
+      "variation_number": 6
+    }
+  ]
+}

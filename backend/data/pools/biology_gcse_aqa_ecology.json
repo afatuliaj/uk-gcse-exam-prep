@@ -1,0 +1,86 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Ecology",
+  "questions": [
+    {
+      "question_text": "What is the original source of energy for most communities of living organisms?",
+      "question_type": "mcq",
+      "options": ["A) The Sun", "B) Glucose", "C) Water", "D) Minerals in the soil"],
+      "correct_answer": "A) The Sun",
+      "explanation": "Light energy from the Sun enters ecosystems when producers (usually plants and algae) capture it during photosynthesis. This energy is then transferred along food chains.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Feeding relationships",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student used a 1 m² quadrat to sample daisies in a field. The mean number of daisies per quadrat was 8. The field has an area of 600 m². Estimate the total number of daisies in the field.",
+      "question_type": "calculation",
+      "correct_answer": "4800",
+      "numeric_answer": 4800,
+      "tolerance": 0,
+      "explanation": "total number = mean number per m² × total area = 8 × 600 = 4800 daisies. This is a count, so it has no unit.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Sampling and quadrats",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the organisms that break down dead plant and animal material and recycle mineral nutrients back into the soil.",
+      "question_type": "short_answer",
+      "correct_answer": "decomposers",
+      "accepted_answers": ["decomposers", "decomposer", "microorganisms", "bacteria and fungi"],
+      "explanation": "Decomposers, mainly bacteria and fungi, break down dead organisms and waste. This decay returns mineral ions such as nitrates to the soil for plants to reuse.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Cycling of materials",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the term for all of the populations of different species that live and interact in the same area.",
+      "question_type": "short_answer",
+      "correct_answer": "community",
+      "accepted_answers": ["community", "a community"],
+      "explanation": "A community is all the populations of the different species living together in a habitat. Together with the abiotic (non-living) factors, a community makes up an ecosystem.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Levels of organisation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Carbon is constantly recycled in the carbon cycle. Describe three processes that return carbon dioxide to the atmosphere.",
+      "question_type": "structured",
+      "correct_answer": "respiration, combustion (burning fossil fuels), decomposition by microorganisms",
+      "model_answer": "Respiration by plants, animals and microorganisms releases carbon dioxide into the atmosphere. Combustion (burning) of fossil fuels and wood also releases carbon dioxide. Decomposition of dead organisms by microorganisms releases carbon dioxide as they respire.",
+      "marking_points": [
+        {"text": "Respiration by organisms releases carbon dioxide", "marks": 1, "accepted_variants": ["respiration"], "feedback": "All living organisms respire and release carbon dioxide."},
+        {"text": "Combustion (burning) of fossil fuels or wood releases carbon dioxide", "marks": 1, "accepted_variants": ["combustion", "burning", "burning fossil fuels"], "feedback": "Burning carbon compounds releases carbon dioxide."},
+        {"text": "Decomposition or decay by microorganisms releases carbon dioxide", "marks": 1, "accepted_variants": ["decomposition", "decay", "decomposers respire"], "feedback": "Decomposers respire as they break down dead material."}
+      ],
+      "explanation": "Credit respiration, combustion and decomposition as processes that release carbon dioxide.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Cycling of materials",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Human activities can reduce biodiversity. Explain how human activities reduce biodiversity and describe methods used to help maintain it.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The rapidly growing human population uses more resources and produces more waste, which reduces biodiversity. Activities such as deforestation destroy habitats and remove trees that store carbon. Pollution of water, air and land harms or kills organisms, and the destruction of peat bogs for compost releases carbon dioxide and removes habitats. Global warming caused by greenhouse gases changes habitats and threatens species. To maintain biodiversity, people use breeding programmes for endangered species, protect and rebuild habitats and rare ecosystems, reintroduce field margins and hedgerows on farms, reduce deforestation, and recycle resources rather than dumping waste in landfill. A good answer links human activities to loss of biodiversity and gives clear conservation methods.",
+      "marking_points": [
+        {"text": "Human activities that reduce biodiversity: deforestation, pollution of land, water and air, peat bog destruction, or global warming", "marks": 2},
+        {"text": "These destroy or change habitats, killing organisms and reducing the number of species", "marks": 2},
+        {"text": "Methods to maintain biodiversity: breeding programmes, protecting and regenerating habitats, field margins and hedgerows, reducing deforestation, recycling", "marks": 2}
+      ],
+      "explanation": "Credit named human impacts, their effect on habitats and species, and valid conservation methods.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Biodiversity and human impact",
+      "variation_number": 1
+    }
+  ]
+}

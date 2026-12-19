@@ -1,0 +1,1596 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Probability",
+  "questions": [
+    {
+      "question_text": "A fair six-sided dice is rolled. What is the probability of rolling a number greater than 4?",
+      "question_type": "mcq",
+      "options": [
+        "A) 1/3",
+        "B) 1/6",
+        "C) 2/3",
+        "D) 1/2"
+      ],
+      "correct_answer": "A) 1/3",
+      "explanation": "The numbers greater than 4 are 5 and 6, so there are 2 successful outcomes out of 6: 2/6 = 1/3.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The probability that it rains on a given day is 0.35. Work out the probability that it does not rain.",
+      "question_type": "calculation",
+      "correct_answer": "0.65",
+      "numeric_answer": 0.65,
+      "tolerance": 0,
+      "explanation": "The probabilities of an event and its complement sum to 1, so P(no rain) = 1 − 0.35 = 0.65.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A spinner has a probability of 0.2 of landing on red. The spinner is spun 150 times. Work out the expected number of times it lands on red.",
+      "question_type": "calculation",
+      "correct_answer": "30",
+      "numeric_answer": 30,
+      "tolerance": 0,
+      "explanation": "Expected frequency = probability × number of trials = 0.2 × 150 = 30.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The probability that a train is late on any day is 0.1. Assuming the days are independent, work out the probability that the train is late on two consecutive days.",
+      "question_type": "calculation",
+      "correct_answer": "0.01",
+      "numeric_answer": 0.01,
+      "tolerance": 0,
+      "explanation": "For independent events multiply the probabilities: 0.1 × 0.1 = 0.01.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Combined events",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Late",
+              "p": 0.1
+            },
+            {
+              "label": "Not late"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Late",
+                "p": 0.1
+              },
+              {
+                "label": "Not late"
+              }
+            ],
+            [
+              {
+                "label": "Late",
+                "p": 0.1
+              },
+              {
+                "label": "Not late"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A bag contains 5 red counters and 3 blue counters. A counter is taken at random and not replaced, then a second counter is taken. Work out the probability that both counters are red. Give your answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "5/14",
+      "model_answer": "P(first red) = 5/8. After one red is removed, 4 reds remain out of 7, so P(second red) = 4/7. Multiplying: 5/8 × 4/7 = 20/56 = 5/14.",
+      "marking_points": [
+        {
+          "text": "P(first red) = 5/8",
+          "marks": 1,
+          "accepted_variants": [
+            "5/8",
+            "0.625"
+          ]
+        },
+        {
+          "text": "P(second red given first red) = 4/7",
+          "marks": 1,
+          "accepted_variants": [
+            "4/7"
+          ]
+        },
+        {
+          "text": "Multiplies to give 5/14",
+          "marks": 1,
+          "accepted_variants": [
+            "5/14",
+            "20/56"
+          ]
+        }
+      ],
+      "explanation": "Without replacement the second probability changes: 5/8 × 4/7 = 20/56 = 5/14.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Conditional probability (H)",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Red"
+            },
+            {
+              "label": "Blue"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ],
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A spinner lands on one of four colours. P(red) = 0.3, P(blue) = 0.25 and P(green) = 0.15. Work out the probability of landing on yellow, then the probability of landing on red or green.",
+      "question_type": "structured",
+      "correct_answer": "yellow 0.3; red or green 0.45",
+      "model_answer": "The four probabilities must sum to 1. Given probabilities total 0.3 + 0.25 + 0.15 = 0.7, so P(yellow) = 1 − 0.7 = 0.3. Red and green are mutually exclusive, so P(red or green) = 0.3 + 0.15 = 0.45.",
+      "marking_points": [
+        {
+          "text": "Sum of given probabilities = 0.7",
+          "marks": 1,
+          "accepted_variants": [
+            "0.7",
+            "0.70"
+          ]
+        },
+        {
+          "text": "P(yellow) = 1 − 0.7 = 0.3",
+          "marks": 1,
+          "accepted_variants": [
+            "0.3",
+            "0.30"
+          ]
+        },
+        {
+          "text": "P(red or green) = 0.3 + 0.15 = 0.45",
+          "marks": 1,
+          "accepted_variants": [
+            "0.45"
+          ]
+        }
+      ],
+      "explanation": "All probabilities sum to 1, so yellow = 1 − 0.7 = 0.3. For mutually exclusive events add: 0.3 + 0.15 = 0.45.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Colour",
+          "col_headers": [
+            "Probability"
+          ],
+          "row_headers": [
+            "Red",
+            "Blue",
+            "Green",
+            "Yellow"
+          ],
+          "cells": [
+            [
+              0.3
+            ],
+            [
+              0.25
+            ],
+            [
+              0.15
+            ],
+            [
+              null
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A bag contains 3 red counters, 5 blue counters and 4 green counters. One counter is taken at random. Circle the probability that it is blue.",
+      "question_type": "mcq",
+      "options": [
+        "A) 5/12",
+        "B) 5/7",
+        "C) 1/5",
+        "D) 5/9"
+      ],
+      "correct_answer": "A) 5/12",
+      "explanation": "There are 3 + 5 + 4 = 12 counters altogether and 5 of them are blue, so P(blue) = 5/12.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A letter is chosen at random from the word STATISTICS. Work out the probability that the letter chosen is an S. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.3",
+      "numeric_answer": 0.3,
+      "tolerance": 0,
+      "explanation": "STATISTICS has 10 letters and 3 of them are S, so P(S) = 3 ÷ 10 = 0.3.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A biased coin has a probability of 0.62 of landing on heads. Circle the probability that it lands on tails.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.38",
+        "B) 0.5",
+        "C) 0.62",
+        "D) 1.62"
+      ],
+      "correct_answer": "A) 0.38",
+      "explanation": "Heads and tails are the only two possible outcomes, so their probabilities add up to 1. P(tails) = 1 − 0.62 = 0.38.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Two fair six-sided dice are rolled and the two scores are added together. Work out the number of different ways of getting a total of 7.",
+      "question_type": "calculation",
+      "correct_answer": "6",
+      "numeric_answer": 6,
+      "tolerance": 0,
+      "explanation": "List the ordered pairs that total 7: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) and (6, 1). That is 6 ways.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "+",
+          "col_headers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "row_headers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "cells": [
+            [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A fair coin is flipped twice. Circle the list that shows all the possible outcomes.",
+      "question_type": "mcq",
+      "options": [
+        "A) HH, HT, TH, TT",
+        "B) HH, TT",
+        "C) HH, HT, TT",
+        "D) H, T"
+      ],
+      "correct_answer": "A) HH, HT, TH, TT",
+      "explanation": "Each flip can be a head or a tail, so there are 2 × 2 = 4 equally likely outcomes: HH, HT, TH and TT. HT and TH are different outcomes because the order matters.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Two fair six-sided dice are rolled and the two scores are added together. Work out the probability that the total is 10 or more. Give your answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "1/6",
+      "model_answer": "There are 6 × 6 = 36 equally likely outcomes. The totals of 10 or more come from (4, 6), (5, 5), (6, 4), (5, 6), (6, 5) and (6, 6), which is 6 outcomes. So the probability = 6/36 = 1/6.",
+      "marking_points": [
+        {
+          "text": "States there are 36 equally likely outcomes",
+          "marks": 1,
+          "accepted_variants": [
+            "36",
+            "6 × 6"
+          ],
+          "feedback": "Each dice has 6 faces, so there are 6 × 6 = 36 outcomes."
+        },
+        {
+          "text": "Identifies the 6 successful outcomes",
+          "marks": 1,
+          "accepted_variants": [
+            "6 outcomes",
+            "6 ways",
+            "(4, 6)",
+            "(6, 6)"
+          ],
+          "feedback": "List the pairs totalling 10, 11 and 12."
+        },
+        {
+          "text": "Probability = 6/36 = 1/6",
+          "marks": 1,
+          "accepted_variants": [
+            "1/6",
+            "6/36"
+          ],
+          "feedback": "Cancel the fraction to its simplest form."
+        }
+      ],
+      "explanation": "There are 36 equally likely outcomes. Totals of 10 or more are (4, 6), (5, 5), (6, 4), (5, 6), (6, 5) and (6, 6), so 6 outcomes. Probability = 6/36 = 1/6.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 3,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "+",
+          "col_headers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "row_headers": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "cells": [
+            [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The probability that a randomly chosen student in a school is left-handed is 0.12. There are 850 students in the school. Work out an estimate for the number of left-handed students.",
+      "question_type": "calculation",
+      "correct_answer": "102",
+      "numeric_answer": 102,
+      "tolerance": 0,
+      "explanation": "Expected frequency = probability × number of trials = 0.12 × 850 = 102 students.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A fair six-sided dice is rolled 300 times. Circle the expected number of times it lands on a 4.",
+      "question_type": "mcq",
+      "options": [
+        "A) 50",
+        "B) 60",
+        "C) 25",
+        "D) 300"
+      ],
+      "correct_answer": "A) 50",
+      "explanation": "P(4) = 1/6 on a fair dice, so the expected frequency = 1/6 × 300 = 50.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A drawing pin is dropped 200 times. It lands point up 74 times. Work out the relative frequency of the pin landing point up. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.37",
+      "numeric_answer": 0.37,
+      "tolerance": 0,
+      "explanation": "Relative frequency = number of successes ÷ number of trials = 74 ÷ 200 = 0.37.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A spinner is spun 80 times and lands on red 28 times. The spinner is then spun a further 300 times. Work out an estimate for the number of times it will land on red in these 300 spins.",
+      "question_type": "calculation",
+      "correct_answer": "105",
+      "numeric_answer": 105,
+      "tolerance": 0,
+      "explanation": "The relative frequency of red = 28 ÷ 80 = 0.35. Use this as an estimate of the probability: expected number of reds = 0.35 × 300 = 105.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Four students each test the same spinner to estimate the probability that it lands on green. They use 10 spins, 50 spins, 200 spins and 1000 spins. Circle whose estimate is likely to be the most reliable.",
+      "question_type": "mcq",
+      "options": [
+        "A) the student who used 1000 spins",
+        "B) the student who used 10 spins",
+        "C) the student who used 50 spins",
+        "D) all four estimates are equally reliable"
+      ],
+      "correct_answer": "A) the student who used 1000 spins",
+      "explanation": "The greater the number of trials, the closer the relative frequency is likely to be to the true probability, so 1000 spins gives the most reliable estimate.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The two-way table shows how 100 students travel to school.\n\nOne of the 100 students is chosen at random. Work out the probability that the student is a girl who travels by bus. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.15",
+      "numeric_answer": 0.15,
+      "tolerance": 0,
+      "explanation": "The table shows 15 girls travel by bus, out of 100 students in total, so the probability = 15 ÷ 100 = 0.15.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Walk",
+            "Bus",
+            "Car",
+            "Total"
+          ],
+          "row_headers": [
+            "Boys",
+            "Girls",
+            "Total"
+          ],
+          "cells": [
+            [
+              18,
+              22,
+              12,
+              52
+            ],
+            [
+              21,
+              15,
+              12,
+              48
+            ],
+            [
+              39,
+              37,
+              24,
+              100
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The two-way table shows how 100 students travel to school.\n\nOne of the 100 students is chosen at random. Circle the probability that the student walks to school.",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.39",
+        "B) 0.18",
+        "C) 0.21",
+        "D) 0.61"
+      ],
+      "correct_answer": "A) 0.39",
+      "explanation": "The total column for walking is 18 + 21 = 39, out of 100 students, so the probability = 39 ÷ 100 = 0.39.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Walk",
+            "Bus",
+            "Car",
+            "Total"
+          ],
+          "row_headers": [
+            "Boys",
+            "Girls",
+            "Total"
+          ],
+          "cells": [
+            [
+              18,
+              22,
+              12,
+              52
+            ],
+            [
+              21,
+              15,
+              12,
+              48
+            ],
+            [
+              39,
+              37,
+              24,
+              100
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "60 people were asked whether they chose tea or coffee. 34 of the 60 people are adults. 25 of the adults chose coffee. In total 38 of the 60 people chose coffee. Work out the number of children who chose tea.",
+      "question_type": "calculation",
+      "correct_answer": "13",
+      "numeric_answer": 13,
+      "tolerance": 0,
+      "explanation": "The number of children = 60 − 34 = 26. The number of children who chose coffee = 38 − 25 = 13. So the number of children who chose tea = 26 − 13 = 13.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 3,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Tea",
+            "Coffee",
+            "Total"
+          ],
+          "row_headers": [
+            "Adults",
+            "Children",
+            "Total"
+          ],
+          "cells": [
+            [
+              null,
+              25,
+              34
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              38,
+              60
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A bag contains 4 red counters and 6 blue counters. A counter is taken at random, its colour is recorded, and it is put back in the bag. A second counter is then taken at random. Work out the probability that both counters are red. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.16",
+      "numeric_answer": 0.16,
+      "tolerance": 0,
+      "explanation": "Because the first counter is replaced, P(red) = 4/10 = 0.4 on both picks. The two picks are independent, so P(both red) = 0.4 × 0.4 = 0.16.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Red"
+            },
+            {
+              "label": "Blue"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ],
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The probability that Jo is late for school on any day is 0.2, independently of every other day. Work out the probability that Jo is late on exactly one of the next two days.",
+      "question_type": "calculation",
+      "correct_answer": "0.32",
+      "numeric_answer": 0.32,
+      "tolerance": 0,
+      "explanation": "P(not late) = 1 − 0.2 = 0.8. Exactly one late day happens in two ways: late then not late (0.2 × 0.8 = 0.16) or not late then late (0.8 × 0.2 = 0.16). Adding the two routes gives 0.16 + 0.16 = 0.32.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 2,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Late",
+              "p": 0.2
+            },
+            {
+              "label": "Not late"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Late",
+                "p": 0.2
+              },
+              {
+                "label": "Not late"
+              }
+            ],
+            [
+              {
+                "label": "Late",
+                "p": 0.2
+              },
+              {
+                "label": "Not late"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A box contains 7 milk chocolates and 3 dark chocolates. Two chocolates are taken at random, one after the other, without replacement.\n(a) Work out the probability that both chocolates are dark.\n(b) Work out the probability that the two chocolates are of different types.\nGive each answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "(a) 1/15 (b) 7/15",
+      "model_answer": "(a) P(first dark) = 3/10 and, with one dark chocolate removed, P(second dark) = 2/9. So P(both dark) = 3/10 × 2/9 = 6/90 = 1/15. (b) Different types happens two ways: milk then dark = 7/10 × 3/9 = 21/90, and dark then milk = 3/10 × 7/9 = 21/90. Adding gives 42/90 = 7/15.",
+      "marking_points": [
+        {
+          "text": "P(both dark) = 3/10 × 2/9",
+          "marks": 1,
+          "accepted_variants": [
+            "3/10 × 2/9",
+            "6/90"
+          ],
+          "feedback": "Without replacement the second probability has a denominator of 9."
+        },
+        {
+          "text": "= 1/15",
+          "marks": 1,
+          "accepted_variants": [
+            "1/15"
+          ],
+          "feedback": "Cancel 6/90 to its simplest form."
+        },
+        {
+          "text": "Different types = 7/10 × 3/9 + 3/10 × 7/9",
+          "marks": 1,
+          "accepted_variants": [
+            "21/90 + 21/90",
+            "42/90"
+          ],
+          "feedback": "There are two routes, so add them."
+        },
+        {
+          "text": "= 7/15",
+          "marks": 1,
+          "accepted_variants": [
+            "7/15"
+          ],
+          "feedback": "Cancel 42/90 to its simplest form."
+        }
+      ],
+      "explanation": "(a) 3/10 × 2/9 = 6/90 = 1/15. (b) 7/10 × 3/9 + 3/10 × 7/9 = 21/90 + 21/90 = 42/90 = 7/15.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 3,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Milk"
+            },
+            {
+              "label": "Dark"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Milk"
+              },
+              {
+                "label": "Dark"
+              }
+            ],
+            [
+              {
+                "label": "Milk"
+              },
+              {
+                "label": "Dark"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A fair coin is flipped and a fair six-sided dice is rolled. Circle the probability of getting a head and a 6.",
+      "question_type": "mcq",
+      "options": [
+        "A) 1/12",
+        "B) 1/6",
+        "C) 1/2",
+        "D) 2/3"
+      ],
+      "correct_answer": "A) 1/12",
+      "explanation": "The two events are independent, so multiply their probabilities: P(head) × P(6) = 1/2 × 1/6 = 1/12.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Combined events",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The probability that a machine breaks down on any given day is 0.03, independently of every other day. Work out the probability that the machine does not break down on either of the next two days. Give your answer to 4 decimal places.",
+      "question_type": "calculation",
+      "correct_answer": "0.9409",
+      "numeric_answer": 0.9409,
+      "tolerance": 0.0001,
+      "explanation": "P(no breakdown on one day) = 1 − 0.03 = 0.97. The days are independent, so P(no breakdown on both days) = 0.97 × 0.97 = 0.9409.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Combined events",
+      "variation_number": 3,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Breakdown",
+              "p": 0.03
+            },
+            {
+              "label": "No breakdown"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Breakdown",
+                "p": 0.03
+              },
+              {
+                "label": "No breakdown"
+              }
+            ],
+            [
+              {
+                "label": "Breakdown",
+                "p": 0.03
+              },
+              {
+                "label": "No breakdown"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "80 people were asked whether they own a car.\n\nOne of the people who owns a car is chosen at random. Work out the probability that this person is under 30. Give your answer as a fraction.",
+      "question_type": "short_answer",
+      "correct_answer": "18/49",
+      "accepted_answers": [
+        "18/49",
+        "18 / 49",
+        "18÷49"
+      ],
+      "explanation": "The condition restricts us to the 49 people who own a car. Of those 49, 18 are under 30, so the probability = 18/49.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Conditional probability (H)",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Owns a car",
+            "No car",
+            "Total"
+          ],
+          "row_headers": [
+            "Under 30",
+            "30 or over",
+            "Total"
+          ],
+          "cells": [
+            [
+              18,
+              22,
+              40
+            ],
+            [
+              31,
+              9,
+              40
+            ],
+            [
+              49,
+              31,
+              80
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "In a class of 30 students, 18 study French, 14 study German and 6 study both French and German. Work out the number of students who study neither French nor German.",
+      "question_type": "calculation",
+      "correct_answer": "4",
+      "numeric_answer": 4,
+      "tolerance": 0,
+      "explanation": "The number studying at least one language = 18 + 14 − 6 = 26, subtracting the 6 who were counted twice. So the number studying neither = 30 − 26 = 4.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Venn diagrams",
+      "variation_number": 1,
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "F",
+            "G"
+          ],
+          "regions": {
+            "F": 12,
+            "FG": 6,
+            "G": 8
+          }
+        }
+      }
+    },
+    {
+      "question_text": "A group of 50 people were asked which of two apps they use. 32 use app A, 27 use app B and 5 use neither app. One of the 50 people is chosen at random. Work out the probability that this person uses both apps. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.28",
+      "numeric_answer": 0.28,
+      "tolerance": 0,
+      "explanation": "The number using at least one app = 50 − 5 = 45. Since n(A) + n(B) − n(both) = n(at least one), 32 + 27 − n(both) = 45, so n(both) = 59 − 45 = 14. Probability = 14 ÷ 50 = 0.28.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Venn diagrams",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A café offers 5 different sandwiches, 4 different drinks and 3 different cakes. A meal deal is one sandwich, one drink and one cake. Work out the number of different meal deals that are possible.",
+      "question_type": "calculation",
+      "correct_answer": "60",
+      "numeric_answer": 60,
+      "tolerance": 0,
+      "explanation": "Multiply the number of choices at each stage: 5 × 4 × 3 = 60 different meal deals.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Product rule for counting",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A password is made from 2 letters chosen from A, B, C and D, followed by 1 digit chosen from 0 to 9. The two letters must be different and their order matters. Circle the number of possible passwords.",
+      "question_type": "mcq",
+      "options": [
+        "A) 120",
+        "B) 160",
+        "C) 60",
+        "D) 40"
+      ],
+      "correct_answer": "A) 120",
+      "explanation": "There are 4 choices for the first letter and only 3 for the second because they must differ, giving 4 × 3 = 12 letter pairs. Each pair can be followed by any of 10 digits, so 12 × 10 = 120 passwords.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Product rule for counting",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A bag contains only red counters and yellow counters. There are n red counters and 5 yellow counters. A counter is taken at random. The probability that it is red is 2/3. Work out the value of n.",
+      "question_type": "calculation",
+      "correct_answer": "10",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "explanation": "There are n + 5 counters altogether, so n ÷ (n + 5) = 2/3. Cross-multiplying gives 3n = 2(n + 5) = 2n + 10, so n = 10.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic probability (H)",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A bag contains 7 green sweets and n red sweets. Two sweets are taken at random without replacement. Show that the probability that both sweets are green is 42 ÷ ((n + 7)(n + 6)).",
+      "question_type": "structured",
+      "correct_answer": "7/(n + 7) × 6/(n + 6) = 42 ÷ ((n + 7)(n + 6))",
+      "model_answer": "There are n + 7 sweets in the bag and 7 of them are green, so the probability that the first sweet is green is 7/(n + 7). One green sweet has now been removed, leaving 6 green sweets out of n + 6, so the probability that the second is green is 6/(n + 6). Multiplying gives 7/(n + 7) × 6/(n + 6) = 42 ÷ ((n + 7)(n + 6)) as required.",
+      "marking_points": [
+        {
+          "text": "P(first green) = 7/(n + 7)",
+          "marks": 1,
+          "accepted_variants": [
+            "7/(n+7)",
+            "7/(n + 7)"
+          ],
+          "feedback": "The total number of sweets is n + 7."
+        },
+        {
+          "text": "P(second green) = 6/(n + 6)",
+          "marks": 1,
+          "accepted_variants": [
+            "6/(n+6)",
+            "6/(n + 6)"
+          ],
+          "feedback": "One green sweet has been removed from both the numerator and the total."
+        },
+        {
+          "text": "Multiplies the two probabilities to reach 42 ÷ ((n + 7)(n + 6))",
+          "marks": 1,
+          "accepted_variants": [
+            "42",
+            "(n+7)(n+6)",
+            "(n + 7)(n + 6)"
+          ],
+          "feedback": "7 × 6 = 42 on the top."
+        }
+      ],
+      "explanation": "P(both green) = 7/(n + 7) × 6/(n + 6) = 42 ÷ ((n + 7)(n + 6)).",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic probability (H)",
+      "variation_number": 2,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Green"
+            },
+            {
+              "label": "Red"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Green"
+              },
+              {
+                "label": "Red"
+              }
+            ],
+            [
+              {
+                "label": "Green"
+              },
+              {
+                "label": "Red"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The two-way table shows information about the 120 members of a sports club.",
+      "question_type": "multi_part",
+      "marks": 5,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 101,
+      "correct_answer": "(a) 22; (b) 17/60; (c) 11/24",
+      "explanation": "(a) The squash column totals 48, and 26 of these are adults, so the number of juniors who play squash is 48 − 26 = 22. Check: the junior row is 38 + 22 = 60. (b) 34 of the 120 members are adults who play tennis, so the probability is 34/120, which simplifies to 17/60 (divide both by 2). (c) There are 48 squash players and 22 of them are juniors, so the probability is 22/48, which simplifies to 11/24 (divide both by 2).",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Tennis",
+            "Squash",
+            "Total"
+          ],
+          "row_headers": [
+            "Adults",
+            "Juniors",
+            "Total"
+          ],
+          "cells": [
+            [
+              34,
+              26,
+              60
+            ],
+            [
+              38,
+              null,
+              60
+            ],
+            [
+              72,
+              48,
+              120
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the number of juniors who play squash.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "22",
+          "numeric_answer": 22,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "One of the 120 members is chosen at random. Work out the probability that this member is an adult who plays tennis. Give your answer as a fraction in its simplest form.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "17/60",
+          "accepted_answers": [
+            "17/60",
+            "34/120"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "One of the squash players is chosen at random. Work out the probability that this member is a junior. Give your answer as a fraction in its simplest form.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "11/24",
+          "accepted_answers": [
+            "11/24",
+            "22/48"
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "Each morning Ravi cycles to work. The probability that he is late on any morning is 0.15, independently of every other morning. The tree diagram shows the outcomes for two mornings.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 102,
+      "correct_answer": "(a) 0.15; (b)(i) 0.255; (b)(ii) 0.2775; (c) the mornings are independent",
+      "explanation": "(a) The mornings are independent, so the missing probability on the second stage is 0.15. (b)(i) Late then not late has probability 0.15 × 0.85 = 0.1275, and not late then late has probability 0.85 × 0.15 = 0.1275. Adding gives 0.1275 + 0.1275 = 0.255. (b)(ii) P(not late on both) = 0.85 × 0.85 = 0.7225, so P(late at least once) = 1 − 0.7225 = 0.2775. (c) Being late one morning has no effect on the next morning, so the probability stays at 0.15.",
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Late",
+              "p": 0.15
+            },
+            {
+              "label": "Not late",
+              "p": 0.85
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Late"
+              },
+              {
+                "label": "Not late",
+                "p": 0.85
+              }
+            ],
+            [
+              {
+                "label": "Late",
+                "p": 0.15
+              },
+              {
+                "label": "Not late",
+                "p": 0.85
+              }
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the missing probability on the tree diagram.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "0.15",
+          "numeric_answer": 0.15,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)(i)",
+          "text": "Work out the probability that Ravi is late on exactly one of the two mornings.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "0.255",
+          "numeric_answer": 0.255,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(b)(ii)",
+          "text": "Work out the probability that Ravi is late on at least one of the two mornings.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.2775",
+          "numeric_answer": 0.2775,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(c)",
+          "text": "Explain why the probability that Ravi is late on the second morning does not depend on what happened on the first morning.",
+          "marks": 1,
+          "question_type": "structured",
+          "correct_answer": "the two mornings are independent events",
+          "marking_points": [
+            {
+              "text": "states that the mornings are independent, so one outcome does not affect the other",
+              "marks": 1,
+              "accepted_variants": [
+                "independent",
+                "does not affect",
+                "no effect",
+                "unchanged"
+              ],
+              "feedback": "Independent events do not influence each other's probabilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "80 students were asked whether they play hockey (H) and whether they play squash (S). 46 students play hockey, 32 students play squash and 15 students play both. The Venn diagram shows some of this information.",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "higher",
+      "subcategory": "Venn diagrams",
+      "variation_number": 103,
+      "correct_answer": "(a) 17; (b)(i) 3/16; (b)(ii) 15/46; (c) no, because 15 students play both sports",
+      "explanation": "(a) Hockey only is 46 − 15 = 31 and squash only is 32 − 15 = 17. The number playing at least one sport is 31 + 15 + 17 = 63, so the number playing neither is 80 − 63 = 17. (b)(i) 15 of the 80 students play both, so P(H ∩ S) = 15/80 = 3/16 (divide both by 5). (b)(ii) Of the 46 hockey players, 15 also play squash, so the probability is 15/46. (c) Mutually exclusive events cannot both happen, but 15 students play both sports, so P(H ∩ S) is not 0 and the events are not mutually exclusive.",
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "H",
+            "S"
+          ],
+          "regions": {
+            "H": 31,
+            "S": 17,
+            "HS": 15
+          }
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the number of students who play neither sport.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "17",
+          "numeric_answer": 17,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)(i)",
+          "text": "One of the 80 students is chosen at random. Work out P(H ∩ S). Give your answer as a fraction in its simplest form.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "3/16",
+          "accepted_answers": [
+            "3/16",
+            "15/80",
+            "0.1875"
+          ]
+        },
+        {
+          "label": "(b)(ii)",
+          "text": "One of the students who plays hockey is chosen at random. Work out the probability that this student also plays squash.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "15/46",
+          "accepted_answers": [
+            "15/46",
+            "0.326",
+            "0.3261"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Explain whether playing hockey and playing squash are mutually exclusive events.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "no, because 15 students play both sports",
+          "marking_points": [
+            {
+              "text": "states that the events are not mutually exclusive",
+              "marks": 1,
+              "accepted_variants": [
+                "not mutually exclusive",
+                "no",
+                "they are not"
+              ],
+              "feedback": "Mutually exclusive events have no outcomes in common."
+            },
+            {
+              "text": "because 15 students play both, so the events can happen together",
+              "marks": 1,
+              "accepted_variants": [
+                "15",
+                "both",
+                "overlap",
+                "not zero"
+              ],
+              "feedback": "The overlap of the Venn diagram is not empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A spinner has four sections coloured red, blue, green and white. Jodie spins the spinner 200 times. The bar chart shows her results.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 104,
+      "correct_answer": "(a) blue; (b)(i) 0.17; (b)(ii) 85; (c) no, the results are not close to the 50 expected for each colour",
+      "explanation": "(a) Blue has the tallest bar, at 62. (b)(i) White occurred 34 times out of 200, so the relative frequency is 34 ÷ 200 = 0.17. (b)(ii) An estimate for 500 spins is 0.17 × 500 = 85. (c) If the spinner were fair each colour would be expected about 200 ÷ 4 = 50 times. The results 46, 62, 58 and 34 are some way from 50, in particular white at 34 and blue at 62, so the results do not support the claim that the spinner is fair.",
+      "diagram_kind": "bar_chart",
+      "diagram_spec": {
+        "type": "bar_chart",
+        "params": {
+          "categories": [
+            "Red",
+            "Blue",
+            "Green",
+            "White"
+          ],
+          "values": [
+            46,
+            62,
+            58,
+            34
+          ],
+          "x_label": "Colour",
+          "y_label": "Frequency"
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the colour on which the spinner landed most often.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "blue",
+          "accepted_answers": [
+            "blue",
+            "Blue"
+          ]
+        },
+        {
+          "label": "(b)(i)",
+          "text": "Work out the relative frequency of the spinner landing on white. Give your answer as a decimal.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.17",
+          "numeric_answer": 0.17,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(b)(ii)",
+          "text": "Jodie is going to spin the spinner 500 times. Use your answer to part (b)(i) to work out an estimate for the number of times it will land on white.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "85",
+          "numeric_answer": 85,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "Jodie says the spinner is fair. Explain whether her results support this.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "no, each colour would be expected about 50 times, but the results range from 34 to 62",
+          "marking_points": [
+            {
+              "text": "states that a fair spinner would be expected to land on each colour about 50 times",
+              "marks": 1,
+              "accepted_variants": [
+                "50",
+                "200 ÷ 4",
+                "equally likely",
+                "expected"
+              ],
+              "feedback": "With 200 spins and 4 colours, expect about 50 of each."
+            },
+            {
+              "text": "compares the results with 50 and concludes the spinner may not be fair",
+              "marks": 1,
+              "accepted_variants": [
+                "34",
+                "62",
+                "not fair",
+                "biased",
+                "not close"
+              ],
+              "feedback": "White (34) and blue (62) are a long way from 50."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "Two fair spinners are spun and the two scores are added together. Spinner A has sections numbered 1, 2 and 3. Spinner B has sections numbered 2, 4 and 6. The table shows the possible totals, with one total missing.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 105,
+      "correct_answer": "(a) 9; (b)(i) 4/9; (b)(ii) 1/3; (c) a total of 5 appears twice, so the probability is 2/9",
+      "explanation": "The nine equally likely totals are 3, 4, 5, 5, 6, 7, 7, 8 and 9. (a) The missing total is 3 + 6 = 9. (b)(i) Totals greater than 6 are 7, 7, 8 and 9, which is 4 of the 9 outcomes, so the probability is 4/9. (b)(ii) The even totals are 4, 6 and 8, which is 3 of the 9 outcomes, so the probability is 3/9 = 1/3. (c) A total of 5 comes from 3 + 2 and from 1 + 4, so it occurs twice out of 9 outcomes and the probability is 2/9, not 1/9.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "+",
+          "col_headers": [
+            "1",
+            "2",
+            "3"
+          ],
+          "row_headers": [
+            "2",
+            "4",
+            "6"
+          ],
+          "cells": [
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              5,
+              6,
+              7
+            ],
+            [
+              7,
+              8,
+              null
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the missing total in the table.",
+          "marks": 1,
+          "question_type": "calculation",
+          "correct_answer": "9",
+          "numeric_answer": 9,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)(i)",
+          "text": "Work out the probability that the total is greater than 6.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "4/9",
+          "accepted_answers": [
+            "4/9",
+            "0.444",
+            "0.4444"
+          ]
+        },
+        {
+          "label": "(b)(ii)",
+          "text": "Work out the probability that the total is an even number.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "1/3",
+          "accepted_answers": [
+            "1/3",
+            "3/9",
+            "0.333"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "Alex says that the probability of a total of 5 is 1/9, because there are 9 outcomes in the table. Explain why Alex is wrong.",
+          "marks": 1,
+          "question_type": "structured",
+          "correct_answer": "a total of 5 appears twice, so the probability is 2/9",
+          "marking_points": [
+            {
+              "text": "states that a total of 5 occurs twice, giving a probability of 2/9",
+              "marks": 1,
+              "accepted_variants": [
+                "twice",
+                "2/9",
+                "two",
+                "appears 2 times"
+              ],
+              "feedback": "Count how many cells of the table contain a 5."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

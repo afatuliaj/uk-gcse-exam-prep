@@ -1,0 +1,160 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "OCR",
+  "topic": "Electrons, Waves and Photons",
+  "questions": [
+    {
+      "question_text": "Which observation provides evidence for the particle nature of electromagnetic radiation?",
+      "question_type": "mcq",
+      "options": [
+        "A) Diffraction of light through a narrow slit",
+        "B) The photoelectric effect",
+        "C) Interference in a double-slit experiment",
+        "D) Refraction of light at a boundary"
+      ],
+      "correct_answer": "B) The photoelectric effect",
+      "explanation": "The photoelectric effect can only be explained if light delivers its energy in discrete packets called photons, with one photon interacting with one electron. Diffraction, interference and refraction are all explained by the wave model of light.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Quantum physics",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the energy of a single photon of light of frequency 5.0 x 10^14 Hz. (Planck constant h = 6.63 x 10^-34 J s)",
+      "question_type": "calculation",
+      "correct_answer": "3.3 x 10^-19 J",
+      "numeric_answer": 3.315e-19,
+      "tolerance": 5e-21,
+      "unit": "J",
+      "explanation": "Photon energy E = hf = (6.63 x 10^-34) x (5.0 x 10^14) = 3.315 x 10^-19 J, which is about 3.3 x 10^-19 J.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Photon energy",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A copper wire has a length of 2.0 m and a cross-sectional area of 8.0 x 10^-7 m^2. The resistivity of copper is 1.7 x 10^-8 Ω m. Calculate the resistance of the wire.",
+      "question_type": "calculation",
+      "correct_answer": "0.043 Ω",
+      "numeric_answer": 0.0425,
+      "tolerance": 0.001,
+      "unit": "Ω",
+      "explanation": "R = ρL / A = (1.7 x 10^-8 x 2.0) / (8.0 x 10^-7) = (3.4 x 10^-8) / (8.0 x 10^-7) = 0.0425 Ω, which rounds to 0.043 Ω.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Resistivity",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A battery of electromotive force 6.0 V and internal resistance 0.50 Ω is connected to an external resistor of resistance 2.5 Ω. Calculate the current in the circuit.",
+      "question_type": "calculation",
+      "correct_answer": "2.0 A",
+      "numeric_answer": 2.0,
+      "tolerance": 0.05,
+      "unit": "A",
+      "explanation": "The current is I = emf / (R + r) = 6.0 / (2.5 + 0.50) = 6.0 / 3.0 = 2.0 A. The terminal potential difference is then V = IR = 2.0 x 2.5 = 5.0 V, and the lost volts across the internal resistance is I r = 2.0 x 0.50 = 1.0 V.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Internal resistance",
+      "variation_number": 1,
+      "diagram_kind": "circuit",
+      "diagram_spec": {
+        "type": "circuit",
+        "params": {
+          "arrangement": "series",
+          "emf": "6.0 V",
+          "components": [
+            {
+              "type": "resistor",
+              "label": "r = 0.50 Ω"
+            },
+            {
+              "type": "resistor",
+              "label": "R = 2.5 Ω"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "State what is meant by the threshold frequency in the photoelectric effect, and explain, in terms of photons, why no electrons are emitted from a metal surface when the frequency of the incident light is below the threshold frequency.",
+      "question_type": "structured",
+      "correct_answer": "The threshold frequency is the minimum frequency of light that causes photoemission; below it each photon carries less energy than the work function, so no electron can be released even at high intensity.",
+      "model_answer": "The threshold frequency is the minimum frequency of the incident electromagnetic radiation that will cause electrons to be emitted from the metal surface. In the photon model, light arrives as discrete packets of energy, and one photon interacts with one electron, transferring all of its energy hf to that electron. An electron can only escape if it receives at least the work function of the metal. Below the threshold frequency each photon has energy hf that is less than the work function, so no single photon can give an electron enough energy to escape. Increasing the intensity only supplies more of these low-energy photons, so still no electrons are emitted.",
+      "marking_points": [
+        {
+          "text": "Threshold frequency is the minimum frequency that causes electron emission",
+          "marks": 1,
+          "accepted_variants": [
+            "minimum frequency",
+            "lowest frequency",
+            "photoemission"
+          ],
+          "feedback": "It is the lowest frequency that produces photoemission."
+        },
+        {
+          "text": "One photon interacts with one electron, transferring energy hf",
+          "marks": 1,
+          "accepted_variants": [
+            "one photon one electron",
+            "energy hf",
+            "one to one"
+          ],
+          "feedback": "Each photon gives its energy hf to a single electron."
+        },
+        {
+          "text": "An electron needs at least the work function to escape",
+          "marks": 1,
+          "accepted_variants": [
+            "work function",
+            "minimum energy to escape",
+            "phi"
+          ],
+          "feedback": "The electron must receive at least the work function to leave the metal."
+        },
+        {
+          "text": "Below threshold hf is less than the work function, so no emission even at high intensity",
+          "marks": 1,
+          "accepted_variants": [
+            "hf less than work function",
+            "not enough energy",
+            "intensity does not help"
+          ],
+          "feedback": "If hf is below the work function, extra intensity still cannot release electrons."
+        }
+      ],
+      "explanation": "One mark for defining the threshold frequency, one for the one-photon-one-electron idea, one for needing the work function, and one for explaining why intensity cannot compensate below threshold.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Photoelectric effect",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how a stationary wave is formed on a stretched string that is fixed at both ends. Explain what is meant by a node and an antinode, and state how a stationary wave differs from a progressive wave.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "A stationary wave is formed when two progressive waves of the same frequency and speed travel in opposite directions along the string and superpose. On a string fixed at both ends, a wave sent along the string is reflected at a fixed end and travels back, overlapping the incoming wave. At points where the two waves always meet in antiphase they cancel by destructive interference, giving a node of zero amplitude. At points where they always meet in phase they reinforce by constructive interference, giving an antinode of maximum amplitude. A stationary wave differs from a progressive wave because it transfers no net energy along the string, and its amplitude varies with position from zero at a node to a maximum at an antinode, whereas every point on a progressive wave oscillates with the same amplitude.",
+      "marking_points": [
+        {
+          "text": "Two waves of the same frequency and speed travel in opposite directions and superpose",
+          "marks": 2
+        },
+        {
+          "text": "A node is a point of zero amplitude (destructive interference) and an antinode a point of maximum amplitude (constructive interference)",
+          "marks": 2
+        },
+        {
+          "text": "A stationary wave transfers no net energy and its amplitude varies with position, unlike a progressive wave",
+          "marks": 2
+        }
+      ],
+      "explanation": "A full answer describes superposition of two oppositely travelling waves, defines nodes and antinodes by interference, and gives a valid difference from a progressive wave.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Stationary waves",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,1895 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Probability",
+  "questions": [
+    {
+      "question_text": "A fair six-sided die is rolled once. What is the probability of rolling an even number?",
+      "question_type": "mcq",
+      "options": [
+        "A) 1/6",
+        "B) 1/3",
+        "C) 1/2",
+        "D) 2/3"
+      ],
+      "correct_answer": "C) 1/2",
+      "explanation": "The even numbers on a die are 2, 4 and 6, which is 3 out of 6 outcomes. So P(even) = 3/6 = 1/2.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A fair coin is flipped 80 times. How many times would you expect it to land on heads?",
+      "question_type": "calculation",
+      "correct_answer": "40",
+      "numeric_answer": 40,
+      "tolerance": 0,
+      "explanation": "Expected frequency = probability × number of trials = 1/2 × 80 = 40.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The probability that it rains on any given day is 0.3. Assuming the days are independent, work out the probability that it rains on two days in a row. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.09",
+      "numeric_answer": 0.09,
+      "tolerance": 0,
+      "explanation": "For independent events, multiply the probabilities: 0.3 × 0.3 = 0.09.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Combined events",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Rain",
+              "p": 0.3
+            },
+            {
+              "label": "No rain"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Rain",
+                "p": 0.3
+              },
+              {
+                "label": "No rain"
+              }
+            ],
+            [
+              {
+                "label": "Rain",
+                "p": 0.3
+              },
+              {
+                "label": "No rain"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A spinner can land on A, B or C only. P(A) = 0.2 and P(B) = 0.5. Work out P(C).",
+      "question_type": "calculation",
+      "correct_answer": "0.3",
+      "numeric_answer": 0.3,
+      "tolerance": 0,
+      "explanation": "The probabilities of all outcomes sum to 1, so P(C) = 1 − 0.2 − 0.5 = 0.3.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Outcome",
+          "col_headers": [
+            "A",
+            "B",
+            "C"
+          ],
+          "row_headers": [
+            "Probability"
+          ],
+          "cells": [
+            [
+              0.2,
+              0.5,
+              null
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A bag contains 4 red, 5 blue and 1 yellow bead. One bead is chosen at random. Work out (a) P(red), (b) P(blue), (c) P(not yellow). Give each answer as a fraction.",
+      "question_type": "structured",
+      "correct_answer": "P(red) = 2/5, P(blue) = 1/2, P(not yellow) = 9/10",
+      "model_answer": "There are 10 beads in total. P(red) = 4/10 = 2/5. P(blue) = 5/10 = 1/2. There is 1 yellow bead, so P(not yellow) = 1 − 1/10 = 9/10.",
+      "marking_points": [
+        {
+          "text": "P(red) = 4/10 = 2/5",
+          "marks": 1,
+          "accepted_variants": [
+            "4/10",
+            "2/5"
+          ],
+          "feedback": "4 red beads out of 10."
+        },
+        {
+          "text": "P(blue) = 5/10 = 1/2",
+          "marks": 1,
+          "accepted_variants": [
+            "5/10",
+            "1/2"
+          ],
+          "feedback": "5 blue beads out of 10."
+        },
+        {
+          "text": "P(not yellow) = 9/10",
+          "marks": 1,
+          "accepted_variants": [
+            "9/10"
+          ],
+          "feedback": "Only 1 of the 10 beads is yellow, so 9 are not."
+        }
+      ],
+      "explanation": "Total 10 beads: P(red) = 4/10 = 2/5, P(blue) = 5/10 = 1/2, P(not yellow) = 9/10.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A bag contains 3 red and 2 blue counters. A counter is taken at random, its colour is noted, and it is put back. A second counter is then taken. Work out the probability that both counters are red. Give your answer as a fraction.",
+      "question_type": "structured",
+      "correct_answer": "9/25",
+      "model_answer": "Because the counter is replaced, the probability of red stays the same each time: P(red) = 3/5. For both draws, multiply: 3/5 × 3/5 = 9/25.",
+      "marking_points": [
+        {
+          "text": "P(red) = 3/5 on each draw",
+          "marks": 1,
+          "accepted_variants": [
+            "3/5"
+          ],
+          "feedback": "3 red counters out of 5, and it is replaced so this does not change."
+        },
+        {
+          "text": "Multiplies 3/5 × 3/5",
+          "marks": 1,
+          "accepted_variants": [
+            "3/5 × 3/5",
+            "3/5 x 3/5"
+          ],
+          "feedback": "For both events happening, multiply the probabilities."
+        },
+        {
+          "text": "= 9/25",
+          "marks": 1,
+          "accepted_variants": [
+            "9/25",
+            "0.36"
+          ],
+          "feedback": "3 × 3 = 9 and 5 × 5 = 25."
+        }
+      ],
+      "explanation": "With replacement P(red) = 3/5 each time, so P(both red) = 3/5 × 3/5 = 9/25.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Combined events",
+      "variation_number": 2,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Red"
+            },
+            {
+              "label": "Blue"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ],
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A bag contains only red, green and white counters. There are 7 red counters, 5 green counters and 8 white counters. One counter is taken at random. Write down the probability that it is green. Give your answer as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "1/4",
+      "accepted_answers": [
+        "1/4",
+        "5/20",
+        "0.25",
+        "25%",
+        "one quarter",
+        "a quarter"
+      ],
+      "explanation": "There are 7 + 5 + 8 = 20 counters altogether and 5 of them are green, so P(green) = 5/20 = 1/4.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Single event probability",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The probability that a particular train is late on any day is 0.05. Which word best describes this probability?",
+      "question_type": "mcq",
+      "options": [
+        "A) Impossible",
+        "B) Unlikely",
+        "C) Even chance",
+        "D) Certain"
+      ],
+      "correct_answer": "B) Unlikely",
+      "explanation": "On the probability scale from 0 to 1, a value of 0.05 sits very close to 0, so the event is unlikely but not impossible. Impossible means a probability of exactly 0, an even chance means 0.5 and certain means 1.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Probability scale",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A weather presenter says 'There is a 110% chance of rain tomorrow.' (a) Explain why this statement cannot be correct. (b) Write down the largest value a probability can take.",
+      "question_type": "structured",
+      "correct_answer": "Probabilities run from 0 to 1 (0% to 100%), so 110% is impossible; the largest value is 1",
+      "model_answer": "(a) Every probability lies on a scale from 0 to 1, which is the same as 0% to 100%. A probability of 110% is above the top of the scale, so it cannot happen. (b) The largest possible probability is 1, which means the event is certain.",
+      "marking_points": [
+        {
+          "text": "Probabilities lie between 0 and 1, or 0% and 100%",
+          "marks": 1,
+          "accepted_variants": [
+            "between 0 and 1",
+            "0 to 1",
+            "0% to 100%",
+            "cannot be more than 100%",
+            "cannot exceed 1"
+          ],
+          "feedback": "State the range of the probability scale."
+        },
+        {
+          "text": "The largest probability is 1 (or 100%)",
+          "marks": 1,
+          "accepted_variants": [
+            "1",
+            "100%",
+            "one",
+            "certain"
+          ],
+          "feedback": "A probability of 1 means the event is certain."
+        }
+      ],
+      "explanation": "The probability scale runs from 0 to 1 (0% to 100%), so 110% is impossible. The maximum is 1.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Probability scale",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A biased spinner can land on red, blue, green or yellow only. P(red) = 0.15 and P(blue) = 0.4. The probability of landing on green is twice the probability of landing on yellow. Calculate the probability of landing on yellow.",
+      "question_type": "calculation",
+      "correct_answer": "0.15",
+      "numeric_answer": 0.15,
+      "tolerance": 0,
+      "explanation": "All the probabilities add up to 1, so P(green) + P(yellow) = 1 - 0.15 - 0.4 = 0.45. Writing P(yellow) as y gives green = 2y, so 2y + y = 0.45, that is 3y = 0.45 and y = 0.15.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Probabilities summing to 1",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Colour",
+          "col_headers": [
+            "Red",
+            "Blue",
+            "Green",
+            "Yellow"
+          ],
+          "row_headers": [
+            "Probability"
+          ],
+          "cells": [
+            [
+              0.15,
+              0.4,
+              null,
+              null
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Two fair four-sided dice, each numbered 1, 2, 3 and 4, are rolled and the two scores are added together. (a) Write down how many different outcomes are possible. (b) Calculate the probability that the total is 5. Give your answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "16 outcomes; P(total is 5) = 1/4",
+      "model_answer": "(a) Each die has 4 faces, so there are 4 × 4 = 16 equally likely outcomes. (b) The pairs that total 5 are (1, 4), (2, 3), (3, 2) and (4, 1), which is 4 outcomes. So P(total is 5) = 4/16 = 1/4.",
+      "marking_points": [
+        {
+          "text": "16 possible outcomes",
+          "marks": 1,
+          "accepted_variants": [
+            "16",
+            "4 × 4"
+          ],
+          "feedback": "Each of the 4 scores on the first die pairs with each of the 4 on the second."
+        },
+        {
+          "text": "Identifies the 4 pairs that total 5",
+          "marks": 1,
+          "accepted_variants": [
+            "4",
+            "(1,4)",
+            "1 and 4",
+            "four ways"
+          ],
+          "feedback": "List the pairs systematically: (1,4), (2,3), (3,2), (4,1)."
+        },
+        {
+          "text": "P(total is 5) = 4/16 = 1/4",
+          "marks": 1,
+          "accepted_variants": [
+            "1/4",
+            "4/16",
+            "0.25"
+          ],
+          "feedback": "Divide the number of successful outcomes by 16."
+        }
+      ],
+      "explanation": "There are 4 × 4 = 16 outcomes. Four of them total 5, so the probability is 4/16 = 1/4.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Three fair coins are flipped and the result of each is recorded in order. (a) Write down how many different outcomes are possible. (b) Calculate the probability of getting exactly two heads.",
+      "question_type": "structured",
+      "correct_answer": "8 outcomes; P(exactly two heads) = 3/8",
+      "model_answer": "(a) Each coin has 2 results, so there are 2 × 2 × 2 = 8 outcomes. (b) The outcomes with exactly two heads are HHT, HTH and THH, which is 3 of the 8. So P(exactly two heads) = 3/8.",
+      "marking_points": [
+        {
+          "text": "8 possible outcomes",
+          "marks": 1,
+          "accepted_variants": [
+            "8",
+            "2 × 2 × 2",
+            "2³"
+          ],
+          "feedback": "Each coin doubles the number of outcomes."
+        },
+        {
+          "text": "Identifies HHT, HTH and THH",
+          "marks": 1,
+          "accepted_variants": [
+            "3",
+            "HHT",
+            "HTH",
+            "THH",
+            "three ways"
+          ],
+          "feedback": "Exactly two heads means one tail, and the tail can be in any of three positions."
+        },
+        {
+          "text": "P(exactly two heads) = 3/8",
+          "marks": 1,
+          "accepted_variants": [
+            "3/8",
+            "0.375"
+          ],
+          "feedback": "3 successful outcomes out of 8."
+        }
+      ],
+      "explanation": "There are 2³ = 8 outcomes. Exactly two heads occurs in HHT, HTH and THH, so the probability is 3/8.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Listing outcomes",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The probability that a biased coin lands on heads is 0.35. The coin is flipped 400 times. Calculate the expected number of tails.",
+      "question_type": "calculation",
+      "correct_answer": "260",
+      "numeric_answer": 260,
+      "tolerance": 0,
+      "explanation": "P(tails) = 1 - 0.35 = 0.65. Expected frequency = probability × number of trials = 0.65 × 400 = 260.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A bag contains 60 counters, of which 15 are red. Yusuf takes a counter at random, records its colour and puts it back. He repeats this 200 times. (a) Calculate how many times Yusuf should expect to record a red counter. (b) Explain why Yusuf might not record exactly this number of red counters.",
+      "question_type": "structured",
+      "correct_answer": "50; the expected frequency is only what happens on average, and the results are random",
+      "model_answer": "(a) P(red) = 15/60 = 1/4. Expected frequency = 1/4 × 200 = 50. (b) Each pick is random, so the number of reds will vary from one set of 200 picks to the next. The expected frequency tells you what happens on average over many repeats, not exactly what will happen once.",
+      "marking_points": [
+        {
+          "text": "P(red) = 15/60 = 1/4",
+          "marks": 1,
+          "accepted_variants": [
+            "15/60",
+            "1/4",
+            "0.25"
+          ],
+          "feedback": "Simplify the fraction of red counters."
+        },
+        {
+          "text": "Expected number = 1/4 × 200 = 50",
+          "marks": 1,
+          "accepted_variants": [
+            "50",
+            "200 × 0.25",
+            "1/4 × 200"
+          ],
+          "feedback": "Multiply the probability by the number of trials."
+        },
+        {
+          "text": "Explains that results are random and expected frequency is only an average",
+          "marks": 1,
+          "accepted_variants": [
+            "random",
+            "chance",
+            "only an estimate",
+            "on average",
+            "will vary",
+            "not exact"
+          ],
+          "feedback": "Expected frequency predicts the long-run average, not one particular set of results."
+        }
+      ],
+      "explanation": "P(red) = 15/60 = 1/4, so the expected number of reds = 1/4 × 200 = 50. Because each pick is random, the actual number will usually differ from 50.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Expected frequency",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A spinner is spun 200 times. It lands on red 46 times. Calculate the relative frequency of landing on red. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.23",
+      "numeric_answer": 0.23,
+      "tolerance": 0,
+      "explanation": "Relative frequency = number of successes ÷ number of trials = 46 ÷ 200 = 0.23.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Ellie spins a spinner 20 times. It lands on blue 7 times. Ellie says 'The probability of this spinner landing on blue is 0.35.' (a) Give one reason why Ellie's estimate may not be reliable. (b) Describe how Ellie could get a better estimate.",
+      "question_type": "structured",
+      "correct_answer": "20 spins is a small number of trials, so the estimate is unreliable; she should spin the spinner many more times",
+      "model_answer": "(a) Ellie has only spun the spinner 20 times. With so few trials the relative frequency can be a long way from the true probability, and a different set of 20 spins would probably give a different answer. (b) She should carry out many more spins, for example 500 or 1000, because the relative frequency gets closer to the true probability as the number of trials increases.",
+      "marking_points": [
+        {
+          "text": "The number of trials is too small for a reliable estimate",
+          "marks": 1,
+          "accepted_variants": [
+            "too few trials",
+            "small sample",
+            "only 20",
+            "not enough spins",
+            "20 is too small"
+          ],
+          "feedback": "Comment on the size of the experiment, not on the arithmetic."
+        },
+        {
+          "text": "Repeat the experiment many more times",
+          "marks": 1,
+          "accepted_variants": [
+            "more spins",
+            "more trials",
+            "spin it more times",
+            "increase the number of trials",
+            "1000 spins"
+          ],
+          "feedback": "Relative frequency approaches the true probability as trials increase."
+        }
+      ],
+      "explanation": "46/200 style estimates need many trials. With only 20 spins the relative frequency 7/20 = 0.35 could easily be far from the true probability, so Ellie should repeat the experiment far more times.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A six-sided dice is rolled 500 times. The results are shown below.\n\nScore: 1, 2, 3, 4, 5, 6\nFrequency: 71, 84, 96, 79, 88, 82\n\n(a) Calculate the relative frequency of scoring a 3. (b) Do you think the dice is fair? Give a reason for your answer.",
+      "question_type": "structured",
+      "correct_answer": "0.192; the dice appears fair because every frequency is close to the expected 83",
+      "model_answer": "(a) Relative frequency of a 3 = 96 ÷ 500 = 0.192. (b) If the dice were fair you would expect each score about 500 ÷ 6 = 83 times. Every frequency lies between 71 and 96, which is close to 83, so there is no strong evidence that the dice is biased.",
+      "marking_points": [
+        {
+          "text": "Relative frequency of 3 = 96 ÷ 500 = 0.192",
+          "marks": 1,
+          "accepted_variants": [
+            "0.192",
+            "96/500",
+            "96 ÷ 500"
+          ],
+          "feedback": "Divide the frequency of the score by the total number of rolls."
+        },
+        {
+          "text": "Compares with the expected frequency of about 83 for a fair dice",
+          "marks": 1,
+          "accepted_variants": [
+            "83",
+            "500 ÷ 6",
+            "83.3",
+            "1/6 of 500"
+          ],
+          "feedback": "A fair dice would give each score about one sixth of the time."
+        },
+        {
+          "text": "Concludes the dice looks fair because all the frequencies are close to 83",
+          "marks": 1,
+          "accepted_variants": [
+            "fair",
+            "close to 83",
+            "no evidence of bias",
+            "roughly equal",
+            "similar frequencies"
+          ],
+          "feedback": "Judge fairness by how close the results are to the expected values."
+        }
+      ],
+      "explanation": "96 ÷ 500 = 0.192. A fair dice would give about 500 ÷ 6 = 83 of each score, and all six frequencies (71 to 96) sit close to 83, so the dice looks fair.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 3,
+      "diagram_kind": "bar_chart",
+      "diagram_spec": {
+        "type": "bar_chart",
+        "params": {
+          "categories": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "values": [
+            71,
+            84,
+            96,
+            79,
+            88,
+            82
+          ],
+          "x_label": "Score",
+          "y_label": "Frequency"
+        }
+      }
+    },
+    {
+      "question_text": "80 students each chose one activity. The results are shown below.\n\n(a) Calculate how many of the 80 students are boys. (b) One of the 80 students is chosen at random. Calculate the probability that this student is a girl who chose netball. Give your answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "40 boys; P(girl who chose netball) = 9/40",
+      "model_answer": "(a) Boys = 22 + 5 + 13 = 40. (b) 18 of the 80 students are girls who chose netball, so the probability = 18/80 = 9/40.",
+      "marking_points": [
+        {
+          "text": "Number of boys = 22 + 5 + 13 = 40",
+          "marks": 1,
+          "accepted_variants": [
+            "40",
+            "22 + 5 + 13"
+          ],
+          "feedback": "Add the three boys' figures."
+        },
+        {
+          "text": "Identifies 18 girls who chose netball out of 80 students",
+          "marks": 1,
+          "accepted_variants": [
+            "18/80",
+            "18 out of 80",
+            "18"
+          ],
+          "feedback": "Read the single cell for girls and netball, and use 80 as the total."
+        },
+        {
+          "text": "Probability = 9/40",
+          "marks": 1,
+          "accepted_variants": [
+            "9/40",
+            "0.225",
+            "18/80"
+          ],
+          "feedback": "Divide the numerator and denominator by 2."
+        }
+      ],
+      "explanation": "Boys = 22 + 5 + 13 = 40. Girls choosing netball = 18, so P = 18/80 = 9/40.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Two-way tables",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Boys",
+            "Girls"
+          ],
+          "row_headers": [
+            "Football",
+            "Netball",
+            "Swimming"
+          ],
+          "cells": [
+            [
+              22,
+              9
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              13,
+              13
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "In a survey of 120 adults, 70 are men. 45 of the men have a full driving licence. Altogether 82 of the adults have a full driving licence. One of the 120 adults is chosen at random. Calculate the probability that this adult is a woman who does not have a full driving licence.",
+      "question_type": "short_answer",
+      "correct_answer": "13/120",
+      "accepted_answers": [
+        "13/120",
+        "0.108",
+        "0.1083",
+        "13 out of 120",
+        "13 over 120"
+      ],
+      "explanation": "Women = 120 - 70 = 50. Women with a full licence = 82 - 45 = 37. Women without a full licence = 50 - 37 = 13. So the probability = 13/120.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Two-way tables",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Full licence",
+            "No licence",
+            "Total"
+          ],
+          "row_headers": [
+            "Men",
+            "Women",
+            "Total"
+          ],
+          "cells": [
+            [
+              45,
+              null,
+              70
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              82,
+              null,
+              120
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "60 people were asked how they travel to work. The results are shown below.\n\nA student says 'Nine men walk to work but only six women do, so walking to work is more popular with men than with women.' Explain why the student's reasoning is wrong, and use the figures to make a correct comparison.",
+      "question_type": "structured",
+      "correct_answer": "The student compared raw numbers; there are 40 men and only 20 women, and 9/40 = 0.225 against 6/20 = 0.3, so walking is more popular with women",
+      "model_answer": "There are 15 + 16 + 9 = 40 men but only 8 + 6 + 6 = 20 women in the survey, so you cannot compare the raw numbers directly. The proportion of men who walk is 9/40 = 0.225, or 22.5%, and the proportion of women who walk is 6/20 = 0.3, or 30%. A higher proportion of women walk to work, so the student's conclusion is the wrong way round.",
+      "marking_points": [
+        {
+          "text": "Identifies that there are more men (40) than women (20) in the survey, so raw totals cannot be compared",
+          "marks": 1,
+          "accepted_variants": [
+            "40 men",
+            "20 women",
+            "different totals",
+            "more men than women",
+            "not the same number"
+          ],
+          "feedback": "Unequal group sizes make raw counts misleading."
+        },
+        {
+          "text": "Calculates the proportions 9/40 = 0.225 and 6/20 = 0.3",
+          "marks": 1,
+          "accepted_variants": [
+            "9/40",
+            "6/20",
+            "0.225",
+            "0.3",
+            "22.5%",
+            "30%"
+          ],
+          "feedback": "Divide each walking figure by its own group total."
+        },
+        {
+          "text": "Concludes that a higher proportion of women walk to work",
+          "marks": 1,
+          "accepted_variants": [
+            "women",
+            "more popular with women",
+            "higher proportion of women",
+            "student is wrong"
+          ],
+          "feedback": "State the correct comparison, not just the error."
+        }
+      ],
+      "explanation": "Men total 40 and women total 20, so proportions are needed: 9/40 = 22.5% of men walk against 6/20 = 30% of women. Walking is in fact more popular with women.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Two-way tables",
+      "variation_number": 3,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "",
+          "col_headers": [
+            "Men",
+            "Women"
+          ],
+          "row_headers": [
+            "Bus",
+            "Car",
+            "Walk"
+          ],
+          "cells": [
+            [
+              15,
+              8
+            ],
+            [
+              16,
+              6
+            ],
+            [
+              9,
+              6
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "120 people took a driving test. 75 of them were taking the test for the first time. Of those taking the test for the first time, 48 passed. Altogether 81 of the 120 people passed. (a) Calculate how many of the people who were not taking the test for the first time failed. (b) One of the 120 people is chosen at random. Calculate the probability that this person passed. Give your answer as a decimal.",
+      "question_type": "structured",
+      "correct_answer": "12 failed; P(passed) = 0.675",
+      "model_answer": "Not taking the test for the first time = 120 - 75 = 45. Of the passes, 81 - 48 = 33 were not first-time candidates, so the number of non-first-time candidates who failed = 45 - 33 = 12. P(passed) = 81/120 = 0.675.",
+      "marking_points": [
+        {
+          "text": "Not first time = 120 - 75 = 45",
+          "marks": 1,
+          "accepted_variants": [
+            "45",
+            "120 - 75"
+          ],
+          "feedback": "Subtract the first-time candidates from the total."
+        },
+        {
+          "text": "Passes among non-first-time candidates = 81 - 48 = 33",
+          "marks": 1,
+          "accepted_variants": [
+            "33",
+            "81 - 48"
+          ],
+          "feedback": "Split the 81 passes between the two groups."
+        },
+        {
+          "text": "Failures among non-first-time candidates = 45 - 33 = 12",
+          "marks": 1,
+          "accepted_variants": [
+            "12",
+            "45 - 33"
+          ],
+          "feedback": "Each group splits into passes and failures."
+        },
+        {
+          "text": "P(passed) = 81/120 = 0.675",
+          "marks": 1,
+          "accepted_variants": [
+            "0.675",
+            "81/120",
+            "27/40"
+          ],
+          "feedback": "Divide the total passes by 120."
+        }
+      ],
+      "explanation": "45 were not first-time candidates; 81 - 48 = 33 of them passed, so 45 - 33 = 12 failed. P(pass) = 81/120 = 0.675.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Frequency trees",
+      "variation_number": 1,
+      "diagram_kind": "frequency_tree",
+      "diagram_spec": {
+        "type": "frequency_tree",
+        "params": {
+          "total": 120,
+          "first": [
+            {
+              "label": "First",
+              "n": 75
+            },
+            {
+              "label": "Not first"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Pass",
+                "n": 48
+              },
+              {
+                "label": "Fail"
+              }
+            ],
+            [
+              {
+                "label": "Pass"
+              },
+              {
+                "label": "Fail"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "200 students were asked whether they walk to school. 130 said yes. Of the 130 who walk, 78 are in Year 11. Of the students who do not walk, 25 are in Year 11. Calculate the probability that a student chosen at random from the 200 is in Year 11. Give your answer as a decimal.",
+      "question_type": "calculation",
+      "correct_answer": "0.515",
+      "numeric_answer": 0.515,
+      "tolerance": 0,
+      "explanation": "Year 11 students who walk = 78 and Year 11 students who do not walk = 25, so the total number in Year 11 = 78 + 25 = 103. P(Year 11) = 103/200 = 0.515.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Frequency trees",
+      "variation_number": 2,
+      "diagram_kind": "frequency_tree",
+      "diagram_spec": {
+        "type": "frequency_tree",
+        "params": {
+          "total": 200,
+          "first": [
+            {
+              "label": "Walk",
+              "n": 130
+            },
+            {
+              "label": "Not walk"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Year 11",
+                "n": 78
+              },
+              {
+                "label": "Not Year 11"
+              }
+            ],
+            [
+              {
+                "label": "Year 11",
+                "n": 25
+              },
+              {
+                "label": "Not Year 11"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A bag contains 5 green sweets and 3 yellow sweets. Two sweets are taken at random, one after the other, and they are not replaced. Calculate the probability that both sweets are green. Give your answer as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "5/14",
+      "accepted_answers": [
+        "5/14",
+        "20/56",
+        "0.357",
+        "0.3571"
+      ],
+      "explanation": "There are 8 sweets, so P(first is green) = 5/8. After a green sweet is removed there are 4 green sweets out of 7 left, so P(second is green) = 4/7. Multiplying along the branches, P(both green) = 5/8 × 4/7 = 20/56 = 5/14.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Green"
+            },
+            {
+              "label": "Yellow"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Green"
+              },
+              {
+                "label": "Yellow"
+              }
+            ],
+            [
+              {
+                "label": "Green"
+              },
+              {
+                "label": "Yellow"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A box contains 4 red pens and 6 blue pens. Two pens are taken at random, one after the other, and they are not replaced. Calculate the probability that the two pens are different colours. Give your answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "8/15",
+      "model_answer": "There are 10 pens. P(red then blue) = 4/10 × 6/9 = 24/90. P(blue then red) = 6/10 × 4/9 = 24/90. The two orders are separate outcomes, so add them: 24/90 + 24/90 = 48/90 = 8/15.",
+      "marking_points": [
+        {
+          "text": "P(red then blue) = 4/10 × 6/9",
+          "marks": 1,
+          "accepted_variants": [
+            "4/10 × 6/9",
+            "24/90",
+            "4/10 x 6/9"
+          ],
+          "feedback": "After a red pen is taken, 6 of the remaining 9 pens are blue."
+        },
+        {
+          "text": "P(blue then red) = 6/10 × 4/9",
+          "marks": 1,
+          "accepted_variants": [
+            "6/10 × 4/9",
+            "24/90",
+            "6/10 x 4/9"
+          ],
+          "feedback": "The other order must be counted too."
+        },
+        {
+          "text": "Adds the two products",
+          "marks": 1,
+          "accepted_variants": [
+            "24/90 + 24/90",
+            "48/90",
+            "adds"
+          ],
+          "feedback": "Different colours can happen in two ways, so add the probabilities."
+        },
+        {
+          "text": "Answer 8/15",
+          "marks": 1,
+          "accepted_variants": [
+            "8/15",
+            "0.533",
+            "48/90"
+          ],
+          "feedback": "Simplify 48/90 by dividing by 6."
+        }
+      ],
+      "explanation": "P(red then blue) = 4/10 × 6/9 = 24/90 and P(blue then red) = 6/10 × 4/9 = 24/90. Total = 48/90 = 8/15.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 2,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Red"
+            },
+            {
+              "label": "Blue"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ],
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A drawer contains 12 socks: 7 are black and 5 are grey. Two socks are taken at random without replacement. Given that the first sock taken is black, calculate the probability that the second sock is also black. Give your answer as a fraction.",
+      "question_type": "short_answer",
+      "correct_answer": "6/11",
+      "accepted_answers": [
+        "6/11",
+        "0.545",
+        "0.5455"
+      ],
+      "explanation": "Once a black sock has been taken, 11 socks remain and 6 of them are black. So the probability that the second sock is black is 6/11.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Conditional probability",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Black"
+            },
+            {
+              "label": "Grey"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Black"
+              },
+              {
+                "label": "Grey"
+              }
+            ],
+            [
+              {
+                "label": "Black"
+              },
+              {
+                "label": "Grey"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "40 people were asked whether they own a car and whether they own a bicycle.\n\n24 own a car.\n15 own a bicycle.\n9 own both a car and a bicycle.\n\nOne of the people who owns a car is chosen at random. Calculate the probability that this person also owns a bicycle. Give your answer as a fraction in its simplest form.",
+      "question_type": "short_answer",
+      "correct_answer": "3/8",
+      "accepted_answers": [
+        "3/8",
+        "9/24",
+        "0.375"
+      ],
+      "explanation": "The choice is restricted to the 24 car owners, and 9 of those also own a bicycle. So the probability = 9/24 = 3/8.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Conditional probability",
+      "variation_number": 2,
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "Bicycle",
+            "Car"
+          ],
+          "regions": {
+            "BicycleCar": 9
+          }
+        }
+      }
+    },
+    {
+      "question_text": "In a group of 50 students, 28 study Biology, 22 study Chemistry and 10 study both Biology and Chemistry. Calculate how many of the 50 students study neither Biology nor Chemistry.",
+      "question_type": "calculation",
+      "correct_answer": "10",
+      "numeric_answer": 10,
+      "tolerance": 0,
+      "explanation": "Students who study only Biology = 28 - 10 = 18 and students who study only Chemistry = 22 - 10 = 12. Adding the 10 who study both gives 18 + 12 + 10 = 40 students who study at least one subject. So 50 - 40 = 10 study neither.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Venn diagrams",
+      "variation_number": 1,
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "Chemistry",
+            "Biology"
+          ],
+          "regions": {
+            "ChemistryBiology": 10
+          }
+        }
+      }
+    },
+    {
+      "question_text": "Set A = {factors of 12} and set B = {even numbers less than 13}. (a) Write down the numbers that are in both set A and set B. (b) A number is chosen at random from the whole numbers 1 to 12. Calculate the probability that it is in set A but not in set B. Give your answer as a fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "2, 4, 6 and 12 are in both; P = 1/6",
+      "model_answer": "Set A = {1, 2, 3, 4, 6, 12} and set B = {2, 4, 6, 8, 10, 12}. (a) The numbers in both sets are 2, 4, 6 and 12. (b) The numbers in A but not in B are 1 and 3, which is 2 numbers out of the 12, so the probability = 2/12 = 1/6.",
+      "marking_points": [
+        {
+          "text": "Numbers in both sets are 2, 4, 6 and 12",
+          "marks": 1,
+          "accepted_variants": [
+            "2, 4, 6, 12",
+            "2 4 6 12",
+            "2,4,6,12"
+          ],
+          "feedback": "List the factors of 12 first, then pick out the even ones."
+        },
+        {
+          "text": "Identifies 1 and 3 as the numbers in A but not in B",
+          "marks": 1,
+          "accepted_variants": [
+            "1 and 3",
+            "1, 3",
+            "1,3"
+          ],
+          "feedback": "The odd factors of 12 that are 12 or less are 1 and 3."
+        },
+        {
+          "text": "Probability = 2/12 = 1/6",
+          "marks": 1,
+          "accepted_variants": [
+            "1/6",
+            "2/12",
+            "0.167"
+          ],
+          "feedback": "Two successful numbers out of twelve."
+        }
+      ],
+      "explanation": "A = {1, 2, 3, 4, 6, 12}, B = {2, 4, 6, 8, 10, 12}. In both: 2, 4, 6, 12. In A only: 1 and 3, so P = 2/12 = 1/6.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Venn diagrams",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The probability that Aisha is late for school on any day is 0.15. The probability that her brother Omar is late on any day is 0.2. (a) Calculate the probability that on a particular day exactly one of them is late. (b) Write down one assumption you have made.",
+      "question_type": "structured",
+      "correct_answer": "0.29; assuming the two events are independent",
+      "model_answer": "(a) Exactly one is late in two ways. P(Aisha late and Omar not late) = 0.15 × 0.8 = 0.12. P(Aisha not late and Omar late) = 0.85 × 0.2 = 0.17. Adding gives 0.12 + 0.17 = 0.29. (b) The assumption is that the two events are independent, that is whether Aisha is late does not affect whether Omar is late. In practice they may travel together, so this may not be true.",
+      "marking_points": [
+        {
+          "text": "P(Aisha late and Omar not late) = 0.15 × 0.8 = 0.12",
+          "marks": 1,
+          "accepted_variants": [
+            "0.15 × 0.8",
+            "0.12"
+          ],
+          "feedback": "Use 1 - 0.2 = 0.8 for Omar not being late."
+        },
+        {
+          "text": "P(Aisha not late and Omar late) = 0.85 × 0.2 = 0.17",
+          "marks": 1,
+          "accepted_variants": [
+            "0.85 × 0.2",
+            "0.17"
+          ],
+          "feedback": "Use 1 - 0.15 = 0.85 for Aisha not being late."
+        },
+        {
+          "text": "Adds the two cases",
+          "marks": 1,
+          "accepted_variants": [
+            "0.12 + 0.17",
+            "adds",
+            "add the two"
+          ],
+          "feedback": "Exactly one late can happen in either order, so add."
+        },
+        {
+          "text": "Probability = 0.29",
+          "marks": 1,
+          "accepted_variants": [
+            "0.29",
+            "29%"
+          ],
+          "feedback": "0.12 + 0.17 = 0.29."
+        },
+        {
+          "text": "States the assumption that the two events are independent",
+          "marks": 1,
+          "accepted_variants": [
+            "independent",
+            "independence",
+            "one does not affect the other",
+            "not linked"
+          ],
+          "feedback": "Multiplying probabilities only works if the events are independent."
+        }
+      ],
+      "explanation": "0.15 × 0.8 = 0.12 and 0.85 × 0.2 = 0.17, giving 0.29. The multiplication assumes the two events are independent.",
+      "marks": 5,
+      "difficulty": "higher",
+      "subcategory": "Combined events",
+      "variation_number": 3,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Late",
+              "p": 0.15
+            },
+            {
+              "label": "Not late"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Late",
+                "p": 0.2
+              },
+              {
+                "label": "Not late"
+              }
+            ],
+            [
+              {
+                "label": "Late",
+                "p": 0.2
+              },
+              {
+                "label": "Not late"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A restaurant menu offers 4 starters, 6 main courses and 3 desserts. A customer chooses one of each. Calculate the number of different three-course meals that are possible.",
+      "question_type": "calculation",
+      "correct_answer": "72",
+      "numeric_answer": 72,
+      "tolerance": 0,
+      "explanation": "Each starter can be paired with each main course and each dessert, so the number of meals = 4 × 6 × 3 = 72.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Product rule for counting",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A password is made from 2 letters chosen from A to Z followed by 3 digits chosen from 0 to 9. Letters may be repeated and digits may be repeated. (a) Calculate the number of different passwords that are possible. (b) A password is chosen at random. Calculate the probability that it starts with the letter Z.",
+      "question_type": "structured",
+      "correct_answer": "676 000 passwords; P(starts with Z) = 1/26",
+      "model_answer": "(a) There are 26 choices for each letter and 10 for each digit, so the number of passwords = 26 × 26 × 10 × 10 × 10 = 676 × 1000 = 676 000. (b) Only the first letter matters and each of the 26 letters is equally likely, so the probability = 1/26.",
+      "marking_points": [
+        {
+          "text": "26 × 26 = 676 for the two letters",
+          "marks": 1,
+          "accepted_variants": [
+            "676",
+            "26 × 26",
+            "26²"
+          ],
+          "feedback": "Each letter can be any of 26, and repeats are allowed."
+        },
+        {
+          "text": "10 × 10 × 10 = 1000 for the three digits",
+          "marks": 1,
+          "accepted_variants": [
+            "1000",
+            "10³",
+            "10 × 10 × 10"
+          ],
+          "feedback": "Each digit can be any of 10."
+        },
+        {
+          "text": "Total = 676 000",
+          "marks": 1,
+          "accepted_variants": [
+            "676000",
+            "676 000",
+            "676,000"
+          ],
+          "feedback": "Multiply the letter count by the digit count."
+        },
+        {
+          "text": "P(starts with Z) = 1/26",
+          "marks": 1,
+          "accepted_variants": [
+            "1/26",
+            "26000/676000",
+            "0.0385"
+          ],
+          "feedback": "One of the 26 equally likely first letters is Z."
+        }
+      ],
+      "explanation": "26 × 26 × 10 × 10 × 10 = 676 000 passwords. The first letter is Z in 1 case out of 26, so P = 1/26.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Product rule for counting",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A bag contains n counters. 6 of the counters are red. A counter is taken at random and the probability that it is red is 2/7. Calculate the value of n.",
+      "question_type": "calculation",
+      "correct_answer": "21",
+      "numeric_answer": 21,
+      "tolerance": 0,
+      "explanation": "The probability of a red counter is 6/n, so 6/n = 2/7. Cross-multiplying gives 2n = 42, so n = 21. Check: 6/21 = 2/7.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Algebraic probability",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A bag contains 5 red counters and x blue counters. A counter is taken at random, its colour is recorded, and it is put back. A second counter is then taken at random. The probability that both counters are red is 1/9. Show that x = 10. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "x = 10",
+      "model_answer": "There are 5 + x counters altogether, so P(red) = 5/(5 + x) on each pick because the counter is replaced. P(both red) = 5/(5 + x) × 5/(5 + x) = 25/(5 + x)². Setting this equal to 1/9 gives 25 × 9 = (5 + x)², so (5 + x)² = 225 and 5 + x = 15. Therefore x = 10.",
+      "marking_points": [
+        {
+          "text": "P(red) = 5/(5 + x) on each pick",
+          "marks": 1,
+          "accepted_variants": [
+            "5/(5 + x)",
+            "5/(5+x)",
+            "5 over 5 + x"
+          ],
+          "feedback": "The counter is replaced, so the probability is the same both times."
+        },
+        {
+          "text": "Forms the equation 25/(5 + x)² = 1/9",
+          "marks": 1,
+          "accepted_variants": [
+            "25/(5 + x)²",
+            "25/(5+x)^2 = 1/9",
+            "squares the probability"
+          ],
+          "feedback": "Multiply the two independent probabilities."
+        },
+        {
+          "text": "(5 + x)² = 225",
+          "marks": 1,
+          "accepted_variants": [
+            "225",
+            "(5 + x)² = 225",
+            "5 + x = 15"
+          ],
+          "feedback": "Cross-multiply to clear the fractions."
+        },
+        {
+          "text": "x = 10",
+          "marks": 1,
+          "accepted_variants": [
+            "10",
+            "x = 10"
+          ],
+          "feedback": "Take the positive square root, then subtract 5."
+        }
+      ],
+      "explanation": "P(red) = 5/(5 + x), so 25/(5 + x)² = 1/9, giving (5 + x)² = 225, 5 + x = 15 and x = 10.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Algebraic probability",
+      "variation_number": 2
+    },
+    {
+      "question_text": "80 students took a driving theory test. 45 of the students were male. 36 of the male students passed. In total 61 students passed the test. The frequency tree shows some of this information.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Frequency trees",
+      "variation_number": 90,
+      "correct_answer": "(a) 35; (b) 19; (c) 25/80 (5/16); (d) 36 out of the 45 male students passed, so the probability is 36/45",
+      "explanation": "(a) The number of female students is 80 − 45 = 35. (b) The number of male students who failed is 45 − 36 = 9. The number of female students who passed is 61 − 36 = 25, so the number of female students who failed is 35 − 25 = 10. The total number who failed is 9 + 10 = 19, which also equals 80 − 61 = 19. (c) 25 of the 80 students were female and passed, so the probability is 25/80 = 5/16 = 0.3125. (d) 36/80 is the probability that a student chosen from all 80 is a male who passed. For a student known to be male, the probability of passing is 36/45 = 0.8.",
+      "diagram_kind": "frequency_tree",
+      "diagram_spec": {
+        "type": "frequency_tree",
+        "params": {
+          "total": 80,
+          "first": [
+            {
+              "label": "Male",
+              "n": 45
+            },
+            {
+              "label": "Female"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Pass",
+                "n": 36
+              },
+              {
+                "label": "Fail"
+              }
+            ],
+            [
+              {
+                "label": "Pass"
+              },
+              {
+                "label": "Fail"
+              }
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the number of female students.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "35",
+          "accepted_answers": [
+            "35",
+            "35 students"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate the number of students who failed the test.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "19",
+          "numeric_answer": 19,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "One of the 80 students is chosen at random. Find the probability that this student is a female who passed the test.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "25/80 (5/16)",
+          "accepted_answers": [
+            "25/80",
+            "5/16",
+            "0.3125",
+            "0.313",
+            "31.25%"
+          ]
+        },
+        {
+          "label": "(d)",
+          "text": "A student says that the probability a male student passed is 36/80. Describe the error the student has made.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the student has divided by the total of 80 instead of the 45 male students; the correct probability is 36/45, which is 0.8",
+          "marking_points": [
+            {
+              "text": "the student has divided by the total of 80 instead of the 45 male students",
+              "marks": 1,
+              "accepted_variants": [
+                "80",
+                "total",
+                "wrong denominator",
+                "all students"
+              ],
+              "feedback": "The 36 passes come from the 45 males only."
+            },
+            {
+              "text": "the correct probability is 36/45, which is 0.8",
+              "marks": 1,
+              "accepted_variants": [
+                "36/45",
+                "0.8",
+                "4/5",
+                "80%"
+              ],
+              "feedback": "36 ÷ 45 = 0.8."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "There are 30 students in a class. 18 of them study French and 14 of them study Spanish. 4 students study neither language. In the diagram, F stands for the students who study French and S stands for the students who study Spanish.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Venn diagrams",
+      "variation_number": 91,
+      "correct_answer": "(a) 12; (b) 6; (c) 14/30 (7/15); (d) the 6 students who study both have been counted twice",
+      "explanation": "(a) The diagram shows 12 students in the French circle only. (b) The four regions must total 30, so the number who study both languages is 30 − 12 − 8 − 4 = 6. This agrees with 18 + 14 − 26 = 6, since 30 − 4 = 26 students study at least one language. (c) 14 of the 30 students study Spanish, so the probability is 14/30 = 7/15 = 0.467 to 3 decimal places. (d) Adding 18/30 and 14/30 counts the 6 students who study both languages twice. The correct probability of studying at least one language is 26/30 = 13/15.",
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "F",
+            "S"
+          ],
+          "regions": {
+            "F": 12,
+            "S": 8,
+            "none": 4
+          }
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the number of students who study French but not Spanish.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "12",
+          "accepted_answers": [
+            "12",
+            "12 students"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate the number of students who study both French and Spanish.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "6",
+          "numeric_answer": 6,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "One of the 30 students is chosen at random. Find the probability that this student studies Spanish.",
+          "marks": 2,
+          "question_type": "short_answer",
+          "correct_answer": "14/30 (7/15)",
+          "accepted_answers": [
+            "14/30",
+            "7/15",
+            "0.467",
+            "0.4667",
+            "46.7%"
+          ]
+        },
+        {
+          "label": "(d)",
+          "text": "A student says the probability that a randomly chosen student studies at least one of the two languages is 18/30 + 14/30 = 32/30. Describe the error the student has made.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the 6 students who study both languages have been counted twice; a probability cannot be greater than 1; the correct answer is 26/30 or 13/15",
+          "marking_points": [
+            {
+              "text": "the 6 students who study both languages have been counted twice",
+              "marks": 1,
+              "accepted_variants": [
+                "counted twice",
+                "double counted",
+                "both",
+                "overlap"
+              ],
+              "feedback": "The overlap is included in each of the two totals."
+            },
+            {
+              "text": "a probability cannot be greater than 1; the correct answer is 26/30 or 13/15",
+              "marks": 1,
+              "accepted_variants": [
+                "26/30",
+                "13/15",
+                "greater than 1",
+                "cannot exceed 1"
+              ],
+              "feedback": "26 of the 30 students study at least one language."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A bag contains 5 red counters and 3 blue counters. Two counters are taken from the bag at random, without replacement. The tree diagram shows the possible outcomes.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Tree diagrams",
+      "variation_number": 92,
+      "correct_answer": "(a) 5/8; (b) 15/28; (c) the second counter is taken from only 7 counters, so the probability changes",
+      "explanation": "(a) There are 5 red counters out of 8, so the probability the first counter is red is 5/8. (b) After one counter is taken only 7 remain. P(red then blue) = 5/8 × 3/7 = 15/56 and P(blue then red) = 3/8 × 5/7 = 15/56. The two colours are different in either order, so the probability is 15/56 + 15/56 = 30/56 = 15/28 = 0.536 to 3 decimal places. (c) Because the first counter is not replaced, the second probability has denominator 7, so P(both blue) = 3/8 × 2/7 = 6/56 = 3/28.",
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Red"
+            },
+            {
+              "label": "Blue"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ],
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the probability that the first counter taken is red.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "5/8",
+          "accepted_answers": [
+            "5/8",
+            "0.625",
+            "62.5%"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate the probability that the two counters taken are different colours.",
+          "marks": 3,
+          "question_type": "short_answer",
+          "correct_answer": "15/28",
+          "accepted_answers": [
+            "15/28",
+            "30/56",
+            "0.536",
+            "0.5357",
+            "53.6%"
+          ]
+        },
+        {
+          "label": "(c)",
+          "text": "A student says the probability that both counters are blue is 3/8 × 3/8. Describe the error the student has made.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the counter is not replaced, so the second probability is 2/7",
+          "marking_points": [
+            {
+              "text": "the student has treated the second pick as if the first counter was replaced",
+              "marks": 1,
+              "accepted_variants": [
+                "replaced",
+                "replacement",
+                "same denominator",
+                "8 again"
+              ],
+              "feedback": "Only 7 counters remain for the second pick."
+            },
+            {
+              "text": "the correct calculation is 3/8 × 2/7, giving 3/28",
+              "marks": 1,
+              "accepted_variants": [
+                "3/8 x 2/7",
+                "2/7",
+                "3/28",
+                "6/56"
+              ],
+              "feedback": "One blue counter has already been removed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A four-sided spinner has sections numbered 1, 2, 3 and 4. Ria spins the spinner 200 times. The table shows her results.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Relative frequency",
+      "variation_number": 93,
+      "correct_answer": "(a) 56; (b) 0.3; (c) 150; (d) relative frequency only estimates the probability, and results vary at random",
+      "explanation": "(a) The table shows the spinner landed on 3 a total of 56 times. (b) Relative frequency = 60 ÷ 200 = 0.3. (c) Expected frequency = probability × number of spins = 0.3 × 500 = 150. (d) The relative frequency is based on one set of 200 spins, so it is only an estimate of the true probability. Each new set of spins gives slightly different results, so 150 is an estimate rather than an exact prediction.",
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Number",
+          "col_headers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "row_headers": [
+            "Frequency"
+          ],
+          "cells": [
+            [
+              38,
+              60,
+              56,
+              46
+            ]
+          ]
+        }
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the number of times the spinner landed on 3.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "56",
+          "accepted_answers": [
+            "56",
+            "56 times"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Calculate the relative frequency of the spinner landing on 2. Give your answer as a decimal.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.3",
+          "numeric_answer": 0.3,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(c)",
+          "text": "Ria spins the spinner 500 more times. Estimate the number of times it will land on 2.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "150",
+          "numeric_answer": 150,
+          "tolerance": 0
+        },
+        {
+          "label": "(d)",
+          "text": "Explain why your answer to part (c) is only an estimate.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "relative frequency estimates the probability, and random results vary",
+          "marking_points": [
+            {
+              "text": "the relative frequency is based on a limited number of trials, so it only estimates the probability",
+              "marks": 1,
+              "accepted_variants": [
+                "estimate",
+                "sample",
+                "200 spins",
+                "not exact"
+              ],
+              "feedback": "A different set of spins would give a different relative frequency."
+            },
+            {
+              "text": "the outcomes are random, so future results will not match the prediction exactly",
+              "marks": 1,
+              "accepted_variants": [
+                "random",
+                "chance",
+                "vary",
+                "will not be exactly"
+              ],
+              "feedback": "Randomness means the actual count will differ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A restaurant menu offers 4 starters, 6 main courses and 3 desserts. A meal consists of one starter, one main course and one dessert.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Product rule for counting",
+      "variation_number": 94,
+      "correct_answer": "(a) 72; (b) 48; (c) the fish dishes are 2 of the 6 main courses, so the probability is 2/6 (1/3)",
+      "explanation": "(a) By the product rule, the number of different meals is 4 × 6 × 3 = 72. (b) With 5 desserts the number of meals becomes 4 × 6 × 5 = 120, so there are 120 − 72 = 48 more meals. (c) There are 13 items on the menu altogether, but the main course is chosen only from the 6 main courses. Two of those 6 contain fish, so the probability is 2/6 = 1/3.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Calculate the number of different meals that can be chosen.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "72",
+          "numeric_answer": 72,
+          "tolerance": 0
+        },
+        {
+          "label": "(b)",
+          "text": "The restaurant adds 2 more desserts to the menu. Calculate how many more different meals are now possible.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "48",
+          "numeric_answer": 48,
+          "tolerance": 0
+        },
+        {
+          "label": "(c)",
+          "text": "Two of the main courses contain fish. A student says the probability that a randomly chosen meal has a main course containing fish is 2/13, because 2 of the 13 items on the menu contain fish. Describe the error the student has made.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "the student has used all 13 menu items instead of only the 6 main courses; the correct probability is 2/6, which simplifies to 1/3",
+          "marking_points": [
+            {
+              "text": "the student has used all 13 menu items instead of only the 6 main courses",
+              "marks": 1,
+              "accepted_variants": [
+                "13",
+                "all the items",
+                "wrong denominator",
+                "starters and desserts"
+              ],
+              "feedback": "Only the main course can contain fish."
+            },
+            {
+              "text": "the correct probability is 2/6, which simplifies to 1/3",
+              "marks": 1,
+              "accepted_variants": [
+                "2/6",
+                "1/3",
+                "0.333",
+                "one third"
+              ],
+              "feedback": "2 of the 6 main courses contain fish."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

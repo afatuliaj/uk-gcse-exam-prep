@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Chemical Changes",
+  "questions": [
+    {
+      "question_text": "Which ion is always produced when an acid is dissolved in water?",
+      "question_type": "mcq",
+      "options": ["A) Hydroxide ions, OH⁻", "B) Hydrogen ions, H⁺", "C) Sodium ions, Na⁺", "D) Chloride ions, Cl⁻"],
+      "correct_answer": "B) Hydrogen ions, H⁺",
+      "explanation": "Acids are substances that produce H⁺ ions in aqueous solution. Alkalis produce OH⁻ ions. The more H⁺ ions, the lower the pH.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Acids and Alkalis",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Magnesium reacts with hydrochloric acid: Mg + 2HCl → MgCl₂ + H₂. If 0.5 mol of hydrochloric acid reacts completely, how many moles of hydrogen gas are produced?",
+      "question_type": "calculation",
+      "correct_answer": "0.25 mol",
+      "numeric_answer": 0.25,
+      "tolerance": 0,
+      "unit": "mol",
+      "explanation": "The equation shows 2 mol of HCl produces 1 mol of H₂, a 2:1 ratio. So moles of H₂ = 0.5 ÷ 2 = 0.25 mol.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Reacting Moles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Zinc reacts with sulfuric acid: Zn + H₂SO₄ → ZnSO₄ + H₂. Calculate the mass of zinc sulfate (ZnSO₄) formed from 0.2 mol of zinc. (Ar: Zn = 65, S = 32, O = 16)",
+      "question_type": "calculation",
+      "correct_answer": "32.2 g",
+      "numeric_answer": 32.2,
+      "tolerance": 0.1,
+      "unit": "g",
+      "explanation": "The ratio of Zn to ZnSO₄ is 1:1, so 0.2 mol of ZnSO₄ forms. Mr of ZnSO₄ = 65 + 32 + (4 × 16) = 65 + 32 + 64 = 161. Mass = moles × Mr = 0.2 × 161 = 32.2 g.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Reacting Masses",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A student adds magnesium, zinc and copper to separate samples of dilute hydrochloric acid. Magnesium fizzes vigorously, zinc fizzes slowly, and copper does not react. Put the three metals in order of reactivity (most reactive first) and explain your reasoning.",
+      "question_type": "structured",
+      "correct_answer": "Magnesium, zinc, copper. The more vigorous the fizzing, the more reactive the metal; copper does not react so it is the least reactive.",
+      "model_answer": "The order of reactivity, most reactive first, is magnesium, then zinc, then copper. The more vigorously a metal reacts with the acid (the faster it fizzes and gives off hydrogen), the more reactive it is. Magnesium fizzes vigorously so it is the most reactive. Zinc fizzes slowly so it is less reactive. Copper does not react at all, so it is the least reactive and is below hydrogen in the reactivity series.",
+      "marking_points": [
+        {"text": "Order: magnesium, zinc, copper (most to least reactive)", "marks": 1, "accepted_variants": ["magnesium zinc copper", "Mg Zn Cu", "magnesium then zinc then copper"], "feedback": "Rank by how strongly each reacts."},
+        {"text": "The more vigorous the reaction (faster fizzing), the more reactive the metal", "marks": 1, "accepted_variants": ["more vigorous more reactive", "faster reaction more reactive", "more bubbles more reactive"], "feedback": "Rate of fizzing shows reactivity."},
+        {"text": "Copper does not react so it is the least reactive (below hydrogen)", "marks": 1, "accepted_variants": ["copper least reactive", "copper does not react", "copper below hydrogen"], "feedback": "No reaction means copper is least reactive."}
+      ],
+      "explanation": "Correct order plus reasoning based on the vigour of the reaction and copper being unreactive.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Reactivity Series",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Molten lead bromide (PbBr₂) is electrolysed. Name the product formed at each electrode and explain, in terms of ions and electrons, why each product forms where it does.",
+      "question_type": "structured",
+      "correct_answer": "Lead forms at the cathode because Pb²⁺ ions gain electrons (reduction); bromine forms at the anode because Br⁻ ions lose electrons (oxidation).",
+      "model_answer": "Lead is formed at the cathode (the negative electrode). The positive lead ions (Pb²⁺) are attracted to it and gain electrons, which is reduction, forming lead atoms. Bromine is formed at the anode (the positive electrode). The negative bromide ions (Br⁻) are attracted to it and lose electrons, which is oxidation, forming bromine molecules.",
+      "marking_points": [
+        {"text": "Lead forms at the cathode (negative electrode)", "marks": 1, "accepted_variants": ["lead at cathode", "lead negative electrode"], "feedback": "The metal forms at the negative cathode."},
+        {"text": "Pb²⁺ ions gain electrons (are reduced) at the cathode", "marks": 1, "accepted_variants": ["gain electrons", "reduced", "Pb2+ gains electrons"], "feedback": "Positive ions gain electrons at the cathode."},
+        {"text": "Bromine forms at the anode (positive electrode)", "marks": 1, "accepted_variants": ["bromine at anode", "bromine positive electrode"], "feedback": "The non-metal forms at the positive anode."},
+        {"text": "Br⁻ ions lose electrons (are oxidised) at the anode", "marks": 1, "accepted_variants": ["lose electrons", "oxidised", "Br- loses electrons"], "feedback": "Negative ions lose electrons at the anode."}
+      ],
+      "explanation": "Cathode: Pb²⁺ reduced to lead. Anode: Br⁻ oxidised to bromine. Credit correct electrode names and the electron transfer.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Electrolysis",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how to prepare pure, dry crystals of copper sulfate from copper oxide (an insoluble base) and dilute sulfuric acid. Give the practical steps in order. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Add copper oxide to warm dilute sulfuric acid a little at a time until no more will dissolve, so that the copper oxide is in excess. The excess makes sure that all the acid has reacted. Filter the mixture to remove the unreacted excess copper oxide, leaving blue copper sulfate solution as the filtrate. Gently heat the filtrate to evaporate some of the water, until crystals just begin to form (the point of crystallisation). Then leave the solution to cool slowly so that crystals of copper sulfate form. Finally remove the crystals and pat them dry with filter paper or leave them to dry.",
+      "marking_points": [
+        {"text": "Add copper oxide to warm dilute sulfuric acid", "marks": 1},
+        {"text": "Add until no more reacts, so the copper oxide is in excess and all the acid is used up", "marks": 1},
+        {"text": "Filter to remove the unreacted excess copper oxide", "marks": 1},
+        {"text": "Warm the filtrate to evaporate some water to the point of crystallisation", "marks": 1},
+        {"text": "Leave to cool slowly so crystals form, then remove and dry the crystals", "marks": 2}
+      ],
+      "explanation": "Credit adding excess base, filtering, crystallisation by evaporation and cooling, then drying.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Making Salts",
+      "variation_number": 1
+    }
+  ]
+}

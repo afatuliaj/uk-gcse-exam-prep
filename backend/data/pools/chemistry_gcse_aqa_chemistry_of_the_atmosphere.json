@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Chemistry of the Atmosphere",
+  "questions": [
+    {
+      "question_text": "Approximately what percentage of the Earth's atmosphere today is nitrogen?",
+      "question_type": "mcq",
+      "options": ["A) 21%", "B) 78%", "C) 50%", "D) 0.04%"],
+      "correct_answer": "B) 78%",
+      "explanation": "The modern atmosphere is about 78% nitrogen and about 21% oxygen, with small amounts of other gases such as argon and carbon dioxide (about 0.04%).",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Composition of the Atmosphere",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car emits 120 g of carbon dioxide per kilometre. Calculate the mass of carbon dioxide it emits on a journey of 50 km.",
+      "question_type": "calculation",
+      "correct_answer": "6000 g",
+      "numeric_answer": 6000,
+      "tolerance": 0,
+      "unit": "g",
+      "explanation": "Mass of carbon dioxide = emissions per km × distance = 120 × 50 = 6000 g.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Carbon Footprint",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A country reduced its annual carbon dioxide emissions from 500 million tonnes to 400 million tonnes. Calculate the percentage decrease in emissions.",
+      "question_type": "calculation",
+      "correct_answer": "20%",
+      "numeric_answer": 20,
+      "tolerance": 0.1,
+      "unit": "%",
+      "explanation": "Decrease = 500 − 400 = 100 million tonnes. Percentage decrease = (100 ÷ 500) × 100 = 20%.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Atmospheric Data",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Carbon dioxide and methane are greenhouse gases. Describe how greenhouse gases keep the Earth warm (the greenhouse effect).",
+      "question_type": "structured",
+      "correct_answer": "Short wavelength radiation from the Sun passes through the atmosphere and is absorbed by the Earth; the Earth re-emits energy as longer wavelength (infrared) radiation; greenhouse gases absorb this radiation and re-radiate some of it back towards the Earth, keeping it warm.",
+      "model_answer": "Short wavelength radiation from the Sun passes through the atmosphere and is absorbed by the Earth's surface, warming it. The warm Earth then emits energy back out as longer wavelength (infrared) radiation. Greenhouse gases such as carbon dioxide and methane absorb this outgoing longer wavelength radiation. They then re-radiate the energy in all directions, including back towards the Earth's surface, which keeps the Earth warmer than it would otherwise be.",
+      "marking_points": [
+        {"text": "Short wavelength radiation from the Sun passes through the atmosphere and is absorbed by the Earth", "marks": 1, "accepted_variants": ["short wavelength absorbed by Earth", "sun's radiation absorbed by surface", "radiation warms the Earth"], "feedback": "Incoming solar radiation is absorbed by the surface."},
+        {"text": "The Earth emits energy as longer wavelength (infrared) radiation", "marks": 1, "accepted_variants": ["Earth emits infrared", "re-emits longer wavelength", "gives out infrared"], "feedback": "The Earth radiates longer wavelength (infrared)."},
+        {"text": "Greenhouse gases absorb this longer wavelength radiation", "marks": 1, "accepted_variants": ["greenhouse gases absorb infrared", "absorb outgoing radiation", "gases absorb the radiation"], "feedback": "Greenhouse gases absorb the outgoing radiation."},
+        {"text": "and re-radiate some of it back towards the Earth, keeping it warm", "marks": 1, "accepted_variants": ["re-radiate back to Earth", "radiate energy back", "keeps Earth warm"], "feedback": "Some energy is sent back to the surface."}
+      ],
+      "explanation": "Credit the four stages: absorption of short wavelength, re-emission as infrared, absorption by greenhouse gases, and re-radiation back to Earth.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "The Greenhouse Effect",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Burning fuels can release carbon monoxide and sulfur dioxide. For each gas, state how it is produced and give one problem it causes.",
+      "question_type": "structured",
+      "correct_answer": "Carbon monoxide is produced by incomplete combustion and is toxic (poisonous). Sulfur dioxide is produced when sulfur impurities in a fuel burn and it causes acid rain.",
+      "model_answer": "Carbon monoxide is produced by the incomplete combustion of a fuel, when there is not enough oxygen. Carbon monoxide is toxic; it is a colourless, odourless gas that reduces the amount of oxygen the blood can carry. Sulfur dioxide is produced when fuels that contain sulfur impurities are burned. Sulfur dioxide dissolves in water in the atmosphere and causes acid rain, and it can also cause breathing (respiratory) problems.",
+      "marking_points": [
+        {"text": "Carbon monoxide is produced by incomplete combustion (not enough oxygen)", "marks": 1, "accepted_variants": ["incomplete combustion", "not enough oxygen", "partial combustion"], "feedback": "Carbon monoxide forms when combustion is incomplete."},
+        {"text": "Carbon monoxide is toxic (poisonous)", "marks": 1, "accepted_variants": ["toxic", "poisonous", "reduces oxygen in blood"], "feedback": "Carbon monoxide is a toxic gas."},
+        {"text": "Sulfur dioxide is produced when sulfur impurities in the fuel are burned", "marks": 1, "accepted_variants": ["sulfur impurities burn", "sulfur in fuel", "burning sulfur"], "feedback": "Sulfur in the fuel is oxidised to sulfur dioxide."},
+        {"text": "Sulfur dioxide causes acid rain", "marks": 1, "accepted_variants": ["acid rain", "respiratory problems", "breathing problems"], "feedback": "Sulfur dioxide leads to acid rain."}
+      ],
+      "explanation": "Credit the origin and one problem for each of carbon monoxide and sulfur dioxide.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Atmospheric Pollutants",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how the Earth's atmosphere has changed from its early atmosphere to the atmosphere today. Include how the level of carbon dioxide decreased and how oxygen was produced. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "During the first billion years the Earth's surface was very volcanic. This intense volcanic activity released mainly carbon dioxide, along with water vapour and small amounts of methane and ammonia, and there was little or no oxygen. As the Earth cooled, the water vapour condensed to form the oceans. Carbon dioxide then decreased because a lot of it dissolved in the oceans, and carbonates and sediments were formed; carbon also became locked up in fossil fuels and sedimentary rocks. Later, algae and green plants evolved and carried out photosynthesis, which removed carbon dioxide and produced oxygen. Over billions of years the level of oxygen gradually built up, allowing animals to evolve, until today the atmosphere is about 78% nitrogen, 21% oxygen and small amounts of other gases.",
+      "marking_points": [
+        {"text": "Early atmosphere formed by volcanic activity, mainly carbon dioxide with water vapour and little or no oxygen", "marks": 2},
+        {"text": "As the Earth cooled, water vapour condensed to form the oceans", "marks": 1},
+        {"text": "Carbon dioxide decreased as it dissolved in the oceans and became locked in carbonates, sediments and fossil fuels", "marks": 1},
+        {"text": "Algae and plants photosynthesised, removing carbon dioxide and producing oxygen, giving the modern atmosphere", "marks": 2}
+      ],
+      "explanation": "Credit the volcanic early atmosphere, formation of oceans, removal of carbon dioxide, and production of oxygen by photosynthesis.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Evolution of the Atmosphere",
+      "variation_number": 1
+    }
+  ]
+}

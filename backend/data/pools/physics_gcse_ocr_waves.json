@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Waves",
+  "questions": [
+    {
+      "question_text": "Which of the following is a longitudinal wave?",
+      "question_type": "mcq",
+      "options": ["A) A light wave", "B) A water wave", "C) A sound wave", "D) A wave on a rope"],
+      "correct_answer": "C) A sound wave",
+      "explanation": "In a longitudinal wave the vibrations are parallel to the direction the wave travels. A sound wave is longitudinal, made of compressions and rarefactions. Light, water waves and waves on a rope are transverse, where the vibrations are at right angles to the direction of travel.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Types of wave",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wave has a frequency of 50 Hz and a wavelength of 6 m. Calculate the speed of the wave.",
+      "question_type": "calculation",
+      "correct_answer": "300 m/s",
+      "numeric_answer": 300,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "wave speed = frequency × wavelength = 50 × 6 = 300 m/s.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Wave speed",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sound wave travels through air at a speed of 340 m/s. The frequency of the sound is 170 Hz. Calculate the wavelength of the sound.",
+      "question_type": "calculation",
+      "correct_answer": "2 m",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "m",
+      "explanation": "wave speed = frequency × wavelength, so wavelength = wave speed ÷ frequency = 340 ÷ 170 = 2 m.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Wave speed",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A wave has a frequency of 25 Hz. Calculate the period of the wave.",
+      "question_type": "calculation",
+      "correct_answer": "0.04 s",
+      "numeric_answer": 0.04,
+      "tolerance": 0.001,
+      "unit": "s",
+      "explanation": "period = 1 ÷ frequency = 1 ÷ 25 = 0.04 s.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Period and frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The electromagnetic spectrum is a continuous spectrum of transverse waves. (a) Name the part of the spectrum that has the longest wavelength. (b) Name the part used to send signals to and from satellites and mobile phones. (c) State one everyday use of infrared radiation. (d) State one danger to the body of ultraviolet radiation.",
+      "question_type": "structured",
+      "correct_answer": "(a) Radio waves. (b) Microwaves. (c) Infrared is used for cooking, heating, remote controls or thermal imaging. (d) Ultraviolet can cause skin cancer, damage to the eyes or premature ageing of the skin.",
+      "model_answer": "The part of the electromagnetic spectrum with the longest wavelength is radio waves. Microwaves are used to send signals to and from satellites and mobile phones. Infrared radiation is used for cooking and heating, in remote controls and in thermal imaging cameras. A danger of ultraviolet radiation is that it can cause skin cancer, damage the eyes or age the skin prematurely.",
+      "marking_points": [
+        {"text": "Longest wavelength part is radio waves", "marks": 1, "accepted_variants": ["radio", "radio waves"], "feedback": "Radio waves have the longest wavelength."},
+        {"text": "Microwaves are used for satellite and mobile phone signals", "marks": 1, "accepted_variants": ["microwaves", "microwave"], "feedback": "Microwaves pass through the atmosphere to satellites."},
+        {"text": "A valid use of infrared radiation", "marks": 1, "accepted_variants": ["cooking", "heating", "grill", "remote control", "thermal imaging", "night vision"], "feedback": "Infrared is used in heating and remote controls."},
+        {"text": "A valid danger of ultraviolet radiation", "marks": 1, "accepted_variants": ["skin cancer", "cancer", "eye damage", "blindness", "ageing skin", "sunburn"], "feedback": "Ultraviolet can harm skin and eyes."}
+      ],
+      "explanation": "One mark each for radio waves, microwaves, a valid infrared use and a valid ultraviolet danger.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Electromagnetic spectrum",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A ray of light travels from air into a glass block, entering the surface at an angle to the normal. Explain what happens to the speed, wavelength and direction of the light, and explain why the light changes direction.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "When light passes from air into glass it slows down because glass is optically denser than air. Because the light hits the surface at an angle, one side of the wave enters the glass and slows down before the other side. This makes the wave change direction, bending towards the normal. The frequency of the light stays the same, but because the speed decreases the wavelength also decreases inside the glass. When the light leaves the glass and returns to air it speeds up again and bends away from the normal.",
+      "marking_points": [
+        {"text": "The light slows down when it enters the glass because glass is optically denser than air", "marks": 2},
+        {"text": "Because it meets the surface at an angle, the change in speed makes the light change direction and bend towards the normal", "marks": 2},
+        {"text": "The frequency stays the same but the wavelength decreases in the glass", "marks": 2}
+      ],
+      "explanation": "Credit the decrease in speed, the change of direction towards the normal caused by the speed change, and the decrease in wavelength at constant frequency.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Refraction",
+      "variation_number": 1
+    }
+  ]
+}

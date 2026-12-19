@@ -1,0 +1,92 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Particles and Radiation",
+  "questions": [
+    {
+      "question_text": "Which of the following particles is a lepton?",
+      "question_type": "mcq",
+      "options": ["A) proton", "B) neutron", "C) pion", "D) electron"],
+      "correct_answer": "D) electron",
+      "explanation": "Leptons are fundamental particles that do not feel the strong interaction; the electron is a lepton. The proton and neutron are baryons (made of quarks) and the pion is a meson.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Classification of particles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Calculate the energy of a photon of visible light of frequency 5.0 × 10¹⁴ Hz. (Planck constant h = 6.63 × 10⁻³⁴ J s.)",
+      "question_type": "calculation",
+      "correct_answer": "3.3 × 10⁻¹⁹ J",
+      "numeric_answer": 3.315e-19,
+      "tolerance": 5e-21,
+      "unit": "J",
+      "explanation": "E = hf = 6.63 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.315 × 10⁻¹⁹ J, which rounds to 3.3 × 10⁻¹⁹ J.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Photons",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A metal surface has a work function of 2.0 eV. Calculate the threshold frequency of light needed to release photoelectrons from it. (1 eV = 1.60 × 10⁻¹⁹ J, h = 6.63 × 10⁻³⁴ J s.)",
+      "question_type": "calculation",
+      "correct_answer": "4.8 × 10¹⁴ Hz",
+      "numeric_answer": 4.83e14,
+      "tolerance": 5e12,
+      "unit": "Hz",
+      "explanation": "Work function φ = 2.0 × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹⁹ J. At the threshold, hf₀ = φ, so f₀ = φ ÷ h = 3.2 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 4.83 × 10¹⁴ Hz.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Photoelectric effect",
+      "variation_number": 1
+    },
+    {
+      "question_text": "An electron travels at a speed of 2.0 × 10⁶ m/s. Calculate its de Broglie wavelength. (h = 6.63 × 10⁻³⁴ J s, mass of electron = 9.11 × 10⁻³¹ kg.)",
+      "question_type": "calculation",
+      "correct_answer": "3.6 × 10⁻¹⁰ m",
+      "numeric_answer": 3.64e-10,
+      "tolerance": 5e-12,
+      "unit": "m",
+      "explanation": "λ = h ÷ (mv) = 6.63 × 10⁻³⁴ ÷ (9.11 × 10⁻³¹ × 2.0 × 10⁶) = 6.63 × 10⁻³⁴ ÷ 1.822 × 10⁻²⁴ = 3.64 × 10⁻¹⁰ m.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Wave-particle duality",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State the quark composition of a proton and of a neutron, and show that each gives the correct total charge.",
+      "question_type": "structured",
+      "correct_answer": "Proton = uud (charge +1); neutron = udd (charge 0).",
+      "model_answer": "A proton is made of two up quarks and one down quark (uud). Its charge is (+2/3) + (+2/3) + (-1/3) = +1. A neutron is made of one up quark and two down quarks (udd). Its charge is (+2/3) + (-1/3) + (-1/3) = 0.",
+      "marking_points": [
+        {"text": "Proton is uud", "marks": 1, "accepted_variants": ["uud", "up up down"], "feedback": "Two up, one down."},
+        {"text": "Proton charge: 2/3 + 2/3 - 1/3 = +1", "marks": 1, "accepted_variants": ["+1", "2/3 + 2/3 - 1/3"], "feedback": "Charges of the quarks sum to +1."},
+        {"text": "Neutron is udd", "marks": 1, "accepted_variants": ["udd", "up down down"], "feedback": "One up, two down."},
+        {"text": "Neutron charge: 2/3 - 1/3 - 1/3 = 0", "marks": 1, "accepted_variants": ["0", "2/3 - 1/3 - 1/3"], "feedback": "Charges of the quarks sum to zero."}
+      ],
+      "explanation": "Up quark charge = +2/3, down quark charge = -1/3. Summing gives +1 for the proton and 0 for the neutron.",
+      "marks": 4,
+      "difficulty": "AS",
+      "subcategory": "Quarks",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how observations of the photoelectric effect support the idea that light behaves as particles (photons) rather than only as a wave. Refer to the effects of the frequency and the intensity of the light.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Photoelectrons are only emitted when the frequency of the light is at or above a threshold frequency, no matter how intense the light is. Wave theory predicts that any frequency should eventually free electrons if the light is bright enough, so it cannot explain the threshold. Increasing the frequency above the threshold increases the maximum kinetic energy of the emitted electrons, while increasing the intensity increases the number emitted per second but not their maximum kinetic energy. This is explained by the photon model: light arrives in discrete packets of energy E = hf, one photon transfers its energy to one electron, and only if hf exceeds the work function is the electron released. Emission is also instantaneous, which the photon model explains but wave theory does not.",
+      "marking_points": [
+        {"text": "Emission only above a threshold frequency, independent of intensity", "marks": 2},
+        {"text": "Increasing frequency raises maximum KE; increasing intensity raises rate of emission only", "marks": 2},
+        {"text": "Photon model: E = hf, one photon to one electron, explains threshold and instant emission", "marks": 2}
+      ],
+      "explanation": "Rewards the threshold observation, the separate roles of frequency and intensity, and the one-photon-one-electron explanation.",
+      "marks": 6,
+      "difficulty": "AS",
+      "subcategory": "Photoelectric effect",
+      "variation_number": 1
+    }
+  ]
+}

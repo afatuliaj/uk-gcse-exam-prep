@@ -1,0 +1,163 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "AQA",
+  "topic": "Atomic Structure",
+  "questions": [
+    {
+      "question_text": "What is the relative charge of a neutron?",
+      "question_type": "mcq",
+      "options": [
+        "A) +1",
+        "B) −1",
+        "C) 0",
+        "D) +2"
+      ],
+      "correct_answer": "C) 0",
+      "explanation": "A proton has a relative charge of +1 and an electron has a relative charge of −1. A neutron has no charge, so its relative charge is 0.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Structure of the atom",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radioactive isotope has a half-life of 5 years. A sample has an initial count rate of 800 counts per minute. Calculate the count rate after 15 years.",
+      "question_type": "calculation",
+      "correct_answer": "100 counts/minute",
+      "numeric_answer": 100,
+      "tolerance": 0,
+      "unit": "counts/minute",
+      "explanation": "15 years is 15 ÷ 5 = 3 half-lives. The count rate halves each half-life: 800 → 400 → 200 → 100. So after 15 years the count rate is 100 counts/minute.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Half-life",
+      "variation_number": 1,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (years)",
+          "y_label": "Count rate (counts/minute)"
+        }
+      }
+    },
+    {
+      "question_text": "An atom of sodium has a mass number of 23 and an atomic number of 11. Calculate the number of neutrons in the atom.",
+      "question_type": "calculation",
+      "correct_answer": "12",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "explanation": "number of neutrons = mass number − atomic number = 23 − 11 = 12. This value is a count of particles, so it has no unit.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Isotopes",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A radioactive isotope has a half-life of 6 days. Calculate the time taken for the activity of a sample to fall to one eighth of its original value.",
+      "question_type": "calculation",
+      "correct_answer": "18 days",
+      "numeric_answer": 18,
+      "tolerance": 0,
+      "unit": "days",
+      "explanation": "One eighth is (½)³, which is 3 half-lives. Time = 3 × 6 = 18 days.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Half-life",
+      "variation_number": 2,
+      "diagram_kind": "line_graph",
+      "diagram_spec": {
+        "type": "line_graph",
+        "params": {
+          "curve": "decay",
+          "x_label": "Time (days)",
+          "y_label": "Activity (Bq)"
+        }
+      }
+    },
+    {
+      "question_text": "Alpha, beta and gamma are three types of nuclear radiation. (a) State what an alpha particle is made of. (b) State which of the three types is the most ionising. (c) Describe the penetrating power of beta radiation and state what can stop it.",
+      "question_type": "structured",
+      "correct_answer": "(a) Two protons and two neutrons (a helium nucleus). (b) Alpha. (c) Beta is moderately penetrating and is stopped by a few millimetres of aluminium.",
+      "model_answer": "An alpha particle is made of two protons and two neutrons, which is the same as a helium nucleus. Alpha radiation is the most ionising of the three types. Beta radiation is moderately penetrating, more penetrating than alpha but less than gamma, and it is stopped by a few millimetres of aluminium.",
+      "marking_points": [
+        {
+          "text": "An alpha particle is two protons and two neutrons, or a helium nucleus",
+          "marks": 1,
+          "accepted_variants": [
+            "two protons and two neutrons",
+            "helium nucleus",
+            "2 protons 2 neutrons"
+          ],
+          "feedback": "An alpha particle is a helium nucleus."
+        },
+        {
+          "text": "Alpha is the most ionising",
+          "marks": 1,
+          "accepted_variants": [
+            "alpha"
+          ],
+          "feedback": "Alpha is the most ionising but the least penetrating."
+        },
+        {
+          "text": "Beta is moderately penetrating",
+          "marks": 1,
+          "accepted_variants": [
+            "moderately penetrating",
+            "medium",
+            "more than alpha",
+            "less than gamma"
+          ],
+          "feedback": "Beta sits between alpha and gamma for penetration."
+        },
+        {
+          "text": "Beta is stopped by a few millimetres of aluminium",
+          "marks": 1,
+          "accepted_variants": [
+            "aluminium",
+            "few mm of aluminium",
+            "3 mm aluminium",
+            "thin metal"
+          ],
+          "feedback": "A few millimetres of aluminium stops beta."
+        }
+      ],
+      "explanation": "One mark for the make-up of alpha, one for alpha being most ionising, and two for the penetration of beta and what stops it.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Types of nuclear radiation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how the alpha particle scattering experiment changed the accepted model of the atom. Refer to the plum pudding model and the nuclear model in your answer.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Before the experiment, the plum pudding model described the atom as a ball of positive charge with tiny negative electrons spread through it. In the alpha particle scattering experiment, alpha particles were fired at a very thin sheet of gold foil. Most of the alpha particles passed straight through the foil, which showed that the atom is mostly empty space. A small number were deflected through large angles and a very few bounced almost straight back. This showed that the positive charge and most of the mass of the atom must be concentrated in a very small central region. This central region was named the nucleus. These results could not be explained by the plum pudding model and led to the nuclear model, in which a tiny, dense, positively charged nucleus is surrounded by electrons.",
+      "marking_points": [
+        {
+          "text": "The plum pudding model was a ball of positive charge with electrons spread through it",
+          "marks": 1
+        },
+        {
+          "text": "Alpha particles were fired at thin gold foil and most passed straight through, showing the atom is mostly empty space",
+          "marks": 2
+        },
+        {
+          "text": "A few alpha particles were deflected or bounced back, showing a small, dense, positively charged nucleus",
+          "marks": 2
+        },
+        {
+          "text": "The results led to the nuclear model, with mass and positive charge concentrated in a central nucleus surrounded by electrons",
+          "marks": 1
+        }
+      ],
+      "explanation": "Credit the plum pudding starting point, the key observations from the foil experiment, and the conclusion of a small dense nucleus in the nuclear model.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Development of the atomic model",
+      "variation_number": 1
+    }
+  ]
+}

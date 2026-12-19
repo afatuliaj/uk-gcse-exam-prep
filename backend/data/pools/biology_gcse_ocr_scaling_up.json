@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Scaling Up",
+  "questions": [
+    {
+      "question_text": "Which process describes the net movement of water molecules across a partially permeable membrane from a dilute solution to a more concentrated solution?",
+      "question_type": "mcq",
+      "options": ["A) Diffusion", "B) Osmosis", "C) Active transport", "D) Respiration"],
+      "correct_answer": "B) Osmosis",
+      "explanation": "Osmosis is the net movement of water across a partially permeable membrane from a region of higher water potential (dilute) to lower water potential (concentrated). Diffusion moves other particles down a gradient and active transport moves particles against a gradient using energy.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Transport in and out of cells",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the type of cell division that produces two genetically identical diploid daughter cells for growth and repair.",
+      "question_type": "short_answer",
+      "correct_answer": "Mitosis",
+      "accepted_answers": ["mitosis"],
+      "explanation": "Mitosis produces two genetically identical daughter cells and is used for growth, repair and asexual reproduction.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Cell division",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the process that moves mineral ions from a low concentration in the soil into a root hair cell at a higher concentration, using energy from respiration.",
+      "question_type": "short_answer",
+      "correct_answer": "Active transport",
+      "accepted_answers": ["active transport"],
+      "explanation": "Active transport moves particles against a concentration gradient (from low to high concentration) and requires energy released by respiration.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Transport in and out of cells",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The heart pumps blood around the body in a double circulatory system. (a) Name the blood vessel that carries oxygenated blood away from the heart to the body. (b) Name the type of blood vessel that has thick, muscular, elastic walls to withstand high pressure. (c) State one way a capillary is adapted for efficient exchange of substances.",
+      "question_type": "structured",
+      "correct_answer": "aorta; artery; walls one cell thick",
+      "model_answer": "The aorta carries oxygenated blood from the heart to the body. Arteries have thick, muscular and elastic walls to withstand high pressure. Capillaries are adapted for exchange because their walls are only one cell thick, giving a short diffusion distance.",
+      "marking_points": [
+        { "text": "aorta", "marks": 1, "accepted_variants": ["aorta"], "feedback": "The aorta is the main artery carrying oxygenated blood to the body." },
+        { "text": "artery", "marks": 1, "accepted_variants": ["artery", "arteries"], "feedback": "Arteries carry blood at high pressure so have thick muscular walls." },
+        { "text": "walls are one cell thick giving a short diffusion distance", "marks": 1, "accepted_variants": ["one cell thick", "thin walls", "short diffusion distance", "permeable walls"], "feedback": "Thin capillary walls shorten the distance substances must diffuse." }
+      ],
+      "explanation": "Aorta for oxygenated blood to the body, artery for thick muscular walls, capillary adaptation is its one-cell-thick wall.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "The heart and circulation",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain why large multicellular organisms need specialised exchange surfaces and transport systems, whereas single-celled organisms do not.",
+      "question_type": "structured",
+      "correct_answer": "Single-celled organisms have a large surface area to volume ratio so diffusion is enough, but large organisms have a small ratio so diffusion alone is too slow.",
+      "model_answer": "A single-celled organism has a large surface area to volume ratio, so diffusion across its surface is fast enough to supply all its needs over a short distance. A large multicellular organism has a small surface area to volume ratio and a much greater diffusion distance, so diffusion alone is too slow to supply every cell. It therefore needs specialised exchange surfaces (such as lungs) and transport systems (such as the blood) to move substances quickly.",
+      "marking_points": [
+        { "text": "single-celled organisms have a large surface area to volume ratio", "marks": 1, "accepted_variants": ["large surface area to volume", "high surface area to volume ratio", "large SA to V"], "feedback": "Small organisms have relatively large surface areas." },
+        { "text": "diffusion across the surface is fast enough over a short distance", "marks": 1, "accepted_variants": ["diffusion is enough", "short diffusion distance", "diffusion is sufficient"], "feedback": "Diffusion alone meets the needs of a small organism." },
+        { "text": "large organisms have a small surface area to volume ratio", "marks": 1, "accepted_variants": ["small surface area to volume", "low surface area to volume ratio", "small SA to V"], "feedback": "As organisms get bigger the ratio decreases." },
+        { "text": "diffusion alone is too slow over long distances, so exchange surfaces and transport systems are needed", "marks": 1, "accepted_variants": ["diffusion too slow", "long distance", "transport system needed", "exchange surface needed"], "feedback": "Large organisms need lungs, blood and similar systems." }
+      ],
+      "explanation": "Award marks for the ratio comparison and the consequence for diffusion in small and large organisms.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Surface area to volume ratio",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Describe how water is transported through a plant, and explain how the rate of transpiration is affected by temperature, light intensity and air movement.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Water is absorbed from the soil by root hair cells by osmosis. It then travels up the plant through the xylem vessels from the roots to the leaves, in a continuous flow called the transpiration stream. In the leaves the water evaporates and diffuses out through the stomata as water vapour. A higher temperature increases the rate of transpiration because water evaporates faster. A higher light intensity increases the rate because the stomata open wider to allow photosynthesis. More air movement (wind) increases the rate because it removes water vapour from around the leaf, keeping a steep concentration gradient.",
+      "marking_points": [
+        { "text": "water is absorbed by root hair cells by osmosis", "marks": 1 },
+        { "text": "water travels up the xylem from roots to leaves in the transpiration stream", "marks": 2 },
+        { "text": "water evaporates and diffuses out of the stomata as water vapour", "marks": 1 },
+        { "text": "higher temperature, higher light intensity and more air movement all increase the rate", "marks": 2 }
+      ],
+      "explanation": "Credit the pathway (root hairs, xylem, stomata) and the effect of each of the three factors on rate.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Transport in plants",
+      "variation_number": 6
+    }
+  ]
+}

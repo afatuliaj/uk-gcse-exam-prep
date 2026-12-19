@@ -1,0 +1,91 @@
+{
+  "subject": "Physics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Waves",
+  "questions": [
+    {
+      "question_text": "Which one of the following waves can be polarised?",
+      "question_type": "mcq",
+      "options": ["A) sound waves in air", "B) longitudinal waves", "C) transverse waves", "D) all waves"],
+      "correct_answer": "C) transverse waves",
+      "explanation": "Polarisation restricts the oscillations to one plane. This is only possible for transverse waves, where the oscillations are perpendicular to the direction of travel. Longitudinal waves such as sound cannot be polarised.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Polarisation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A sound wave has a frequency of 200 Hz and a wavelength of 1.7 m. Calculate its speed.",
+      "question_type": "calculation",
+      "correct_answer": "340 m/s",
+      "numeric_answer": 340,
+      "tolerance": 0,
+      "unit": "m/s",
+      "explanation": "v = f × λ = 200 × 1.7 = 340 m/s.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Wave speed",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A type of glass has a refractive index of 1.5. Calculate the critical angle for a glass-to-air boundary.",
+      "question_type": "calculation",
+      "correct_answer": "41.8°",
+      "numeric_answer": 41.8,
+      "tolerance": 0.3,
+      "unit": "°",
+      "explanation": "At the critical angle, sin θc = 1 ÷ n = 1 ÷ 1.5 = 0.667. So θc = sin⁻¹(0.667) = 41.8°.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Refraction and total internal reflection",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a Young's double-slit experiment, light of wavelength 6.0 × 10⁻⁷ m passes through two slits 0.50 mm apart. The screen is 2.0 m from the slits. Calculate the fringe spacing.",
+      "question_type": "calculation",
+      "correct_answer": "2.4 × 10⁻³ m",
+      "numeric_answer": 0.0024,
+      "tolerance": 5e-5,
+      "unit": "m",
+      "explanation": "w = (λ × D) ÷ s = (6.0 × 10⁻⁷ × 2.0) ÷ (0.50 × 10⁻³) = 1.2 × 10⁻⁶ ÷ 5.0 × 10⁻⁴ = 2.4 × 10⁻³ m (2.4 mm).",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Interference",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Explain how a stationary wave is formed on a stretched string, and state one way in which a stationary wave differs from a progressive wave.",
+      "question_type": "structured",
+      "correct_answer": "Two waves of the same frequency travelling in opposite directions superpose to form nodes and antinodes; unlike a progressive wave, a stationary wave transfers no net energy along the string.",
+      "model_answer": "A stationary wave forms when two progressive waves of the same frequency and similar amplitude travel in opposite directions along the string (the incident wave and its reflection) and superpose. Where they are always out of phase they cancel to give nodes of zero amplitude, and where they are always in phase they reinforce to give antinodes of maximum amplitude. Unlike a progressive wave, a stationary wave stores energy and does not transfer net energy along the string.",
+      "marking_points": [
+        {"text": "Two waves of same frequency travelling in opposite directions superpose", "marks": 1, "accepted_variants": ["opposite directions", "reflection", "superpose", "superposition"], "feedback": "Incident and reflected waves overlap."},
+        {"text": "Nodes (zero amplitude) and antinodes (maximum amplitude) are formed", "marks": 1, "accepted_variants": ["nodes", "antinodes"], "feedback": "Cancellation and reinforcement points."},
+        {"text": "Stationary wave transfers no net energy, unlike a progressive wave", "marks": 1, "accepted_variants": ["no energy transfer", "no net energy", "stores energy"], "feedback": "Progressive waves carry energy along; stationary waves do not."}
+      ],
+      "explanation": "Rewards superposition of oppositely travelling waves, node and antinode formation, and the no-net-energy-transfer distinction.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Stationary waves",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe how you could use a laser and a diffraction grating to determine the wavelength of the laser light. Include the measurements you would take, the equation you would use, and how you would reduce the uncertainty in your result.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Shine the laser through a diffraction grating of known slit spacing d (found from the number of lines per metre) onto a distant screen. Measure the distance from the grating to the screen and the distance between the central maximum and a chosen order of maximum, then use these to find the diffraction angle θ for that order n. Apply d sin θ = n λ and rearrange to get λ = (d sin θ) ÷ n. To reduce uncertainty, measure to the highest visible order so the angle is large, measure the spacing across several orders and take a mean, use a large grating-to-screen distance, and take repeat readings. Never look directly into the laser beam.",
+      "marking_points": [
+        {"text": "Set up laser through grating of known d and measure angle to an order of maximum", "marks": 2},
+        {"text": "Use d sin θ = n λ and rearrange for λ", "marks": 2},
+        {"text": "Reduce uncertainty (high orders, repeats, large distances, averaging)", "marks": 2}
+      ],
+      "explanation": "Rewards a valid method, correct use of the grating equation, and specific uncertainty-reduction steps.",
+      "marks": 6,
+      "difficulty": "A2",
+      "subcategory": "Diffraction gratings",
+      "variation_number": 1
+    }
+  ]
+}

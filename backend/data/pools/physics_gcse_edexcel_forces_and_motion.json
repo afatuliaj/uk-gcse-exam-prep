@@ -1,0 +1,93 @@
+{
+  "subject": "Physics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Forces and Motion",
+  "questions": [
+    {
+      "question_text": "Which of the following is a vector quantity?",
+      "question_type": "mcq",
+      "options": ["A) Speed", "B) Mass", "C) Velocity", "D) Energy"],
+      "correct_answer": "C) Velocity",
+      "explanation": "A vector has both magnitude and direction, while a scalar has magnitude only. Velocity is speed in a stated direction, so it is a vector. Speed, mass and energy are all scalars.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Scalars and Vectors",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car of mass 1200 kg has a resultant force acting on it that produces an acceleration of 2 m/s². Calculate the size of the resultant force.",
+      "question_type": "calculation",
+      "correct_answer": "2400 N",
+      "numeric_answer": 2400,
+      "tolerance": 0,
+      "unit": "N",
+      "explanation": "Force = mass × acceleration, F = ma = 1200 × 2 = 2400 N.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Newton's Second Law",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car starts from rest and accelerates uniformly to a velocity of 30 m/s over a distance of 150 m. Calculate its acceleration.",
+      "question_type": "calculation",
+      "correct_answer": "3 m/s²",
+      "numeric_answer": 3,
+      "tolerance": 0,
+      "unit": "m/s²",
+      "explanation": "Use v² = u² + 2as with u = 0. So 30² = 0 + 2 × a × 150, giving 900 = 300a, so a = 900 ÷ 300 = 3 m/s².",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Equations of Motion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A lorry of mass 1500 kg is moving at a velocity of 20 m/s. Calculate its momentum.",
+      "question_type": "calculation",
+      "correct_answer": "30000 kg m/s",
+      "numeric_answer": 30000,
+      "tolerance": 0,
+      "unit": "kg m/s",
+      "explanation": "Momentum = mass × velocity, p = mv = 1500 × 20 = 30000 kg m/s.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Momentum",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A car of mass 900 kg is travelling at 20 m/s. The driver applies the brakes and the car comes to rest in 5 s. (a) Calculate the deceleration of the car. (b) Calculate the braking force.",
+      "question_type": "structured",
+      "correct_answer": "deceleration = 4 m/s², braking force = 3600 N",
+      "model_answer": "Acceleration = change in velocity ÷ time = (0 - 20) ÷ 5 = -4 m/s², so the deceleration is 4 m/s². Braking force = mass × acceleration = 900 × 4 = 3600 N.",
+      "marking_points": [
+        {"text": "Use a = (v - u) ÷ t", "marks": 1, "accepted_variants": ["(0-20)/5", "change in velocity over time", "-20/5"], "feedback": "Acceleration is change in velocity divided by time taken."},
+        {"text": "Deceleration = 4 m/s²", "marks": 1, "accepted_variants": ["4 m/s2", "4 m/s²", "-4 m/s²"], "feedback": "(0 - 20) ÷ 5 = -4 m/s², a deceleration of 4 m/s²."},
+        {"text": "Use F = ma", "marks": 1, "accepted_variants": ["force = mass x acceleration", "900 x 4"], "feedback": "Braking force = mass × acceleration."},
+        {"text": "Braking force = 3600 N", "marks": 1, "accepted_variants": ["3600 N", "3600"], "feedback": "F = 900 × 4 = 3600 N."}
+      ],
+      "explanation": "Find the deceleration with a = (v - u) ÷ t = 4 m/s², then the force with F = ma = 900 × 4 = 3600 N.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Newton's Second Law",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A skydiver jumps from a stationary helicopter and falls towards the ground. Explain how the resultant force and the motion of the skydiver change from the moment they jump until they reach terminal velocity. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "At the moment the skydiver jumps, the only significant force is their weight acting downwards, so there is a large resultant force downwards and they accelerate at close to 10 m/s². As their speed increases, air resistance acting upwards increases. This reduces the resultant force, so the skydiver still accelerates but at a decreasing rate. Eventually air resistance grows until it is equal in size to the weight. The resultant force is now zero, so there is no acceleration and the skydiver falls at a constant maximum speed called terminal velocity.",
+      "marking_points": [
+        {"text": "At the start weight is much greater than air resistance, so a large resultant force downwards causes acceleration", "marks": 2},
+        {"text": "As speed increases air resistance increases, reducing the resultant force so the acceleration decreases", "marks": 2},
+        {"text": "Air resistance eventually becomes equal to the weight, so the resultant force is zero", "marks": 1},
+        {"text": "With zero resultant force there is no acceleration and the skydiver falls at constant terminal velocity", "marks": 1}
+      ],
+      "explanation": "Credit the changing balance between weight and air resistance and the link between resultant force and acceleration, ending at terminal velocity when the forces are balanced.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Terminal Velocity",
+      "variation_number": 1
+    }
+  ]
+}

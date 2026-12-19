@@ -1,0 +1,97 @@
+{
+  "subject": "Chemistry",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Chemical Patterns",
+  "questions": [
+    {
+      "question_text": "Which group of the periodic table contains the alkali metals?",
+      "question_type": "mcq",
+      "options": ["A) Group 0", "B) Group 1", "C) Group 2", "D) Group 7"],
+      "correct_answer": "B) Group 1",
+      "explanation": "The alkali metals, such as lithium, sodium and potassium, are found in Group 1. They each have one electron in their outer shell.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The periodic table",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Chlorine has two isotopes. 75% of chlorine atoms are chlorine-35 and 25% are chlorine-37. Calculate the relative atomic mass of chlorine.",
+      "question_type": "calculation",
+      "correct_answer": "35.5",
+      "numeric_answer": 35.5,
+      "tolerance": 0.1,
+      "explanation": "Relative atomic mass = ((35 × 75) + (37 × 25)) ÷ 100 = (2625 + 925) ÷ 100 = 3550 ÷ 100 = 35.5. This is a weighted mean of the isotope masses, so it has no unit.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Isotopes and relative atomic mass",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Potassium is a Group 1 metal. Calculate the amount, in moles, of potassium atoms in 78 g of potassium. (Ar: K = 39)",
+      "question_type": "calculation",
+      "correct_answer": "2 mol",
+      "numeric_answer": 2,
+      "tolerance": 0,
+      "unit": "mol",
+      "explanation": "Moles = mass ÷ Ar = 78 ÷ 39 = 2 mol.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Moles",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A small piece of lithium is added to a trough of water containing universal indicator. Describe what you would observe and name the two products formed.",
+      "question_type": "structured",
+      "correct_answer": "Lithium floats and fizzes, moving on the surface, and the indicator turns blue or purple. The products are lithium hydroxide and hydrogen.",
+      "model_answer": "The lithium floats on the surface of the water and moves around, fizzing as a gas is given off. The universal indicator turns blue or purple because an alkali is formed. The two products are lithium hydroxide and hydrogen gas.",
+      "marking_points": [
+        {"text": "Lithium floats and moves around on the surface", "marks": 1, "accepted_variants": ["floats", "moves on surface", "moves around"], "feedback": "Group 1 metals are less dense than water."},
+        {"text": "Fizzing or effervescence as a gas is given off", "marks": 1, "accepted_variants": ["fizzing", "effervescence", "bubbles", "gas given off"], "feedback": "Hydrogen gas is released."},
+        {"text": "The indicator turns blue or purple (solution is alkaline)", "marks": 1, "accepted_variants": ["turns blue", "turns purple", "alkaline"], "feedback": "An alkali (metal hydroxide) is formed."},
+        {"text": "Products are lithium hydroxide and hydrogen", "marks": 1, "accepted_variants": ["lithium hydroxide and hydrogen", "hydrogen", "lithium hydroxide"], "feedback": "Group 1 metal + water gives metal hydroxide + hydrogen."}
+      ],
+      "explanation": "Group 1 metals react with water to give a metal hydroxide (alkaline) and hydrogen gas.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Group 1 reactions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The Group 1 metals become more reactive going down the group. Explain this trend in terms of electronic structure.",
+      "question_type": "structured",
+      "correct_answer": "Atoms get larger down the group, so the outer electron is further from the nucleus and more easily lost, making reactions faster.",
+      "model_answer": "Going down Group 1, the atoms have more electron shells, so they get larger and the outer electron is further from the nucleus. The attraction between the nucleus and the outer electron is weaker, so the outer electron is lost more easily. Because Group 1 reactions involve losing this outer electron, the metals become more reactive down the group.",
+      "marking_points": [
+        {"text": "Going down the group atoms have more shells / get larger", "marks": 1, "accepted_variants": ["more shells", "larger atoms", "bigger atoms"], "feedback": "Each period adds an electron shell."},
+        {"text": "The outer electron is further from the nucleus", "marks": 1, "accepted_variants": ["outer electron further away", "further from nucleus"], "feedback": "Distance weakens the attraction."},
+        {"text": "The attraction between nucleus and outer electron is weaker", "marks": 1, "accepted_variants": ["weaker attraction", "less attraction", "less strongly held"], "feedback": "Weaker attraction means the electron is lost more easily."},
+        {"text": "So the outer electron is lost more easily, making the metal more reactive", "marks": 1, "accepted_variants": ["electron lost more easily", "more reactive", "loses electron easily"], "feedback": "Group 1 reactivity depends on losing the outer electron."}
+      ],
+      "explanation": "Larger atoms hold the outer electron less strongly, so it is lost more easily and reactivity increases down Group 1.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Group 1 trends",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Describe and explain the trend in reactivity of the Group 7 elements (the halogens) going down the group, and describe how displacement reactions show this trend. (6 marks)",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "The halogens become less reactive going down Group 7. This is because the atoms get larger and have more shells, so the outer shell is further from the nucleus. A halogen reacts by gaining one electron, and in a larger atom there is less attraction for the incoming electron, so it is gained less easily. A more reactive halogen will displace a less reactive halogen from a solution of its salt. For example, chlorine displaces bromine from potassium bromide solution: Cl₂ + 2KBr → 2KCl + Br₂. The solution turns orange as bromine is formed, showing chlorine is more reactive than bromine.",
+      "marking_points": [
+        {"text": "Reactivity decreases going down Group 7", "marks": 1},
+        {"text": "Atoms get larger with more shells, so the outer shell is further from the nucleus and there is less attraction for an incoming electron", "marks": 2},
+        {"text": "A more reactive halogen displaces a less reactive halogen from a solution of its salt", "marks": 1},
+        {"text": "Correct example, for example chlorine displaces bromine: Cl₂ + 2KBr → 2KCl + Br₂", "marks": 1},
+        {"text": "Colour change observed (solution turns orange as bromine forms)", "marks": 1}
+      ],
+      "explanation": "Credit the decreasing trend, the electronic explanation, and a correct displacement example with an observation.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Group 7 reactions",
+      "variation_number": 1
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+**/node_modules
+**/.venv
+**/.env
+**/.env.*
+**/__pycache__
+**/.pytest_cache
+**/.expo
+**/.metro-cache
+**/dist
+**/tests
+backend/data/marking
+.git
+.secrets

@@ -1,0 +1,1343 @@
+{
+  "subject": "Mathematics",
+  "year_group": "GCSE",
+  "exam_board": "Edexcel",
+  "topic": "Ratio, Proportion and Rates of Change",
+  "questions": [
+    {
+      "question_text": "Simplify the ratio 18 : 24 to its simplest form.",
+      "question_type": "mcq",
+      "options": [
+        "A) 2 : 3",
+        "B) 3 : 4",
+        "C) 6 : 8",
+        "D) 9 : 12"
+      ],
+      "correct_answer": "B) 3 : 4",
+      "explanation": "The highest common factor of 18 and 24 is 6. Dividing both parts by 6 gives 18 ÷ 6 : 24 ÷ 6 = 3 : 4.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Writing and simplifying ratios",
+      "variation_number": 1
+    },
+    {
+      "question_text": "£450 is shared between Amy and Ben in the ratio 5 : 4. Work out how much Amy receives.",
+      "question_type": "calculation",
+      "correct_answer": "£250",
+      "numeric_answer": 250,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "There are 5 + 4 = 9 parts. One part = 450 ÷ 9 = £50. Amy has 5 parts, so Amy receives 5 × 50 = £250. (Ben receives 4 × 50 = £200, and 250 + 200 = 450.)",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Sharing in a ratio",
+      "variation_number": 1
+    },
+    {
+      "question_text": "5 identical pens cost £3.60. Work out the cost of 8 of these pens.",
+      "question_type": "calculation",
+      "correct_answer": "£5.76",
+      "numeric_answer": 5.76,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "Cost of one pen = 3.60 ÷ 5 = £0.72. Cost of 8 pens = 8 × 0.72 = £5.76.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Unitary method",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A block of metal has a mass of 480 g and a volume of 60 cm³. Work out its density.",
+      "question_type": "calculation",
+      "correct_answer": "8 g/cm³",
+      "numeric_answer": 8,
+      "tolerance": 0,
+      "unit": "g/cm³",
+      "explanation": "Density = mass ÷ volume = 480 ÷ 60 = 8 g/cm³.",
+      "marks": 2,
+      "difficulty": "higher",
+      "subcategory": "Density and pressure",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A recipe for 4 people needs 200 g of flour and 3 eggs. Work out how much flour and how many eggs are needed to make the same recipe for 12 people.",
+      "question_type": "structured",
+      "correct_answer": "600 g of flour and 9 eggs",
+      "model_answer": "The scale factor is 12 ÷ 4 = 3, because 12 people is three times as many as 4 people. Flour = 200 × 3 = 600 g and eggs = 3 × 3 = 9.",
+      "marking_points": [
+        {
+          "text": "Scale factor = 12 ÷ 4 = 3",
+          "marks": 1,
+          "accepted_variants": [
+            "scale factor 3",
+            "12 ÷ 4",
+            "× 3"
+          ]
+        },
+        {
+          "text": "Flour = 200 × 3 = 600 g",
+          "marks": 1,
+          "accepted_variants": [
+            "600",
+            "600 g"
+          ]
+        },
+        {
+          "text": "Eggs = 3 × 3 = 9",
+          "marks": 1,
+          "accepted_variants": [
+            "9",
+            "9 eggs"
+          ]
+        }
+      ],
+      "explanation": "The number of people increases by a factor of 3, so every ingredient increases by the same factor: flour 200 × 3 = 600 g and eggs 3 × 3 = 9.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Direct and inverse proportion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "y is directly proportional to x. When x = 6, y = 42. (a) Find a formula for y in terms of x. (b) Work out the value of y when x = 10.",
+      "question_type": "structured",
+      "correct_answer": "y = 7x; y = 70 when x = 10",
+      "model_answer": "Direct proportion means y = kx for some constant k. Using x = 6 and y = 42: 42 = 6k, so k = 42 ÷ 6 = 7. The formula is y = 7x. When x = 10, y = 7 × 10 = 70.",
+      "marking_points": [
+        {
+          "text": "Writes y = kx and finds k = 42 ÷ 6 = 7",
+          "marks": 1,
+          "accepted_variants": [
+            "y = kx",
+            "k = 7",
+            "42/6"
+          ]
+        },
+        {
+          "text": "Formula y = 7x",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 7x",
+            "7x"
+          ]
+        },
+        {
+          "text": "When x = 10, y = 70",
+          "marks": 1,
+          "accepted_variants": [
+            "70"
+          ]
+        }
+      ],
+      "explanation": "Direct proportion gives y = kx. Substituting the known pair finds k = 7, so y = 7x. Then substituting x = 10 gives y = 70.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Direct and inverse proportion",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In a box there are 12 red counters, 18 blue counters and 30 green counters. (a) Write the ratio of red counters to blue counters to green counters in its simplest form. (b) Write down the fraction of the counters that are blue. Give your fraction in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "(a) 2 : 3 : 5  (b) 3/10",
+      "model_answer": "The ratio is 12 : 18 : 30. The highest common factor of 12, 18 and 30 is 6, so dividing each part by 6 gives 2 : 3 : 5. There are 12 + 18 + 30 = 60 counters in total, so the fraction that are blue is 18/60, which cancels by 6 to 3/10.",
+      "marking_points": [
+        {
+          "text": "Divides all three parts by the common factor 6",
+          "marks": 1,
+          "accepted_variants": [
+            "÷ 6",
+            "HCF 6",
+            "divide by 6"
+          ],
+          "feedback": "Find the highest common factor of all three numbers."
+        },
+        {
+          "text": "Ratio = 2 : 3 : 5",
+          "marks": 1,
+          "accepted_variants": [
+            "2 : 3 : 5",
+            "2:3:5"
+          ],
+          "feedback": "12 ÷ 6, 18 ÷ 6 and 30 ÷ 6."
+        },
+        {
+          "text": "Fraction blue = 18/60 = 3/10",
+          "marks": 1,
+          "accepted_variants": [
+            "3/10",
+            "18/60",
+            "0.3"
+          ],
+          "feedback": "There are 60 counters altogether."
+        }
+      ],
+      "explanation": "12 : 18 : 30 divided through by 6 gives 2 : 3 : 5. The total is 60 counters, so the blue fraction is 18/60 = 3/10. (This matches the ratio, since 3 parts out of 2 + 3 + 5 = 10 parts are blue.)",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Writing and simplifying ratios",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Ashwin, Bea and Carl share some sweets in the ratio 3 : 5 : 7. Carl gets 24 more sweets than Ashwin. Work out the total number of sweets. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "90",
+      "numeric_answer": 90,
+      "tolerance": 0,
+      "explanation": "Carl has 7 parts and Ashwin has 3 parts, so the difference is 7 - 3 = 4 parts. These 4 parts are worth 24 sweets, so 1 part = 24 ÷ 4 = 6 sweets. The total is 3 + 5 + 7 = 15 parts, so the total number of sweets is 15 × 6 = 90.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Sharing in a ratio",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Ella and Fatima share £180 in the ratio 4 : 5. Ella then gives Fatima £15. Find the new ratio of Ella's money to Fatima's money. Give your answer in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "13 : 23",
+      "model_answer": "There are 4 + 5 = 9 parts, so one part is 180 ÷ 9 = £20. Ella has 4 × 20 = £80 and Fatima has 5 × 20 = £100. After Ella gives £15 away, Ella has £65 and Fatima has £115. The ratio 65 : 115 divides by 5 to give 13 : 23.",
+      "marking_points": [
+        {
+          "text": "One part = 180 ÷ 9 = £20",
+          "marks": 1,
+          "accepted_variants": [
+            "20",
+            "180 ÷ 9"
+          ],
+          "feedback": "Add the parts of the ratio first."
+        },
+        {
+          "text": "Ella £80 and Fatima £100",
+          "marks": 1,
+          "accepted_variants": [
+            "80",
+            "100",
+            "£80 and £100"
+          ],
+          "feedback": "Multiply one part by each share."
+        },
+        {
+          "text": "New amounts £65 and £115",
+          "marks": 1,
+          "accepted_variants": [
+            "65",
+            "115"
+          ],
+          "feedback": "Take £15 off Ella and add it to Fatima."
+        },
+        {
+          "text": "65 : 115 = 13 : 23",
+          "marks": 1,
+          "accepted_variants": [
+            "13 : 23",
+            "13:23"
+          ],
+          "feedback": "Divide both parts by 5."
+        }
+      ],
+      "explanation": "180 ÷ 9 = £20 per part, so Ella starts with £80 and Fatima with £100. After the £15 transfer, Ella has £65 and Fatima has £115. Their total is still £180. The ratio 65 : 115 has a common factor of 5, giving 13 : 23.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Sharing in a ratio",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In a company the ratio of managers to engineers is 2 : 7. The ratio of engineers to apprentices is 3 : 4. Find the ratio of managers to engineers to apprentices. Give your answer in its simplest form.",
+      "question_type": "structured",
+      "correct_answer": "6 : 21 : 28",
+      "model_answer": "The engineers appear in both ratios, as 7 and as 3. The lowest common multiple of 7 and 3 is 21. Scaling managers to engineers by 3 gives 6 : 21, and scaling engineers to apprentices by 7 gives 21 : 28. Combining them gives managers : engineers : apprentices = 6 : 21 : 28, which has no common factor.",
+      "marking_points": [
+        {
+          "text": "Recognises the engineer parts must be made equal, using 21",
+          "marks": 1,
+          "accepted_variants": [
+            "21",
+            "LCM of 7 and 3",
+            "common multiple"
+          ],
+          "feedback": "Make the shared quantity the same number of parts in both ratios."
+        },
+        {
+          "text": "Managers : engineers = 6 : 21",
+          "marks": 1,
+          "accepted_variants": [
+            "6 : 21",
+            "6:21"
+          ],
+          "feedback": "Multiply 2 : 7 by 3."
+        },
+        {
+          "text": "Engineers : apprentices = 21 : 28",
+          "marks": 1,
+          "accepted_variants": [
+            "21 : 28",
+            "21:28"
+          ],
+          "feedback": "Multiply 3 : 4 by 7."
+        },
+        {
+          "text": "Combined ratio 6 : 21 : 28",
+          "marks": 1,
+          "accepted_variants": [
+            "6 : 21 : 28",
+            "6:21:28"
+          ],
+          "feedback": "Write the three parts together; they share no common factor."
+        }
+      ],
+      "explanation": "The engineers link the two ratios, so make that part match: 2 : 7 becomes 6 : 21 (multiply by 3) and 3 : 4 becomes 21 : 28 (multiply by 7). Therefore managers : engineers : apprentices = 6 : 21 : 28. The only common factor of 6, 21 and 28 is 1, so this is simplest form.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Combining ratios",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a box there are 170 counters. Each counter is red, blue or yellow. The ratio of red counters to blue counters is 1 : 3. The ratio of blue counters to yellow counters is 2 : 3. Work out the number of yellow counters. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "90",
+      "numeric_answer": 90,
+      "tolerance": 0,
+      "explanation": "Blue appears as 3 in the first ratio and as 2 in the second, and the lowest common multiple of 3 and 2 is 6. Scaling gives red : blue = 2 : 6 and blue : yellow = 6 : 9, so red : blue : yellow = 2 : 6 : 9. That is 17 parts in total, so one part is 170 ÷ 17 = 10 counters. The number of yellow counters is 9 × 10 = 90. (Check: 20 + 60 + 90 = 170.)",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Combining ratios",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Work out 15% of 340 kg.",
+      "question_type": "calculation",
+      "correct_answer": "51 kg",
+      "numeric_answer": 51,
+      "tolerance": 0,
+      "unit": "kg",
+      "explanation": "10% of 340 is 34 and 5% is half of that, which is 17. So 15% = 34 + 17 = 51 kg. (Or 0.15 × 340 = 51.)",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Percentages of an amount",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A jacket costs £64. In a sale the price is reduced by 25%. Work out the sale price of the jacket.",
+      "question_type": "mcq",
+      "options": [
+        "A) £48",
+        "B) £16",
+        "C) £80",
+        "D) £2.56"
+      ],
+      "correct_answer": "A) £48",
+      "explanation": "25% of £64 is 64 ÷ 4 = £16, which is the reduction, not the sale price. The sale price is 64 - 16 = £48. (Or use the multiplier 0.75: 0.75 × 64 = 48.) Option B stops at the reduction, option C adds instead of subtracting and option D divides by 25.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Percentages of an amount",
+      "variation_number": 2
+    },
+    {
+      "question_text": "There are 640 students at a school. 45% of the students are boys. 25% of the boys walk to school. Work out how many boys walk to school. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "72",
+      "model_answer": "Number of boys = 45% of 640 = 0.45 × 640 = 288. Boys who walk = 25% of 288 = 288 ÷ 4 = 72.",
+      "marking_points": [
+        {
+          "text": "Works out 0.45 × 640 (or 10% and 1% building blocks)",
+          "marks": 1,
+          "accepted_variants": [
+            "0.45 × 640",
+            "45% of 640"
+          ],
+          "feedback": "Find the number of boys first."
+        },
+        {
+          "text": "288 boys",
+          "marks": 1,
+          "accepted_variants": [
+            "288"
+          ],
+          "feedback": "0.45 × 640 = 288."
+        },
+        {
+          "text": "Finds 25% of 288 by dividing by 4",
+          "marks": 1,
+          "accepted_variants": [
+            "288 ÷ 4",
+            "25% of 288",
+            "0.25 × 288"
+          ],
+          "feedback": "25% is one quarter."
+        },
+        {
+          "text": "72 boys walk to school",
+          "marks": 1,
+          "accepted_variants": [
+            "72"
+          ],
+          "feedback": "288 ÷ 4 = 72."
+        }
+      ],
+      "explanation": "45% of 640 = 0.45 × 640 = 288 boys. 25% of 288 = 288 ÷ 4 = 72. So 72 boys walk to school. A common error is to take 25% of all 640 students instead of 25% of the boys.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Percentages of an amount",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The price of a train ticket increases from £48 to £54. Work out the percentage increase.",
+      "question_type": "calculation",
+      "correct_answer": "12.5%",
+      "numeric_answer": 12.5,
+      "tolerance": 0,
+      "unit": "%",
+      "explanation": "The increase is 54 - 48 = £6. Percentage increase = increase ÷ original × 100 = 6 ÷ 48 × 100 = 0.125 × 100 = 12.5%. Note the original price, not the new price, goes on the bottom.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Percentage change",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A laptop costs £560. The price is increased by 8%. Work out the new price of the laptop.",
+      "question_type": "calculation",
+      "correct_answer": "£604.80",
+      "numeric_answer": 604.8,
+      "tolerance": 0.01,
+      "unit": "£",
+      "explanation": "An 8% increase has multiplier 1.08, so the new price is 560 × 1.08 = £604.80. (Or 8% of 560 = £44.80, and 560 + 44.80 = £604.80.)",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Percentage change",
+      "variation_number": 2
+    },
+    {
+      "question_text": "In 2020 the population of a village was 2400. In 2023 the population was 2040. (a) Work out the percentage decrease in the population from 2020 to 2023. (b) During 2024 the population increased by 15%. Work out the population at the end of 2024.",
+      "question_type": "structured",
+      "correct_answer": "(a) 15%  (b) 2346",
+      "model_answer": "The decrease is 2400 - 2040 = 360. Percentage decrease = 360 ÷ 2400 × 100 = 15%. For 2024, use the multiplier 1.15: 2040 × 1.15 = 2346.",
+      "marking_points": [
+        {
+          "text": "Decrease = 2400 - 2040 = 360",
+          "marks": 1,
+          "accepted_variants": [
+            "360"
+          ],
+          "feedback": "Subtract to find the actual fall first."
+        },
+        {
+          "text": "360 ÷ 2400 × 100 = 15%",
+          "marks": 1,
+          "accepted_variants": [
+            "15%",
+            "15",
+            "0.15"
+          ],
+          "feedback": "Divide by the original 2020 population."
+        },
+        {
+          "text": "Uses the multiplier 1.15 on 2040",
+          "marks": 1,
+          "accepted_variants": [
+            "× 1.15",
+            "2040 × 1.15"
+          ],
+          "feedback": "The increase applies to the 2023 figure, not the 2020 figure."
+        },
+        {
+          "text": "Population = 2346",
+          "marks": 1,
+          "accepted_variants": [
+            "2346"
+          ],
+          "feedback": "2040 × 1.15 = 2346."
+        }
+      ],
+      "explanation": "Fall = 2400 - 2040 = 360, so the percentage decrease is 360 ÷ 2400 = 0.15 = 15%. The 15% rise in 2024 applies to 2040, giving 2040 × 1.15 = 2346. A common error is to apply the rise to the original 2400.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Percentage change",
+      "variation_number": 3
+    },
+    {
+      "question_text": "In a sale all prices are reduced by 20%. The sale price of a coat is £68. Work out the original price of the coat.",
+      "question_type": "calculation",
+      "correct_answer": "£85",
+      "numeric_answer": 85,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "The sale price is 80% of the original price, so 0.8 × original = 68. Therefore the original price = 68 ÷ 0.8 = £85. Check: 20% of 85 = £17, and 85 - 17 = £68.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Reverse percentages",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The price of a phone is reduced by 30% in a sale. The sale price is £91. Which calculation gives the original price of the phone?",
+      "question_type": "mcq",
+      "options": [
+        "A) 91 × 0.7",
+        "B) 91 ÷ 0.7",
+        "C) 91 × 1.3",
+        "D) 91 ÷ 1.3"
+      ],
+      "correct_answer": "B) 91 ÷ 0.7",
+      "explanation": "After a 30% reduction the sale price is 70% of the original, so original × 0.7 = 91. To undo the multiplication, divide: original = 91 ÷ 0.7 = £130. Options A and C treat the sale price as the starting value, which is the classic reverse percentage error. Check: 30% of 130 = £39, and 130 - 39 = £91.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "Reverse percentages",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Priya invests £3200 in an account paying 2.5% simple interest per year. Work out the total interest she earns after 4 years.",
+      "question_type": "calculation",
+      "correct_answer": "£320",
+      "numeric_answer": 320,
+      "tolerance": 0,
+      "unit": "£",
+      "explanation": "With simple interest the same amount is added each year. Interest for one year = 0.025 × 3200 = £80. Over 4 years the interest is 4 × 80 = £320.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Simple interest",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Tom invests £2000 for 3 years at 4% simple interest per year. Nina invests £2000 for 3 years at 4% compound interest per year. Work out how much more money Nina has than Tom at the end of the 3 years. Give your answer to the nearest penny.",
+      "question_type": "structured",
+      "correct_answer": "£9.73",
+      "model_answer": "Tom earns 0.04 × 2000 = £80 each year, so after 3 years his interest is 3 × 80 = £240 and he has £2240. Nina's investment is 2000 × 1.04³ = 2000 × 1.124864 = £2249.73 to the nearest penny. The difference is 2249.73 - 2240 = £9.73.",
+      "marking_points": [
+        {
+          "text": "Simple interest = 3 × 0.04 × 2000 = £240, so Tom has £2240",
+          "marks": 1,
+          "accepted_variants": [
+            "240",
+            "2240"
+          ],
+          "feedback": "Simple interest adds the same amount each year."
+        },
+        {
+          "text": "Uses 2000 × 1.04³ for the compound investment",
+          "marks": 1,
+          "accepted_variants": [
+            "1.04³",
+            "2000 × 1.04^3",
+            "multiplier 1.04"
+          ],
+          "feedback": "Compound interest uses a repeated multiplier."
+        },
+        {
+          "text": "Nina has £2249.73",
+          "marks": 1,
+          "accepted_variants": [
+            "2249.73",
+            "2249.728"
+          ],
+          "feedback": "2000 × 1.124864 = 2249.728."
+        },
+        {
+          "text": "Difference = £9.73",
+          "marks": 1,
+          "accepted_variants": [
+            "9.73",
+            "£9.73"
+          ],
+          "feedback": "Subtract Tom's total from Nina's."
+        }
+      ],
+      "explanation": "Tom: 4% of £2000 is £80 per year, so £240 interest and a total of £2240. Nina: 2000 × 1.04³ = 2000 × 1.124864 = £2249.728, which is £2249.73 to the nearest penny. Nina has 2249.73 - 2240 = £9.73 more.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Simple interest",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A car is bought for £18 000. Its value depreciates by 15% each year. Work out the value of the car after 3 years. Give your answer to the nearest pound.",
+      "question_type": "calculation",
+      "correct_answer": "£11 054",
+      "numeric_answer": 11054,
+      "tolerance": 1,
+      "unit": "£",
+      "explanation": "A 15% fall means 85% remains each year, so the multiplier is 0.85. After 3 years the value is 18 000 × 0.85³. Since 0.85³ = 0.614125, the value is 18 000 × 0.614125 = £11 054.25, which is £11 054 to the nearest pound.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Compound interest and depreciation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "£5000 is invested in an account paying 2% compound interest per year. Find the number of complete years before the value of the investment is first more than £5500. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "5 years",
+      "model_answer": "The yearly multiplier is 1.02. After 4 years the value is 5000 × 1.02⁴ = £5412.16, which is not yet more than £5500. After 5 years the value is 5000 × 1.02⁵ = £5520.40, which is more than £5500. So 5 complete years are needed.",
+      "marking_points": [
+        {
+          "text": "Uses the multiplier 1.02 for a 2% yearly increase",
+          "marks": 1,
+          "accepted_variants": [
+            "1.02",
+            "multiplier"
+          ],
+          "feedback": "A 2% rise multiplies by 1.02 each year."
+        },
+        {
+          "text": "After 4 years: 5000 × 1.02⁴ = £5412.16",
+          "marks": 1,
+          "accepted_variants": [
+            "5412.16",
+            "5412"
+          ],
+          "feedback": "Still below £5500."
+        },
+        {
+          "text": "After 5 years: 5000 × 1.02⁵ = £5520.40",
+          "marks": 1,
+          "accepted_variants": [
+            "5520.40",
+            "5520.4",
+            "5520"
+          ],
+          "feedback": "This is the first value above £5500."
+        },
+        {
+          "text": "Answer: 5 years",
+          "marks": 1,
+          "accepted_variants": [
+            "5",
+            "5 years"
+          ],
+          "feedback": "The question asks for complete years."
+        }
+      ],
+      "explanation": "Value after n years = 5000 × 1.02ⁿ. After 4 years: 5000 × 1.0824322 = £5412.16 (below £5500). After 5 years: 5000 × 1.1040808 = £5520.40 (above £5500). So the investment first exceeds £5500 after 5 complete years.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Compound interest and depreciation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The value of a motorbike falls by 12% in one year. Which single number can be multiplied by the value at the start of the year to give the value at the end of the year?",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.12",
+        "B) 0.88",
+        "C) 1.12",
+        "D) 1.88"
+      ],
+      "correct_answer": "B) 0.88",
+      "explanation": "A fall of 12% leaves 100% - 12% = 88% of the value, and 88% as a decimal is 0.88. Option A is the percentage lost, and option C is the multiplier for a 12% increase.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Compound interest and depreciation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A train travels 210 km in 1 hour 45 minutes. Work out the average speed of the train in km/h.",
+      "question_type": "calculation",
+      "correct_answer": "120 km/h",
+      "numeric_answer": 120,
+      "tolerance": 0,
+      "unit": "km/h",
+      "explanation": "First change the time to hours: 45 minutes = 0.75 hours, so the time is 1.75 hours. Speed = distance ÷ time = 210 ÷ 1.75 = 120 km/h.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Speed, distance and time",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A cyclist rides at an average speed of 24 km/h for 40 minutes. Work out the distance the cyclist travels.",
+      "question_type": "calculation",
+      "correct_answer": "16 km",
+      "numeric_answer": 16,
+      "tolerance": 0,
+      "unit": "km",
+      "explanation": "The speed is in km per hour, so the time must be in hours: 40 minutes = 40/60 = 2/3 hour. Distance = speed × time = 24 × 2/3 = 16 km.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Speed, distance and time",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Kamal drives 120 km from Leeds to Manchester at an average speed of 80 km/h. He then drives 150 km from Manchester to Birmingham at an average speed of 100 km/h. Work out his average speed for the whole journey. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "90 km/h",
+      "model_answer": "First part: time = 120 ÷ 80 = 1.5 hours. Second part: time = 150 ÷ 100 = 1.5 hours. Total distance = 120 + 150 = 270 km and total time = 3 hours. Average speed = 270 ÷ 3 = 90 km/h.",
+      "marking_points": [
+        {
+          "text": "First time = 120 ÷ 80 = 1.5 hours",
+          "marks": 1,
+          "accepted_variants": [
+            "1.5",
+            "120 ÷ 80"
+          ],
+          "feedback": "Time = distance ÷ speed."
+        },
+        {
+          "text": "Second time = 150 ÷ 100 = 1.5 hours",
+          "marks": 1,
+          "accepted_variants": [
+            "1.5",
+            "150 ÷ 100"
+          ],
+          "feedback": "Time = distance ÷ speed."
+        },
+        {
+          "text": "Total distance = 270 km",
+          "marks": 1,
+          "accepted_variants": [
+            "270"
+          ],
+          "feedback": "Add the two distances."
+        },
+        {
+          "text": "Total time = 3 hours",
+          "marks": 1,
+          "accepted_variants": [
+            "3",
+            "3 hours"
+          ],
+          "feedback": "Add the two times."
+        },
+        {
+          "text": "Average speed = 270 ÷ 3 = 90 km/h",
+          "marks": 1,
+          "accepted_variants": [
+            "90",
+            "90 km/h"
+          ],
+          "feedback": "Average speed uses total distance over total time."
+        }
+      ],
+      "explanation": "Times: 120 ÷ 80 = 1.5 h and 150 ÷ 100 = 1.5 h, so the total time is 3 hours for 270 km. Average speed = 270 ÷ 3 = 90 km/h. Averaging the two speeds to get 90 km/h happens to give the same answer here only because the two times are equal; the correct method is always total distance ÷ total time.",
+      "marks": 5,
+      "difficulty": "higher",
+      "subcategory": "Speed, distance and time",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A box exerts a force of 360 N on a table. The base of the box is a rectangle measuring 0.5 m by 0.4 m. Work out the pressure of the box on the table in N/m².",
+      "question_type": "calculation",
+      "correct_answer": "1800 N/m²",
+      "numeric_answer": 1800,
+      "tolerance": 0,
+      "unit": "N/m²",
+      "explanation": "Area of the base = 0.5 × 0.4 = 0.2 m². Pressure = force ÷ area = 360 ÷ 0.2 = 1800 N/m².",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Density and pressure",
+      "variation_number": 2,
+      "diagram_kind": "rectangle",
+      "diagram_spec": {
+        "type": "rectangle",
+        "params": {
+          "width": 0.5,
+          "height": 0.4,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "question_text": "y is inversely proportional to the square of x. When x = 3, y = 8. (a) Find a formula for y in terms of x. (b) Work out the value of y when x = 6.",
+      "question_type": "structured",
+      "correct_answer": "(a) y = 72/x²  (b) y = 2",
+      "model_answer": "Inverse proportion to the square of x means y = k/x². Substituting x = 3 and y = 8 gives 8 = k/9, so k = 72 and the formula is y = 72/x². When x = 6, y = 72 ÷ 36 = 2.",
+      "marking_points": [
+        {
+          "text": "Writes y = k/x²",
+          "marks": 1,
+          "accepted_variants": [
+            "y = k/x²",
+            "k/x^2"
+          ],
+          "feedback": "Inversely proportional to the square means divide by x²."
+        },
+        {
+          "text": "Finds k = 8 × 9 = 72",
+          "marks": 1,
+          "accepted_variants": [
+            "72",
+            "k = 72"
+          ],
+          "feedback": "Substitute the pair of values given."
+        },
+        {
+          "text": "Formula y = 72/x²",
+          "marks": 1,
+          "accepted_variants": [
+            "y = 72/x²",
+            "72/x^2"
+          ],
+          "feedback": "Put k back into the relationship."
+        },
+        {
+          "text": "When x = 6, y = 72 ÷ 36 = 2",
+          "marks": 1,
+          "accepted_variants": [
+            "2",
+            "y = 2"
+          ],
+          "feedback": "6² = 36."
+        }
+      ],
+      "explanation": "y = k/x². Using x = 3, y = 8: 8 = k/9 so k = 72, giving y = 72/x². At x = 6, x² = 36 so y = 72/36 = 2. Note that doubling x divides y by 4, not by 2.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Direct and inverse proportion",
+      "variation_number": 3
+    },
+    {
+      "question_text": "6 machines fill 900 bottles in 5 minutes. All the machines work at the same rate. Work out how many bottles 8 of these machines fill in 12 minutes. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "2880",
+      "numeric_answer": 2880,
+      "tolerance": 0,
+      "explanation": "Work down to one machine for one minute. 6 machines fill 900 bottles in 5 minutes, so 1 machine fills 900 ÷ 6 = 150 bottles in 5 minutes, which is 150 ÷ 5 = 30 bottles per minute. Then 8 machines fill 8 × 30 = 240 bottles per minute, so in 12 minutes they fill 240 × 12 = 2880 bottles.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Unitary method",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Coffee is sold in two sizes of jar. A 250 g jar costs £4.50. A 400 g jar costs £6.80. Work out which jar is better value for money. You must show your working.",
+      "question_type": "structured",
+      "correct_answer": "The 400 g jar, at 1.7p per gram compared with 1.8p per gram",
+      "model_answer": "Work out the cost per gram for each jar. The 250 g jar costs 450p ÷ 250 = 1.8p per gram. The 400 g jar costs 680p ÷ 400 = 1.7p per gram. The 400 g jar costs less per gram, so it is better value for money.",
+      "marking_points": [
+        {
+          "text": "Chooses a fair comparison, such as cost per gram or grams per pound",
+          "marks": 1,
+          "accepted_variants": [
+            "cost per gram",
+            "grams per pound",
+            "÷ 250",
+            "÷ 400"
+          ],
+          "feedback": "Compare the same quantity for both jars."
+        },
+        {
+          "text": "250 g jar: 450 ÷ 250 = 1.8p per gram",
+          "marks": 1,
+          "accepted_variants": [
+            "1.8",
+            "1.8p"
+          ],
+          "feedback": "Work in pence to keep the numbers simple."
+        },
+        {
+          "text": "400 g jar: 680 ÷ 400 = 1.7p per gram",
+          "marks": 1,
+          "accepted_variants": [
+            "1.7",
+            "1.7p"
+          ],
+          "feedback": "680 ÷ 400 = 1.7."
+        },
+        {
+          "text": "Concludes the 400 g jar is better value because it costs less per gram",
+          "marks": 1,
+          "accepted_variants": [
+            "400 g",
+            "400g jar",
+            "larger jar"
+          ],
+          "feedback": "State which jar and give the reason."
+        }
+      ],
+      "explanation": "Cost per gram: 450p ÷ 250 = 1.8p and 680p ÷ 400 = 1.7p. The 400 g jar costs less per gram, so it is better value. Comparing the other way round also works: the 250 g jar gives 250 ÷ 4.50 = 55.6 g per pound while the 400 g jar gives 400 ÷ 6.80 = 58.8 g per pound.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Best value",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Washing powder is sold in two sizes of box. A 1.5 kg box costs £3.60. A 2.5 kg box costs £5.75. Which statement is correct?",
+      "question_type": "mcq",
+      "options": [
+        "A) The 1.5 kg box is better value because it costs less in total.",
+        "B) The 2.5 kg box is better value because it costs £2.30 per kg compared with £2.40 per kg.",
+        "C) The 1.5 kg box is better value because it costs £2.30 per kg compared with £2.40 per kg.",
+        "D) Both boxes are exactly the same value for money."
+      ],
+      "correct_answer": "B) The 2.5 kg box is better value because it costs £2.30 per kg compared with £2.40 per kg.",
+      "explanation": "Cost per kilogram: 3.60 ÷ 1.5 = £2.40 for the small box and 5.75 ÷ 2.5 = £2.30 for the large box. The 2.5 kg box costs less per kilogram, so it is better value. Option A compares total prices, which is not a fair comparison, and option C swaps the two rates.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Best value",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Change 4.2 m² into cm².",
+      "question_type": "calculation",
+      "correct_answer": "42 000 cm²",
+      "numeric_answer": 42000,
+      "tolerance": 0,
+      "unit": "cm²",
+      "explanation": "1 m = 100 cm, so 1 m² = 100 × 100 = 10 000 cm². Therefore 4.2 m² = 4.2 × 10 000 = 42 000 cm². Multiplying by 100 instead of 10 000 is the usual error.",
+      "marks": 2,
+      "difficulty": "foundation",
+      "subcategory": "Unit conversion",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The density of a metal is 8.4 g/cm³. Work out the density of the metal in kg/m³.",
+      "question_type": "calculation",
+      "correct_answer": "8400 kg/m³",
+      "numeric_answer": 8400,
+      "tolerance": 0,
+      "unit": "kg/m³",
+      "explanation": "1 m³ = 100 × 100 × 100 = 1 000 000 cm³, so 8.4 g/cm³ is 8.4 × 1 000 000 = 8 400 000 g per cubic metre. Since 1 kg = 1000 g, that is 8 400 000 ÷ 1000 = 8400 kg/m³.",
+      "marks": 3,
+      "difficulty": "higher",
+      "subcategory": "Unit conversion",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A distance-time graph for a cycle ride is made up of three straight line segments joining these points, where the first number is the time in minutes and the second is the distance from home in kilometres: (0, 0), (30, 20), (50, 20), (90, 50). (a) Describe what is happening between 30 minutes and 50 minutes. (b) Work out the speed, in km/h, for the last part of the ride.",
+      "question_type": "structured",
+      "correct_answer": "(a) The cyclist is stationary  (b) 45 km/h",
+      "model_answer": "Between 30 and 50 minutes the distance stays at 20 km, so the line is horizontal and the cyclist is stationary. For the last part, the distance travelled is 50 - 20 = 30 km and the time taken is 90 - 50 = 40 minutes, which is 2/3 of an hour. Speed = 30 ÷ (2/3) = 45 km/h.",
+      "marking_points": [
+        {
+          "text": "The cyclist is stationary (not moving) between 30 and 50 minutes",
+          "marks": 1,
+          "accepted_variants": [
+            "stationary",
+            "not moving",
+            "stopped",
+            "resting"
+          ],
+          "feedback": "A horizontal line on a distance-time graph means no distance is covered."
+        },
+        {
+          "text": "Distance for the last part = 50 - 20 = 30 km",
+          "marks": 1,
+          "accepted_variants": [
+            "30",
+            "30 km"
+          ],
+          "feedback": "Use the change in distance, not the final reading."
+        },
+        {
+          "text": "Time for the last part = 40 minutes = 2/3 hour",
+          "marks": 1,
+          "accepted_variants": [
+            "40 minutes",
+            "2/3",
+            "0.667"
+          ],
+          "feedback": "The answer is in km/h, so the time must be in hours."
+        },
+        {
+          "text": "Speed = 30 ÷ (2/3) = 45 km/h",
+          "marks": 1,
+          "accepted_variants": [
+            "45",
+            "45 km/h"
+          ],
+          "feedback": "Speed is the gradient of a distance-time graph."
+        }
+      ],
+      "explanation": "A horizontal section on a distance-time graph means the distance is not changing, so the cyclist is stationary between 30 and 50 minutes. On the last section the cyclist covers 50 - 20 = 30 km in 90 - 50 = 40 minutes. 40 minutes = 2/3 hour, so the speed is 30 ÷ 2/3 = 30 × 3/2 = 45 km/h.",
+      "marks": 4,
+      "difficulty": "foundation",
+      "subcategory": "Rates from graphs",
+      "variation_number": 1,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 30,
+              "y": 20
+            },
+            {
+              "x": 50,
+              "y": 20
+            },
+            {
+              "x": 90,
+              "y": 50
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                30,
+                20
+              ]
+            },
+            {
+              "from": [
+                30,
+                20
+              ],
+              "to": [
+                50,
+                20
+              ]
+            },
+            {
+              "from": [
+                50,
+                20
+              ],
+              "to": [
+                90,
+                50
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A speed-time graph for a car is made up of two straight line segments joining these points, where the first number is the time in seconds and the second is the speed in metres per second: (0, 0), (12, 30), (20, 30). Work out the total distance travelled by the car in the 20 seconds. You must show your working.",
+      "question_type": "calculation",
+      "correct_answer": "420 m",
+      "numeric_answer": 420,
+      "tolerance": 0,
+      "unit": "m",
+      "explanation": "On a speed-time graph the distance travelled is the area under the graph. The first section is a triangle with base 12 s and height 30 m/s, giving ½ × 12 × 30 = 180 m. The second section is a rectangle 8 s wide and 30 m/s high, giving 8 × 30 = 240 m. Total distance = 180 + 240 = 420 m.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Rates from graphs",
+      "variation_number": 2,
+      "diagram_kind": "coordinate_grid",
+      "diagram_spec": {
+        "type": "coordinate_grid",
+        "params": {
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 30
+            },
+            {
+              "x": 20,
+              "y": 30
+            }
+          ],
+          "lines": [
+            {
+              "from": [
+                0,
+                0
+              ],
+              "to": [
+                12,
+                30
+              ]
+            },
+            {
+              "from": [
+                12,
+                30
+              ],
+              "to": [
+                20,
+                30
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Ana, Ben and Cara share £4200 in the ratio 3 : 4 : 5.",
+      "question_type": "multi_part",
+      "marks": 6,
+      "difficulty": "foundation",
+      "subcategory": "Sharing in a ratio",
+      "variation_number": 90,
+      "correct_answer": "(a) £1400; (b) £700; (c) 1/4",
+      "explanation": "There are 3 + 4 + 5 = 12 parts, and £4200 ÷ 12 = £350 for one part. Ben receives 4 × £350 = £1400. Cara receives 5 × £350 = £1750 and Ana receives 3 × £350 = £1050, so Cara receives £700 more (a difference of 2 parts). Ana's share is 3 parts out of 12, which is 3/12 = 1/4 of the total.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out how much money Ben receives.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£1400",
+          "numeric_answer": 1400,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(b)",
+          "text": "Work out how much more money Cara receives than Ana.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£700",
+          "numeric_answer": 700,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "Write the amount Ana receives as a fraction of the £4200. Give your answer in its simplest form.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "1/4",
+          "accepted_answers": [
+            "1/4",
+            "3/12",
+            "0.25",
+            "a quarter"
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "Priya invests £6500 in a savings account. The account pays compound interest at a rate of 3.2% per year.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Compound interest and depreciation",
+      "variation_number": 91,
+      "correct_answer": "(a) £6708; (b) £7372.79; (c) no, the interest is worked out on a larger amount each year",
+      "explanation": "The multiplier for a 3.2% increase is 1.032. After 1 year the investment is worth 6500 × 1.032 = £6708. After 4 years it is worth 6500 × 1.032⁴ = 6500 × 1.1342761 = £7372.79 to the nearest penny. The interest in year 1 is £208, but in year 2 it is 3.2% of £6708 = £214.66, so the interest grows each year because it is worked out on a larger balance. Priya is wrong.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the value of Priya's investment at the end of 1 year.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£6708",
+          "numeric_answer": 6708,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the total value of Priya's investment at the end of 4 years. Give your answer correct to the nearest penny.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£7372.79",
+          "numeric_answer": 7372.79,
+          "tolerance": 0.02,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "Priya says, 'This account pays me the same amount of interest every year.' Is Priya correct? Give a reason for your answer.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "no, the interest is worked out on a larger amount each year, so it increases",
+          "marking_points": [
+            {
+              "text": "states that Priya is not correct",
+              "marks": 1,
+              "accepted_variants": [
+                "no",
+                "not correct",
+                "wrong",
+                "incorrect"
+              ],
+              "feedback": "The yearly interest is not a fixed amount of money."
+            },
+            {
+              "text": "the interest is worked out on a larger amount each year, so it increases",
+              "marks": 1,
+              "accepted_variants": [
+                "larger",
+                "bigger",
+                "increases",
+                "grows",
+                "interest on interest",
+                "new total"
+              ],
+              "feedback": "Year 1 gives £208 of interest but year 2 gives £214.66."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "A train travels 195 km in 1 hour 30 minutes.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "foundation",
+      "subcategory": "Speed, distance and time",
+      "variation_number": 92,
+      "correct_answer": "(a) 130 km/h; (b) 36 minutes; (c) an underestimate, because the real average speed is lower",
+      "explanation": "1 hour 30 minutes is 1.5 hours, so the average speed is 195 ÷ 1.5 = 130 km/h. For the next 78 km the time is 78 ÷ 130 = 0.6 hours, and 0.6 × 60 = 36 minutes. Slowing down and stopping at two stations makes the real average speed lower than 130 km/h, so the journey actually takes longer than 36 minutes and the answer to part (b) is an underestimate.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Work out the average speed of the train in km/h.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "130 km/h",
+          "numeric_answer": 130,
+          "tolerance": 0,
+          "unit": "km/h"
+        },
+        {
+          "label": "(b)",
+          "text": "The train then travels a further 78 km at the same average speed. Work out the time taken for this part of the journey. Give your answer in minutes.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "36 minutes",
+          "numeric_answer": 36,
+          "tolerance": 0,
+          "unit": "minutes"
+        },
+        {
+          "label": "(c)",
+          "text": "In fact the train slows down and stops at two stations during the 78 km. Is your answer to part (b) an underestimate or an overestimate of the real time taken? Give a reason for your answer.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "an underestimate, because the real average speed is less than 130 km/h",
+          "marking_points": [
+            {
+              "text": "underestimate",
+              "marks": 1,
+              "accepted_variants": [
+                "underestimate",
+                "under estimate",
+                "too small",
+                "too low"
+              ],
+              "feedback": "The real journey takes more than 36 minutes."
+            },
+            {
+              "text": "the real average speed is lower than 130 km/h, so it takes longer",
+              "marks": 1,
+              "accepted_variants": [
+                "slower",
+                "lower speed",
+                "takes longer",
+                "stops",
+                "less than 130"
+              ],
+              "feedback": "Stopping at stations pulls the average speed down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_text": "y is inversely proportional to the square of x. When x = 4, y = 5.",
+      "question_type": "multi_part",
+      "marks": 7,
+      "difficulty": "higher",
+      "subcategory": "Direct and inverse proportion",
+      "variation_number": 93,
+      "correct_answer": "(a) y = 80 ÷ x²; (b) 0.8; (c) 2",
+      "explanation": "Inverse proportion to the square of x means y = k ÷ x². Substituting x = 4 and y = 5 gives 5 = k ÷ 16, so k = 80 and the formula is y = 80 ÷ x². When x = 10, y = 80 ÷ 100 = 0.8. When y = 20, 20 = 80 ÷ x², so x² = 80 ÷ 20 = 4 and the positive value is x = 2.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Find a formula for y in terms of x.",
+          "marks": 3,
+          "question_type": "short_answer",
+          "correct_answer": "y = 80 ÷ x²",
+          "accepted_answers": [
+            "y = 80 ÷ x²",
+            "y = 80/x²",
+            "y=80/x^2",
+            "80/x²",
+            "y = 80x^-2"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the value of y when x = 10.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "0.8",
+          "numeric_answer": 0.8,
+          "tolerance": 0.001
+        },
+        {
+          "label": "(c)",
+          "text": "Work out the positive value of x when y = 20.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "2",
+          "numeric_answer": 2,
+          "tolerance": 0
+        }
+      ]
+    },
+    {
+      "question_text": "In a sale, a shop reduces all of its normal prices by 15%. The sale price of a coat is £68.",
+      "question_type": "multi_part",
+      "marks": 8,
+      "difficulty": "higher",
+      "subcategory": "Reverse percentages",
+      "variation_number": 94,
+      "correct_answer": "(a) 0.85; (b) £80; (c) £78.20; (d) no, £78.20 is less than the normal price of £80",
+      "explanation": "A 15% reduction multiplies the price by 0.85. So normal price × 0.85 = 68, giving a normal price of 68 ÷ 0.85 = £80. Increasing the sale price by 15% multiplies by 1.15: 68 × 1.15 = £78.20. This is £1.80 less than the normal price of £80, because the 15% increase is worked out on the smaller sale price of £68 rather than on £80, so Dan is wrong.",
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Write down the decimal multiplier that reduces a price by 15%.",
+          "marks": 1,
+          "question_type": "short_answer",
+          "correct_answer": "0.85",
+          "accepted_answers": [
+            "0.85",
+            "85%",
+            ".85"
+          ]
+        },
+        {
+          "label": "(b)",
+          "text": "Work out the normal price of the coat. You must show all your working.",
+          "marks": 3,
+          "question_type": "calculation",
+          "correct_answer": "£80",
+          "numeric_answer": 80,
+          "tolerance": 0,
+          "unit": "£"
+        },
+        {
+          "label": "(c)",
+          "text": "After the sale, the shop increases all of its sale prices by 15%. Work out the new price of the coat.",
+          "marks": 2,
+          "question_type": "calculation",
+          "correct_answer": "£78.20",
+          "numeric_answer": 78.2,
+          "tolerance": 0.005,
+          "unit": "£"
+        },
+        {
+          "label": "(d)",
+          "text": "Dan says, 'The coat is now back to its normal price.' Is Dan correct? Give a reason for your answer.",
+          "marks": 2,
+          "question_type": "structured",
+          "correct_answer": "no, £78.20 is less than the normal price of £80",
+          "marking_points": [
+            {
+              "text": "states that Dan is not correct",
+              "marks": 1,
+              "accepted_variants": [
+                "no",
+                "not correct",
+                "wrong",
+                "incorrect"
+              ],
+              "feedback": "The new price is not the same as the normal price."
+            },
+            {
+              "text": "£78.20 is less than £80 because the increase is worked out on the smaller sale price",
+              "marks": 1,
+              "accepted_variants": [
+                "78.20",
+                "78.2",
+                "less than 80",
+                "smaller amount",
+                "£1.80 less"
+              ],
+              "feedback": "15% of £68 is smaller than 15% of £80."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

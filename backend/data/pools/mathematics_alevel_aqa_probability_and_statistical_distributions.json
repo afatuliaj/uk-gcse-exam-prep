@@ -1,0 +1,1010 @@
+{
+  "subject": "Mathematics",
+  "year_group": "A-Level",
+  "exam_board": "AQA",
+  "topic": "Probability and Statistical Distributions",
+  "questions": [
+    {
+      "question_text": "The random variable X follows a binomial distribution B(6, 0.5). Find P(X = 6).",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.0156",
+        "B) 0.5",
+        "C) 0.0625",
+        "D) 0.156"
+      ],
+      "correct_answer": "A) 0.0156",
+      "explanation": "P(X = 6) requires all six trials to succeed: (0.5)^6 = 1/64 = 0.015625, which is 0.0156 to 3 significant figures.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Binomial distribution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The random variable X follows a binomial distribution B(8, 0.25). Find P(X = 2), giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.311",
+      "numeric_answer": 0.311,
+      "tolerance": 0.002,
+      "explanation": "P(X = 2) = C(8, 2) (0.25)^2 (0.75)^6 = 28 x 0.0625 x 0.177979 = 0.3115, which is 0.311 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Binomial distribution",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The random variable X follows a binomial distribution B(20, 0.1). Find P(X = 0), giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.122",
+      "numeric_answer": 0.122,
+      "tolerance": 0.002,
+      "explanation": "P(X = 0) = (0.9)^20 = 0.12158, which is 0.122 to 3 significant figures.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Binomial distribution",
+      "variation_number": 3
+    },
+    {
+      "question_text": "A bag contains 5 red and 3 blue counters. Two counters are taken at random without replacement. Find the probability that both are red, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.357",
+      "numeric_answer": 0.357,
+      "tolerance": 0.005,
+      "explanation": "P(first red) = 5/8. After removing one red, P(second red) = 4/7. So P(both red) = 5/8 x 4/7 = 20/56 = 5/14 = 0.3571, which is 0.357 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Conditional probability",
+      "variation_number": 1,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Red"
+            },
+            {
+              "label": "Blue"
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ],
+            [
+              {
+                "label": "Red"
+              },
+              {
+                "label": "Blue"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The heights of a large population are normally distributed with mean 170 cm and standard deviation 8 cm. (a) Find the probability that a randomly chosen person is taller than 180 cm. (b) Write down the probability that a randomly chosen person is shorter than 170 cm.",
+      "question_type": "structured",
+      "correct_answer": "P(X > 180) = 0.106; P(X < 170) = 0.5",
+      "model_answer": "Standardise: z = (180 - 170) / 8 = 1.25. From the normal tables, P(Z < 1.25) = 0.8944, so P(X > 180) = 1 - 0.8944 = 0.106. For part (b), 170 is the mean, and the normal distribution is symmetrical about the mean, so P(X < 170) = 0.5.",
+      "marking_points": [
+        {
+          "text": "Standardise to z = 1.25",
+          "marks": 1,
+          "accepted_variants": [
+            "z = 1.25",
+            "(180 - 170)/8"
+          ],
+          "feedback": "Subtract the mean and divide by the standard deviation."
+        },
+        {
+          "text": "P(X > 180) = 0.106",
+          "marks": 1,
+          "accepted_variants": [
+            "0.106",
+            "0.1056",
+            "1 - 0.8944"
+          ],
+          "feedback": "Use 1 minus the table value for P(Z < 1.25)."
+        },
+        {
+          "text": "P(X < 170) = 0.5",
+          "marks": 1,
+          "accepted_variants": [
+            "0.5",
+            "one half"
+          ],
+          "feedback": "The mean splits the distribution into two equal halves."
+        }
+      ],
+      "explanation": "Standardising gives z = 1.25 and P(X > 180) = 0.106. Since 170 is the mean, exactly half the distribution lies below it, so P(X < 170) = 0.5.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Normal distribution",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A discrete random variable X has the probability distribution P(X = 1) = 0.2, P(X = 2) = 0.3, P(X = 3) = k, P(X = 4) = 0.1. Find (a) the value of k, and (b) the expected value E(X).",
+      "question_type": "structured",
+      "correct_answer": "k = 0.4; E(X) = 2.4",
+      "model_answer": "The probabilities must sum to 1: 0.2 + 0.3 + k + 0.1 = 1, so k = 0.4. The expected value is E(X) = sum of x P(X = x) = 1(0.2) + 2(0.3) + 3(0.4) + 4(0.1) = 0.2 + 0.6 + 1.2 + 0.4 = 2.4.",
+      "marking_points": [
+        {
+          "text": "k = 0.4",
+          "marks": 1,
+          "accepted_variants": [
+            "k = 0.4",
+            "0.4"
+          ],
+          "feedback": "All probabilities in a distribution sum to 1."
+        },
+        {
+          "text": "Use E(X) = sum of x P(X = x)",
+          "marks": 1,
+          "accepted_variants": [
+            "sum of x P(X = x)",
+            "1(0.2) + 2(0.3) + 3(0.4) + 4(0.1)"
+          ],
+          "feedback": "Multiply each value by its probability and add."
+        },
+        {
+          "text": "E(X) = 2.4",
+          "marks": 1,
+          "accepted_variants": [
+            "2.4",
+            "E(X) = 2.4"
+          ],
+          "feedback": "Sum the products to get 2.4."
+        }
+      ],
+      "explanation": "The probabilities sum to 1, giving k = 0.4. The expected value is the sum of each value times its probability, which is 2.4.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Discrete random variables",
+      "variation_number": 1,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "x",
+          "col_headers": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "row_headers": [
+            "P(X = x)"
+          ],
+          "cells": [
+            [
+              0.2,
+              0.3,
+              "k",
+              0.1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "A head teacher lists all 1200 students in a school in alphabetical order, chooses a random starting point among the first 20 names, then selects every 20th student on the list. Circle the sampling method being used.",
+      "question_type": "mcq",
+      "options": [
+        "A) Systematic sampling",
+        "B) Simple random sampling",
+        "C) Stratified sampling",
+        "D) Quota sampling"
+      ],
+      "correct_answer": "A) Systematic sampling",
+      "explanation": "Selecting every kth member of an ordered list after a random start is systematic sampling, with k = 1200 ÷ 60 = 20 here. Simple random sampling would give every possible sample of 60 an equal chance, stratified sampling would split the list into groups first, and quota sampling is non-random.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Sampling methods",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The table is an extract from the large data set of cars.\n\nThe full large data set holds records for 5000 cars, of which 900 are Fords. A researcher takes a sample of 50 cars, stratified by make.\n(a) Calculate how many Ford cars should be in the sample.\n(b) State one advantage of taking a sample stratified by make rather than a simple random sample.",
+      "question_type": "structured",
+      "correct_answer": "(a) 9 Ford cars; (b) every make appears in the sample in the same proportion as in the data set, so the sample is more representative of the different makes",
+      "model_answer": "(a) The proportion of Fords in the data set is 900 ÷ 5000 = 0.18, so the number of Fords in a sample of 50 is 0.18 × 50 = 9. (b) A stratified sample guarantees that each make of car appears in the same proportion as in the large data set, so the sample cannot by chance contain too many or too few of one make, and estimates of quantities such as mean CO₂ emissions are more reliable.",
+      "marking_points": [
+        {
+          "text": "Uses the proportion 900 ÷ 5000 (= 0.18) multiplied by 50",
+          "marks": 1,
+          "accepted_variants": [
+            "900/5000 x 50",
+            "0.18 x 50",
+            "900 ÷ 5000"
+          ],
+          "feedback": "Multiply the sample size by the proportion of that make in the whole data set."
+        },
+        {
+          "text": "9 Ford cars",
+          "marks": 1,
+          "accepted_variants": [
+            "9",
+            "9 Fords",
+            "9 cars"
+          ],
+          "feedback": "0.18 × 50 = 9."
+        },
+        {
+          "text": "Each make appears in the sample in the same proportion as in the data set, so the sample is more representative of the makes",
+          "marks": 1,
+          "accepted_variants": [
+            "representative of each make",
+            "same proportion of each make",
+            "all makes represented"
+          ],
+          "feedback": "The advantage must refer to the makes of car being represented in proportion."
+        }
+      ],
+      "explanation": "Fords make up 900 ÷ 5000 = 18% of the large data set, so a stratified sample of 50 contains 0.18 × 50 = 9 Fords. Stratifying by make forces the sample to contain each make in its correct proportion, which a simple random sample may fail to do.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Sampling methods",
+      "variation_number": 2,
+      "diagram_kind": "two_way_table",
+      "diagram_spec": {
+        "type": "two_way_table",
+        "params": {
+          "corner": "Make",
+          "col_headers": [
+            "Year",
+            "Mass (kg)",
+            "CO₂ (g/km)",
+            "Owners"
+          ],
+          "row_headers": [
+            "Ford",
+            "Vauxhall",
+            "Ford",
+            "Toyota",
+            "Vauxhall"
+          ],
+          "cells": [
+            [
+              2015,
+              1320,
+              129,
+              2
+            ],
+            [
+              2013,
+              1180,
+              137,
+              3
+            ],
+            [
+              2017,
+              1455,
+              118,
+              1
+            ],
+            [
+              2016,
+              1290,
+              99,
+              2
+            ],
+            [
+              2012,
+              1240,
+              149,
+              4
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "The times, in seconds, taken by eight pupils to solve a puzzle are\n12, 15, 11, 18, 14, 16, 13, 17.\nCalculate the standard deviation of these times, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "2.29 s",
+      "numeric_answer": 2.29,
+      "tolerance": 0.01,
+      "unit": "s",
+      "explanation": "The total is 116, so the mean is 116 ÷ 8 = 14.5 s. The squared deviations are 6.25, 0.25, 12.25, 12.25, 0.25, 2.25, 2.25 and 6.25, which sum to 42. The variance is 42 ÷ 8 = 5.25, so the standard deviation is √5.25 = 2.2913, which is 2.29 s to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Mean and standard deviation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "For a sample of 30 values of a variable x, Σx = 456 and Σx² = 7620. Calculate the standard deviation of x, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "4.79",
+      "numeric_answer": 4.79,
+      "tolerance": 0.01,
+      "explanation": "The mean is 456 ÷ 30 = 15.2. The variance is Σx² ÷ n minus the square of the mean, which is 7620 ÷ 30 - 15.2² = 254 - 231.04 = 22.96. The standard deviation is √22.96 = 4.7917, which is 4.79 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Mean and standard deviation",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A set of data has mean 24 and standard deviation 6. Each value is multiplied by 3 and then 5 is subtracted. Circle the new mean and new standard deviation.",
+      "question_type": "mcq",
+      "options": [
+        "A) mean 67, standard deviation 18",
+        "B) mean 67, standard deviation 13",
+        "C) mean 72, standard deviation 18",
+        "D) mean 67, standard deviation 6"
+      ],
+      "correct_answer": "A) mean 67, standard deviation 18",
+      "explanation": "Coding y = 3x - 5 scales the mean and shifts it, so the new mean is 3 × 24 - 5 = 67. The standard deviation is unaffected by the subtraction but is multiplied by the scale factor, so it becomes 3 × 6 = 18.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Mean and standard deviation",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The five-figure summary for the masses, in kilograms, of 40 parcels is\nminimum 12, lower quartile 19, median 24, upper quartile 31, maximum 45.\nWork out the interquartile range of the masses.",
+      "question_type": "calculation",
+      "correct_answer": "12 kg",
+      "numeric_answer": 12,
+      "tolerance": 0,
+      "unit": "kg",
+      "explanation": "The interquartile range is the upper quartile minus the lower quartile, which is 31 - 19 = 12 kg.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Box plots and quartiles",
+      "variation_number": 1,
+      "diagram_kind": "box_plot",
+      "diagram_spec": {
+        "type": "box_plot",
+        "params": {
+          "min": 12,
+          "lq": 19,
+          "median": 24,
+          "uq": 31,
+          "max": 45,
+          "x_label": "Mass (kg)"
+        }
+      }
+    },
+    {
+      "question_text": "Eleven measurements, arranged in order, are\n3, 5, 6, 8, 11, 12, 14, 15, 18, 21, 27.\nFind (a) the median, (b) the lower quartile and (c) the upper quartile of these measurements.",
+      "question_type": "structured",
+      "correct_answer": "median 12, lower quartile 6, upper quartile 18",
+      "model_answer": "There are 11 values, so the median is the 6th value, which is 12. The lower quartile is the value in position (11 + 1) ÷ 4 = 3, which is 6. The upper quartile is the value in position 3(11 + 1) ÷ 4 = 9, which is 18.",
+      "marking_points": [
+        {
+          "text": "Median = 12",
+          "marks": 1,
+          "accepted_variants": [
+            "12",
+            "median 12",
+            "6th value"
+          ],
+          "feedback": "With 11 values the median is the 6th value."
+        },
+        {
+          "text": "Lower quartile = 6",
+          "marks": 1,
+          "accepted_variants": [
+            "6",
+            "Q1 = 6",
+            "lower quartile 6"
+          ],
+          "feedback": "Position (n + 1) ÷ 4 = 3, so the lower quartile is the 3rd value."
+        },
+        {
+          "text": "Upper quartile = 18",
+          "marks": 1,
+          "accepted_variants": [
+            "18",
+            "Q3 = 18",
+            "upper quartile 18"
+          ],
+          "feedback": "Position 3(n + 1) ÷ 4 = 9, so the upper quartile is the 9th value."
+        }
+      ],
+      "explanation": "For 11 ordered values the median is the 6th value (12), the lower quartile is the 3rd value (6) and the upper quartile is the 9th value (18).",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Box plots and quartiles",
+      "variation_number": 2
+    },
+    {
+      "question_text": "For the masses, in kilograms, of a sample of parcels the lower quartile is 19 and the upper quartile is 31. An outlier is defined as any value more than 1.5 × (interquartile range) above the upper quartile or below the lower quartile. Work out the upper boundary above which a mass would be classed as an outlier.",
+      "question_type": "calculation",
+      "correct_answer": "49 kg",
+      "numeric_answer": 49,
+      "tolerance": 0,
+      "unit": "kg",
+      "explanation": "The interquartile range is 31 - 19 = 12 kg, so 1.5 × 12 = 18 kg. The upper boundary is 31 + 18 = 49 kg, so any parcel heavier than 49 kg is classed as an outlier.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Outliers",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The reaction times of a sample of 20 people have mean 0.32 seconds and standard deviation 0.05 seconds. An outlier is defined as a value more than 2 standard deviations from the mean. Determine whether a reaction time of 0.45 seconds is an outlier. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "The upper boundary is 0.42 s and 0.45 > 0.42, so 0.45 s is an outlier",
+      "model_answer": "Two standard deviations is 2 × 0.05 = 0.10 s, so the upper boundary is 0.32 + 0.10 = 0.42 s. The value 0.45 s is greater than 0.42 s, so it lies more than 2 standard deviations above the mean and is therefore an outlier.",
+      "marking_points": [
+        {
+          "text": "Upper boundary = 0.32 + 2(0.05) = 0.42",
+          "marks": 1,
+          "accepted_variants": [
+            "0.42",
+            "0.32 + 0.10",
+            "mean + 2sd"
+          ],
+          "feedback": "Add two standard deviations to the mean."
+        },
+        {
+          "text": "Compares 0.45 with 0.42",
+          "marks": 1,
+          "accepted_variants": [
+            "0.45 > 0.42",
+            "greater than 0.42",
+            "beyond the boundary"
+          ],
+          "feedback": "Compare the given value with the boundary you found."
+        },
+        {
+          "text": "Concludes that 0.45 s is an outlier",
+          "marks": 1,
+          "accepted_variants": [
+            "it is an outlier",
+            "yes, an outlier",
+            "outlier"
+          ],
+          "feedback": "State the conclusion clearly."
+        }
+      ],
+      "explanation": "The boundary is 0.32 + 2 × 0.05 = 0.42 s. Since 0.45 s exceeds 0.42 s, the reaction time is more than two standard deviations above the mean and is an outlier.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Outliers",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A histogram is drawn for a set of times, t minutes. The class 20 ≤ t < 30 has frequency 24 and is drawn with a bar of height 2.4 units. Work out the height of the bar drawn for the class 30 ≤ t < 50, which has frequency 30.",
+      "question_type": "calculation",
+      "correct_answer": "1.5",
+      "numeric_answer": 1.5,
+      "tolerance": 0,
+      "explanation": "In a histogram the bar height is proportional to the frequency density. For the first class the frequency density is 24 ÷ 10 = 2.4, and the bar height is also 2.4, so one unit of height represents one unit of frequency density. For the class 30 ≤ t < 50 the frequency density is 30 ÷ 20 = 1.5, so the bar height is 1.5.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Histograms and cumulative frequency",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The cumulative frequency table shows the times, t minutes, taken by 72 people to complete a task.\n\nt ≤ 10 : 6\nt ≤ 20 : 22\nt ≤ 30 : 48\nt ≤ 40 : 66\nt ≤ 50 : 72\n\nEstimate the number of people who took between 20 and 35 minutes.",
+      "question_type": "calculation",
+      "correct_answer": "35 people",
+      "numeric_answer": 35,
+      "tolerance": 1,
+      "explanation": "Between 20 and 30 minutes there are 48 - 22 = 26 people. Between 30 and 40 minutes there are 66 - 48 = 18 people, and assuming these are spread evenly through the class, half of them fall between 30 and 35 minutes, giving 9. The estimate is 26 + 9 = 35 people.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Histograms and cumulative frequency",
+      "variation_number": 2,
+      "diagram_kind": "cumulative_frequency",
+      "diagram_spec": {
+        "type": "cumulative_frequency",
+        "params": {
+          "points": [
+            [
+              10,
+              6
+            ],
+            [
+              20,
+              22
+            ],
+            [
+              30,
+              48
+            ],
+            [
+              40,
+              66
+            ],
+            [
+              50,
+              72
+            ]
+          ],
+          "x_label": "Time, t (minutes)",
+          "y_label": "Cumulative frequency"
+        }
+      }
+    },
+    {
+      "question_text": "For a group of trainees, the regression line of y on x is y = 12.4 - 0.65x, where x is the number of hours of training completed and y is the number of errors made in a test. Use this model to estimate the number of errors made by a trainee who has completed 8 hours of training.",
+      "question_type": "calculation",
+      "correct_answer": "7.2 errors",
+      "numeric_answer": 7.2,
+      "tolerance": 0.05,
+      "explanation": "Substituting x = 8 into y = 12.4 - 0.65x gives y = 12.4 - 0.65 × 8 = 12.4 - 5.2 = 7.2 errors.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Correlation and regression",
+      "variation_number": 1
+    },
+    {
+      "question_text": "For a group of trainees who each completed between 0 and 10 hours of training, the regression line of y on x is y = 12.4 - 0.65x, where x is the number of hours of training and y is the number of errors made. The product moment correlation coefficient is -0.91.\n(a) Interpret the value -0.91 in context.\n(b) Explain why the model should not be used to estimate the number of errors made by a trainee who has completed 25 hours of training.",
+      "question_type": "structured",
+      "correct_answer": "(a) strong negative linear correlation, so more training is associated with fewer errors; (b) 25 hours is outside the range of the data, and the model predicts a negative number of errors",
+      "model_answer": "(a) A value of -0.91 shows strong negative linear correlation, so trainees who complete more hours of training tend to make fewer errors. (b) The data only cover 0 to 10 hours of training, so using x = 25 is extrapolation and there is no evidence the linear relationship continues that far. It also gives y = 12.4 - 0.65 × 25 = -3.85, and a negative number of errors is impossible.",
+      "marking_points": [
+        {
+          "text": "Strong negative linear correlation",
+          "marks": 1,
+          "accepted_variants": [
+            "strong negative correlation",
+            "strong negative linear correlation"
+          ],
+          "feedback": "Describe both the strength and the direction."
+        },
+        {
+          "text": "In context: more hours of training is associated with fewer errors",
+          "marks": 1,
+          "accepted_variants": [
+            "more training fewer errors",
+            "errors decrease as training increases"
+          ],
+          "feedback": "Interpret the correlation in terms of training and errors."
+        },
+        {
+          "text": "25 hours is outside the range of the data, so this is extrapolation (or the model gives a negative number of errors)",
+          "marks": 1,
+          "accepted_variants": [
+            "extrapolation",
+            "outside the range of the data",
+            "negative number of errors"
+          ],
+          "feedback": "The model is only supported for 0 to 10 hours of training."
+        }
+      ],
+      "explanation": "A coefficient of -0.91 indicates strong negative linear correlation, so more training goes with fewer errors. Predicting at x = 25 extrapolates well beyond the 0 to 10 hour range of the data, and the model would give y = -3.85 errors, which is impossible.",
+      "marks": 3,
+      "difficulty": "AS",
+      "subcategory": "Correlation and regression",
+      "variation_number": 2
+    },
+    {
+      "question_text": "A biologist plants 20 seeds and models the number of seeds that germinate using a binomial distribution. State two assumptions about the seeds that are needed for this model to be valid.",
+      "question_type": "structured",
+      "correct_answer": "each seed germinates independently of the others; the probability that a seed germinates is the same for every seed",
+      "model_answer": "First, whether one seed germinates does not affect whether any other seed germinates, so the 20 outcomes are independent. Second, every seed has the same probability of germinating, so the probability of success is constant across the 20 trials.",
+      "marking_points": [
+        {
+          "text": "The seeds germinate independently of one another",
+          "marks": 1,
+          "accepted_variants": [
+            "independent",
+            "one seed does not affect another",
+            "independence"
+          ],
+          "feedback": "Binomial trials must be independent."
+        },
+        {
+          "text": "The probability that a seed germinates is the same for every seed",
+          "marks": 1,
+          "accepted_variants": [
+            "constant probability",
+            "same probability for each seed",
+            "p is fixed"
+          ],
+          "feedback": "The probability of success must be constant."
+        }
+      ],
+      "explanation": "A binomial model needs a fixed number of independent trials with a constant probability of success. Here the 20 seeds must germinate independently of one another, and each seed must have the same probability of germinating.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Binomial modelling assumptions",
+      "variation_number": 1
+    },
+    {
+      "question_text": "A teacher models the number of students in one class of 30 who are absent on a given day using the distribution B(30, 0.05). Give one reason why this model may not be suitable for this class.",
+      "question_type": "short_answer",
+      "correct_answer": "Absences in the same class are not independent, because an illness can spread between the students, so one student being absent makes others more likely to be absent",
+      "accepted_answers": [
+        "absences are not independent",
+        "the students are not independent",
+        "illness spreads between students in the class so absences are linked",
+        "one absence makes another more likely",
+        "an infection could make several students absent at once",
+        "the probability of absence is not the same for every student"
+      ],
+      "explanation": "The binomial model requires independent trials. Students in one class are in daily contact, so an illness spreading through the class means one student being absent makes others more likely to be absent, and the absences are not independent.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Binomial modelling assumptions",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The discrete random variable X has probability distribution given by P(X = x) = kx for x = 1, 2, 3, 4. Find the value of k.",
+      "question_type": "calculation",
+      "correct_answer": "k = 0.1",
+      "numeric_answer": 0.1,
+      "tolerance": 0,
+      "explanation": "The probabilities of all possible values must sum to 1, so k(1) + k(2) + k(3) + k(4) = 1. That gives 10k = 1, so k = 0.1.",
+      "marks": 2,
+      "difficulty": "AS",
+      "subcategory": "Discrete random variables",
+      "variation_number": 2
+    },
+    {
+      "question_text": "For two events A and B, P(A) = 0.45, P(B) = 0.3 and P(A ∩ B) = 0.12. Find P(A ∪ B).",
+      "question_type": "calculation",
+      "correct_answer": "0.63",
+      "numeric_answer": 0.63,
+      "tolerance": 0.001,
+      "explanation": "Using the addition rule P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = 0.45 + 0.3 - 0.12 = 0.63. The intersection is subtracted because it is counted in both P(A) and P(B).",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Venn diagrams and set notation",
+      "variation_number": 1
+    },
+    {
+      "question_text": "In a survey of 80 people, A is the event that a person reads newspaper A and B is the event that a person reads newspaper B. It is found that n(A) = 34, n(B) = 28 and n(A ∩ B) = 12. One of the 80 people is chosen at random. Find P(A′ ∩ B′).",
+      "question_type": "calculation",
+      "correct_answer": "0.375",
+      "numeric_answer": 0.375,
+      "tolerance": 0.001,
+      "explanation": "The number who read at least one newspaper is n(A ∪ B) = 34 + 28 - 12 = 50. The event A′ ∩ B′ is 'reads neither newspaper', so it contains 80 - 50 = 30 people. Therefore P(A′ ∩ B′) = 30 ÷ 80 = 0.375.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Venn diagrams and set notation",
+      "variation_number": 2,
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "A",
+            "B"
+          ],
+          "regions": {
+            "A": 22,
+            "AB": 12,
+            "B": 16
+          }
+        }
+      }
+    },
+    {
+      "question_text": "Events A and B are such that P(A) = 0.6, P(B) = 0.5 and P(A ∩ B) = 0.24. Find P(B | A).",
+      "question_type": "calculation",
+      "correct_answer": "0.4",
+      "numeric_answer": 0.4,
+      "tolerance": 0.001,
+      "explanation": "Using the conditional probability formula, P(B | A) = P(A ∩ B) ÷ P(A) = 0.24 ÷ 0.6 = 0.4.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Conditional probability",
+      "variation_number": 2,
+      "diagram_kind": "venn",
+      "diagram_spec": {
+        "type": "venn",
+        "params": {
+          "sets": [
+            "A",
+            "B"
+          ],
+          "regions": {
+            "A": 0.36,
+            "AB": 0.24,
+            "B": 0.26,
+            "none": 0.14
+          }
+        }
+      }
+    },
+    {
+      "question_text": "A factory uses two machines. Machine X makes 60% of the components and 3% of these are faulty. Machine Y makes the remaining 40% and 5% of these are faulty. A component is chosen at random from the factory's output and is found to be faulty. Find the probability that it was made by machine X, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.474",
+      "numeric_answer": 0.474,
+      "tolerance": 0.002,
+      "explanation": "P(X and faulty) = 0.6 × 0.03 = 0.018 and P(Y and faulty) = 0.4 × 0.05 = 0.02, so P(faulty) = 0.018 + 0.02 = 0.038. Then P(X | faulty) = 0.018 ÷ 0.038 = 0.47368, which is 0.474 to 3 significant figures.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Conditional probability",
+      "variation_number": 3,
+      "diagram_kind": "tree_diagram",
+      "diagram_spec": {
+        "type": "tree_diagram",
+        "params": {
+          "first": [
+            {
+              "label": "Machine X",
+              "p": 0.6
+            },
+            {
+              "label": "Machine Y",
+              "p": 0.4
+            }
+          ],
+          "second": [
+            [
+              {
+                "label": "Faulty",
+                "p": 0.03
+              },
+              {
+                "label": "Not faulty"
+              }
+            ],
+            [
+              {
+                "label": "Faulty",
+                "p": 0.05
+              },
+              {
+                "label": "Not faulty"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "question_text": "Events A and B satisfy P(A) = 0.4, P(B) = 0.35 and P(A ∪ B) = 0.61. Determine whether A and B are independent. Fully justify your answer.",
+      "question_type": "structured",
+      "correct_answer": "P(A ∩ B) = 0.14 and P(A) × P(B) = 0.14, so A and B are independent",
+      "model_answer": "From the addition rule, P(A ∩ B) = P(A) + P(B) - P(A ∪ B) = 0.4 + 0.35 - 0.61 = 0.14. For independence the test is whether P(A ∩ B) = P(A) × P(B). Here P(A) × P(B) = 0.4 × 0.35 = 0.14, which equals P(A ∩ B), so A and B are independent.",
+      "marking_points": [
+        {
+          "text": "P(A ∩ B) = 0.4 + 0.35 - 0.61 = 0.14",
+          "marks": 1,
+          "accepted_variants": [
+            "0.14",
+            "P(A and B) = 0.14"
+          ],
+          "feedback": "Rearrange the addition rule to find the intersection."
+        },
+        {
+          "text": "P(A) × P(B) = 0.4 × 0.35 = 0.14",
+          "marks": 1,
+          "accepted_variants": [
+            "0.4 x 0.35",
+            "0.14"
+          ],
+          "feedback": "Multiply the two individual probabilities."
+        },
+        {
+          "text": "The two values are equal, so A and B are independent",
+          "marks": 1,
+          "accepted_variants": [
+            "independent",
+            "they are equal so independent"
+          ],
+          "feedback": "State the conclusion after comparing the two values."
+        }
+      ],
+      "explanation": "The addition rule gives P(A ∩ B) = 0.4 + 0.35 - 0.61 = 0.14. Since P(A) × P(B) = 0.4 × 0.35 = 0.14 is the same value, the events are independent.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Independence",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Events C and D are independent, with P(C) = 0.25 and P(D) = 0.6. Circle the value of P(C ∪ D).",
+      "question_type": "mcq",
+      "options": [
+        "A) 0.85",
+        "B) 0.70",
+        "C) 0.15",
+        "D) 0.45"
+      ],
+      "correct_answer": "B) 0.70",
+      "explanation": "For independent events P(C ∩ D) = P(C) × P(D) = 0.25 × 0.6 = 0.15. Then P(C ∪ D) = 0.25 + 0.6 - 0.15 = 0.70. Option A forgets to subtract the intersection.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Independence",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The masses of apples from an orchard are normally distributed with mean 160 g and standard deviation 15 g. Find the probability that a randomly chosen apple has a mass between 145 g and 175 g, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "0.683",
+      "numeric_answer": 0.683,
+      "tolerance": 0.002,
+      "explanation": "Standardising gives z = (145 - 160) ÷ 15 = -1 and z = (175 - 160) ÷ 15 = 1, so the interval is exactly one standard deviation either side of the mean. The probability is P(-1 < Z < 1) = 0.84134 - 0.15866 = 0.68269, which is 0.683 to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Normal distribution",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The lifetimes of a type of battery are normally distributed with mean 90 hours and standard deviation 8 hours.\n(a) Find the probability that a randomly chosen battery lasts more than 105 hours.\n(b) Find the probability that a randomly chosen battery lasts between 80 and 95 hours.\nGive each answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) 0.0304; (b) 0.628",
+      "model_answer": "(a) Standardising, z = (105 - 90) ÷ 8 = 1.875. P(Z > 1.875) = 1 - 0.96960 = 0.03040, which is 0.0304 to 3 significant figures. (b) Standardising, z = (80 - 90) ÷ 8 = -1.25 and z = (95 - 90) ÷ 8 = 0.625. P(-1.25 < Z < 0.625) = 0.73401 - 0.10565 = 0.62836, which is 0.628 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "z = 1.875 for part (a)",
+          "marks": 1,
+          "accepted_variants": [
+            "1.875",
+            "(105 - 90)/8"
+          ],
+          "feedback": "Subtract the mean and divide by the standard deviation."
+        },
+        {
+          "text": "P(X > 105) = 0.0304",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0304",
+            "0.03040"
+          ],
+          "feedback": "Take 1 minus the cumulative probability at z = 1.875."
+        },
+        {
+          "text": "z values of -1.25 and 0.625 for part (b)",
+          "marks": 1,
+          "accepted_variants": [
+            "-1.25 and 0.625",
+            "0.625",
+            "-1.25"
+          ],
+          "feedback": "Standardise both ends of the interval."
+        },
+        {
+          "text": "P(80 < X < 95) = 0.628",
+          "marks": 1,
+          "accepted_variants": [
+            "0.628",
+            "0.6284"
+          ],
+          "feedback": "Subtract the smaller cumulative probability from the larger."
+        }
+      ],
+      "explanation": "Part (a): z = 1.875 gives P(X > 105) = 1 - 0.96960 = 0.0304. Part (b): z = -1.25 and z = 0.625 give P = 0.73401 - 0.10565 = 0.628.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Normal distribution",
+      "variation_number": 3
+    },
+    {
+      "question_text": "The times taken by workers to complete a task are normally distributed with mean 42 seconds and standard deviation 6 seconds. The slowest 10% of workers take longer than t seconds. Find t, giving your answer to 3 significant figures.",
+      "question_type": "calculation",
+      "correct_answer": "49.7 s",
+      "numeric_answer": 49.7,
+      "tolerance": 0.05,
+      "unit": "s",
+      "explanation": "If 10% take longer than t, then P(X < t) = 0.90. The inverse normal gives z = 1.2816. Then t = 42 + 1.2816 × 6 = 42 + 7.689 = 49.689, which is 49.7 s to 3 significant figures.",
+      "marks": 3,
+      "difficulty": "A2",
+      "subcategory": "Inverse normal",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The heights of a species of plant are normally distributed with mean μ cm and standard deviation σ cm. It is known that 10% of the plants are shorter than 24 cm and 5% are taller than 40 cm. Find the values of μ and σ, giving each to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "σ = 5.47 cm and μ = 31.0 cm",
+      "model_answer": "For the lower 10%, the inverse normal gives z = -1.2816, so 24 = μ - 1.2816σ. For the upper 5%, z = 1.6449, so 40 = μ + 1.6449σ. Subtracting the first equation from the second gives 16 = 2.9265σ, so σ = 5.4675 = 5.47 cm to 3 significant figures. Substituting back, μ = 24 + 1.2816 × 5.4675 = 31.007 = 31.0 cm to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Forms 24 = μ - 1.2816σ",
+          "marks": 1,
+          "accepted_variants": [
+            "z = -1.2816",
+            "-1.28",
+            "24 = mu - 1.2816 sigma"
+          ],
+          "feedback": "Use the inverse normal for the lower 10%."
+        },
+        {
+          "text": "Forms 40 = μ + 1.6449σ",
+          "marks": 1,
+          "accepted_variants": [
+            "z = 1.6449",
+            "1.64",
+            "40 = mu + 1.6449 sigma"
+          ],
+          "feedback": "Use the inverse normal for the upper 5%."
+        },
+        {
+          "text": "σ = 5.47 cm",
+          "marks": 1,
+          "accepted_variants": [
+            "5.47",
+            "5.4675",
+            "sigma = 5.47"
+          ],
+          "feedback": "Subtract the two equations to eliminate μ."
+        },
+        {
+          "text": "μ = 31.0 cm",
+          "marks": 1,
+          "accepted_variants": [
+            "31.0",
+            "31",
+            "31.007",
+            "mu = 31.0"
+          ],
+          "feedback": "Substitute σ back into either equation."
+        }
+      ],
+      "explanation": "The two simultaneous equations are 24 = μ - 1.2816σ and 40 = μ + 1.6449σ. Subtracting gives 16 = 2.9265σ, so σ = 5.4675 = 5.47 cm, and then μ = 24 + 1.2816 × 5.4675 = 31.0 cm.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Inverse normal",
+      "variation_number": 2
+    },
+    {
+      "question_text": "The random variable X follows the binomial distribution B(200, 0.4). X is to be approximated by a normal distribution.\n(a) Write down the mean and variance of the approximating normal distribution.\n(b) Use the normal approximation, with a continuity correction, to estimate P(X ≥ 90). Give your answer to 3 significant figures.",
+      "question_type": "structured",
+      "correct_answer": "(a) mean 80, variance 48; (b) 0.0852",
+      "model_answer": "(a) The mean is np = 200 × 0.4 = 80 and the variance is np(1 - p) = 200 × 0.4 × 0.6 = 48, so Y follows N(80, 48) with standard deviation √48 = 6.9282. (b) Applying the continuity correction, P(X ≥ 90) becomes P(Y > 89.5). Standardising, z = (89.5 - 80) ÷ 6.9282 = 1.3712, so the probability is 1 - 0.91484 = 0.08516, which is 0.0852 to 3 significant figures.",
+      "marking_points": [
+        {
+          "text": "Mean = 80 and variance = 48",
+          "marks": 1,
+          "accepted_variants": [
+            "80 and 48",
+            "np = 80",
+            "npq = 48"
+          ],
+          "feedback": "Use np and np(1 - p)."
+        },
+        {
+          "text": "Applies the continuity correction to give P(Y > 89.5)",
+          "marks": 1,
+          "accepted_variants": [
+            "89.5",
+            "continuity correction"
+          ],
+          "feedback": "For P(X ≥ 90) the boundary becomes 89.5."
+        },
+        {
+          "text": "z = 1.371",
+          "marks": 1,
+          "accepted_variants": [
+            "1.371",
+            "1.3712",
+            "(89.5 - 80)/6.928"
+          ],
+          "feedback": "Divide by the standard deviation √48 = 6.928."
+        },
+        {
+          "text": "Probability = 0.0852",
+          "marks": 1,
+          "accepted_variants": [
+            "0.0852",
+            "0.08516"
+          ],
+          "feedback": "Take 1 minus the cumulative probability."
+        }
+      ],
+      "explanation": "The approximating distribution is N(80, 48), with standard deviation 6.9282. With the continuity correction, P(X ≥ 90) becomes P(Y > 89.5), which standardises to z = 1.3712, giving 1 - 0.91484 = 0.0852.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Normal approximation to the binomial",
+      "variation_number": 1
+    },
+    {
+      "question_text": "The random variable X follows the binomial distribution B(150, 0.2) and is approximated by a normal distribution Y. Circle the correct approximating distribution.",
+      "question_type": "mcq",
+      "options": [
+        "A) Y follows N(30, 24)",
+        "B) Y follows N(30, 4.90)",
+        "C) Y follows N(30, 120)",
+        "D) Y follows N(24, 30)"
+      ],
+      "correct_answer": "A) Y follows N(30, 24)",
+      "explanation": "The mean is np = 150 × 0.2 = 30 and the variance is np(1 - p) = 150 × 0.2 × 0.8 = 24. The second parameter of a normal distribution is the variance, not the standard deviation, so option B (which gives √24 = 4.90) is wrong.",
+      "marks": 1,
+      "difficulty": "A2",
+      "subcategory": "Normal approximation to the binomial",
+      "variation_number": 2
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "subject": "Biology",
+  "year_group": "GCSE",
+  "exam_board": "OCR",
+  "topic": "Organism Level Systems",
+  "questions": [
+    {
+      "question_text": "In a reflex arc, which type of neurone carries an electrical impulse from a receptor to the central nervous system?",
+      "question_type": "mcq",
+      "options": ["A) Motor neurone", "B) Relay neurone", "C) Sensory neurone", "D) Effector"],
+      "correct_answer": "C) Sensory neurone",
+      "explanation": "The sensory neurone carries impulses from a receptor to the central nervous system. A relay neurone connects neurones inside the CNS, a motor neurone carries impulses to an effector, and an effector (muscle or gland) is not a neurone.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "The nervous system",
+      "variation_number": 1
+    },
+    {
+      "question_text": "Name the hormone released by the pancreas that lowers blood glucose concentration.",
+      "question_type": "short_answer",
+      "correct_answer": "Insulin",
+      "accepted_answers": ["insulin"],
+      "explanation": "Insulin is released by the pancreas when blood glucose is too high and causes glucose to be taken up by cells and stored as glycogen in the liver.",
+      "marks": 1,
+      "difficulty": "foundation",
+      "subcategory": "Hormonal coordination",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Name the small gap between two neurones across which a chemical neurotransmitter diffuses.",
+      "question_type": "short_answer",
+      "correct_answer": "Synapse",
+      "accepted_answers": ["synapse", "synaptic gap", "synaptic cleft"],
+      "explanation": "At a synapse the impulse triggers the release of a neurotransmitter that diffuses across the gap and sets off an impulse in the next neurone.",
+      "marks": 1,
+      "difficulty": "higher",
+      "subcategory": "The nervous system",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Homeostasis keeps internal conditions within narrow limits. (a) Define the term homeostasis. (b) Explain why maintaining a constant body temperature is important for the enzymes in the body.",
+      "question_type": "structured",
+      "correct_answer": "Homeostasis is the maintenance of a constant internal environment; enzymes work best at their optimum temperature and denature if it is too high.",
+      "model_answer": "Homeostasis is the maintenance of a constant internal environment despite changes inside and outside the body. A constant temperature is important because enzymes work fastest at their optimum temperature. If the body becomes too hot the enzymes denature and stop working, and if it is too cold reactions become too slow.",
+      "marking_points": [
+        { "text": "maintaining a constant internal environment", "marks": 1, "accepted_variants": ["constant internal environment", "regulation of internal conditions", "keeping conditions constant"], "feedback": "Homeostasis keeps internal conditions steady." },
+        { "text": "enzymes work best at their optimum temperature", "marks": 1, "accepted_variants": ["optimum temperature", "work best", "fastest rate"], "feedback": "Enzymes have an optimum temperature." },
+        { "text": "too high a temperature denatures the enzymes", "marks": 1, "accepted_variants": ["denature", "denatured", "denatures"], "feedback": "Overheating denatures enzymes so reactions stop." }
+      ],
+      "explanation": "Credit a definition of homeostasis plus the link between temperature, enzyme activity and denaturing.",
+      "marks": 3,
+      "difficulty": "foundation",
+      "subcategory": "Homeostasis",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Explain how the body reduces blood glucose concentration after a meal that is high in carbohydrate.",
+      "question_type": "structured",
+      "correct_answer": "The pancreas detects the rise and releases insulin, which causes cells to take up glucose and the liver to store it as glycogen.",
+      "model_answer": "After the meal the blood glucose concentration rises. This rise is detected by the pancreas, which releases the hormone insulin into the blood. Insulin causes glucose to move from the blood into the body cells, especially liver and muscle cells. In the liver the excess glucose is converted into glycogen and stored. As a result the blood glucose concentration falls back to normal.",
+      "marking_points": [
+        { "text": "the rise in blood glucose is detected by the pancreas", "marks": 1, "accepted_variants": ["pancreas", "detected"], "feedback": "The pancreas monitors blood glucose." },
+        { "text": "the pancreas releases insulin", "marks": 1, "accepted_variants": ["insulin"], "feedback": "Insulin is the hormone that lowers blood glucose." },
+        { "text": "insulin causes glucose to move from the blood into cells", "marks": 1, "accepted_variants": ["glucose into cells", "taken up by cells", "absorbed by cells"], "feedback": "Cells take glucose out of the blood." },
+        { "text": "glucose is converted to glycogen for storage in the liver", "marks": 1, "accepted_variants": ["glycogen", "stored as glycogen", "stored in the liver"], "feedback": "The liver stores glucose as glycogen." }
+      ],
+      "explanation": "Award marks for detection by the pancreas, release of insulin, uptake by cells and storage as glycogen.",
+      "marks": 4,
+      "difficulty": "higher",
+      "subcategory": "Blood glucose regulation",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Plant shoots grow towards a light source (positive phototropism). Describe and explain how the hormone auxin makes a shoot bend towards light.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Auxin is a plant hormone produced at the tip of the shoot. When light shines on one side, auxin moves to the shaded side of the shoot. Auxin causes the cells to elongate, so the cells on the shaded side grow longer than those on the lit side. Because the shaded side grows faster than the light side, the shoot bends towards the light. This response helps the plant to gain more light for photosynthesis.",
+      "marking_points": [
+        { "text": "auxin is a plant hormone made at the shoot tip", "marks": 1 },
+        { "text": "auxin moves to the shaded side of the shoot", "marks": 2 },
+        { "text": "auxin causes the cells to elongate (grow longer)", "marks": 1 },
+        { "text": "the shaded side grows faster than the lit side, so the shoot bends towards the light", "marks": 2 }
+      ],
+      "explanation": "Credit production at the tip, movement to the shaded side, cell elongation and the resulting bend towards light.",
+      "marks": 6,
+      "difficulty": "higher",
+      "subcategory": "Plant hormones",
+      "variation_number": 6
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "subject": "Biology",
+  "year_group": "A-Level",
+  "exam_board": "Edexcel",
+  "topic": "Natural Environment and Species Survival",
+  "questions": [
+    {
+      "question_text": "In the light-dependent stage of photosynthesis, what is the source of the electrons that replace those lost from chlorophyll?",
+      "question_type": "mcq",
+      "options": ["A) Carbon dioxide", "B) The splitting of water (photolysis)", "C) Reduced NADP", "D) ATP"],
+      "correct_answer": "B) The splitting of water (photolysis)",
+      "explanation": "Light energy causes the photolysis (splitting) of water, which can be summarised as water giving hydrogen ions, electrons and oxygen. These electrons replace those lost from chlorophyll when it is excited by light. Oxygen is released as a by-product and the hydrogen ions are used to reduce NADP. Carbon dioxide is used in the light-independent reaction, not as a source of electrons.",
+      "marks": 1,
+      "difficulty": "AS",
+      "subcategory": "Photosynthesis",
+      "variation_number": 1
+    },
+    {
+      "question_text": "State what is meant by the term net primary productivity (NPP).",
+      "question_type": "short_answer",
+      "correct_answer": "The rate at which producers store energy as biomass after respiratory losses have been subtracted from gross primary productivity",
+      "accepted_answers": ["gross primary productivity minus respiration", "energy stored as biomass after respiration", "GPP minus respiratory losses", "rate of biomass production available to consumers", "energy left after respiration by producers"],
+      "explanation": "Net primary productivity is the energy in the biomass of producers that is available to the next trophic level. It is calculated as gross primary productivity (the total energy fixed in photosynthesis) minus the energy lost in respiration by the producers. One mark for reference to the energy fixed or stored as biomass and one for subtracting respiratory losses.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Energy flow",
+      "variation_number": 2
+    },
+    {
+      "question_text": "Explain how the overuse of an antibiotic can lead to a population of bacteria becoming resistant to that antibiotic.",
+      "question_type": "short_answer",
+      "correct_answer": "A random mutation produces a resistant bacterium; the antibiotic is a selection pressure, so resistant bacteria survive and reproduce, passing on the resistance allele",
+      "accepted_answers": ["mutation gives resistance and the antibiotic selects for resistant bacteria", "natural selection of resistant bacteria", "resistant bacteria survive and reproduce passing on the gene", "antibiotic is a selection pressure favouring resistant bacteria", "resistant bacteria survive and pass on the allele"],
+      "explanation": "A chance mutation in a bacterium's DNA can make it resistant to the antibiotic. When the antibiotic is present it acts as a selection pressure: non-resistant bacteria are killed but the resistant ones survive, reproduce and pass on the allele for resistance to their offspring. Over time the proportion of resistant bacteria in the population increases. One mark for mutation and one for the selection, survival and reproduction of resistant bacteria.",
+      "marks": 2,
+      "difficulty": "A2",
+      "subcategory": "Antibiotic resistance",
+      "variation_number": 3
+    },
+    {
+      "question_text": "Describe how a bare area of rock, such as that left after a volcanic eruption, can develop into a climax community through the process of primary succession.",
+      "question_type": "structured",
+      "correct_answer": "Pioneer species such as lichens colonise the bare rock; they die and decompose to form soil; the changed conditions allow new species to grow and outcompete earlier ones; succession continues, with biodiversity increasing, until a stable climax community is reached.",
+      "model_answer": "The first organisms to colonise the bare rock are pioneer species, such as lichens, which can survive the harsh, nutrient-poor conditions. As these pioneers die and decompose, they add organic material that helps to form a thin soil. This change in the abiotic environment makes the conditions less hostile, so new species such as mosses and small plants can grow and outcompete the pioneers. Each community changes the environment further, for example by deepening the soil and retaining more water, which allows larger plants and then shrubs and trees to colonise, and biodiversity increases. Eventually a stable climax community, often dominated by the largest plants the environment can support, is reached and the community stops changing significantly.",
+      "marking_points": [
+        { "text": "Pioneer species (for example lichens) colonise the bare rock first", "marks": 1, "accepted_variants": ["pioneer species", "lichens colonise", "first colonisers"], "feedback": "Pioneers can tolerate the harsh bare rock." },
+        { "text": "Pioneers die and decompose, forming soil and adding nutrients", "marks": 1, "accepted_variants": ["form soil", "add humus", "decompose to make soil"], "feedback": "Dead pioneers build up a thin soil." },
+        { "text": "The changed abiotic conditions allow new species to grow and outcompete the earlier ones", "marks": 1, "accepted_variants": ["conditions become less hostile", "new species outcompete pioneers", "environment becomes less harsh"], "feedback": "Each stage changes conditions so new species take over." },
+        { "text": "Succession continues and biodiversity increases until a stable climax community is reached", "marks": 1, "accepted_variants": ["climax community", "stable community", "biodiversity increases"], "feedback": "The community becomes stable at the climax." }
+      ],
+      "explanation": "One mark each for pioneer colonisation, soil formation by decomposition, new species outcompeting earlier ones as conditions change, and reaching a stable climax community.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Succession",
+      "variation_number": 4
+    },
+    {
+      "question_text": "Describe how a phagocyte destroys a pathogen during phagocytosis.",
+      "question_type": "structured",
+      "correct_answer": "The phagocyte recognises the foreign antigens and engulfs the pathogen into a vesicle (phagosome); lysosomes fuse with the vesicle and release hydrolytic enzymes that digest the pathogen; the antigens may then be presented on the cell surface.",
+      "model_answer": "The phagocyte is attracted to the pathogen by chemicals it releases and recognises the antigens on the surface of the pathogen as foreign. The phagocyte engulfs the pathogen by surrounding it with its cell surface membrane and enclosing it in a vesicle called a phagosome. Lysosomes within the phagocyte then fuse with the phagosome and release hydrolytic enzymes into it. These enzymes digest and break down the pathogen. The phagocyte may then present the pathogen's antigens on its surface, becoming an antigen-presenting cell that helps to activate other cells of the immune system.",
+      "marking_points": [
+        { "text": "The phagocyte recognises the foreign antigens on the pathogen and is attracted to it", "marks": 1, "accepted_variants": ["recognises antigens", "attracted to the pathogen", "identifies it as foreign"], "feedback": "Recognition of foreign antigens targets the pathogen." },
+        { "text": "It engulfs the pathogen, enclosing it in a vesicle (phagosome)", "marks": 1, "accepted_variants": ["engulfs the pathogen", "forms a phagosome", "surrounds it with membrane"], "feedback": "The pathogen is taken into a vesicle." },
+        { "text": "Lysosomes fuse with the vesicle and release hydrolytic (digestive) enzymes", "marks": 1, "accepted_variants": ["lysosomes fuse", "release enzymes", "lysozymes released"], "feedback": "Lysosomes deliver digestive enzymes." },
+        { "text": "The enzymes digest and break down the pathogen; antigens may then be presented", "marks": 1, "accepted_variants": ["digest the pathogen", "hydrolyse the pathogen", "antigens presented afterwards"], "feedback": "The pathogen is broken down inside the cell." }
+      ],
+      "explanation": "One mark each for recognition of foreign antigens, engulfing the pathogen into a phagosome, lysosomes fusing and releasing enzymes, and digestion of the pathogen.",
+      "marks": 4,
+      "difficulty": "A2",
+      "subcategory": "Immune response",
+      "variation_number": 5
+    },
+    {
+      "question_text": "Explain how natural selection can lead to a population of organisms becoming better adapted to their environment over time.",
+      "question_type": "extended",
+      "self_mark": true,
+      "correct_answer": "See model answer.",
+      "model_answer": "Within a population there is genetic variation, which arises from random mutations, so individuals have different alleles and therefore different characteristics. Organisms produce more offspring than the environment can support, so there is competition for resources such as food, and a selection pressure acts on the population. Individuals with characteristics that are better suited to the environment have a selective advantage, so they are more likely to survive this competition and to reproduce. These individuals pass on the alleles for the advantageous characteristics to their offspring. Over many generations the frequency of these advantageous alleles in the population increases, so a greater proportion of the population shows the advantageous characteristic and the population becomes better adapted to its environment.",
+      "marking_points": [
+        { "text": "There is genetic variation in the population, caused by mutation", "marks": 1 },
+        { "text": "More offspring are produced than can survive, so there is competition and a selection pressure", "marks": 2 },
+        { "text": "Individuals with advantageous characteristics are more likely to survive and reproduce", "marks": 2 },
+        { "text": "The advantageous alleles are passed on to offspring, so their frequency increases over generations", "marks": 2 }
+      ],
+      "explanation": "Credit genetic variation from mutation, competition and selection pressure, survival and reproduction of the better-adapted individuals, and the resulting increase in the frequency of advantageous alleles over generations.",
+      "marks": 7,
+      "difficulty": "A2",
+      "subcategory": "Natural selection",
+      "variation_number": 6
+    }
+  ]
+}
